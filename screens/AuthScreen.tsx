@@ -12,12 +12,15 @@ import {
   View,
 } from "react-native";
 
-import ScreenContainer from "../components/layout/ScreenContainer"; // ✅ AJOUT
+import ScreenContainer from "../components/layout/ScreenContainer";
 
 import PrimaryButton from "../components/ui/buttons/PrimaryButton";
 import SecondaryButton from "../components/ui/buttons/SecondaryButton";
 
 import { getLoryaneTheme } from "../constants/theme";
+
+// ✅ AJOUT API
+import { login, register, updateProfile } from "../backend/services/api";
 
 export default function AuthScreen() {
   const theme = getLoryaneTheme("light");
@@ -35,7 +38,7 @@ export default function AuthScreen() {
     const loadUser = async () => {
       try {
         if (mode === "edit") {
-          const stored = await AsyncStorage.getItem("user");
+          const stored = await AsyncStorage.getItem("auth");
 
           if (!stored) {
             Alert.alert("Accès refusé", "Vous devez être connecté.");
@@ -45,18 +48,19 @@ export default function AuthScreen() {
 
           const parsed = JSON.parse(stored);
 
-          setPseudo(parsed.pseudo || "");
-          setEmail(parsed.email || "");
-          setOriginalEmail(parsed.email || "");
+          setPseudo(parsed.user?.pseudo || "");
+          setEmail(parsed.user?.email || "");
+          setOriginalEmail(parsed.user?.email || "");
         }
-      } catch {
-        console.log("Erreur prefill user");
+      } catch (err) {
+        console.log("Erreur prefill user:", err);
       }
     };
 
     loadUser();
   }, [mode]);
 
+  // ✅ LOGIN
   const handleLogin = async () => {
     if (!email || !password) {
       Alert.alert("Erreur", "Veuillez remplir tous les champs.");
@@ -64,33 +68,27 @@ export default function AuthScreen() {
     }
 
     try {
-      const storedUsers = await AsyncStorage.getItem("users");
-      const users = storedUsers ? JSON.parse(storedUsers) : [];
-
-      const userFound = users.find(
-        (u: any) => u.email === email && u.password === password
-      );
-
-      if (!userFound) {
-        Alert.alert("Erreur", "Email ou mot de passe incorrect.");
-        return;
-      }
+      const data = await login(email, password);
 
       await AsyncStorage.setItem(
-        "user",
+        "auth",
         JSON.stringify({
-          email: userFound.email,
-          pseudo: userFound.pseudo || email.split("@")[0],
+          token: data.token,
+          user: data.user,
         })
       );
 
       Alert.alert("Connexion", "Connexion réussie.");
       nav.goBack();
-    } catch {
-      Alert.alert("Erreur", "Impossible de se connecter.");
+    } catch (err) {
+      console.log("LOGIN ERROR:", err);
+      Alert.alert("Erreur", "Email ou mot de passe incorrect.");
     }
   };
 
+  const API_URL = "http://192.168.0.38:5050/api";
+
+  // ✅ REGISTER
   const handleRegister = async () => {
     if (!email || !password) {
       Alert.alert("Erreur", "Veuillez remplir tous les champs.");
@@ -98,39 +96,20 @@ export default function AuthScreen() {
     }
 
     try {
-      const storedUsers = await AsyncStorage.getItem("users");
-      const users = storedUsers ? JSON.parse(storedUsers) : [];
-
-      const existing = users.find((u: any) => u.email === email);
-
-      if (existing) {
-        Alert.alert("Erreur", "Un compte existe déjà avec cet email.");
-        return;
-      }
-
-      const finalPseudo = pseudo || email.split("@")[0];
-
-      const newUser = {
-        email,
-        password,
-        pseudo: finalPseudo,
-      };
-
-      const updatedUsers = [...users, newUser];
-
-      await AsyncStorage.setItem("users", JSON.stringify(updatedUsers));
+      const data = await register(email, password, pseudo);
 
       await AsyncStorage.setItem(
-        "user",
+        "auth",
         JSON.stringify({
-          email,
-          pseudo: finalPseudo,
+          token: data.token,
+          user: data.user,
         })
       );
 
       Alert.alert("Inscription", "Compte créé.");
       nav.goBack();
-    } catch {
+    } catch (err) {
+      console.log("REGISTER ERROR:", err);
       Alert.alert("Erreur", "Impossible de créer le compte.");
     }
   };
@@ -142,37 +121,27 @@ export default function AuthScreen() {
     }
 
     try {
-      const storedUsers = await AsyncStorage.getItem("users");
-      let users = storedUsers ? JSON.parse(storedUsers) : [];
-
-      const index = users.findIndex(
-        (u: any) => u.email === originalEmail
-      );
-
-      if (index === -1) {
-        Alert.alert("Erreur", "Utilisateur introuvable.");
+      const storedAuth = await AsyncStorage.getItem("auth");
+      if (!storedAuth) {
+        Alert.alert("Accès refusé", "Utilisateur non connecté.");
         return;
       }
+      const parsed = JSON.parse(storedAuth);
 
-      users[index] = {
-        ...users[index],
-        pseudo,
-        email,
-      };
-
-      await AsyncStorage.setItem("users", JSON.stringify(users));
+      const data = await updateProfile(pseudo, email);
 
       await AsyncStorage.setItem(
-        "user",
+        "auth",
         JSON.stringify({
-          email,
-          pseudo,
+          token: parsed.token,
+          user: data.user,
         })
       );
 
       Alert.alert("Profil", "Informations mises à jour.");
       nav.goBack();
-    } catch {
+    } catch (err) {
+      console.log("UPDATE ERROR:", err);
       Alert.alert("Erreur", "Impossible de mettre à jour.");
     }
   };
@@ -188,19 +157,12 @@ export default function AuthScreen() {
           style: "destructive",
           onPress: async () => {
             try {
-              const storedUsers = await AsyncStorage.getItem("users");
-              let users = storedUsers ? JSON.parse(storedUsers) : [];
-
-              const updatedUsers = users.filter(
-                (u: any) => u.email !== originalEmail
-              );
-
-              await AsyncStorage.setItem("users", JSON.stringify(updatedUsers));
-              await AsyncStorage.removeItem("user");
+              await AsyncStorage.removeItem("auth");
 
               Alert.alert("Compte supprimé");
               nav.navigate("ProfilMain" as never);
-            } catch {
+            } catch (err) {
+              console.log("DELETE ERROR:", err);
               Alert.alert("Erreur", "Impossible de supprimer le compte.");
             }
           },

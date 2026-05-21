@@ -3,7 +3,8 @@ import mongoose from "mongoose";
 
 const userSchema = new mongoose.Schema(
   {
-    name: { type: String, trim: true },
+    pseudo: { type: String, trim: true },
+
     email: {
       type: String,
       required: true,
@@ -11,7 +12,14 @@ const userSchema = new mongoose.Schema(
       lowercase: true,
       trim: true,
     },
+
+    password: {
+      type: String,
+      required: true,
+    },
+
     avatar: { type: String, default: null },
+
     isFreemium: { type: Boolean, default: true },
   },
   { timestamps: true }

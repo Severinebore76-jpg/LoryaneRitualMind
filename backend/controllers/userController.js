@@ -56,12 +56,25 @@ export const getUserProfile = async (req, res) => {
 // UPDATE PROFILE
 export const updateUserProfile = async (req, res) => {
   try {
-    const userId = req.params.id;
-    const { name, avatar } = req.body;
+    // ✅ PRIORITÉ AU TOKEN (route /profile)
+    const userId = req.user._id;
+
+    if (!userId) {
+      return res.status(400).json({ message: "ID utilisateur manquant." });
+    }
+
+    const { name, pseudo, mail, avatar } = req.body;
+
+    // ✅ On construit dynamiquement les champs à mettre à jour
+    const updateFields = {};
+    if (name !== undefined) updateFields.name = name;
+    if (pseudo !== undefined) updateFields.pseudo = pseudo;
+    if (avatar !== undefined) updateFields.avatar = avatar;
+    if (email !== undefined) updateFields.email = email;
 
     const updatedUser = await User.findByIdAndUpdate(
       userId,
-      { name, avatar },
+      updateFields,
       { new: true }
     );
 

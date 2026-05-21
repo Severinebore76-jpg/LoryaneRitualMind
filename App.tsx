@@ -1,6 +1,6 @@
 import AsyncStorage from "@react-native-async-storage/async-storage";
 import { NavigationContainer } from "@react-navigation/native";
-import * as Notifications from 'expo-notifications';
+import * as Notifications from "expo-notifications";
 import { useCallback, useEffect, useState } from "react";
 import { ActivityIndicator, Platform, View } from "react-native";
 import { SafeAreaProvider } from "react-native-safe-area-context";
@@ -9,7 +9,7 @@ import AppNavigator from "./navigation/AppNavigator";
 // RevenueCat
 import Purchases from "react-native-purchases";
 
-// Handler notifications 
+// Handler notifications
 Notifications.setNotificationHandler({
   handleNotification: async () => ({
     shouldShowBanner: true,
@@ -20,10 +20,31 @@ Notifications.setNotificationHandler({
 });
 
 export default function App() {
-
   const [isPremium, setIsPremium] = useState<boolean | null>(null);
 
+  // -----------------------------
+  // 🔥 INIT REVENUECAT (UNE SEULE FOIS)
+  // -----------------------------
+  useEffect(() => {
+    const initRevenueCat = async () => {
+      try {
+        await Purchases.configure({
+          apiKey:
+            Platform.OS === "ios"
+              ? "appl_peHYzKTulrvkHZZtudWzTCEzQrH"
+              : "appl_peHYzKTulrvkHZZtudWzTCEzQrH",
+        });
+      } catch (e) {
+        console.log("RevenueCat init error:", e);
+      }
+    };
+
+    initRevenueCat();
+  }, []);
+
+  // -----------------------------
   // 🔥 FONCTION UNIQUE DE VÉRIFICATION
+  // -----------------------------
   const checkPremium = useCallback(async () => {
     try {
       // -----------------------------
@@ -35,16 +56,7 @@ export default function App() {
       const userEmail = user?.email?.trim().toLowerCase();
 
       // -----------------------------
-      // 2️⃣ INIT REVENUECAT
-      // -----------------------------
-      await Purchases.configure({
-        apiKey: Platform.OS === "ios"
-          ? "appl_peHYzKTulrvkHZZtudWzTCEzQrH"
-          : "appl_peHYzKTulrvkHZZtudWzTCEzQrH",
-      });
-
-      // -----------------------------
-      // 3️⃣ SI PAS CONNECTÉ → BLOQUÉ DIRECT
+      // 2️⃣ SI PAS CONNECTÉ → BLOQUÉ DIRECT
       // -----------------------------
       if (!userEmail) {
         setIsPremium(false);
@@ -52,28 +64,29 @@ export default function App() {
       }
 
       // -----------------------------
-      // 4️⃣ LOGIN REVENUECAT
+      // 3️⃣ LOGIN REVENUECAT
       // -----------------------------
       await Purchases.logIn(userEmail);
 
       const customerInfo = await Purchases.getCustomerInfo();
 
       const isActive =
-        customerInfo.entitlements.active["Loryane Ritual Mind Pro"] !== undefined;
+        customerInfo.entitlements.active[
+        "Loryane Ritual Mind Pro"
+        ] !== undefined;
 
       // -----------------------------
-      // 5️⃣ ADMIN SÉCURISÉ
+      // 4️⃣ ADMIN SÉCURISÉ
       // -----------------------------
       const ADMIN_EMAIL = "severinebore@icloud.com";
       const isAdmin = userEmail === ADMIN_EMAIL;
 
       // -----------------------------
-      // 6️⃣ RÉSULTAT FINAL
+      // 5️⃣ RÉSULTAT FINAL
       // -----------------------------
       const isPremiumUser = isActive || isAdmin;
 
       setIsPremium(isPremiumUser);
-
     } catch (e) {
       console.log("RevenueCat error:", e);
 
@@ -89,17 +102,7 @@ export default function App() {
     checkPremium();
   }, [checkPremium]);
 
-  // -----------------------------
-  // 🔥 ÉCOUTE CHANGEMENT USER
-  // (évite le "r")
-  // -----------------------------
-  useEffect(() => {
-    const interval = setInterval(() => {
-      checkPremium();
-    }, 1500); // léger polling (simple et fiable)
 
-    return () => clearInterval(interval);
-  }, [checkPremium]);
 
   // -----------------------------
   // Notifications
@@ -121,14 +124,13 @@ export default function App() {
             body: "Prends un moment pour toi aujourd’hui.",
           },
           trigger: {
+            type: Notifications.SchedulableTriggerInputTypes.DAILY,
             hour: 9,
             minute: 0,
-            repeats: true,
-          } as any,
+          },
         });
 
         console.log("NOTIF PROGRAMMÉE");
-
       } catch (e) {
         console.log("Notification error:", e);
       }
@@ -143,7 +145,9 @@ export default function App() {
   if (isPremium === null) {
     return (
       <SafeAreaProvider>
-        <View style={{ flex: 1, justifyContent: "center", alignItems: "center" }}>
+        <View
+          style={{ flex: 1, justifyContent: "center", alignItems: "center" }}
+        >
           <ActivityIndicator size="large" />
         </View>
       </SafeAreaProvider>
