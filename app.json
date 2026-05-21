@@ -30,9 +30,7 @@
       "favicon": "./assets/images/icone_loryane.png"
     },
     "plugins": [
-      [
-    "expo-notifications"
-  ],
+    "expo-notifications",
       [
         "expo-splash-screen",
         {
