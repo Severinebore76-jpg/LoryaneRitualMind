@@ -12,7 +12,8 @@
       "supportsTablet": true,
       "bundleIdentifier": "com.loryane.ritualmind",
       "infoPlist": {
-        "ITSAppUsesNonExemptEncryption": false
+        "ITSAppUsesNonExemptEncryption": false,
+            "NSUserNotificationsUsageDescription": "Loryane Ritual Mind utilise les notifications pour envoyer des rappels de méditation et de bien-être."
       }
     },
     "android": {
