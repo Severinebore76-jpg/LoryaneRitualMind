@@ -74,10 +74,3 @@ const startServer = async () => {
 };
 
 startServer();
-
-// -----------------------------
-// Gestion erreurs serveur
-// -----------------------------
-server.on("error", (err) => {
-  console.error("❌ Erreur serveur:", err);
-});
