@@ -24,11 +24,6 @@ const app = express();
 const PORT = process.env.PORT || 5050;
 
 // -----------------------------
-// 🔥 CONNEXION DB
-// -----------------------------
-connectDB();
-
-// -----------------------------
 // Middlewares globaux
 // -----------------------------
 app.use(cors());
@@ -61,9 +56,24 @@ app.use(errorHandler);
 // -----------------------------
 // 🚀 Lancement serveur
 // -----------------------------
-const server = app.listen(PORT, "0.0.0.0", () => {
-  console.log(`🚀 Serveur backend lancé sur le port ${PORT}`);
-});
+const startServer = async () => {
+  try {
+    await connectDB();
+
+    const server = app.listen(PORT, "0.0.0.0", () => {
+      console.log(`🚀 Serveur backend lancé sur le port ${PORT}`);
+    });
+
+    server.on("error", (err) => {
+      console.error("❌ Erreur serveur:", err);
+    });
+
+  } catch (error) {
+    console.error("❌ Impossible de démarrer le serveur :", error);
+  }
+};
+
+startServer();
 
 // -----------------------------
 // Gestion erreurs serveur
