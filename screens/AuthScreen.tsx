@@ -86,7 +86,6 @@ export default function AuthScreen() {
     }
   };
 
-  const API_URL = "http://192.168.0.38:5050/api";
 
   // ✅ REGISTER
   const handleRegister = async () => {

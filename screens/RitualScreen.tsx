@@ -21,6 +21,7 @@ import PrimaryButton from "../components/ui/buttons/PrimaryButton";
 import BaseCard from "../components/ui/cards/BaseCard";
 import DailyElementsRow from "../components/ui/elements/DailyElementsRow";
 
+import { getTodayRitual } from "../backend/services/api";
 import { scale, verticalScale } from "../constants/layout";
 import { plantesMensuelles } from "../constants/plantes";
 import { getErrorColor, getLoryaneTheme } from "../constants/theme";
@@ -58,10 +59,8 @@ export default function RitualScreen() {
       setLoading(true);
       setError(null);
 
-      const res = await fetch("http://192.168.0.38:5050/api/rituals/today");
-      if (!res.ok) throw new Error("Échec de la récupération du rituel");
+      const data = await getTodayRitual();
 
-      const data = await res.json();
       setRitual(data.ritual);
       setMonthFile(data.month);
 

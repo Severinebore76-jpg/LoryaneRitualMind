@@ -50,10 +50,10 @@ export default function App() {
       // -----------------------------
       // 1️⃣ RÉCUP USER
       // -----------------------------
-      const userString = await AsyncStorage.getItem("user");
-      const user = userString ? JSON.parse(userString) : null;
+      const authString = await AsyncStorage.getItem("auth");
+      const auth = authString ? JSON.parse(authString) : null;
 
-      const userEmail = user?.email?.trim().toLowerCase();
+      const userEmail = auth?.user?.email?.trim().toLowerCase();
 
       // -----------------------------
       // 2️⃣ SI PAS CONNECTÉ → BLOQUÉ DIRECT
@@ -117,7 +117,7 @@ export default function App() {
         console.log("STATUS:", status);
 
         if (status !== "granted") return;
-
+        await Notifications.cancelAllScheduledNotificationsAsync();
         await Notifications.scheduleNotificationAsync({
           content: {
             title: "Ton message du jour est prêt ✨",

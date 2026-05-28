@@ -1,10 +1,23 @@
-// https://docs.expo.dev/guides/using-eslint/
-const { defineConfig } = require('eslint/config');
-const expoConfig = require('eslint-config-expo/flat');
+// eslint.config.js
+
+const { defineConfig } = require("eslint/config");
+const expoConfig = require("eslint-config-expo/flat");
 
 module.exports = defineConfig([
   expoConfig,
+
   {
-    ignores: ['dist/*'],
+    ignores: [
+      ".expo/*",
+      "node_modules/*",
+      "dist/*",
+      "build/*",
+    ],
+  },
+
+  {
+    rules: {
+      "react/no-unescaped-entities": "off",
+    },
   },
 ]);

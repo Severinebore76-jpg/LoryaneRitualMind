@@ -11,7 +11,7 @@ export default function BillingPolicyScreenEN() {
   return (
     <ThemedView style={[styles.container, { backgroundColor: theme.background }]}>
       <ScrollView showsVerticalScrollIndicator={false}>
-        
+
         <ThemedText
           type="title"
           style={{
@@ -27,8 +27,8 @@ export default function BillingPolicyScreenEN() {
         {/* 1 — Payment Processing */}
         <ThemedText style={styles.sectionTitle}>1. Payment Processing</ThemedText>
         <ThemedText style={styles.text}>
-          Payments are securely processed via official platforms 
-          (Apple App Store, Google Play Store) or through an external 
+          Payments are securely processed via official platforms
+          (Apple App Store, Google Play Store) or through an external
           payment provider (such as Stripe) when activated.{"\n"}{"\n"}
           Your payment information is never stored within the application.
         </ThemedText>
@@ -36,16 +36,16 @@ export default function BillingPolicyScreenEN() {
         {/* 2 — Billing */}
         <ThemedText style={styles.sectionTitle}>2. Billing</ThemedText>
         <ThemedText style={styles.text}>
-          For purchases made through Apple or Google, invoices are available 
+          For purchases made through Apple or Google, invoices are available
           directly in your App Store / Play Store account.{"\n"}{"\n"}
-          For payments processed through an external provider, a confirmation 
+          For payments processed through an external provider, a confirmation
           email may be sent to the email address linked to your account.
         </ThemedText>
 
         {/* 3 — Right of Withdrawal */}
         <ThemedText style={styles.sectionTitle}>3. Right of Withdrawal</ThemedText>
         <ThemedText style={styles.text}>
-          For in-app purchases made via mobile stores, the withdrawal and refund 
+          For in-app purchases made via mobile stores, the withdrawal and refund
           policies are governed by Apple and Google's respective conditions.{"\n"}{"\n"}
           Please consult their policies to obtain detailed information.
         </ThemedText>
@@ -55,9 +55,9 @@ export default function BillingPolicyScreenEN() {
         <ThemedText style={styles.text}>
           As a general rule:{"\n"}
           • no partial refunds are issued for ongoing subscription periods{"\n"}
-          • any refund request regarding Apple / Google purchases must be 
+          • any refund request regarding Apple / Google purchases must be
           submitted directly to the relevant store{"\n"}{"\n"}
-          In case of a major bug or confirmed technical issue preventing the use 
+          In case of a major bug or confirmed technical issue preventing the use
           of your subscription, you may contact us for review.
         </ThemedText>
 
@@ -65,7 +65,7 @@ export default function BillingPolicyScreenEN() {
         <ThemedText style={styles.sectionTitle}>5. Taxes & Currencies</ThemedText>
         <ThemedText style={styles.text}>
           Prices may vary depending on the country, currency, and applicable taxes.{"\n"}
-          The final amount billed is the one shown on the store's payment 
+          The final amount billed is the one shown on the store's payment
           confirmation page.
         </ThemedText>
 

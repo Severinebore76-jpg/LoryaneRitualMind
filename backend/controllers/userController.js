@@ -63,7 +63,7 @@ export const updateUserProfile = async (req, res) => {
       return res.status(400).json({ message: "ID utilisateur manquant." });
     }
 
-    const { name, pseudo, mail, avatar } = req.body;
+    const { name, pseudo, email, avatar } = req.body;
 
     // ✅ On construit dynamiquement les champs à mettre à jour
     const updateFields = {};

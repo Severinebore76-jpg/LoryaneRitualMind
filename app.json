@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": "Loryane RitualMind",
+    "name": "Loryane Ritual Mind",
     "slug": "Loryane-Ritual-Mind",
-    "version": "1.0.3",
+    "version": "1.0.4",
     "orientation": "portrait",
     "icon": "./assets/images/icone_loryane.png",
-    "scheme": "Loryaneritualmind",
+    "scheme": "loryaneritualmind",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
@@ -13,7 +13,7 @@
       "bundleIdentifier": "com.loryane.ritualmind",
       "infoPlist": {
         "ITSAppUsesNonExemptEncryption": false,
-            "NSUserNotificationsUsageDescription": "Loryane Ritual Mind utilise les notifications pour envoyer des rappels de méditation et de bien-être."
+        "NSUserNotificationsUsageDescription": "Loryane Ritual Mind utilise les notifications pour envoyer des rappels de méditation et de bien-être."
       }
     },
     "android": {
@@ -30,7 +30,7 @@
       "favicon": "./assets/images/icone_loryane.png"
     },
     "plugins": [
-    "expo-notifications",
+      "expo-notifications",
       [
         "expo-splash-screen",
         {
@@ -42,11 +42,12 @@
             "backgroundColor": "#241718"
           }
         }
-      ]
+      ],
+      "expo-font",
+      "expo-web-browser"
     ],
     "experiments": {
-      "typedRoutes": true,
-      "reactCompiler": true
+      "typedRoutes": true
     },
     "extra": {
       "eas": {

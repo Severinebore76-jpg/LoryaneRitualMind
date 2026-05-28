@@ -18,6 +18,7 @@ import { scale, verticalScale } from "../constants/layout";
 import { getLoryaneTheme } from "../constants/theme";
 import { typography } from "../constants/typography";
 
+import { getTodayRitual } from "../backend/services/api";
 import SymbolDisplay from "../components/SymbolDisplay";
 import PrimaryButton from "../components/ui/buttons/PrimaryButton";
 import { SYMBOLS_MAP } from "../constants/symbols";
@@ -77,9 +78,12 @@ export default function HomeScreen() {
   }, [loading]);
 
   const fetchMessage = async () => {
+    console.log("🔥 FETCH START");
+
     try {
-      const res = await fetch("http://192.168.0.38:5050/api/rituals/today");
-      const data = await res.json();
+      const data = await getTodayRitual();
+
+      console.log("✅ DATA RECUE:", data);
 
       setDailyMessage({
         message:
@@ -88,7 +92,11 @@ export default function HomeScreen() {
         essential_oil: data.ritual.essential_oil || null,
         symbol: data.ritual.symbol || null,
       });
-    } catch {
+
+      console.log("✅ STATE UPDATED");
+    } catch (e) {
+      console.log("❌ FETCH ERROR:", e);
+
       setDailyMessage({
         message: "Le calme est la clé de l’alignement.",
         stone: null,
@@ -96,6 +104,8 @@ export default function HomeScreen() {
         symbol: null,
       });
     } finally {
+      console.log("🔥 LOADING FALSE");
+
       setLoading(false);
     }
   };

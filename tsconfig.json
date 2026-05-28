@@ -1,16 +1,11 @@
 {
   "extends": "expo/tsconfig.base",
   "compilerOptions": {
-    "ignoreDeprecations": "6.0",
     "module": "esnext",
     "strict": true,
     "skipLibCheck": true,
     "resolveJsonModule": true,
     "moduleResolution": "bundler",
-    "baseUrl": ".",
-    "paths": {
-      "*": ["*", "*.ios", "*.android"]
-    },
     "jsx": "react-native",
     "allowJs": true,
     "esModuleInterop": true,

@@ -64,3 +64,12 @@ export async function updateProfile(pseudo: string, email: string) {
 
   return res.json();
 }
+export async function getTodayRitual() {
+  const response = await fetch(`${API_URL}/rituals/today`);
+
+  if (!response.ok) {
+    throw new Error("Erreur récupération rituel");
+  }
+
+  return response.json();
+}
