@@ -16,7 +16,7 @@ export default function LoryaneRotatingIcon() {
     );
     spinAnim.start();
     return () => spinAnim.stop();
-  }, []);
+  }, [rotation]);
 
   const spin = rotation.interpolate({
     inputRange: [0, 1],
