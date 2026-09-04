@@ -2,7 +2,7 @@
   "expo": {
     "name": "Loryane Ritual Mind",
     "slug": "Loryane-Ritual-Mind",
-    "version": "1.0.5",
+    "version": "1.0.7",
     "orientation": "portrait",
     "icon": "./assets/images/icone_loryane.png",
     "scheme": "loryaneritualmind",
@@ -12,6 +12,10 @@
       "supportsTablet": true,
       "bundleIdentifier": "com.loryane.ritualmind",
       "infoPlist": {
+        "CFBundleDevelopmentRegion": "fr",
+        "CFBundleLocalizations": [
+          "fr"
+        ],
         "ITSAppUsesNonExemptEncryption": false,
         "NSUserNotificationsUsageDescription": "Loryane Ritual Mind utilise les notifications pour envoyer des rappels de méditation et de bien-être."
       }
