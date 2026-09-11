@@ -96,7 +96,14 @@ export async function updateUserProfile(req, res, next) {
     const update = {};
 
     if (req.body?.email !== undefined) {
-      update.email = normalizeEmail(req.body.email);
+      const email = normalizeEmail(req.body.email);
+      if (req.user.role === "founder" && email !== req.user.email) {
+        return res.status(403).json({
+          message:
+            "L’adresse du compte fondatrice est protégée. Modifiez-la depuis l’administration sécurisée.",
+        });
+      }
+      update.email = email;
     }
     if (req.body?.pseudo !== undefined) {
       update.pseudo = normalizePseudo(req.body.pseudo);
@@ -126,6 +133,12 @@ export async function updateUserProfile(req, res, next) {
 
 export async function deleteUserProfile(req, res, next) {
   try {
+    if (req.user.role === "founder") {
+      return res.status(403).json({
+        message: "Le compte fondatrice ne peut pas être supprimé depuis l’application.",
+      });
+    }
+
     await deleteRevenueCatCustomer(req.user.loryaneId, req.user.email);
     await User.deleteOne({ _id: req.user._id });
     return res.status(204).send();

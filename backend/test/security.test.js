@@ -275,6 +275,18 @@ test("les parcours essentiels de compte et l’accès fondatrice restent fonctio
   assert.deepEqual(receivedUpdate, { pseudo: "Nouvelle Loryane" });
   assert.equal(JSON.parse(update.body).user.role, "founder");
 
+  const protectedEmailUpdate = await httpRequest(
+    address.port,
+    "/api/auth/profile",
+    {
+      method: "PUT",
+      headers: { Authorization: `Bearer ${loginBody.token}` },
+      body: { email: "autre-adresse@example.com" },
+    }
+  );
+  assert.equal(protectedEmailUpdate.status, 403);
+  assert.equal(storedUser.email, "fondatrice@example.com");
+
   const revenueCatDeletions = [];
   globalThis.fetch = async (url, options) => {
     revenueCatDeletions.push({ url: String(url), method: options?.method });
@@ -286,6 +298,15 @@ test("les parcours essentiels de compte et l’accès fondatrice restent fonctio
     return { deletedCount: 1 };
   };
 
+  const protectedDeletion = await httpRequest(address.port, "/api/auth/profile", {
+    method: "DELETE",
+    headers: { Authorization: `Bearer ${loginBody.token}` },
+  });
+  assert.equal(protectedDeletion.status, 403);
+  assert.equal(revenueCatDeletions.length, 0);
+  assert.equal(databaseDeletion, undefined);
+
+  storedUser.role = "user";
   const deletion = await httpRequest(address.port, "/api/auth/profile", {
     method: "DELETE",
     headers: { Authorization: `Bearer ${loginBody.token}` },
