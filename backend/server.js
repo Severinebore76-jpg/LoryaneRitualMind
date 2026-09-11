@@ -3,7 +3,10 @@ import dotenv from "dotenv";
 import express from "express";
 import expressRateLimit from "express-rate-limit";
 import helmet from "helmet";
+import mongoose from "mongoose";
 import morgan from "morgan";
+import { randomUUID } from "node:crypto";
+import { createRequire } from "node:module";
 import { pathToFileURL } from "node:url";
 
 import connectDB from "./config/db.js";
@@ -15,12 +18,19 @@ import ritualsRoutes from "./routes/rituals.js";
 
 dotenv.config();
 
+const require = createRequire(import.meta.url);
+const { version: serviceVersion } = require("./package.json");
 const config = loadEnvironment();
 const app = express();
 
 app.disable("x-powered-by");
 app.set("trust proxy", 1);
 app.use(helmet());
+app.use((req, res, next) => {
+  req.requestId = randomUUID();
+  res.set("X-Request-Id", req.requestId);
+  next();
+});
 app.use(
   cors({
     origin(origin, callback) {
@@ -37,7 +47,35 @@ app.use(
   })
 );
 app.use(express.json({ limit: "32kb", strict: true }));
-app.use(morgan(config.isProduction ? "combined" : "dev"));
+if (config.isProduction) {
+  app.use(
+    morgan((tokens, req, res) =>
+      JSON.stringify({
+        timestamp: new Date().toISOString(),
+        requestId: req.requestId,
+        method: tokens.method(req, res),
+        path: tokens.url(req, res),
+        status: Number(tokens.status(req, res)),
+        responseTimeMs: Number(tokens["response-time"](req, res)),
+      })
+    )
+  );
+} else {
+  app.use(morgan("dev"));
+}
+
+app.get("/api/health", (_req, res) => {
+  const databaseConnected = mongoose.connection.readyState === 1;
+
+  res.set("Cache-Control", "no-store");
+  return res.status(databaseConnected ? 200 : 503).json({
+    status: databaseConnected ? "ok" : "degraded",
+    service: "loryane-api",
+    version: serviceVersion,
+    database: databaseConnected ? "connected" : "unavailable",
+  });
+});
+
 app.use(
   "/api",
   expressRateLimit({
@@ -51,10 +89,6 @@ app.use(
 app.use("/api/auth", authRoutes);
 app.use("/api/messages", messagesRoutes);
 app.use("/api/rituals", ritualsRoutes);
-
-app.get("/api/health", (_req, res) => {
-  res.status(200).json({ status: "ok" });
-});
 
 app.use(notFoundHandler);
 app.use(errorHandler);

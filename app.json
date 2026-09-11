@@ -56,9 +56,6 @@
       ],
       "expo-asset"
     ],
-    "experiments": {
-      "typedRoutes": true
-    },
     "extra": {
       "eas": {
         "projectId": "94db2e07-bf56-48fa-93c3-85a399733afc"

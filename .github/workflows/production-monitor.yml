@@ -1,0 +1,39 @@
+name: Surveillance de la production
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  api-smoke-test:
+    name: API et protections essentielles
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Vérifier la santé du serveur et de MongoDB
+        shell: bash
+        run: |
+          response="$(curl --fail --silent --show-error --retry 3 --retry-all-errors --max-time 20 https://loryaneritualmind.onrender.com/api/health)"
+          node -e 'const result=JSON.parse(process.argv[1]); if(result.status!=="ok" || result.database!=="connected") process.exit(1)' "$response"
+
+      - name: Vérifier le contenu public du jour
+        shell: bash
+        run: |
+          response="$(curl --fail --silent --show-error --retry 3 --retry-all-errors --max-time 20 https://loryaneritualmind.onrender.com/api/messages/today)"
+          node -e 'const result=JSON.parse(process.argv[1]); if(result.success!==true || !result.message) process.exit(1)' "$response"
+
+      - name: Vérifier que le contenu premium reste protégé
+        shell: bash
+        run: |
+          status="$(curl --silent --show-error --output /dev/null --write-out '%{http_code}' --max-time 20 https://loryaneritualmind.onrender.com/api/rituals/today/premium)"
+          test "$status" = "401"
+
+      - name: Vérifier que les fichiers internes restent inaccessibles
+        shell: bash
+        run: |
+          status="$(curl --path-as-is --silent --show-error --output /dev/null --write-out '%{http_code}' --max-time 20 'https://loryaneritualmind.onrender.com/api/rituals/%2e%2e%2f%2e%2e%2fpackage')"
+          test "$status" = "404"

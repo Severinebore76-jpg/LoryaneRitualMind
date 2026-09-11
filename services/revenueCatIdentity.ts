@@ -2,7 +2,7 @@ import AsyncStorage from "@react-native-async-storage/async-storage";
 import { Platform } from "react-native";
 import Purchases, { type CustomerInfo } from "react-native-purchases";
 
-export const RITUAL_MIND_ENTITLEMENT_ID = "Loryane Ritual Mind Pro";
+const RITUAL_MIND_ENTITLEMENT_ID = "Loryane Ritual Mind Pro";
 const DEFAULT_IOS_REVENUECAT_API_KEY = "appl_peHYzKTulrvkHZZtudWzTCEzQrH";
 const LORYANE_ID_PATTERN =
   /^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/;

@@ -38,7 +38,7 @@ const themesByMonth: Record<number, Theme> = {
 // ————————————————————————————————————
 // ✨ THÈME CLAIR GLOBAL
 // ————————————————————————————————————
-export const LoryaneLightTheme: Theme = {
+const LoryaneLightTheme: Theme = {
   primary: "#5f4242",
   accent: "#806060",
   background: "#dccfcf",
@@ -54,7 +54,7 @@ export const LoryaneLightTheme: Theme = {
 // ————————————————————————————————————
 // 🌙 THÈME SOMBRE GLOBAL
 // ————————————————————————————————————
-export const LoryaneDarkTheme: Theme = {
+const LoryaneDarkTheme: Theme = {
   primary: "#c9b1b1",
   accent: "#a48989",
   background: "#241718",

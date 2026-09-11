@@ -30,5 +30,3 @@ export async function protect(req, res, next) {
     return res.status(401).json({ message: "Session invalide ou expirée." });
   }
 }
-
-export default protect;

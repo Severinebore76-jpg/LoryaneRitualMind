@@ -50,5 +50,3 @@ export const energiesByMonth = {
     description: "Protection, régénération, lumière intérieure",
   },
 } as const;
-
-export type EnergyMonth = keyof typeof energiesByMonth;

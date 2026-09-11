@@ -9,7 +9,10 @@
     "web": "expo start --web",
     "lint": "eslint . --no-cache --max-warnings=0",
     "typecheck": "tsc --noEmit",
-    "test": "npm --prefix backend test"
+    "deadcode": "knip --reporter compact",
+    "contentcheck": "node scripts/verifyContent.mjs",
+    "test": "npm --prefix backend test",
+    "verify": "npm run typecheck && npm run lint && npm run deadcode && npm run contentcheck && npm test"
   },
   "dependencies": {
     "@react-native-async-storage/async-storage": "2.2.0",
@@ -38,6 +41,7 @@
     "@types/react": "~19.1.0",
     "eslint": "^9.25.0",
     "eslint-config-expo": "~10.0.0",
+    "knip": "^5.88.1",
     "typescript": "~5.9.2"
   },
   "overrides": {

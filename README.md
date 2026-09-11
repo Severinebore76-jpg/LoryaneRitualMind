@@ -45,19 +45,37 @@ Ne jamais placer la clé secrète RevenueCat ou la connexion MongoDB dans une va
 
 ```bash
 npm start
-npm run typecheck
-npm run lint
-npm test
+npm run verify
+npx expo-doctor
+npx expo export --platform ios
 ```
 
-L’API locale se lance séparément :
+`npm run verify` enchaîne le typage strict, le lint sans avertissement, la détection
+des fichiers/exports/dépendances inutilisés, la validation des douze mois de contenus,
+la recherche de médias strictement dupliqués et les tests de l’API. L’API locale se
+lance séparément :
 
 ```bash
 npm --prefix backend run dev
 ```
 
-Le test d’intégration serveur ouvre brièvement un port local. Il vérifie notamment
-que l’ancienne traversée de répertoires ne permet plus de lire `package.json`.
+Les tests d’intégration serveur ouvrent brièvement un port local. Ils couvrent
+notamment l’inscription, la connexion, le rejet d’un mauvais mot de passe, le profil,
+le rôle fondatrice, la protection du contenu premium, la suppression de compte et
+le blocage de l’ancienne traversée de répertoires.
+
+## Surveillance
+
+- `/api/health` renvoie un statut sain uniquement si l’API et MongoDB sont disponibles.
+- Chaque réponse possède un identifiant `X-Request-Id` permettant de retrouver son
+  erreur dans les journaux Render.
+- Les journaux de production sont structurés pour permettre les alertes et les recherches.
+- `.github/workflows/production-monitor.yml` contrôle la production toutes les quinze
+  minutes : santé de l’API, message du jour, authentification premium et non-régression
+  de la faille de lecture de fichiers.
+
+Une exécution en échec doit rester visible dans GitHub Actions et déclencher les
+notifications GitHub du propriétaire du dépôt.
 
 ## Ordre de mise en production 1.0.8
 

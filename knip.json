@@ -1,0 +1,31 @@
+{
+  "$schema": "https://unpkg.com/knip@5/schema.json",
+  "entry": [
+    "index.js"
+  ],
+  "project": [
+    "**/*.{js,ts,tsx}",
+    "!backend/**"
+  ],
+  "ignoreFiles": [
+    "hooks/use-color-scheme.web.ts",
+    "metro.config.js"
+  ],
+  "ignoreDependencies": [
+    "expo-updates",
+    "expo-system-ui",
+    "react-dom"
+  ],
+  "workspaces": {
+    "backend": {
+      "entry": [
+        "server.js",
+        "scripts/*.js",
+        "test/*.test.js"
+      ],
+      "project": [
+        "**/*.js"
+      ]
+    }
+  }
+}
