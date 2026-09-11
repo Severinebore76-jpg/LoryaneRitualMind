@@ -48,6 +48,7 @@ test("la configuration limite explicitement les origines web", () => {
     MONGO_URI: "mongodb://localhost/test",
     JWT_SECRET: "a".repeat(32),
     CORS_ORIGINS: "https://loryane.com, https://app.loryane.com",
+    FOUNDER_EMAIL: "  SeverineBore@icloud.com ",
     PORT: "5050",
   });
 
@@ -55,6 +56,7 @@ test("la configuration limite explicitement les origines web", () => {
     "https://loryane.com",
     "https://app.loryane.com",
   ]);
+  assert.equal(config.founderEmail, "severinebore@icloud.com");
 });
 
 test("les entrées de compte sont normalisées et bornées", () => {

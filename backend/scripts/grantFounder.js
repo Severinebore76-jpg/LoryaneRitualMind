@@ -2,9 +2,8 @@ import dotenv from "dotenv";
 import mongoose from "mongoose";
 
 import connectDB from "../config/db.js";
-import User from "../models/User.js";
+import { ensureFounderAccess } from "../services/founderAccess.js";
 import { normalizeEmail } from "../utils/accountValidation.js";
-import { ensureUserIdentity } from "../utils/ensureUserIdentity.js";
 
 dotenv.config();
 
@@ -14,12 +13,7 @@ async function grantFounderRole() {
   if (!mongoUri) throw new Error("MONGO_URI est obligatoire.");
 
   await connectDB(mongoUri);
-  const user = await User.findOne({ email: founderEmail });
-  if (!user) throw new Error("Aucun compte ne correspond à FOUNDER_EMAIL.");
-
-  await ensureUserIdentity(user);
-  user.role = "founder";
-  await user.save({ validateModifiedOnly: true });
+  await ensureFounderAccess(founderEmail);
   console.log(`Rôle founder accordé au compte ${founderEmail}.`);
 }
 

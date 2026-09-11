@@ -15,6 +15,7 @@ import { errorHandler, notFoundHandler } from "./middlewares/errorHandler.js";
 import authRoutes from "./routes/authRoutes.js";
 import messagesRoutes from "./routes/messages.js";
 import ritualsRoutes from "./routes/rituals.js";
+import { ensureFounderAccess } from "./services/founderAccess.js";
 
 dotenv.config();
 
@@ -95,6 +96,15 @@ app.use(errorHandler);
 
 export async function startServer() {
   await connectDB(config.mongoUri);
+
+  if (config.founderEmail) {
+    try {
+      await ensureFounderAccess(config.founderEmail);
+      console.log(`Accès fondatrice vérifié pour ${config.founderEmail}.`);
+    } catch (error) {
+      console.warn(`Accès fondatrice non attribué : ${error.message}`);
+    }
+  }
 
   const server = app.listen(config.port, "0.0.0.0", () => {
     console.log(`Serveur Loryane démarré sur le port ${config.port}`);

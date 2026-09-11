@@ -1,3 +1,5 @@
+import { normalizeEmail } from "../utils/accountValidation.js";
+
 const DEFAULT_CORS_ORIGINS = [
   "https://loryane.com",
   "https://www.loryane.com",
@@ -7,6 +9,9 @@ export function loadEnvironment(environment = process.env) {
   const mongoUri = environment.MONGO_URI?.trim();
   const jwtSecret = environment.JWT_SECRET?.trim();
   const revenueCatSecret = environment.REVENUECAT_SECRET_API_KEY?.trim();
+  const founderEmail = environment.FOUNDER_EMAIL?.trim()
+    ? normalizeEmail(environment.FOUNDER_EMAIL)
+    : null;
 
   if (!mongoUri) {
     throw new Error("La variable MONGO_URI est obligatoire.");
@@ -34,6 +39,7 @@ export function loadEnvironment(environment = process.env) {
 
   return {
     corsOrigins,
+    founderEmail,
     isProduction: environment.NODE_ENV === "production",
     jwtSecret,
     mongoUri,
