@@ -9,8 +9,9 @@ import {
 } from "react";
 import { AppState } from "react-native";
 
-import { getCurrentProfile } from "../services/api";
+import { ApiError, getCurrentProfile } from "../services/api";
 import {
+  clearAuthSession,
   readAuthSession,
   subscribeToAuthSession,
   updateStoredUser,
@@ -42,7 +43,13 @@ export function PremiumAccessProvider({ children }: PropsWithChildren) {
       try {
         profile = await getCurrentProfile();
         await updateStoredUser(profile);
-      } catch {
+      } catch (error) {
+        if (error instanceof ApiError && error.status === 401) {
+          await clearAuthSession();
+          setIsPremium(false);
+          return;
+        }
+
         // RevenueCat conserve localement le dernier état connu, utile hors connexion.
       }
 

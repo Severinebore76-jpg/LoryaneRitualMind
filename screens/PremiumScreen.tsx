@@ -10,7 +10,12 @@ import SecondaryButton from "../components/ui/buttons/SecondaryButton";
 import { getLoryaneTheme } from "../constants/theme";
 import { usePremiumAccess } from "../contexts/PremiumAccessContext";
 import type { ProfileStackParamList, RootTabParamList } from "../navigation/types";
-import { readAuthSession } from "../services/authSession";
+import { ApiError, getCurrentProfile } from "../services/api";
+import {
+  clearAuthSession,
+  readAuthSession,
+  updateStoredUser,
+} from "../services/authSession";
 import {
   ensureRevenueCatIdentity,
   hasPremiumEntitlement,
@@ -47,7 +52,35 @@ export default function PremiumScreen() {
         setHasAccount(Boolean(session));
         if (!session) return;
 
-        await ensureRevenueCatIdentity(session.user.loryaneId, session.user.email);
+        let profile = session.user;
+        try {
+          profile = await getCurrentProfile();
+          await updateStoredUser(profile);
+        } catch (error) {
+          if (error instanceof ApiError && error.status === 401) {
+            await clearAuthSession();
+            if (active) {
+              setHasAccount(false);
+              Alert.alert(
+                "Session expirée",
+                "Reconnectez-vous pour charger les formules d’abonnement."
+              );
+            }
+            return;
+          }
+
+          if (!profile.loryaneId) {
+            if (active) {
+              Alert.alert(
+                "Connexion requise",
+                "Reconnectez-vous lorsque vous avez accès à Internet."
+              );
+            }
+            return;
+          }
+        }
+
+        await ensureRevenueCatIdentity(profile.loryaneId, profile.email);
         const offerings = await Purchases.getOfferings();
         if (active) setPackages(offerings.current?.availablePackages ?? []);
       } catch {
