@@ -28,9 +28,7 @@ export default function BillingPolicyScreen() {
           1. Traitement des paiements
         </ThemedText>
         <ThemedText style={styles.text}>
-          Les paiements sont traités de manière sécurisée via les plateformes
-          officielles (Apple App Store, Google Play Store) ou via un prestataire
-          de paiement externe (par exemple : Stripe) lorsque cela sera activé.
+          Sur iOS, les paiements sont traités par Apple via l’App Store.
           {"\n"}{"\n"}
           Tes coordonnées bancaires ne sont jamais stockées dans l’application.
         </ThemedText>
@@ -38,11 +36,7 @@ export default function BillingPolicyScreen() {
         {/* 2 — Facturation */}
         <ThemedText style={styles.sectionTitle}>2. Facturation</ThemedText>
         <ThemedText style={styles.text}>
-          En cas d’achat via Apple ou Google, la facture est disponible directement
-          dans ton compte App Store / Play Store.
-          {"\n"}{"\n"}
-          En cas de paiement via un prestataire externe, une confirmation de paiement
-          pourra être envoyée à l’adresse email rattachée à ton compte.
+          La facture et l’historique d’achat sont disponibles dans ton compte Apple.
         </ThemedText>
 
         {/* 3 — Droit de rétractation */}
@@ -51,8 +45,7 @@ export default function BillingPolicyScreen() {
         </ThemedText>
         <ThemedText style={styles.text}>
           Pour les achats effectués via les stores, la gestion du droit de
-          rétractation et des remboursements est encadrée par les conditions
-          d’Apple et de Google.
+          rétractation et des remboursements est encadrée par les conditions d’Apple.
           {"\n"}{"\n"}
           Tu peux consulter directement leurs politiques respectives pour connaître
           les modalités précises.
@@ -63,8 +56,8 @@ export default function BillingPolicyScreen() {
         <ThemedText style={styles.text}>
           En règle générale :
           {"\n"}• aucun remboursement partiel de période entamée n’est effectué{"\n"}
-          • toute demande de remboursement liée à un achat via Apple / Google doit
-          être adressée au store concerné
+          • toute demande de remboursement liée à un achat via Apple doit être
+          adressée à Apple
           {"\n"}{"\n"}
           En cas de bug majeur ou problème technique avéré empêchant l’usage de
           l’abonnement, tu peux nous contacter afin que nous examinions ta situation.
@@ -91,7 +84,7 @@ export default function BillingPolicyScreen() {
             { marginTop: 40, textAlign: "center", opacity: 0.6 },
           ]}
         >
-          Dernière mise à jour : {new Date().getFullYear()}
+          Dernière mise à jour : 11 septembre 2026
         </ThemedText>
       </ScrollView>
     </ThemedView>

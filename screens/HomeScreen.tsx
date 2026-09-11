@@ -1,6 +1,6 @@
 // screens/HomeScreen.tsx
-// @ts-nocheck
 import { useNavigation } from "@react-navigation/native";
+import type { BottomTabNavigationProp } from "@react-navigation/bottom-tabs";
 import React, { useEffect, useRef, useState } from "react";
 import {
   ActivityIndicator,
@@ -18,22 +18,23 @@ import { scale, verticalScale } from "../constants/layout";
 import { getLoryaneTheme } from "../constants/theme";
 import { typography } from "../constants/typography";
 
-import { getTodayRitual } from "../backend/services/api";
+import type { RootTabParamList } from "../navigation/types";
+import { getTodayMessage, type DailyContent } from "../services/api";
 import SymbolDisplay from "../components/SymbolDisplay";
 import PrimaryButton from "../components/ui/buttons/PrimaryButton";
 import { SYMBOLS_MAP } from "../constants/symbols";
 
 export default function HomeScreen() {
   const theme = getLoryaneTheme("light");
-  const nav = useNavigation();
+  const nav = useNavigation<BottomTabNavigationProp<RootTabParamList>>();
 
   const fadeAnim = useRef(new Animated.Value(0)).current;
   const scaleAnim = useRef(new Animated.Value(0.9)).current;
   const quoteAnim = useRef(new Animated.Value(0)).current;
   const quoteAnimY = useRef(new Animated.Value(10)).current;
 
-  const [dailyMessage, setDailyMessage] = useState({
-    message: null,
+  const [dailyMessage, setDailyMessage] = useState<DailyContent>({
+    message: "Le calme est la clé de l’alignement.",
     stone: null,
     essential_oil: null,
     symbol: null,
@@ -55,8 +56,19 @@ export default function HomeScreen() {
       }),
     ]).start();
 
-    fetchMessage();
-  }, []);
+    void getTodayMessage()
+      .then(setDailyMessage)
+      .catch(() => {
+        setDailyMessage({
+          message: "Le calme est la clé de l’alignement.",
+          stone: null,
+          essential_oil: null,
+          symbol: null,
+          fallback: true,
+        });
+      })
+      .finally(() => setLoading(false));
+  }, [fadeAnim, scaleAnim]);
 
   useEffect(() => {
     if (!loading) {
@@ -75,40 +87,7 @@ export default function HomeScreen() {
         }),
       ]).start();
     }
-  }, [loading]);
-
-  const fetchMessage = async () => {
-    console.log("🔥 FETCH START");
-
-    try {
-      const data = await getTodayRitual();
-
-      console.log("✅ DATA RECUE:", data);
-
-      setDailyMessage({
-        message:
-          data.ritual.message || "Le calme est la clé de l’alignement.",
-        stone: data.ritual.stone || null,
-        essential_oil: data.ritual.essential_oil || null,
-        symbol: data.ritual.symbol || null,
-      });
-
-      console.log("✅ STATE UPDATED");
-    } catch (e) {
-      console.log("❌ FETCH ERROR:", e);
-
-      setDailyMessage({
-        message: "Le calme est la clé de l’alignement.",
-        stone: null,
-        essential_oil: null,
-        symbol: null,
-      });
-    } finally {
-      console.log("🔥 LOADING FALSE");
-
-      setLoading(false);
-    }
-  };
+  }, [loading, quoteAnim, quoteAnimY]);
 
   return (
     <ScreenContainer>

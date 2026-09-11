@@ -1,45 +1,34 @@
-// backend/middlewares/authMiddleware.js
-
 import jwt from "jsonwebtoken";
+
 import User from "../models/User.js";
+import { ensureUserIdentity } from "../utils/ensureUserIdentity.js";
 
-export const protect = async (req, res, next) => {
+export async function protect(req, res, next) {
   try {
-    let token;
+    const match = req.get("authorization")?.match(/^Bearer\s+(\S+)$/i);
 
-    // -----------------------------
-    // 🔐 RÉCUP TOKEN
-    // -----------------------------
-    if (req.headers.authorization?.startsWith("Bearer")) {
-      token = req.headers.authorization.split(" ")[1];
+    if (!match) {
+      return res.status(401).json({ message: "Authentification requise." });
     }
 
-    if (!token) {
-      return res.status(401).json({ message: "Token manquant." });
+    const decoded = jwt.verify(match[1], process.env.JWT_SECRET, {
+      algorithms: ["HS256"],
+    });
+
+    if (typeof decoded !== "object" || typeof decoded.id !== "string") {
+      return res.status(401).json({ message: "Session invalide." });
     }
 
-    // -----------------------------
-    // 🔓 VERIFY TOKEN
-    // -----------------------------
-    const decoded = jwt.verify(token, process.env.JWT_SECRET);
-
-    // -----------------------------
-    // 👤 RÉCUP USER COMPLET
-    // -----------------------------
-    const user = await User.findById(decoded.id).select("-password");
-
+    const user = await User.findById(decoded.id);
     if (!user) {
-      return res.status(401).json({ message: "Utilisateur introuvable." });
+      return res.status(401).json({ message: "Session invalide." });
     }
 
-    req.user = user;
-
+    req.user = await ensureUserIdentity(user);
     next();
-
-  } catch (error) {
-    console.error("Erreur authMiddleware :", error);
-    res.status(401).json({ message: "Token invalide." });
+  } catch {
+    return res.status(401).json({ message: "Session invalide ou expirée." });
   }
-};
+}
 
 export default protect;

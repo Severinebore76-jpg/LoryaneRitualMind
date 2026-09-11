@@ -34,14 +34,11 @@ export default function ConfidentialityScreen() {
           assurer une utilisation sereine et garder toutes tes informations sous ton contrôle.
         </ThemedText>
 
-        {/* DONNÉES NON COLLECTÉES */}
-        <ThemedText style={styles.sectionTitle}>Données non collectées</ThemedText>
+        <ThemedText style={styles.sectionTitle}>Données de compte</ThemedText>
         <ThemedText style={styles.text}>
-          Loryane Ritual Mind ne collecte pas :{"\n"}
-          • ton identité (nom, email, numéro de téléphone){"\n"}
-          • tes activités sur d’autres sites ou applications{"\n"}
-          • d’informations personnelles permettant de te suivre ou t’identifier{"\n"}
-          • aucune donnée à des fins publicitaires ou commerciales
+          Si tu crées un compte, nous traitons ton adresse e-mail, ton pseudo facultatif,
+          un identifiant Loryane aléatoire et les dates techniques du compte. Le mot de
+          passe est transformé avant stockage et n’est jamais restitué par l’API.
         </ThemedText>
 
         {/* DONNÉES LOCALES */}
@@ -50,23 +47,38 @@ export default function ConfidentialityScreen() {
           Certaines informations sont conservées uniquement sur ton appareil :{"\n"}
           • favoris{"\n"}
           • historique des rituels{"\n"}
-          • préférences visuelles (thème, options){"\n"}
-          Ces données ne quittent jamais ton appareil.
+          • préférence du rappel quotidien{"\n"}
+          Le jeton de connexion est protégé par le stockage sécurisé du système.
+          Ces données locales peuvent être effacées en supprimant l’app ; supprimer le
+          compte depuis le profil efface également les données de compte du serveur.
         </ThemedText>
 
         {/* CONNECTIVITÉ SERVEUR */}
         <ThemedText style={styles.sectionTitle}>Connexion au serveur</ThemedText>
         <ThemedText style={styles.text}>
-          L’application se connecte parfois à un serveur privé afin de récupérer
-          certains contenus (ex : rituels du jour).{"\n"}
-          Aucune donnée personnelle n’est transmise au serveur.
+          L’application se connecte à l’API Loryane pour authentifier le compte et
+          récupérer les contenus. L’e-mail et le pseudo sont transmis uniquement lors
+          des opérations de compte. L’identifiant Loryane et le statut d’abonnement sont
+          traités par RevenueCat ; Apple traite le paiement. Lors de la migration depuis
+          la 1.0.7, l’e-mail peut être utilisé une fois pour relier l’ancien achat à
+          l’identifiant Loryane, puis l’identifiant aléatoire devient la référence durable.
         </ThemedText>
 
         {/* UTILISATION DES DONNÉES */}
         <ThemedText style={styles.sectionTitle}>Utilisation des données</ThemedText>
         <ThemedText style={styles.text}>
-          Les données locales servent uniquement à améliorer ton expérience :
-          retrouver un rituel passé, gérer tes favoris ou conserver tes réglages.
+          Les données sont utilisées pour fournir le service, sécuriser la connexion,
+          gérer l’accès Loryane+ et conserver tes favoris, ton historique et ton rappel.
+          Elles ne sont ni vendues ni utilisées pour de la publicité ciblée.
+
+        </ThemedText>
+
+        <ThemedText style={styles.sectionTitle}>Conservation</ThemedText>
+        <ThemedText style={styles.text}>
+          Les données de compte sont conservées tant que le compte existe. Les données
+          locales restent sur l’appareil jusqu’à leur suppression ou à la désinstallation.
+          Les prestataires peuvent conserver leurs journaux techniques selon leurs propres
+          durées légales et de sécurité.
         </ThemedText>
 
         {/* DROITS UTILISATEUR */}
@@ -95,7 +107,7 @@ export default function ConfidentialityScreen() {
             { marginTop: 40, opacity: 0.6, textAlign: "center" },
           ]}
         >
-          Dernière mise à jour : {new Date().getFullYear()}
+          Dernière mise à jour : 11 septembre 2026
         </ThemedText>
 
       </ScrollView>

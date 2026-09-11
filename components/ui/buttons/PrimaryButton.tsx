@@ -1,10 +1,13 @@
 // components/ui/buttons/PrimaryButton.tsx
 import React from "react";
 import {
+  ActivityIndicator,
+  StyleProp,
   StyleSheet,
   Text,
   TouchableOpacity,
   View,
+  ViewStyle,
 } from "react-native";
 
 import { scale, verticalScale } from "../../../constants/layout";
@@ -17,6 +20,9 @@ type PrimaryButtonProps = {
   onPress: () => void;
   icon?: string;
   size?: ButtonSize;
+  disabled?: boolean;
+  loading?: boolean;
+  style?: StyleProp<ViewStyle>;
 };
 
 export default function PrimaryButton({
@@ -24,16 +30,31 @@ export default function PrimaryButton({
   onPress,
   icon,
   size = "md",
+  disabled = false,
+  loading = false,
+  style,
 }: PrimaryButtonProps) {
+  const isDisabled = disabled || loading;
+
   return (
     <TouchableOpacity
+      accessibilityRole="button"
+      accessibilityLabel={label}
+      accessibilityState={{ disabled: isDisabled, busy: loading }}
       activeOpacity={0.85}
       onPress={onPress}
-      style={[styles.button, styles[size]]}
+      disabled={isDisabled}
+      style={[styles.button, styles[size], isDisabled && styles.disabled, style]}
     >
       <View style={styles.content}>
-        {icon && <Text style={styles.icon}>{icon}</Text>}
-        <Text style={styles.text}>{label}</Text>
+        {loading ? (
+          <ActivityIndicator color="#6f3f2f" />
+        ) : (
+          <>
+            {icon && <Text style={styles.icon}>{icon}</Text>}
+            <Text style={styles.text}>{label}</Text>
+          </>
+        )}
       </View>
     </TouchableOpacity>
   );
@@ -79,7 +100,10 @@ const styles = StyleSheet.create({
     fontFamily: typography.fontFamily.primary,
     fontWeight: "600",
     letterSpacing: 0.3,
-    color: "#aa755d",
+    color: "#6f3f2f",
     textAlign: "center",
+  },
+  disabled: {
+    opacity: 0.55,
   },
 });

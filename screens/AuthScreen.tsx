@@ -1,10 +1,9 @@
-// screens/AuthScreen.tsx
-import AsyncStorage from "@react-native-async-storage/async-storage";
-import { useNavigation, useRoute } from "@react-navigation/native";
-import React, { useEffect, useState } from "react";
+import type { NativeStackScreenProps } from "@react-navigation/native-stack";
+import { useEffect, useState } from "react";
 import {
   Alert,
   KeyboardAvoidingView,
+  Linking,
   Platform,
   StyleSheet,
   Text,
@@ -13,156 +12,160 @@ import {
 } from "react-native";
 
 import ScreenContainer from "../components/layout/ScreenContainer";
-
 import PrimaryButton from "../components/ui/buttons/PrimaryButton";
 import SecondaryButton from "../components/ui/buttons/SecondaryButton";
-
 import { getLoryaneTheme } from "../constants/theme";
+import type { ProfileStackParamList } from "../navigation/types";
+import {
+  ApiError,
+  deleteProfile,
+  login,
+  register,
+  updateProfile,
+} from "../services/api";
+import {
+  clearAuthSession,
+  readAuthSession,
+  saveAuthSession,
+  updateStoredUser,
+} from "../services/authSession";
+import { clearUserLocalData } from "../services/localData";
+import { resetRevenueCatAfterAccountDeletion } from "../services/revenueCatIdentity";
 
-// ✅ AJOUT API
-import { login, register, updateProfile } from "../backend/services/api";
+type Props = NativeStackScreenProps<ProfileStackParamList, "Auth">;
 
-export default function AuthScreen() {
+function errorMessage(error: unknown, fallback: string): string {
+  return error instanceof ApiError ? error.message : fallback;
+}
+
+export default function AuthScreen({ navigation, route }: Props) {
   const theme = getLoryaneTheme("light");
-  const nav = useNavigation();
-  const route = useRoute<any>();
-
-  const mode = route.params?.mode || "auth";
-
+  const mode = route.params?.mode ?? "auth";
   const [pseudo, setPseudo] = useState("");
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
-  const [originalEmail, setOriginalEmail] = useState("");
+  const [loading, setLoading] = useState(false);
 
   useEffect(() => {
-    const loadUser = async () => {
-      try {
-        if (mode === "edit") {
-          const stored = await AsyncStorage.getItem("auth");
+    if (mode !== "edit") return;
 
-          if (!stored) {
-            Alert.alert("Accès refusé", "Vous devez être connecté.");
-            nav.goBack();
-            return;
-          }
-
-          const parsed = JSON.parse(stored);
-
-          setPseudo(parsed.user?.pseudo || "");
-          setEmail(parsed.user?.email || "");
-          setOriginalEmail(parsed.user?.email || "");
+    void readAuthSession()
+      .then((session) => {
+        if (!session) {
+          Alert.alert("Accès refusé", "Vous devez être connecté.");
+          navigation.goBack();
+          return;
         }
-      } catch (err) {
-        console.log("Erreur prefill user:", err);
-      }
-    };
 
-    loadUser();
-  }, [mode]);
+        setPseudo(session.user.pseudo ?? "");
+        setEmail(session.user.email);
+      })
+      .catch(() => {
+        Alert.alert("Profil indisponible", "La session locale n’a pas pu être lue.");
+        navigation.goBack();
+      });
+  }, [mode, navigation]);
 
-  // ✅ LOGIN
   const handleLogin = async () => {
-    if (!email || !password) {
-      Alert.alert("Erreur", "Veuillez remplir tous les champs.");
+    if (!email.trim() || !password) {
+      Alert.alert("Champs manquants", "Renseignez votre e-mail et votre mot de passe.");
       return;
     }
 
+    setLoading(true);
     try {
-      const data = await login(email, password);
-
-      await AsyncStorage.setItem(
-        "auth",
-        JSON.stringify({
-          token: data.token,
-          user: data.user,
-        })
-      );
-
+      await saveAuthSession(await login(email, password));
       Alert.alert("Connexion", "Connexion réussie.");
-      nav.goBack();
-    } catch (err) {
-      console.log("LOGIN ERROR:", err);
-      Alert.alert("Erreur", "Email ou mot de passe incorrect.");
+      navigation.goBack();
+    } catch (error) {
+      Alert.alert("Connexion impossible", errorMessage(error, "Réessayez dans un instant."));
+    } finally {
+      setLoading(false);
     }
   };
 
-
-  // ✅ REGISTER
   const handleRegister = async () => {
-    if (!email || !password) {
-      Alert.alert("Erreur", "Veuillez remplir tous les champs.");
+    if (!email.trim() || !password) {
+      Alert.alert("Champs manquants", "Renseignez votre e-mail et un mot de passe.");
       return;
     }
 
+    if (password.length < 10) {
+      Alert.alert("Mot de passe trop court", "Utilisez au moins 10 caractères.");
+      return;
+    }
+
+    setLoading(true);
     try {
-      const data = await register(email, password, pseudo);
-
-      await AsyncStorage.setItem(
-        "auth",
-        JSON.stringify({
-          token: data.token,
-          user: data.user,
-        })
-      );
-
-      Alert.alert("Inscription", "Compte créé.");
-      nav.goBack();
-    } catch (err) {
-      console.log("REGISTER ERROR:", err);
-      Alert.alert("Erreur", "Impossible de créer le compte.");
+      await saveAuthSession(await register(email, password, pseudo));
+      Alert.alert("Inscription", "Votre compte a été créé.");
+      navigation.goBack();
+    } catch (error) {
+      Alert.alert("Inscription impossible", errorMessage(error, "Réessayez dans un instant."));
+    } finally {
+      setLoading(false);
     }
   };
 
   const handleUpdate = async () => {
-    if (!pseudo || !email) {
-      Alert.alert("Erreur", "Veuillez remplir les champs.");
+    if (!email.trim()) {
+      Alert.alert("Champ manquant", "Renseignez votre adresse e-mail.");
       return;
     }
 
+    setLoading(true);
     try {
-      const storedAuth = await AsyncStorage.getItem("auth");
-      if (!storedAuth) {
-        Alert.alert("Accès refusé", "Utilisateur non connecté.");
-        return;
-      }
-      const parsed = JSON.parse(storedAuth);
-
-      const data = await updateProfile(pseudo, email);
-
-      await AsyncStorage.setItem(
-        "auth",
-        JSON.stringify({
-          token: parsed.token,
-          user: data.user,
-        })
-      );
-
-      Alert.alert("Profil", "Informations mises à jour.");
-      nav.goBack();
-    } catch (err) {
-      console.log("UPDATE ERROR:", err);
-      Alert.alert("Erreur", "Impossible de mettre à jour.");
+      const user = await updateProfile(pseudo, email);
+      await updateStoredUser(user, true);
+      Alert.alert("Profil", "Vos informations ont été mises à jour.");
+      navigation.goBack();
+    } catch (error) {
+      Alert.alert("Mise à jour impossible", errorMessage(error, "Réessayez dans un instant."));
+    } finally {
+      setLoading(false);
     }
   };
 
-  const handleDeleteAccount = async () => {
+  const handleDeleteAccount = () => {
     Alert.alert(
-      "Supprimer le compte",
-      "Cette action est irréversible. Voulez-vous continuer ?",
+      "Supprimer définitivement le compte ?",
+      "Le compte et ses données d’identification seront supprimés. Un abonnement Apple actif doit être annulé séparément dans les réglages de l’App Store.",
       [
         { text: "Annuler", style: "cancel" },
+        {
+          text: "Gérer l’abonnement",
+          onPress: () => {
+            const url =
+              Platform.OS === "ios"
+                ? "https://apps.apple.com/account/subscriptions"
+                : "https://play.google.com/store/account/subscriptions";
+            void Linking.openURL(url);
+          },
+        },
         {
           text: "Supprimer",
           style: "destructive",
           onPress: async () => {
+            setLoading(true);
             try {
-              await AsyncStorage.removeItem("auth");
-
-              Alert.alert("Compte supprimé");
-              nav.navigate("ProfilMain" as never);
-            } catch (err) {
-              console.log("DELETE ERROR:", err);
-              Alert.alert("Erreur", "Impossible de supprimer le compte.");
+              const session = await readAuthSession();
+              await deleteProfile();
+              await Promise.allSettled([
+                clearAuthSession(),
+                clearUserLocalData(),
+                session
+                  ? resetRevenueCatAfterAccountDeletion(session.user.loryaneId)
+                  : Promise.resolve(),
+              ]);
+              Alert.alert("Compte supprimé", "Votre compte Loryane a été supprimé.");
+              navigation.popToTop();
+            } catch (error) {
+              Alert.alert(
+                "Suppression impossible",
+                errorMessage(error, "Réessayez dans un instant.")
+              );
+            } finally {
+              setLoading(false);
             }
           },
         },
@@ -173,55 +176,67 @@ export default function AuthScreen() {
   return (
     <ScreenContainer>
       <KeyboardAvoidingView
-        style={{ flex: 1 }}
+        style={styles.flex}
         behavior={Platform.OS === "ios" ? "padding" : undefined}
       >
         <View style={styles.container}>
           <Text style={[styles.title, { color: theme.primary }]}>
-            {mode === "edit"
-              ? "Modifier mon profil"
-              : "Connexion / Inscription"}
+            {mode === "edit" ? "Modifier mon profil" : "Connexion / Inscription"}
           </Text>
 
           <TextInput
-            placeholder="Pseudo"
-            placeholderTextColor="#aaa"
+            accessibilityLabel="Pseudo"
+            placeholder="Pseudo (facultatif)"
+            placeholderTextColor="#777"
             value={pseudo}
             onChangeText={setPseudo}
             style={styles.input}
+            autoCapitalize="words"
+            autoComplete="nickname"
+            maxLength={50}
           />
 
           <TextInput
-            placeholder="Email"
-            placeholderTextColor="#aaa"
+            accessibilityLabel="Adresse e-mail"
+            placeholder="Adresse e-mail"
+            placeholderTextColor="#777"
             value={email}
             onChangeText={setEmail}
             style={styles.input}
             keyboardType="email-address"
             autoCapitalize="none"
+            autoCorrect={false}
+            autoComplete="email"
+            maxLength={254}
           />
 
           {mode !== "edit" && (
             <TextInput
-              placeholder="Mot de passe"
-              placeholderTextColor="#aaa"
+              accessibilityLabel="Mot de passe"
+              placeholder="Mot de passe (10 caractères minimum)"
+              placeholderTextColor="#777"
               value={password}
               onChangeText={setPassword}
               style={styles.input}
               secureTextEntry
+              autoCapitalize="none"
+              autoCorrect={false}
+              autoComplete="password"
+              maxLength={128}
             />
           )}
 
           <PrimaryButton
             label={mode === "edit" ? "Mettre à jour" : "Se connecter"}
             onPress={mode === "edit" ? handleUpdate : handleLogin}
-            size="md"
+            disabled={loading}
           />
 
           {mode !== "edit" && (
             <SecondaryButton
               label="Créer un compte"
               onPress={handleRegister}
+              disabled={loading}
             />
           )}
 
@@ -229,12 +244,13 @@ export default function AuthScreen() {
             <>
               <SecondaryButton
                 label="Annuler"
-                onPress={() => nav.goBack()}
+                onPress={navigation.goBack}
+                disabled={loading}
               />
-
               <SecondaryButton
-                label="Supprimer mon compte"
+                label="Supprimer définitivement mon compte"
                 onPress={handleDeleteAccount}
+                disabled={loading}
               />
             </>
           )}
@@ -245,6 +261,7 @@ export default function AuthScreen() {
 }
 
 const styles = StyleSheet.create({
+  flex: { flex: 1 },
   container: {
     flex: 1,
     paddingHorizontal: 24,
@@ -260,10 +277,12 @@ const styles = StyleSheet.create({
   },
   input: {
     width: "100%",
+    minHeight: 48,
     borderWidth: 1,
-    borderColor: "#d6b98c",
+    borderColor: "#aa755d",
     borderRadius: 10,
     padding: 12,
     backgroundColor: "#fff",
+    color: "#251b17",
   },
 });

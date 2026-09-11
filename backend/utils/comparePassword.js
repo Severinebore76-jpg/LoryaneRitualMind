@@ -1,13 +1,9 @@
 import bcrypt from "bcryptjs";
 
-export const comparePassword = async (enteredPassword, hashedPassword) => {
-  if (!enteredPassword || !hashedPassword) {
-    console.log("❌ comparePassword ERROR:", {
-      enteredPassword,
-      hashedPassword,
-    });
+export function comparePassword(enteredPassword, hashedPassword) {
+  if (typeof enteredPassword !== "string" || typeof hashedPassword !== "string") {
     return false;
   }
 
-  return await bcrypt.compare(enteredPassword, hashedPassword);
-};
+  return bcrypt.compare(enteredPassword, hashedPassword);
+}

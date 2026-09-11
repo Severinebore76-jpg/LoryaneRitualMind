@@ -1,5 +1,4 @@
 // components/SymbolDisplay.tsx
-// @ts-nocheck
 import React from "react";
 import { Image, StyleSheet, Text, View } from "react-native";
 
@@ -28,7 +27,7 @@ export default function SymbolDisplay({
         resizeMode="contain"
       />
       <Text style={[styles.label, { color }]}>
-        {SYMBOL_LABELS[symbol]}
+        {SYMBOL_LABELS[symbol] ?? symbol}
       </Text>
     </View>
   );

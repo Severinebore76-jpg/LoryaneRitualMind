@@ -39,13 +39,13 @@ const themesByMonth: Record<number, Theme> = {
 // ✨ THÈME CLAIR GLOBAL
 // ————————————————————————————————————
 export const LoryaneLightTheme: Theme = {
-  primary: "#a48989",
-  accent: "#c9b1b1",
+  primary: "#5f4242",
+  accent: "#806060",
   background: "#dccfcf",
   card: "#ece8e8",
   surface: "#F1E9E6",
   text: "#3f2f28",
-  error: "#B94A48",
+  error: "#8A332F",
   buttonText: "#FFFFFF",
   textOnPrimary: "#F6F2EC",
   textOnAccent: "#3C2F2F",
@@ -79,7 +79,7 @@ export const getLoryaneTheme = (mode: "light" | "dark" = "light"): Theme => {
 };
 
 export const getErrorColor = (mode: "light" | "dark" = "light") =>
-  mode === "dark" ? "#FF6B6B" : "#B94A48";
+  mode === "dark" ? "#FF6B6B" : "#8A332F";
 
 // ————————————————————————————————————
 // 🎨 Compatibilité pour useThemeColor()

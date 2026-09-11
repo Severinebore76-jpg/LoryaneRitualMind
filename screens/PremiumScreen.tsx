@@ -1,235 +1,218 @@
-// screens/PremiumScreen.tsx
-import { useNavigation } from "@react-navigation/native";
-import React, { useEffect, useState } from "react";
+import { type NavigationProp, useNavigation } from "@react-navigation/native";
+import { useEffect, useState } from "react";
 import { Alert, ScrollView, StyleSheet } from "react-native";
-import Purchases from "react-native-purchases";
+import Purchases, { type PurchasesPackage } from "react-native-purchases";
 
 import ScreenContainer from "../components/layout/ScreenContainer";
 import { ThemedText } from "../components/themed-text";
 import { ThemedView } from "../components/themed-view";
 import SecondaryButton from "../components/ui/buttons/SecondaryButton";
 import { getLoryaneTheme } from "../constants/theme";
+import { usePremiumAccess } from "../contexts/PremiumAccessContext";
+import type { ProfileStackParamList, RootTabParamList } from "../navigation/types";
+import { readAuthSession } from "../services/authSession";
+import {
+  ensureRevenueCatIdentity,
+  hasPremiumEntitlement,
+} from "../services/revenueCatIdentity";
 
-const ENTITLEMENT_ID = "Loryane Ritual Mind Pro";
+type PremiumNavigation = NavigationProp<RootTabParamList & ProfileStackParamList>;
 
-const PremiumScreen: React.FC = () => {
+function wasCancelled(error: unknown): boolean {
+  return (
+    typeof error === "object" &&
+    error !== null &&
+    "userCancelled" in error &&
+    error.userCancelled === true
+  );
+}
+
+export default function PremiumScreen() {
   const theme = getLoryaneTheme("light");
-  const nav = useNavigation<any>();
-
-  const [packages, setPackages] = useState<any[]>([]);
+  const navigation = useNavigation<PremiumNavigation>();
+  const { refreshPremiumAccess } = usePremiumAccess();
+  const [packages, setPackages] = useState<PurchasesPackage[]>([]);
+  const [hasAccount, setHasAccount] = useState<boolean | null>(null);
   const [loading, setLoading] = useState(true);
+  const [activeAction, setActiveAction] = useState<string | null>(null);
 
-  // 🔌 FETCH OFFERS REVENUECAT
   useEffect(() => {
+    let active = true;
+
     const loadOffers = async () => {
       try {
+        const session = await readAuthSession();
+        if (!active) return;
+
+        setHasAccount(Boolean(session));
+        if (!session) return;
+
+        await ensureRevenueCatIdentity(session.user.loryaneId, session.user.email);
         const offerings = await Purchases.getOfferings();
-
-        console.log("🔥 OFFERINGS FULL:", JSON.stringify(offerings, null, 2));
-
-        if (!offerings.current) {
-          console.log("❌ current = null");
-        } else {
-          console.log("✅ packages:", offerings.current.availablePackages.length);
-          setPackages(offerings.current.availablePackages);
+        if (active) setPackages(offerings.current?.availablePackages ?? []);
+      } catch {
+        if (active) {
+          Alert.alert(
+            "Offres indisponibles",
+            "Les formules d’abonnement ne peuvent pas être chargées pour le moment."
+          );
         }
-
-      } catch (e) {
-        console.log("💥 ERREUR RevenueCat:", e);
+      } finally {
+        if (active) setLoading(false);
       }
     };
 
-    loadOffers();
+    void loadOffers();
+    return () => {
+      active = false;
+    };
   }, []);
 
-  // 💳 ACHAT
-  const handleSubscribe = async (type: "monthly" | "yearly") => {
-    try {
-      const pack =
-        type === "monthly"
-          ? packages.find((p) => p.product.identifier === "loryane.premium.monthly")
-          : packages.find((p) => p.product.identifier === "loryane.premium.yearly");
+  const handleSubscribe = async (productId: string) => {
+    const selectedPackage = packages.find(
+      (item) => item.product.identifier === productId
+    );
+    if (!selectedPackage) {
+      Alert.alert("Offre indisponible", "Rechargez cette page et réessayez.");
+      return;
+    }
 
-      if (!pack) {
-        Alert.alert("Erreur", "Offre indisponible.");
+    setActiveAction(productId);
+    try {
+      const { customerInfo } = await Purchases.purchasePackage(selectedPackage);
+      if (!hasPremiumEntitlement(customerInfo)) {
+        Alert.alert("Achat en attente", "L’accès sera activé après validation par Apple.");
         return;
       }
 
-      const { customerInfo } = await Purchases.purchasePackage(pack);
-
-      const isActive =
-        customerInfo.entitlements.active[ENTITLEMENT_ID] !== undefined;
-
-      if (isActive) {
-        nav.reset({
-          index: 0,
-          routes: [{ name: "Accueil" }],
-        });
-
-        Alert.alert("Succès", "Abonnement activé !");
+      await refreshPremiumAccess();
+      navigation.navigate("Accueil");
+      Alert.alert("Loryane+ activé", "Votre accès premium est maintenant actif.");
+    } catch (error) {
+      if (!wasCancelled(error)) {
+        Alert.alert("Paiement impossible", "Aucun débit n’a été confirmé. Réessayez plus tard.");
       }
-
-    } catch (e: any) {
-      if (!e.userCancelled) {
-        console.log("Erreur achat:", e);
-        Alert.alert("Erreur", "Paiement échoué.");
-      }
+    } finally {
+      setActiveAction(null);
     }
   };
 
-  // 🔄 RESTORE
   const handleRestore = async () => {
+    setActiveAction("restore");
     try {
       const customerInfo = await Purchases.restorePurchases();
-
-      const isActive =
-        customerInfo.entitlements.active[ENTITLEMENT_ID] !== undefined;
-
-      if (isActive) {
-        nav.reset({
-          index: 0,
-          routes: [{ name: "Accueil" }],
-        });
-
-        Alert.alert("Succès", "Achats restaurés !");
-      } else {
-        Alert.alert("Info", "Aucun abonnement actif.");
+      if (!hasPremiumEntitlement(customerInfo)) {
+        Alert.alert("Aucun achat actif", "Aucun abonnement Loryane+ actif n’a été trouvé.");
+        return;
       }
 
-    } catch (e) {
-      console.log("Erreur restore:", e);
-      Alert.alert("Erreur", "Impossible de restaurer.");
+      await refreshPremiumAccess();
+      navigation.navigate("Accueil");
+      Alert.alert("Achats restaurés", "Votre accès Loryane+ est de nouveau actif.");
+    } catch {
+      Alert.alert("Restauration impossible", "Réessayez dans un instant.");
+    } finally {
+      setActiveAction(null);
     }
   };
 
-  // 💰 PRIX (fiable RevenueCat)
   const monthly = packages.find(
-    (p) => p.product.identifier === "loryane.premium.monthly"
+    (item) => item.product.identifier === "loryane.premium.monthly"
   );
-
   const yearly = packages.find(
-    (p) => p.product.identifier === "loryane.premium.yearly"
+    (item) => item.product.identifier === "loryane.premium.yearly"
   );
-
-  const monthlyPrice = monthly?.product?.priceString || "...";
-  const yearlyPrice = yearly?.product?.priceString || "...";
 
   return (
     <ScreenContainer>
       <ThemedView style={[styles.container, { backgroundColor: theme.background }]}>
         <ScrollView
           showsVerticalScrollIndicator={false}
-          contentContainerStyle={[
-            styles.scrollContent,
-            { paddingTop: 10 }
-          ]}
+          contentContainerStyle={styles.scrollContent}
         >
-          <ThemedText
-            type="title"
-            style={[
-              styles.title,
-              {
-                color: theme.primary,
-                marginTop: 10
-              }
-            ]}
-          >
+          <ThemedText type="title" style={[styles.title, { color: theme.primary }]}>
             Loryane+
           </ThemedText>
-
           <ThemedText style={styles.subtitle}>
             Un espace intérieur, rien que pour toi.
           </ThemedText>
 
           <ThemedView style={styles.heroCard}>
-            <ThemedText style={styles.heroTitle}>
-              Quand le rituel devient un refuge
-            </ThemedText>
-
+            <ThemedText style={styles.heroTitle}>Quand le rituel devient un refuge</ThemedText>
             <ThemedText style={styles.heroText}>
-              Loryane+ transforme ton rituel en véritable rendez-vous avec toi-même :
-              audios guidés, archives complètes, favoris sauvegardés, ambiance sur mesure.
-            </ThemedText>
-
-            <ThemedText style={styles.heroHint}>
-              Sans engagement. Tu peux arrêter à tout moment.
+              Loryane+ ouvre le rituel quotidien, les méditations guidées et leurs textes,
+              ainsi que les favoris et l’historique enregistrés sur cet appareil.
             </ThemedText>
           </ThemedView>
 
           <ThemedView style={styles.card}>
-            <ThemedText style={styles.sectionTitle}>
-              Ce que Loryane+ débloque
-            </ThemedText>
-
-            <ThemedText style={styles.bullet}>✦ Rituels audio-guidés</ThemedText>
-            <ThemedText style={styles.bullet}>✦ Accès aux archives complètes</ThemedText>
-            <ThemedText style={styles.bullet}>✦ Favoris synchronisés</ThemedText>
-            <ThemedText style={styles.bullet}>✦ Rappels personnalisés</ThemedText>
-            <ThemedText style={styles.bullet}>✦ Ambiances premium</ThemedText>
+            <ThemedText style={styles.sectionTitle}>Ce que Loryane+ débloque</ThemedText>
+            <ThemedText style={styles.bullet}>✦ Rituel complet du jour</ThemedText>
+            <ThemedText style={styles.bullet}>✦ Méditation guidée de chaque mois</ThemedText>
+            <ThemedText style={styles.bullet}>✦ Favoris conservés sur l’appareil</ThemedText>
+            <ThemedText style={styles.bullet}>✦ Historique des 7 derniers rituels</ThemedText>
           </ThemedView>
 
           <ThemedView style={styles.card}>
-            <ThemedText style={styles.sectionTitle}>
-              Choisis ton rythme
-            </ThemedText>
+            <ThemedText style={styles.sectionTitle}>Choisis ton rythme</ThemedText>
 
-            <SecondaryButton
-              label={`Formule mensuelle — ${monthlyPrice} / mois`}
-              onPress={() => handleSubscribe("monthly")}
-            />
-
-            <SecondaryButton
-              label={`Formule annuelle — ${yearlyPrice} / an`}
-              onPress={() => handleSubscribe("yearly")}
-            />
-
-            <ThemedText style={styles.legalNote}>
-              Paiement sécurisé via Apple. Annulable à tout moment.
-            </ThemedText>
-
-            <SecondaryButton
-              label="Restaurer mes achats"
-              onPress={handleRestore}
-            />
+            {hasAccount === null ? (
+              <ThemedText style={styles.heroText}>Chargement des offres…</ThemedText>
+            ) : !hasAccount ? (
+              <>
+                <ThemedText style={styles.heroText}>
+                  Connecte-toi ou crée un compte avant de choisir une formule. Cela permet de
+                  rattacher correctement ton achat à ton compte Loryane.
+                </ThemedText>
+                <SecondaryButton
+                  label="Créer un compte / Se connecter"
+                  onPress={() => navigation.navigate("Profil", { screen: "Auth" })}
+                />
+              </>
+            ) : (
+              <>
+                <SecondaryButton
+                  label={`Formule mensuelle — ${monthly?.product.priceString ?? "indisponible"}`}
+                  onPress={() => handleSubscribe("loryane.premium.monthly")}
+                  disabled={!monthly || loading || activeAction !== null}
+                  loading={activeAction === "loryane.premium.monthly"}
+                />
+                <SecondaryButton
+                  label={`Formule annuelle — ${yearly?.product.priceString ?? "indisponible"}`}
+                  onPress={() => handleSubscribe("loryane.premium.yearly")}
+                  disabled={!yearly || loading || activeAction !== null}
+                  loading={activeAction === "loryane.premium.yearly"}
+                />
+                <ThemedText style={styles.legalNote}>
+                  Prix affichés par l’App Store. L’abonnement est renouvelé automatiquement sauf
+                  résiliation depuis les réglages Apple. Les conditions Apple s’appliquent.
+                </ThemedText>
+                <SecondaryButton
+                  label="Restaurer mes achats"
+                  onPress={handleRestore}
+                  disabled={loading || activeAction !== null}
+                  loading={activeAction === "restore"}
+                />
+              </>
+            )}
           </ThemedView>
 
           <SecondaryButton
-            label="Continuer en mode Free"
-            onPress={() => nav.goBack()}
-            style={{ marginTop: 30 }}
+            label="Continuer en mode gratuit"
+            onPress={() => navigation.navigate("Accueil")}
+            style={styles.continueButton}
           />
         </ScrollView>
       </ThemedView>
     </ScreenContainer>
   );
-};
+}
 
-export default PremiumScreen;
-
-// ---------------- STYLES ----------------
 const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    paddingHorizontal: 24,
-  },
-
-  scrollContent: {
-    paddingBottom: 40,
-    alignItems: "center",
-  },
-
-  title: {
-    marginBottom: 4,
-    textAlign: "center",
-  },
-
-  subtitle: {
-    fontSize: 15,
-    textAlign: "center",
-    color: "#6c5448",
-    marginBottom: 20,
-  },
-
+  container: { flex: 1, paddingHorizontal: 24 },
+  scrollContent: { paddingBottom: 40, paddingTop: 20, alignItems: "center" },
+  title: { marginBottom: 4, textAlign: "center" },
+  subtitle: { fontSize: 15, textAlign: "center", color: "#5c4439", marginBottom: 20 },
   heroCard: {
     width: "94%",
     borderRadius: 18,
@@ -240,26 +223,8 @@ const styles = StyleSheet.create({
     backgroundColor: "#f7efe8",
     marginBottom: 20,
   },
-
-  heroTitle: {
-    fontSize: 18,
-    fontWeight: "700",
-    color: "#3f2f28",
-    marginBottom: 8,
-  },
-
-  heroText: {
-    fontSize: 14,
-    lineHeight: 20,
-    color: "#3f2f28",
-    marginBottom: 10,
-  },
-
-  heroHint: {
-    fontSize: 13,
-    color: "#aa755d",
-  },
-
+  heroTitle: { fontSize: 18, fontWeight: "700", color: "#3f2f28", marginBottom: 8 },
+  heroText: { fontSize: 14, lineHeight: 20, color: "#3f2f28", marginBottom: 10 },
   card: {
     width: "94%",
     borderRadius: 16,
@@ -271,22 +236,8 @@ const styles = StyleSheet.create({
     marginTop: 18,
     gap: 12,
   },
-
-  sectionTitle: {
-    fontSize: 16,
-    fontWeight: "700",
-    color: "#3f2f28",
-    marginBottom: 6,
-  },
-
-  bullet: {
-    fontSize: 14,
-    color: "#3f2f28",
-  },
-
-  legalNote: {
-    fontSize: 11,
-    color: "#8a7162",
-    marginTop: 10,
-  },
+  sectionTitle: { fontSize: 16, fontWeight: "700", color: "#3f2f28", marginBottom: 6 },
+  bullet: { fontSize: 14, color: "#3f2f28" },
+  legalNote: { fontSize: 11, lineHeight: 16, color: "#6f574a", marginTop: 10 },
+  continueButton: { marginTop: 30 },
 });

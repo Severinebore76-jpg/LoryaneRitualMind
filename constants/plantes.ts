@@ -1,5 +1,6 @@
-// constants/plantes.ts
-export const plantesMensuelles = {
+import type { ImageSourcePropType } from "react-native";
+
+export const plantesMensuelles: Record<string, ImageSourcePropType> = {
   janvier: require("../assets/plantes/romarin.png"),
   fevrier: require("../assets/plantes/rose.png"),
   mars: require("../assets/plantes/menthe.png"),

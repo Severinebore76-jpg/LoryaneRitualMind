@@ -1,76 +1,90 @@
-// 🧩 backend/server.js
-
 import cors from "cors";
 import dotenv from "dotenv";
 import express from "express";
+import expressRateLimit from "express-rate-limit";
 import helmet from "helmet";
 import morgan from "morgan";
+import { pathToFileURL } from "node:url";
 
-// 🔥 DB
 import connectDB from "./config/db.js";
-
-// Middlewares
-import { errorHandler } from "./middlewares/errorHandler.js";
-
-// Routes
+import { loadEnvironment } from "./config/env.js";
+import { errorHandler, notFoundHandler } from "./middlewares/errorHandler.js";
 import authRoutes from "./routes/authRoutes.js";
 import messagesRoutes from "./routes/messages.js";
 import ritualsRoutes from "./routes/rituals.js";
-import userRoutes from "./routes/userRoutes.js";
 
 dotenv.config();
 
+const config = loadEnvironment();
 const app = express();
-const PORT = process.env.PORT || 5050;
 
-// -----------------------------
-// Middlewares globaux
-// -----------------------------
-app.use(cors());
-app.use(express.json());
-app.use(morgan("dev"));
+app.disable("x-powered-by");
+app.set("trust proxy", 1);
 app.use(helmet());
+app.use(
+  cors({
+    origin(origin, callback) {
+      if (!origin || config.corsOrigins.has(origin)) {
+        callback(null, true);
+        return;
+      }
 
-// -----------------------------
-// Routes API
-// -----------------------------
-app.use("/api/rituals", ritualsRoutes);
-app.use("/api/messages", messagesRoutes);
-app.use("/api/user", userRoutes);
+      const error = new Error("Origine non autorisée.");
+      error.status = 403;
+      callback(error);
+    },
+    methods: ["GET", "POST", "PUT", "DELETE", "OPTIONS"],
+  })
+);
+app.use(express.json({ limit: "32kb", strict: true }));
+app.use(morgan(config.isProduction ? "combined" : "dev"));
+app.use(
+  "/api",
+  expressRateLimit({
+    windowMs: 15 * 60 * 1000,
+    limit: 300,
+    standardHeaders: "draft-8",
+    legacyHeaders: false,
+  })
+);
 
-// 🔥 AUTH (CRITIQUE)
 app.use("/api/auth", authRoutes);
+app.use("/api/messages", messagesRoutes);
+app.use("/api/rituals", ritualsRoutes);
 
-// -----------------------------
-// Route test
-// -----------------------------
-app.get("/api/test", (req, res) => {
-  res.json({ message: "✅ Backend opérationnel" });
+app.get("/api/health", (_req, res) => {
+  res.status(200).json({ status: "ok" });
 });
 
-// -----------------------------
-// Middleware erreurs
-// -----------------------------
+app.use(notFoundHandler);
 app.use(errorHandler);
 
-// -----------------------------
-// 🚀 Lancement serveur
-// -----------------------------
-const startServer = async () => {
-  try {
-    await connectDB();
+export async function startServer() {
+  await connectDB(config.mongoUri);
 
-    const server = app.listen(PORT, "0.0.0.0", () => {
-      console.log(`🚀 Serveur backend lancé sur le port ${PORT}`);
-    });
+  const server = app.listen(config.port, "0.0.0.0", () => {
+    console.log(`Serveur Loryane démarré sur le port ${config.port}`);
+  });
 
-    server.on("error", (err) => {
-      console.error("❌ Erreur serveur:", err);
-    });
+  const shutdown = (signal) => {
+    console.log(`${signal} reçu, arrêt du serveur.`);
+    server.close(() => process.exit(0));
+  };
 
-  } catch (error) {
-    console.error("❌ Impossible de démarrer le serveur :", error);
-  }
-};
+  process.once("SIGTERM", () => shutdown("SIGTERM"));
+  process.once("SIGINT", () => shutdown("SIGINT"));
 
-startServer();
+  return server;
+}
+
+const isDirectExecution =
+  process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href;
+
+if (isDirectExecution) {
+  startServer().catch((error) => {
+    console.error("Impossible de démarrer le serveur :", error.message);
+    process.exitCode = 1;
+  });
+}
+
+export default app;

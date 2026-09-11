@@ -55,21 +55,3 @@ export const meditationTexts = {
   12: require("../assets/meditations/texts/12_Decembre_Gratitude.json"),
 };
 
-// —————————————————————————————
-// ✨ ÉNERGIES DU MOIS
-// —————————————————————————————
-export const meditationEnergies = {
-  1: "Purification, clarté mentale, redémarrage",
-  2: "Amour de soi, douceur émotionnelle",
-  3: "Vitalité, fraîcheur, renouveau",
-  4: "Sérénité, équilibre, recentrage",
-  5: "Éveil sensoriel, sensualité, abondance",
-  6: "Confiance, libération, intuition",
-  7: "Dynamisme, clarté intérieure, ancrage",
-  8: "Paix intérieure, stabilité, apaisement",
-  9: "Force tranquille, protection, endurance",
-  10: "Créativité, chaleur, énergie du cœur",
-  11: "Guérison, respiration, clarté d’esprit",
-  12: "Protection, régénération, lumière intérieure",
-};
-

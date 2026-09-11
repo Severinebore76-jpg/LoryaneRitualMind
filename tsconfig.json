@@ -13,7 +13,7 @@
     "forceConsistentCasingInFileNames": true,
     "noEmit": true,
     "lib": ["DOM", "ESNext"],
-    "types": ["react-native", "jest"]
+    "types": ["react-native"]
   },
   "include": [
     "**/*.ts",

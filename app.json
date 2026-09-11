@@ -2,11 +2,11 @@
   "expo": {
     "name": "Loryane Ritual Mind",
     "slug": "Loryane-Ritual-Mind",
-    "version": "1.0.7",
+    "version": "1.0.8",
     "orientation": "portrait",
     "icon": "./assets/images/icone_loryane.png",
     "scheme": "loryaneritualmind",
-    "userInterfaceStyle": "automatic",
+    "userInterfaceStyle": "light",
     "newArchEnabled": true,
     "ios": {
       "supportsTablet": true,
@@ -16,8 +16,7 @@
         "CFBundleLocalizations": [
           "fr"
         ],
-        "ITSAppUsesNonExemptEncryption": false,
-        "NSUserNotificationsUsageDescription": "Loryane Ritual Mind utilise les notifications pour envoyer des rappels de méditation et de bien-être."
+        "ITSAppUsesNonExemptEncryption": false
       }
     },
     "android": {
@@ -36,6 +35,14 @@
     "plugins": [
       "expo-notifications",
       [
+        "expo-audio",
+        {
+          "microphonePermission": false,
+          "recordAudioAndroid": false
+        }
+      ],
+      "expo-secure-store",
+      [
         "expo-splash-screen",
         {
           "image": "./assets/images/logo_loryane.png",
@@ -47,8 +54,7 @@
           }
         }
       ],
-      "expo-font",
-      "expo-web-browser"
+      "expo-asset"
     ],
     "experiments": {
       "typedRoutes": true

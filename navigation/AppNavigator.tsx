@@ -1,46 +1,30 @@
 import { createBottomTabNavigator } from "@react-navigation/bottom-tabs";
 import { createNativeStackNavigator } from "@react-navigation/native-stack";
 import { Home, Moon, Orbit, Scroll, Star, User } from "lucide-react-native";
-import React from "react";
+import { ActivityIndicator, StyleSheet, View } from "react-native";
 
 import { getLoryaneTheme } from "../constants/theme";
-
-// Écrans standards
+import { usePremiumAccess } from "../contexts/PremiumAccessContext";
 import AboutScreen from "../screens/AboutScreen";
-import FavoritesScreen from "../screens/FavoritesScreen";
-import HistoryScreen from "../screens/HistoryScreen";
-import HomeScreen from "../screens/HomeScreen";
-import MeditationScreen from "../screens/MeditationScreen";
-import ProfileScreen from "../screens/ProfileScreen";
-import RitualScreen from "../screens/RitualScreen";
-
-// Écrans juridiques (FR uniquement)
+import AuthScreen from "../screens/AuthScreen";
 import BillingPolicyScreen from "../screens/Billing/BillingPolicyScreen";
 import CGUScreen from "../screens/CGU/CGUScreen";
 import SubscriptionPolicyScreen from "../screens/CGV/SubscriptionPolicyScreen";
 import ConfidentialityScreen from "../screens/Confidentiality/ConfidentialityScreen";
 import DataPolicyScreen from "../screens/Data/DataPolicyScreen";
+import FavoritesScreen from "../screens/FavoritesScreen";
+import HistoryScreen from "../screens/HistoryScreen";
+import HomeScreen from "../screens/HomeScreen";
 import LegalScreen from "../screens/Legal/LegalScreen";
-
-// Écran Premium
+import MeditationScreen from "../screens/MeditationScreen";
 import PremiumScreen from "../screens/PremiumScreen";
+import ProfileScreen from "../screens/ProfileScreen";
+import RitualScreen from "../screens/RitualScreen";
+import type { ProfileStackParamList, RootTabParamList } from "./types";
 
-//Écran Créer un compte / Se connecter 
-import AuthScreen from "../screens/AuthScreen";
+const Tab = createBottomTabNavigator<RootTabParamList>();
+const Stack = createNativeStackNavigator<ProfileStackParamList>();
 
-//Écran Modifier mes informations
-import EditProfileScreen from "../screens/EditProfileScreen";
-
-const Tab = createBottomTabNavigator();
-const Stack = createNativeStackNavigator();
-
-type AppNavigatorProps = {
-  isPremium: boolean;
-};
-
-// -------------------------------
-// 📌 STACK PROFIL
-// -------------------------------
 function ProfileStack() {
   return (
     <Stack.Navigator>
@@ -49,51 +33,41 @@ function ProfileStack() {
         component={ProfileScreen}
         options={{ headerShown: false }}
       />
-
-      {/* ⚖️ Juridique */}
       <Stack.Screen
         name="Apropos"
         component={AboutScreen}
-        options={{ title: "À propos de Loryane", headerShown: true }}
+        options={{ title: "À propos de Loryane" }}
       />
-
       <Stack.Screen
         name="Legal"
         component={LegalScreen}
-        options={{ title: "Mentions légales", headerShown: true }}
+        options={{ title: "Mentions légales" }}
       />
-
       <Stack.Screen
         name="Confidentiality"
         component={ConfidentialityScreen}
-        options={{ title: "Politique de confidentialité", headerShown: true }}
+        options={{ title: "Politique de confidentialité" }}
       />
-
       <Stack.Screen
         name="DataPolicy"
         component={DataPolicyScreen}
-        options={{ title: "Données & RGPD", headerShown: true }}
+        options={{ title: "Données & RGPD" }}
       />
-
       <Stack.Screen
         name="CGU"
         component={CGUScreen}
-        options={{ title: "Conditions d’utilisation", headerShown: true }}
+        options={{ title: "Conditions d’utilisation" }}
       />
-
       <Stack.Screen
         name="CGV"
         component={SubscriptionPolicyScreen}
-        options={{ title: "CGV & Abonnement", headerShown: true }}
+        options={{ title: "CGV & Abonnement" }}
       />
-
       <Stack.Screen
         name="Billing"
         component={BillingPolicyScreen}
-        options={{ title: "Facturation & Remboursement", headerShown: true }}
+        options={{ title: "Facturation & remboursement" }}
       />
-
-      {/* ⭐ Premium */}
       <Stack.Screen
         name="Subscription"
         component={PremiumScreen}
@@ -104,19 +78,21 @@ function ProfileStack() {
         component={AuthScreen}
         options={{ headerShown: false }}
       />
-      <Stack.Screen
-        name="EditProfile"
-        component={EditProfileScreen}
-        options={{ headerShown: false }}
-      />
     </Stack.Navigator>
   );
 }
-// -------------------------------
-// 📌 TAB PRINCIPALE
-// -------------------------------
-export default function AppNavigator({ isPremium }: AppNavigatorProps) {
+
+export default function AppNavigator() {
   const theme = getLoryaneTheme("light");
+  const { isPremium } = usePremiumAccess();
+
+  if (isPremium === null) {
+    return (
+      <View style={[styles.loader, { backgroundColor: theme.background }]}>
+        <ActivityIndicator size="large" color={theme.primary} />
+      </View>
+    );
+  }
 
   return (
     <Tab.Navigator
@@ -151,7 +127,6 @@ export default function AppNavigator({ isPremium }: AppNavigatorProps) {
           ),
         }}
       />
-
       <Tab.Screen
         name="Rituel"
         component={isPremium ? RitualScreen : PremiumScreen}
@@ -159,8 +134,8 @@ export default function AppNavigator({ isPremium }: AppNavigatorProps) {
           tabBarIcon: ({ color }) => (
             <Orbit size={24} color={color} strokeWidth={1.2} />
           ),
-        }} />
-
+        }}
+      />
       <Tab.Screen
         name="Méditation"
         component={isPremium ? MeditationScreen : PremiumScreen}
@@ -168,7 +143,6 @@ export default function AppNavigator({ isPremium }: AppNavigatorProps) {
           tabBarIcon: ({ color }) => <Moon size={26} color={color} />,
         }}
       />
-
       <Tab.Screen
         name="Favoris"
         component={isPremium ? FavoritesScreen : PremiumScreen}
@@ -178,7 +152,6 @@ export default function AppNavigator({ isPremium }: AppNavigatorProps) {
           ),
         }}
       />
-
       <Tab.Screen
         name="Historique"
         component={isPremium ? HistoryScreen : PremiumScreen}
@@ -186,7 +159,6 @@ export default function AppNavigator({ isPremium }: AppNavigatorProps) {
           tabBarIcon: ({ color }) => <Scroll size={26} color={color} />,
         }}
       />
-
       <Tab.Screen
         name="Profil"
         component={ProfileStack}
@@ -197,3 +169,11 @@ export default function AppNavigator({ isPremium }: AppNavigatorProps) {
     </Tab.Navigator>
   );
 }
+
+const styles = StyleSheet.create({
+  loader: {
+    flex: 1,
+    alignItems: "center",
+    justifyContent: "center",
+  },
+});

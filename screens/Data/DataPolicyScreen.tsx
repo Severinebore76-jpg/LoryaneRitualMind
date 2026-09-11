@@ -39,9 +39,9 @@ export default function DataPolicyScreen() {
           Selon ton usage de l’app, les catégories de données suivantes peuvent
           être traitées :
           {"\n"}• données d’usage de l’app (historique de rituels, favoris){"\n"}
-          • préférences (thème visuel, notifications){"\n"}
-          • données de compte (email) — uniquement en mode connecté{"\n"}
-          • données de facturation — gérées par les stores ou prestataires de paiement
+          • préférence de rappel quotidien{"\n"}
+          • données de compte (e-mail, pseudo facultatif, identifiant technique){"\n"}
+          • statut d’abonnement — géré par Apple et RevenueCat
         </ThemedText>
 
         {/* 3 — Base légale */}
@@ -49,7 +49,7 @@ export default function DataPolicyScreen() {
         <ThemedText style={styles.text}>
           Les traitements sont fondés sur :
           {"\n"}• l’exécution du contrat (CGU / abonnement){"\n"}
-          • ton consentement (notifications, newsletters, etc.){"\n"}
+          • ton consentement (notifications){"\n"}
           • l’intérêt légitime (amélioration de l’app, sécurité)
         </ThemedText>
 
@@ -75,8 +75,8 @@ export default function DataPolicyScreen() {
           Les éventuelles données de compte ou d’abonnement sont stockées sur des
           serveurs sécurisés (hébergeur / prestataire de paiement).
           {"\n"}{"\n"}
-          Les durées de conservation sont limitées au strict nécessaire et pourront
-          être précisées dans la FAQ ou la documentation associée.
+          Les données de compte sont conservées jusqu’à la suppression du compte.
+          La suppression est disponible directement dans Profil → Modifier mes informations.
         </ThemedText>
 
         {/* 6 — Partage */}
@@ -85,9 +85,9 @@ export default function DataPolicyScreen() {
           Loryane Ritual Mind ne vend pas tes données.
           {"\n"}{"\n"}
           Un partage limité peut avoir lieu avec :
-          {"\n"}• les stores (Apple / Google) pour la gestion des achats{"\n"}
-          • les prestataires de paiement{"\n"}
-          • l’hébergeur de la plateforme, à des fins purement techniques
+          {"\n"}• Apple pour la distribution et les achats intégrés{"\n"}
+          • RevenueCat pour vérifier les droits d’abonnement{"\n"}
+          • Render et MongoDB pour l’hébergement technique de l’API et des comptes
         </ThemedText>
 
         {/* 7 — Tes droits */}
@@ -130,7 +130,7 @@ export default function DataPolicyScreen() {
             { marginTop: 40, textAlign: "center", opacity: 0.6 },
           ]}
         >
-          Dernière mise à jour : {new Date().getFullYear()}
+          Dernière mise à jour : 11 septembre 2026
         </ThemedText>
       </ScrollView>
     </ThemedView>

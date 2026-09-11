@@ -1,10 +1,8 @@
-// backend/utils/generationToken.js
 import jwt from "jsonwebtoken";
 
-const generateToken = (id) => {
-  return jwt.sign({ id }, process.env.JWT_SECRET, {
-    expiresIn: "30d",
+export default function generateToken(id) {
+  return jwt.sign({ id: String(id) }, process.env.JWT_SECRET, {
+    algorithm: "HS256",
+    expiresIn: "7d",
   });
-};
-
-export default generateToken;
+}

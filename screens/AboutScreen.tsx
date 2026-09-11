@@ -101,7 +101,7 @@ export default function AboutScreen() {
 
         {/* ⚠️ OBLIGATION APPLE : Avertissement santé */}
         <View style={[styles.block, { backgroundColor: "#fffaf7" }]}>
-          <ThemedText style={[styles.subtitle, { color: "#aa755d" }]}>
+          <ThemedText style={[styles.subtitle, { color: "#7c4e3a" }]}>
             Important
           </ThemedText>
           <ThemedText style={[styles.content, { fontSize: 14 }]}>

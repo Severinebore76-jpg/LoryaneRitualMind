@@ -36,13 +36,10 @@ export default function SubscriptionPolicyScreen() {
         <ThemedText style={styles.sectionTitle}>2. Contenus & Services Premium</ThemedText>
         <ThemedText style={styles.text}>
           L’abonnement Loryane+ donne accès notamment à :
-          {"\n"}• rituels complets & approfondis{"\n"}
-          • méditations audio-guidées{"\n"}
-          • historique complet{"\n"}
-          • favoris synchronisés{"\n"}
-          • rappels personnalisés{"\n"}
-          • thèmes visuels{"\n"}
-          • et tout futur contenu Premium
+          {"\n"}• rituel complet du jour{"\n"}
+          • méditations audio-guidées et leurs textes{"\n"}
+          • favoris conservés sur l’appareil{"\n"}
+          • historique local des 7 derniers rituels
           {"\n"}{"\n"}
           Loryane Ritual Mind peut faire évoluer ces services à tout moment.
         </ThemedText>
@@ -50,23 +47,17 @@ export default function SubscriptionPolicyScreen() {
         {/* 3 — Prix */}
         <ThemedText style={styles.sectionTitle}>3. Prix</ThemedText>
         <ThemedText style={styles.text}>
-          Les formules d’abonnement disponibles sont les suivantes :
-          {"\n"}• Mensuel : 9,90 €{"\n"}
-          • Trimestriel : 24,90 €{"\n"}
-          • Annuel : 94,90 €
-          {"\n"}{"\n"}
-          Les prix peuvent varier selon la devise et les taxes locales.
+          Une formule mensuelle et une formule annuelle peuvent être proposées.
+          Le prix contractuel est celui affiché par l’App Store dans l’application
+          au moment de la confirmation ; il peut varier selon le pays, la devise et les taxes.
         </ThemedText>
 
         {/* 4 — Paiement */}
         <ThemedText style={styles.sectionTitle}>4. Paiement</ThemedText>
         <ThemedText style={styles.text}>
-          Le paiement est géré par les plateformes officielles :
-          {"\n"}• Apple App Store{"\n"}
-          • Google Play Store{"\n"}
-          • ou Stripe (si activé)
-          {"\n"}{"\n"}
-          Aucune donnée bancaire n’est stockée par Loryane Ritual Mind.
+          Sur iOS, le paiement est géré par Apple via l’App Store. RevenueCat transmet
+          à l’application le statut du droit d’abonnement. Aucune donnée bancaire n’est
+          stockée par Loryane Ritual Mind.
         </ThemedText>
 
         {/* 5 — Renouvellement */}
@@ -74,8 +65,8 @@ export default function SubscriptionPolicyScreen() {
         <ThemedText style={styles.text}>
           Les abonnements sont reconduits automatiquement.
           {"\n"}{"\n"}
-          Tu peux annuler le renouvellement à tout moment depuis ton espace Apple /
-          Google. L’accès Premium reste actif jusqu’à la fin de la période en cours.
+          Tu peux annuler le renouvellement depuis les réglages de ton compte Apple.
+          L’accès Premium reste actif jusqu’à la fin de la période déjà payée.
         </ThemedText>
 
         {/* 6 — Résiliation */}
@@ -106,7 +97,7 @@ export default function SubscriptionPolicyScreen() {
             { marginTop: 40, opacity: 0.6, textAlign: "center" },
           ]}
         >
-          Dernière mise à jour : {new Date().getFullYear()}
+          Dernière mise à jour : 11 septembre 2026
         </ThemedText>
 
       </ScrollView>

@@ -1,30 +1,68 @@
-// backend/models/User.js
 import mongoose from "mongoose";
+import { randomUUID } from "node:crypto";
+
+const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 const userSchema = new mongoose.Schema(
   {
-    pseudo: { type: String, trim: true },
-
+    pseudo: {
+      type: String,
+      trim: true,
+      maxlength: 50,
+      default: null,
+    },
     email: {
       type: String,
       required: true,
       unique: true,
       lowercase: true,
       trim: true,
+      maxlength: 254,
+      match: EMAIL_PATTERN,
     },
-
     password: {
       type: String,
       required: true,
+      select: false,
     },
-
-    avatar: { type: String, default: null },
-
-    isFreemium: { type: Boolean, default: true },
+    avatar: {
+      type: String,
+      default: null,
+    },
+    loryaneId: {
+      type: String,
+      default: randomUUID,
+    },
+    role: {
+      type: String,
+      enum: ["user", "founder"],
+      default: "user",
+    },
+    isFreemium: {
+      type: Boolean,
+      default: true,
+    },
   },
-  { timestamps: true }
+  {
+    timestamps: true,
+    toJSON: {
+      transform(_document, result) {
+        delete result.password;
+        delete result.__v;
+        return result;
+      },
+    },
+  }
 );
 
-const User = mongoose.model("User", userSchema);
+userSchema.index(
+  { loryaneId: 1 },
+  {
+    unique: true,
+    partialFilterExpression: { loryaneId: { $type: "string" } },
+  }
+);
+
+const User = mongoose.models.User ?? mongoose.model("User", userSchema);
 
 export default User;

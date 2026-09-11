@@ -46,8 +46,9 @@ export default function CGUScreen() {
         {/* 3 — Compte utilisateur */}
         <ThemedText style={styles.sectionTitle}>3. Compte utilisateur</ThemedText>
         <ThemedText style={styles.text}>
-          Certaines fonctionnalités (synchronisation, abonnement Loryane+, etc.)
-          nécessitent la création d’un compte.
+          Les fonctionnalités Loryane+ nécessitent un compte afin de rattacher et
+          vérifier les droits d’abonnement. Les favoris et l’historique restent locaux
+          et ne sont pas synchronisés entre appareils.
           {"\n"}{"\n"}
           Tu t’engages à fournir des informations exactes et à jour, et à ne pas
           usurper l’identité d’un tiers.
@@ -116,7 +117,7 @@ export default function CGUScreen() {
             { marginTop: 40, textAlign: "center", opacity: 0.6 },
           ]}
         >
-          Dernière mise à jour : {new Date().getFullYear()}
+          Dernière mise à jour : 11 septembre 2026
         </ThemedText>
       </ScrollView>
     </ThemedView>

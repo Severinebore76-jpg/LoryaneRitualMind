@@ -1,9 +1,6 @@
-// screens/RitualScreen.tsx
-// @ts-nocheck
-
 import AsyncStorage from "@react-native-async-storage/async-storage";
-import { useRoute } from "@react-navigation/native";
-import React, { useEffect, useState } from "react";
+import { type RouteProp, useRoute } from "@react-navigation/native";
+import { useEffect, useState } from "react";
 import {
   ActivityIndicator,
   Alert,
@@ -14,110 +11,91 @@ import {
   View,
 } from "react-native";
 
-import ScreenContainer from "../components/layout/ScreenContainer"; // ✅ NEW
-
 import LoryaneRotatingIcon from "../components/LoryaneRotatingIcon";
+import ScreenContainer from "../components/layout/ScreenContainer";
 import PrimaryButton from "../components/ui/buttons/PrimaryButton";
 import BaseCard from "../components/ui/cards/BaseCard";
 import DailyElementsRow from "../components/ui/elements/DailyElementsRow";
-
-import { getTodayRitual } from "../backend/services/api";
 import { scale, verticalScale } from "../constants/layout";
 import { plantesMensuelles } from "../constants/plantes";
 import { getErrorColor, getLoryaneTheme } from "../constants/theme";
 import { typography } from "../constants/typography";
+import type { RootTabParamList, SavedRitual } from "../navigation/types";
+import {
+  ApiError,
+  getTodayRitual,
+  type Ritual,
+  type TodayRitualResponse,
+} from "../services/api";
 import { normalizeMonthKey } from "../utils/normalizeMonthKey";
 
+type RitualRoute = RouteProp<RootTabParamList, "Rituel">;
+
+function parseSavedRituals(value: string | null): SavedRitual[] {
+  if (!value) return [];
+  try {
+    const parsed: unknown = JSON.parse(value);
+    return Array.isArray(parsed) ? (parsed as SavedRitual[]) : [];
+  } catch {
+    return [];
+  }
+}
+
 export default function RitualScreen() {
-  const route = useRoute();
-  const fromFavorites = route.params?.fromFavorites || false;
-  const favoriteData = route.params?.favorite || null;
-
-  const [ritual, setRitual] = useState<any>(null);
-  const [loading, setLoading] = useState(true);
+  const route = useRoute<RitualRoute>();
+  const favorite = route.params?.fromFavorites ? route.params.favorite : undefined;
+  const [ritual, setRitual] = useState<Ritual | null>(favorite ?? null);
+  const [loading, setLoading] = useState(!favorite);
   const [error, setError] = useState<string | null>(null);
-  const [monthFile, setMonthFile] = useState<string | null>(null);
-
+  const [monthFile, setMonthFile] = useState<string | null>(favorite?.month ?? null);
   const theme = getLoryaneTheme("light");
 
-  const formatDate = () => {
-    const d = new Date();
-    const day = d.toLocaleDateString("fr-FR", { day: "numeric" });
-    const month = d.toLocaleDateString("fr-FR", { month: "long" });
-    const year = d.getFullYear();
-    return `${day} ${month} ${year}`;
-  };
+  useEffect(() => {
+    if (favorite) return;
+    let active = true;
 
-  const loadFavoriteRitual = () => {
-    setRitual(favoriteData);
-    setMonthFile(favoriteData.month || null);
-    setLoading(false);
-  };
-
-  const loadTodayRitual = async () => {
-    try {
-      setLoading(true);
-      setError(null);
-
-      const data = await getTodayRitual();
-
-      setRitual(data.ritual);
-      setMonthFile(data.month);
-
-      await saveRitualToHistory(data);
-    } catch (err: any) {
-      setError(err.message ?? "Erreur inconnue");
-    } finally {
-      setLoading(false);
-    }
-  };
-
-  const saveRitualToHistory = async (data: any) => {
-    try {
-      const existing = await AsyncStorage.getItem("ritualHistory");
-      const history = existing ? JSON.parse(existing) : [];
-
-      const exists = history.some(
-        (r: any) => r.day === data.ritual.day && r.month === data.month
-      );
-
-      if (!exists) {
-        const updated = [
-          ...history,
-          {
-            ...data.ritual,
-            month: data.month,
-            monthNumber: parseInt(data.month.substring(0, 2)),
-            day: data.ritual.day,
-            dateSaved: new Date().toISOString(),
-          },
-        ];
-        await AsyncStorage.setItem("ritualHistory", JSON.stringify(updated));
+    const load = async () => {
+      try {
+        const data = await getTodayRitual();
+        if (!active) return;
+        setRitual(data.ritual);
+        setMonthFile(data.month);
+        await saveRitualToHistory(data);
+      } catch (caught) {
+        if (active) {
+          setError(
+            caught instanceof ApiError
+              ? caught.message
+              : "Le rituel du jour n’a pas pu être chargé."
+          );
+        }
+      } finally {
+        if (active) setLoading(false);
       }
-    } catch {
-      Alert.alert("Erreur", "Impossible de sauvegarder le rituel localement.");
-    }
-  };
+    };
+
+    void load();
+    return () => {
+      active = false;
+    };
+  }, [favorite]);
 
   const addToFavorites = async () => {
+    if (!ritual || !monthFile) return;
+
     try {
-      if (!ritual) return;
-
-      const existingFavorites = await AsyncStorage.getItem("favorites");
-      const favorites = existingFavorites ? JSON.parse(existingFavorites) : [];
-
-      const monthNumber = parseInt(monthFile.substring(0, 2));
+      const favorites = parseSavedRituals(await AsyncStorage.getItem("favorites"));
+      const monthNumber = Number.parseInt(monthFile.substring(0, 2), 10);
       const year = new Date().getFullYear();
-
       const alreadySaved = favorites.some(
-        (fav: any) =>
-          fav.day === ritual.day &&
-          fav.monthNumber === monthNumber &&
-          fav.year === year
+        (item) =>
+          item.day === ritual.day &&
+          item.monthNumber === monthNumber &&
+          item.year === year
       );
 
       if (alreadySaved) {
-        Alert.alert("⭐ Déjà enregistré", "Ce rituel est déjà dans vos favoris.");
+        Alert.alert("Déjà enregistré", "Ce rituel est déjà dans vos favoris.");
         return;
       }
 
@@ -125,29 +103,22 @@ export default function RitualScreen() {
         ...ritual,
         month: monthFile,
         monthNumber,
-        day: ritual.day,
         year,
         dateSaved: new Date().toISOString(),
       });
-
       await AsyncStorage.setItem("favorites", JSON.stringify(favorites));
-      Alert.alert("✨ Ajouté", "Ce rituel a été ajouté à vos favoris !");
+      Alert.alert("Ajouté", "Ce rituel a été ajouté à vos favoris.");
     } catch {
       Alert.alert("Erreur", "Impossible d’ajouter ce rituel aux favoris.");
     }
   };
 
-  useEffect(() => {
-    if (fromFavorites && favoriteData) loadFavoriteRitual();
-    else loadTodayRitual();
-  }, []);
-
   if (loading) {
     return (
       <ScreenContainer>
         <View style={styles.centered}>
-          <ActivityIndicator size="large" color="#c6a56f" />
-          <Text style={styles.loadingText}>Chargement du rituel...</Text>
+          <ActivityIndicator size="large" color={theme.primary} />
+          <Text style={styles.loadingText}>Chargement du rituel…</Text>
         </View>
       </ScreenContainer>
     );
@@ -158,7 +129,7 @@ export default function RitualScreen() {
       <ScreenContainer>
         <View style={styles.centered}>
           <Text style={[styles.errorText, { color: getErrorColor("light") }]}>
-            ⚠️ {error ?? "Aucun rituel disponible."}
+            {error ?? "Aucun rituel disponible."}
           </Text>
         </View>
       </ScreenContainer>
@@ -166,97 +137,91 @@ export default function RitualScreen() {
   }
 
   const monthKey = normalizeMonthKey(monthFile);
+  const formattedDate = new Intl.DateTimeFormat("fr-FR", {
+    day: "numeric",
+    month: "long",
+    year: "numeric",
+  }).format(new Date());
 
   return (
     <ScreenContainer>
       <ScrollView
         showsVerticalScrollIndicator={false}
-        contentContainerStyle={{
-          paddingHorizontal: 10,
-          paddingBottom: 60,
-          alignItems: "center",
-        }}
+        contentContainerStyle={styles.scrollContent}
       >
         <View style={styles.header}>
-          <Text style={{ fontSize: 22, marginBottom: 4 }}>✨</Text>
-
-          <Text style={[styles.title, { color: theme.primary }]}>
-            Rituel du jour
+          <Text style={styles.sparkle} accessibilityElementsHidden>
+            ✨
           </Text>
-
-          <Text style={[styles.subtitle, { color: theme.primary }]}>
-            {formatDate()}
-          </Text>
+          <Text style={[styles.title, { color: theme.primary }]}>Rituel du jour</Text>
+          <Text style={[styles.subtitle, { color: theme.primary }]}>{formattedDate}</Text>
         </View>
 
         <View style={[styles.card, { borderColor: theme.primary }]}>
           <Image
-            source={plantesMensuelles[monthKey] || plantesMensuelles.default}
+            source={plantesMensuelles[monthKey] ?? plantesMensuelles.default}
             style={styles.cardBackground}
+            accessibilityIgnoresInvertColors
           />
-
-          <Text style={[styles.message, { color: theme.primary }]}>
-            {ritual.message}
-          </Text>
-
-          <View style={[styles.iconWrapper, { height: 220 }]}>
+          <Text style={[styles.message, { color: theme.primary }]}>“{ritual.message}”</Text>
+          <View style={styles.iconWrapper} accessibilityElementsHidden>
             <View pointerEvents="none">
               <LoryaneRotatingIcon />
             </View>
           </View>
-
           <BaseCard
             borderColor={theme.accent}
             style={[styles.ritualBoxOverrides, { backgroundColor: "#f4e7e3" }]}
           >
-            <Text style={[styles.ritualLabel, { color: "#3f2f28" }]}>
-              Rituel :
-            </Text>
-
-            <Text style={[styles.ritualText, { color: "#3f2f28" }]}>
-              {ritual.ritual}
-            </Text>
+            <Text style={styles.ritualLabel}>Rituel :</Text>
+            <Text style={styles.ritualText}>{ritual.ritual}</Text>
           </BaseCard>
-
           <DailyElementsRow
             stone={ritual.stone}
             essential_oil={ritual.essential_oil}
             symbol={ritual.symbol}
           />
         </View>
-        <View style={{ marginTop: verticalScale(30) }}>
-          <PrimaryButton
-            label="Ajouter aux favoris"
-            icon="⭐"
-            size="md"
-            onPress={addToFavorites}
-          />
+        <View style={styles.favoriteButton}>
+          <PrimaryButton label="Ajouter aux favoris" icon="⭐" onPress={addToFavorites} />
         </View>
       </ScrollView>
     </ScreenContainer>
   );
 }
 
-// ---------------- STYLES ----------------
+async function saveRitualToHistory(data: TodayRitualResponse): Promise<void> {
+  const history = parseSavedRituals(await AsyncStorage.getItem("ritualHistory"));
+  const monthNumber = Number.parseInt(data.month.substring(0, 2), 10);
+  const year = new Date().getFullYear();
+  const exists = history.some(
+    (item) =>
+      item.day === data.ritual.day &&
+      item.monthNumber === monthNumber &&
+      item.year === year
+  );
+
+  if (!exists) {
+    history.push({
+      ...data.ritual,
+      month: data.month,
+      monthNumber,
+      year,
+      dateSaved: new Date().toISOString(),
+    });
+    await AsyncStorage.setItem("ritualHistory", JSON.stringify(history));
+  }
+}
+
 const styles = StyleSheet.create({
-  centered: { flex: 1, justifyContent: "center", alignItems: "center" },
-  loadingText: { marginTop: verticalScale(10) },
+  centered: { flex: 1, justifyContent: "center", alignItems: "center", padding: 24 },
+  loadingText: { marginTop: verticalScale(10), color: "#3f2f28" },
   errorText: { textAlign: "center", fontSize: typography.size.md },
-
-  header: {
-    alignItems: "center",
-    marginBottom: verticalScale(10),
-  },
-
-  title: {
-    fontSize: typography.size.xl,
-    fontWeight: typography.weight.semibold,
-  },
-
-  subtitle: {
-    fontSize: typography.size.md,
-  },
-
+  scrollContent: { paddingHorizontal: 10, paddingBottom: 60, alignItems: "center" },
+  header: { alignItems: "center", marginBottom: verticalScale(10) },
+  sparkle: { fontSize: 22, marginBottom: 4 },
+  title: { fontSize: typography.size.xl, fontWeight: typography.weight.semibold },
+  subtitle: { fontSize: typography.size.md, textTransform: "capitalize" },
   card: {
     borderRadius: scale(20),
     padding: scale(18),
@@ -268,7 +233,6 @@ const styles = StyleSheet.create({
     overflow: "hidden",
     width: "100%",
   },
-
   cardBackground: {
     position: "absolute",
     top: 0,
@@ -279,7 +243,6 @@ const styles = StyleSheet.create({
     zIndex: -1,
     transform: [{ scale: 1.05 }],
   },
-
   message: {
     fontSize: typography.size.md,
     fontStyle: "italic",
@@ -287,12 +250,7 @@ const styles = StyleSheet.create({
     textAlign: "center",
     marginVertical: verticalScale(30),
   },
-
-  iconWrapper: {
-    alignItems: "center",
-    marginVertical: verticalScale(-60),
-  },
-
+  iconWrapper: { height: 220, alignItems: "center", marginVertical: verticalScale(-60) },
   ritualBoxOverrides: {
     borderRadius: scale(10),
     padding: scale(14),
@@ -300,15 +258,16 @@ const styles = StyleSheet.create({
     shadowOpacity: 0,
     elevation: 0,
   },
-
   ritualLabel: {
+    color: "#3f2f28",
     fontWeight: "600",
     marginBottom: verticalScale(4),
     fontSize: typography.size.md,
   },
-
   ritualText: {
+    color: "#3f2f28",
     fontSize: typography.size.md,
     lineHeight: typography.lineHeight.relaxed,
   },
+  favoriteButton: { marginTop: verticalScale(30) },
 });

@@ -1,8 +1,8 @@
 // screens/MeditationScreen.tsx
-// @ts-nocheck
-import { Audio } from "expo-av";
-import React, { useEffect, useRef, useState } from "react";
+import { useAudioPlayer, useAudioPlayerStatus } from "expo-audio";
+import React, { useEffect, useState } from "react";
 import {
+  Alert,
   Image,
   ScrollView,
   StyleSheet,
@@ -23,7 +23,7 @@ import {
 } from "../constants/meditationAssets";
 
 import { energiesByMonth } from "../constants/meditationEnergies";
-import { getLoryaneTheme, getThemeForMonth } from "../constants/theme";
+import { getLoryaneTheme } from "../constants/theme";
 
 // SVG icons
 import { PauseIcon } from "../components/icons/PauseIcon";
@@ -39,14 +39,11 @@ const MeditationScreen: React.FC = () => {
   const monthlyAudio = meditationAudios[month];
   const monthlyTextFile = meditationTexts[month];
   const monthlyEnergy = energiesByMonth[month];
-  const monthlyTheme = getThemeForMonth(month);
 
-  const soundRef = useRef<Audio.Sound | null>(null);
+  const player = useAudioPlayer(monthlyAudio);
+  const audioStatus = useAudioPlayerStatus(player);
 
   const [meditationText, setMeditationText] = useState<string>("");
-  const [audioStatus, setAudioStatus] =
-    useState<"stopped" | "playing" | "paused">("stopped");
-
   // TEXTE
   useEffect(() => {
     try {
@@ -57,57 +54,34 @@ const MeditationScreen: React.FC = () => {
       } else {
         setMeditationText("Texte indisponible pour le moment.");
       }
-    } catch (error) {
-      console.log("Erreur chargement texte :", error);
+    } catch {
       setMeditationText("Texte indisponible pour le moment.");
     }
   }, [monthlyTextFile]);
 
-  // CLEANUP AUDIO (important)
-  useEffect(() => {
-    return () => {
-      if (soundRef.current) {
-        soundRef.current.unloadAsync();
-      }
-    };
-  }, []);
-
-  // AUDIO
   const playMeditation = async () => {
     try {
-      if (!soundRef.current) {
-        const { sound } = await Audio.Sound.createAsync(monthlyAudio);
-        soundRef.current = sound;
-      }
-      await soundRef.current.playAsync();
-      setAudioStatus("playing");
-    } catch (error) {
-      console.log("Erreur lecture audio :", error);
-      setAudioStatus("stopped");
+      if (audioStatus.didJustFinish) await player.seekTo(0);
+      player.play();
+    } catch {
+      Alert.alert("Audio indisponible", "La méditation ne peut pas être lue pour le moment.");
     }
   };
 
-  const pauseMeditation = async () => {
+  const pauseMeditation = () => {
     try {
-      if (soundRef.current) {
-        await soundRef.current.pauseAsync();
-        setAudioStatus("paused");
-      }
-    } catch (error) {
-      console.log("Erreur pause audio :", error);
-      setAudioStatus("stopped");
+      player.pause();
+    } catch {
+      Alert.alert("Audio indisponible", "La lecture ne peut pas être mise en pause.");
     }
   };
 
   const stopMeditation = async () => {
     try {
-      if (soundRef.current) {
-        await soundRef.current.stopAsync();
-        setAudioStatus("stopped");
-      }
-    } catch (error) {
-      console.log("Erreur stop audio :", error);
-      setAudioStatus("stopped");
+      player.pause();
+      await player.seekTo(0);
+    } catch {
+      Alert.alert("Audio indisponible", "La lecture ne peut pas être arrêtée.");
     }
   };
 
@@ -142,16 +116,16 @@ const MeditationScreen: React.FC = () => {
           <View
             style={[
               styles.imageWrapper,
-              { borderColor: monthlyTheme.accent },
+              { borderColor: theme.accent },
             ]}
           >
             <Image source={monthlyImage} style={styles.image} />
           </View>
 
           {/* AUDIO */}
-          <View style={[styles.card, { borderColor: monthlyTheme.primary }]}>
+          <View style={[styles.card, { borderColor: theme.primary }]}>
             <ThemedText
-              style={[styles.cardTitle, { color: monthlyTheme.primary }]}
+              style={[styles.cardTitle, { color: theme.primary }]}
             >
               🎧 Méditation audio
             </ThemedText>
@@ -159,22 +133,27 @@ const MeditationScreen: React.FC = () => {
             <View
               style={[
                 styles.controlsRow,
-                { borderColor: monthlyTheme.primary },
+                { borderColor: theme.primary },
               ]}
             >
               <TouchableOpacity
+                accessibilityRole="button"
+                accessibilityLabel={audioStatus.playing ? "Mettre la méditation en pause" : "Lire la méditation"}
+                accessibilityState={{ disabled: !audioStatus.isLoaded }}
                 onPress={
-                  audioStatus === "playing"
+                  audioStatus.playing
                     ? pauseMeditation
                     : playMeditation
                 }
+                disabled={!audioStatus.isLoaded}
                 activeOpacity={0.8}
                 style={[
                   styles.iconBtn,
-                  { borderColor: monthlyTheme.primary },
+                  { borderColor: theme.primary },
+                  !audioStatus.isLoaded && styles.disabled,
                 ]}
               >
-                {audioStatus === "playing" ? (
+                {audioStatus.playing ? (
                   <PauseIcon size={26} />
                 ) : (
                   <PlayIcon size={26} />
@@ -182,11 +161,16 @@ const MeditationScreen: React.FC = () => {
               </TouchableOpacity>
 
               <TouchableOpacity
+                accessibilityRole="button"
+                accessibilityLabel="Arrêter la méditation"
+                accessibilityState={{ disabled: !audioStatus.isLoaded }}
                 onPress={stopMeditation}
+                disabled={!audioStatus.isLoaded}
                 activeOpacity={0.8}
                 style={[
                   styles.iconBtn,
-                  { borderColor: monthlyTheme.primary },
+                  { borderColor: theme.primary },
+                  !audioStatus.isLoaded && styles.disabled,
                 ]}
               >
                 <StopIcon size={26} />
@@ -195,9 +179,9 @@ const MeditationScreen: React.FC = () => {
           </View>
 
           {/* ENERGIES */}
-          <BaseCard borderColor={monthlyTheme.primary}>
+          <BaseCard borderColor={theme.primary}>
             <ThemedText
-              style={[styles.cardTitle, { color: monthlyTheme.primary }]}
+              style={[styles.cardTitle, { color: theme.primary }]}
             >
               ✨ Énergies du mois
             </ThemedText>
@@ -208,9 +192,9 @@ const MeditationScreen: React.FC = () => {
           </BaseCard>
 
           {/* TEXTE */}
-          <BaseCard borderColor={monthlyTheme.primary}>
+          <BaseCard borderColor={theme.primary}>
             <ThemedText
-              style={[styles.cardTitle, { color: monthlyTheme.primary }]}
+              style={[styles.cardTitle, { color: theme.primary }]}
             >
               🕊️ Texte de la méditation
             </ThemedText>
@@ -297,5 +281,8 @@ const styles = StyleSheet.create({
     backgroundColor: "rgba(255,245,240,0.65)",
     alignItems: "center",
     justifyContent: "center",
+  },
+  disabled: {
+    opacity: 0.5,
   },
 });

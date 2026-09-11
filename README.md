@@ -1,50 +1,91 @@
-# Welcome to your Expo app 👋
+# Loryane Ritual Mind
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Application mobile Expo / React Native et API Node.js. La branche de durcissement
+1.0.8 part exactement du binaire App Store 1.0.7 (build iOS 19, commit `bf00d5e`).
 
-## Get started
+## Architecture
 
-1. Install dependencies
+- `App.tsx`, `navigation/`, `screens/`, `components/` : application mobile.
+- `services/` : session sécurisée, API et identité RevenueCat.
+- `backend/` : API Express, comptes MongoDB et contenus quotidiens.
+- `backend/data/` : messages et rituels éditoriaux.
 
-   ```bash
-   npm install
-   ```
+Le message du jour reste public. Le rituel complet de la 1.0.8 passe par une route
+authentifiée et vérifie le droit Loryane+ auprès de RevenueCat. Les favoris et
+l’historique restent exclusivement sur l’appareil.
 
-2. Start the app
+## Configuration locale
 
-   ```bash
-   npx expo start
-   ```
-
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
+Prérequis : Node.js 20 ou plus récent et npm.
 
 ```bash
-npm run reset-project
+npm install
+cp .env.example .env.local
+npm --prefix backend install
+cp backend/.env.example backend/.env
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+Variables mobiles :
 
-## Learn more
+- `EXPO_PUBLIC_API_URL` : URL de l’API, suffixée par `/api`.
+- `EXPO_PUBLIC_REVENUECAT_IOS_API_KEY` : clé publique SDK iOS.
+- `EXPO_PUBLIC_REVENUECAT_ANDROID_API_KEY` : clé publique Android si cette version est distribuée.
 
-To learn more about developing your project with Expo, look at the following resources:
+Variables serveur :
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+- `MONGO_URI` : connexion MongoDB.
+- `JWT_SECRET` : secret aléatoire d’au moins 32 caractères.
+- `REVENUECAT_SECRET_API_KEY` : clé secrète RevenueCat utilisée uniquement côté serveur.
+- `CORS_ORIGINS` : origines web autorisées, séparées par des virgules.
 
-## Join the community
+Ne jamais placer la clé secrète RevenueCat ou la connexion MongoDB dans une variable
+`EXPO_PUBLIC_*`, dans `app.json` ou dans Git.
 
-Join our community of developers creating universal apps.
+## Développement et contrôles
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+```bash
+npm start
+npm run typecheck
+npm run lint
+npm test
+```
+
+L’API locale se lance séparément :
+
+```bash
+npm --prefix backend run dev
+```
+
+Le test d’intégration serveur ouvre brièvement un port local. Il vérifie notamment
+que l’ancienne traversée de répertoires ne permet plus de lire `package.json`.
+
+## Ordre de mise en production 1.0.8
+
+1. Ajouter `REVENUECAT_SECRET_API_KEY`, le nouveau `JWT_SECRET` long et la liste
+   `CORS_ORIGINS` dans l’environnement Render.
+2. Déployer le backend. La route `/api/rituals/today` est conservée temporairement
+   pour ne pas casser la 1.0.7 déjà installée ; toutes les anciennes routes permettant
+   de choisir un fichier ou un mois ont été supprimées.
+3. Dans le shell Render, accorder une seule fois le rôle créatrice au compte concerné :
+   définir temporairement `FOUNDER_EMAIL`, puis exécuter `npm run grant-founder`.
+4. Construire la 1.0.8 avec EAS et la tester sur TestFlight : création de compte,
+   connexion, achat bac à sable, restauration, suppression de compte, rappel et audio.
+5. Publier la 1.0.8, surveiller les erreurs et l’adoption.
+6. Après la période de transition, supprimer la route publique `/api/rituals/today`.
+   La route 1.0.8 `/api/rituals/today/premium` restera la seule route du rituel.
+
+## Comptes et abonnements
+
+- Les mots de passe sont hachés avec bcrypt et ne sont jamais renvoyés par l’API.
+- Le jeton de session est conservé dans le trousseau sécurisé iOS/Android.
+- RevenueCat reçoit l’identifiant aléatoire `loryaneId`, pas l’e-mail comme identité durable.
+- Une migration unique relie l’ancienne identité RevenueCat par e-mail à `loryaneId`,
+  afin de préserver les abonnements des utilisatrices de la 1.0.7.
+- La suppression de compte efface réellement le document MongoDB. Elle n’annule pas
+  automatiquement un abonnement Apple, ce qui est expliqué avant confirmation.
+
+## Publication
+
+La version applicative est déclarée dans `app.json` et `package.json`. EAS gère le
+numéro de build iOS à distance avec `autoIncrement`. Aucun secret ne doit être ajouté
+au dépôt avant une construction ou une publication.

@@ -1,19 +1,10 @@
-// backend/config/db.js
 import mongoose from "mongoose";
 
-const connectDB = async () => {
-  try {
-    console.log("⏳ Connexion MongoDB...");
+export default async function connectDB(mongoUri) {
+  const connection = await mongoose.connect(mongoUri, {
+    serverSelectionTimeoutMS: 10_000,
+  });
 
-    const conn = await mongoose.connect(process.env.MONGO_URI);
-
-    console.log(`📡 MongoDB connecté : ${conn.connection.host}`);
-  } catch (error) {
-    console.error("❌ Erreur connexion MongoDB :", error.message);
-    console.error(error);
-    
-    process.exit(1);
-  }
-};
-
-export default connectDB;
+  console.log(`MongoDB connecté : ${connection.connection.host}`);
+  return connection;
+}

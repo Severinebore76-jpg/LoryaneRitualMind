@@ -1,4 +1,6 @@
-export const SYMBOLS_MAP: Record<string, any> = {
+import type { ImageSourcePropType } from "react-native";
+
+export const SYMBOLS_MAP: Record<string, ImageSourcePropType> = {
   "✧": require("../assets/symbols/symbol_spark.png"),        // Étincelle
   "✶": require("../assets/symbols/symbol_star_small.png"),  // Petite étoile
   "⚪︎": require("../assets/symbols/symbol_circle.png"),      // Cercle

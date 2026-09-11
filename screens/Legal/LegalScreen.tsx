@@ -44,8 +44,9 @@ export default function LegalScreen() {
         {/* 3. HÉBERGEMENT */}
         <ThemedText style={styles.sectionTitle}>Hébergement</ThemedText>
         <ThemedText style={styles.text}>
-          L’application utilise un backend hébergé via un service tiers (serveur privé ou cloud).{"\n"}
-          Les informations complètes seront mises à jour lors de la mise en production.
+          L’interface mobile est distribuée par Apple. L’API est hébergée par Render
+          et les données de compte sont conservées dans une base MongoDB. Les achats
+          et droits d’abonnement sont traités par Apple et RevenueCat.
         </ThemedText>
 
         {/* 4. PROPRIÉTÉ INTELLECTUELLE */}
@@ -60,23 +61,25 @@ export default function LegalScreen() {
         <ThemedText style={styles.sectionTitle}>Données personnelles (RGPD)</ThemedText>
         <ThemedText style={styles.text}>
           Loryane Ritual Mind respecte la réglementation européenne (RGPD).{"\n"}
-          En mode actuel (sans création de compte), aucune donnée personnelle n’est collectée ou envoyée à un tiers.
+          La création d’un compte est facultative pour consulter le message gratuit,
+          mais nécessaire pour rattacher et utiliser un accès Loryane+.
         </ThemedText>
 
         {/* Sous-partie — Données collectées */}
         <ThemedText style={styles.sectionTitleSmall}>Données collectées</ThemedText>
         <ThemedText style={styles.text}>
-          • Historique des rituels (stocké uniquement sur ton appareil){"\n"}
-          • Favoris (stockés localement){"\n"}
-          • Aucun partage de données{"\n"}
-          • Aucun suivi publicitaire{"\n"}
-          • Pas d’inscription obligatoire
+          • E-mail, pseudo facultatif et identifiant technique du compte (serveur){"\n"}
+          • Mot de passe conservé uniquement sous forme chiffrée irréversible{"\n"}
+          • Historique, favoris et préférence de rappel (sur ton appareil){"\n"}
+          • Statut d’achat et d’abonnement (Apple et RevenueCat){"\n"}
+          • Aucun suivi publicitaire intégré
         </ThemedText>
 
         {/* Sous-partie — Finalité */}
         <ThemedText style={styles.sectionTitleSmall}>Finalité</ThemedText>
         <ThemedText style={styles.text}>
-          Ces données servent uniquement à améliorer ton expérience personnelle.
+          Ces données servent à authentifier le compte, fournir les contenus demandés,
+          gérer l’accès Loryane+ et conserver tes préférences locales.
         </ThemedText>
 
         {/* Sous-partie — Droits */}
@@ -94,7 +97,8 @@ export default function LegalScreen() {
         {/* 6. COOKIES */}
         <ThemedText style={styles.sectionTitle}>Cookies & trackers</ThemedText>
         <ThemedText style={styles.text}>
-          Loryane Ritual Mind n’utilise aucun cookie, tracker publicitaire ou outil d’analyse intrusive.
+          L’application n’intègre pas de publicité comportementale. RevenueCat traite
+          un identifiant technique et le statut d’abonnement pour assurer les achats intégrés.
         </ThemedText>
 
         {/* 7. LIMITATION DE RESPONSABILITÉ */}
@@ -112,7 +116,7 @@ export default function LegalScreen() {
         </ThemedText>
 
         <ThemedText style={[styles.text, { marginTop: 40, textAlign: "center", opacity: 0.6 }]}>
-          Dernière mise à jour : {new Date().getFullYear()}
+          Dernière mise à jour : 11 septembre 2026
         </ThemedText>
       </ScrollView>
     </ThemedView>

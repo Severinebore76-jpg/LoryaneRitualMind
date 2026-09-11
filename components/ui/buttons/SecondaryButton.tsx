@@ -1,6 +1,8 @@
 // components/ui/buttons/SecondaryButton.tsx
 import React from "react";
 import {
+  ActivityIndicator,
+  StyleProp,
   StyleSheet,
   Text,
   TouchableOpacity,
@@ -13,21 +15,35 @@ import { typography } from "../../../constants/typography";
 type SecondaryButtonProps = {
   label: string;
   onPress: () => void;
-  style?: ViewStyle;
+  style?: StyleProp<ViewStyle>;
+  disabled?: boolean;
+  loading?: boolean;
 };
 
 export default function SecondaryButton({
   label,
   onPress,
   style,
+  disabled = false,
+  loading = false,
 }: SecondaryButtonProps) {
+  const isDisabled = disabled || loading;
+
   return (
     <TouchableOpacity
+      accessibilityRole="button"
+      accessibilityLabel={label}
+      accessibilityState={{ disabled: isDisabled, busy: loading }}
       activeOpacity={0.8}
       onPress={onPress}
-      style={[styles.button, style]}
+      disabled={isDisabled}
+      style={[styles.button, isDisabled && styles.disabled, style]}
     >
-      <Text style={styles.text}>{label}</Text>
+      {loading ? (
+        <ActivityIndicator color="#6f3f2f" />
+      ) : (
+        <Text style={styles.text}>{label}</Text>
+      )}
     </TouchableOpacity>
   );
 }
@@ -49,7 +65,10 @@ const styles = StyleSheet.create({
     fontFamily: typography.fontFamily.primary,
     fontWeight: "500",
     letterSpacing: 0.3,
-    color: "#aa755d",
+    color: "#6f3f2f",
     textAlign: "center",
+  },
+  disabled: {
+    opacity: 0.55,
   },
 });
