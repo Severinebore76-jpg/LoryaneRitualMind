@@ -1,0 +1,36 @@
+# Dépendances et sorties locales
+node_modules/
+.expo/
+dist/
+web-build/
+*.tsbuildinfo
+
+# Secrets et certificats locaux
+.env
+.env.*
+!.env.example
+*.pem
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# Dossiers natifs générés par Expo
+/ios
+/android
+.kotlin/
+
+# Éléments serveur et contrôles non nécessaires au binaire mobile
+backend/
+.github/
+scripts/
+knip.json
+README.md
+
+# Fichiers de développement
+.git/
+.vscode/
+.DS_Store
+npm-debug.*
+yarn-debug.*
+yarn-error.*
