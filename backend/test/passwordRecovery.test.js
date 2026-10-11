@@ -352,8 +352,9 @@ test("changer l’adresse du profil invalide atomiquement un lien envoyé à l�
 test("la page fonctionne dans Safari sans AbortSignal.timeout et vérifie la confirmation", async () => {
   const script = await readFile(new URL("../public/password-recovery/reset.js", import.meta.url), "utf8");
   const handlers = {};
-  const elements = Object.fromEntries(["reset-form", "status", "intro", "submit", "password", "confirmation", "h1", "help"].map((id) => [id, { hidden: id === "reset-form", value: "", textContent: "", disabled: false }]));
+  const elements = Object.fromEntries(["reset-form", "status", "intro", "submit", "password", "confirmation", "h1", "help", "request-section", "request-form", "request-submit", "request-status", "request-email"].map((id) => [id, { hidden: id === "reset-form", value: "", textContent: "", disabled: false }]));
   elements["reset-form"].addEventListener = (name, handler) => { handlers[name] = handler; };
+  elements["request-form"].addEventListener = () => {};
   elements["reset-form"].reset = () => { elements.password.value = ""; elements.confirmation.value = ""; };
   const requests = [];
   let replacedAddress;
