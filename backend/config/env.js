@@ -1,4 +1,5 @@
 import { normalizeEmail } from "../utils/accountValidation.js";
+import { loadRecoveryMailConfiguration } from "../services/recoveryMail.js";
 
 const DEFAULT_CORS_ORIGINS = [
   "https://loryane.com",
@@ -45,5 +46,6 @@ export function loadEnvironment(environment = process.env) {
     mongoUri,
     port: parsedPort,
     revenueCatSecret,
+    publicApiOrigin: loadRecoveryMailConfiguration(environment).origin,
   };
 }

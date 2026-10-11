@@ -9,6 +9,7 @@ import {
   updateUserProfile,
 } from "../controllers/authController.js";
 import { protect } from "../middlewares/authMiddleware.js";
+import { createPasswordRecoveryRouter } from "./passwordRecoveryRoutes.js";
 
 const router = express.Router();
 
@@ -31,6 +32,7 @@ const registerLimiter = expressRateLimit({
 
 router.post("/register", registerLimiter, registerUser);
 router.post("/login", loginLimiter, loginUser);
+router.use(createPasswordRecoveryRouter());
 router.get("/profile", protect, getUserProfile);
 router.put("/profile", protect, updateUserProfile);
 router.delete("/profile", protect, deleteUserProfile);

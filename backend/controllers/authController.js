@@ -56,7 +56,7 @@ export async function registerUser(req, res, next) {
 
     return res.status(201).json({
       message: "Utilisateur créé.",
-      token: generateToken(user._id),
+      token: generateToken(user._id, user.tokenVersion ?? 0),
       user: publicUser(user),
     });
   } catch (error) {
@@ -69,7 +69,7 @@ export async function loginUser(req, res, next) {
     const email = normalizeEmail(req.body?.email);
     const password =
       typeof req.body?.password === "string" ? req.body.password : "";
-    const user = await User.findOne({ email }).select("+password");
+    const user = await User.findOne({ email }).select("+password +tokenVersion");
 
     if (!user?.password || !(await comparePassword(password, user.password))) {
       return res.status(401).json({ message: "Identifiants incorrects." });
@@ -79,7 +79,7 @@ export async function loginUser(req, res, next) {
 
     return res.status(200).json({
       message: "Connexion réussie.",
-      token: generateToken(user._id),
+      token: generateToken(user._id, user.tokenVersion ?? 0),
       user: publicUser(user),
     });
   } catch (error) {
@@ -113,7 +113,11 @@ export async function updateUserProfile(req, res, next) {
       return res.status(400).json({ message: "Aucune modification valide." });
     }
 
-    const user = await User.findByIdAndUpdate(req.user._id, update, {
+    // A link delivered to the previous address must stop working when the address changes.
+    const accountUpdate = update.email !== undefined
+      ? { $set: update, $unset: { passwordResetHash: "", passwordResetExpiresAt: "" } }
+      : update;
+    const user = await User.findByIdAndUpdate(req.user._id, accountUpdate, {
       new: true,
       runValidators: true,
     });

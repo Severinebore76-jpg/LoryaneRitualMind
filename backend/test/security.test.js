@@ -2,6 +2,9 @@ import assert from "node:assert/strict";
 import { Buffer } from "node:buffer";
 import http from "node:http";
 import test from "node:test";
+import { createRequire } from "node:module";
+
+const { version: serviceVersion } = createRequire(import.meta.url)("../package.json");
 
 import { loadEnvironment } from "../config/env.js";
 import User from "../models/User.js";
@@ -140,7 +143,7 @@ test("l’API bloque une origine inconnue et ne réexpose pas les fichiers inter
   assert.deepEqual(JSON.parse(health.body), {
     status: "degraded",
     service: "loryane-api",
-    version: "1.0.8",
+    version: serviceVersion,
     database: "unavailable",
   });
   assert.equal(health.headers["cache-control"], "no-store");
@@ -251,7 +254,7 @@ test("les parcours essentiels de compte et l’accès fondatrice restent fonctio
   assert.equal(unauthenticatedPremium.status, 401);
 
   storedUser.role = "founder";
-  User.findById = async () => storedUser;
+  User.findById = () => ({ select: async () => storedUser });
   const founderPremium = await httpRequest(
     address.port,
     "/api/rituals/today/premium",
