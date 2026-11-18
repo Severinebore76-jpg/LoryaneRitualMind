@@ -19,6 +19,7 @@ if (
 }
 
 const monthlyAssets = [
+  { directory: "assets/rituals", extension: ".json" },
   { directory: "assets/meditations/audio", extension: ".mp3" },
   { directory: "assets/meditations/images", extension: ".jpg" },
   { directory: "assets/meditations/texts", extension: ".json" },
@@ -77,6 +78,14 @@ for (const directory of [
       }
       days.add(entry.day);
     }
+  }
+}
+
+for (const fileName of filesWithExtension("backend/data/rituals_json", ".json")) {
+  const source = fs.readFileSync(path.join(projectDirectory, "backend/data/rituals_json", fileName));
+  const bundled = fs.readFileSync(path.join(projectDirectory, "assets/rituals", fileName));
+  if (!source.equals(bundled)) {
+    throw new Error(`Le rituel embarqué ${fileName} doit être synchronisé avec le contenu serveur.`);
   }
 }
 

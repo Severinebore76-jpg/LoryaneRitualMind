@@ -1,7 +1,7 @@
 import { useFocusEffect } from "@react-navigation/native";
 import type { NativeStackScreenProps } from "@react-navigation/native-stack";
 import { useCallback, useState } from "react";
-import { Alert, Modal, ScrollView, StyleSheet, View } from "react-native";
+import { Alert, Linking, Modal, Platform, ScrollView, StyleSheet, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 import { ThemedText } from "../components/themed-text";
@@ -11,6 +11,7 @@ import SecondaryButton from "../components/ui/buttons/SecondaryButton";
 import { getLoryaneTheme } from "../constants/theme";
 import { usePremiumAccess } from "../contexts/PremiumAccessContext";
 import type { ProfileStackParamList } from "../navigation/types";
+import { GOOGLE_SUBSCRIPTIONS_URL } from "../services/androidSubscriptionOffer";
 import { clearAuthSession, readAuthSession } from "../services/authSession";
 import {
   isDailyReminderEnabled,
@@ -54,6 +55,20 @@ export default function ProfileScreen({ navigation }: Props) {
     try {
       await clearAuthSession();
       setUser(null);
+    } finally {
+      setBusy(false);
+    }
+  };
+
+  const handleManageSubscription = async () => {
+    setBusy(true);
+    try {
+      await Linking.openURL(GOOGLE_SUBSCRIPTIONS_URL);
+    } catch {
+      Alert.alert(
+        "Google Play indisponible",
+        "Ouvre Google Play, puis Paiements et abonnements → Abonnements pour gérer ton abonnement."
+      );
     } finally {
       setBusy(false);
     }
@@ -152,6 +167,18 @@ export default function ProfileScreen({ navigation }: Props) {
               />
             </>
           )}
+          {Platform.OS === "android" && (
+            <SecondaryButton
+              label="Gérer mon abonnement Google Play"
+              onPress={handleManageSubscription}
+              disabled={busy}
+            />
+          )}
+          <SecondaryButton
+            label="Abonnement et restauration des achats"
+            onPress={() => navigation.navigate("Subscription")}
+            disabled={busy}
+          />
         </ThemedView>
 
         <ThemedView style={styles.card}>

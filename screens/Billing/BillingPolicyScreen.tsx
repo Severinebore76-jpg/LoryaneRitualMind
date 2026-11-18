@@ -1,12 +1,18 @@
 // screens/BillingPolicyScreen.tsx
 import React from "react";
-import { ScrollView, StyleSheet } from "react-native";
+import { Platform, ScrollView, StyleSheet } from "react-native";
 import { ThemedText } from "../../components/themed-text";
 import { ThemedView } from "../../components/themed-view";
 import { getLoryaneTheme } from "../../constants/theme";
 
 export default function BillingPolicyScreen() {
   const theme = getLoryaneTheme("light");
+  const paymentPlatform = Platform.OS === "android"
+    ? "Sur Android, les paiements sont traités par Google via Google Play."
+    : "Sur iOS, les paiements sont traités par Apple via l’App Store.";
+  const storeProvider = Platform.OS === "android" ? "Google Play" : "Apple";
+  const storeConditions = Platform.OS === "android" ? "de Google Play" : "d’Apple";
+  const billingAccount = Platform.OS === "android" ? "Google Play" : "Apple";
 
   return (
     <ThemedView style={[styles.container, { backgroundColor: theme.background }]}>
@@ -28,7 +34,7 @@ export default function BillingPolicyScreen() {
           1. Traitement des paiements
         </ThemedText>
         <ThemedText style={styles.text}>
-          Sur iOS, les paiements sont traités par Apple via l’App Store.
+          {paymentPlatform}
           {"\n"}{"\n"}
           Tes coordonnées bancaires ne sont jamais stockées dans l’application.
         </ThemedText>
@@ -36,7 +42,7 @@ export default function BillingPolicyScreen() {
         {/* 2 — Facturation */}
         <ThemedText style={styles.sectionTitle}>2. Facturation</ThemedText>
         <ThemedText style={styles.text}>
-          La facture et l’historique d’achat sont disponibles dans ton compte Apple.
+          La facture et l’historique d’achat sont disponibles dans ton compte {billingAccount}.
         </ThemedText>
 
         {/* 3 — Droit de rétractation */}
@@ -45,7 +51,7 @@ export default function BillingPolicyScreen() {
         </ThemedText>
         <ThemedText style={styles.text}>
           Pour les achats effectués via les stores, la gestion du droit de
-          rétractation et des remboursements est encadrée par les conditions d’Apple.
+          rétractation et des remboursements est encadrée par les conditions {storeConditions}.
           {"\n"}{"\n"}
           Tu peux consulter directement leurs politiques respectives pour connaître
           les modalités précises.
@@ -56,8 +62,8 @@ export default function BillingPolicyScreen() {
         <ThemedText style={styles.text}>
           En règle générale :
           {"\n"}• aucun remboursement partiel de période entamée n’est effectué{"\n"}
-          • toute demande de remboursement liée à un achat via Apple doit être
-          adressée à Apple
+          • toute demande de remboursement liée à un achat via {storeProvider} doit être
+          adressée à {storeProvider}
           {"\n"}{"\n"}
           En cas de bug majeur ou problème technique avéré empêchant l’usage de
           l’abonnement, tu peux nous contacter afin que nous examinions ta situation.

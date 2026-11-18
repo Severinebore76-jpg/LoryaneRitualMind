@@ -41,6 +41,7 @@ export default function DataPolicyScreen() {
           {"\n"}• données d’usage de l’app (historique de rituels, favoris){"\n"}
           • préférence de rappel quotidien{"\n"}
           • données de compte (e-mail, pseudo facultatif, identifiant technique){"\n"}
+          • identifiant technique RevenueCat pour les achats sans compte{"\n"}
           • statut d’abonnement — géré par Apple et RevenueCat
         </ThemedText>
 
@@ -70,7 +71,8 @@ export default function DataPolicyScreen() {
         </ThemedText>
         <ThemedText style={styles.text}>
           Les données locales (historique, favoris, préférences) sont stockées
-          uniquement sur ton appareil.
+          uniquement sur ton appareil. Le compte Loryane reste facultatif pour acheter,
+          restaurer et utiliser Loryane+.
           {"\n"}{"\n"}
           Les éventuelles données de compte ou d’abonnement sont stockées sur des
           serveurs sécurisés (hébergeur / prestataire de paiement).

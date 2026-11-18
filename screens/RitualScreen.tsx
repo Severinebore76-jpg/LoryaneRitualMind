@@ -23,10 +23,10 @@ import { typography } from "../constants/typography";
 import type { RootTabParamList, SavedRitual } from "../navigation/types";
 import {
   ApiError,
-  getTodayRitual,
   type Ritual,
   type TodayRitualResponse,
 } from "../services/api";
+import { getRitualForDate } from "../services/localRituals";
 import { normalizeMonthKey } from "../utils/normalizeMonthKey";
 
 type RitualRoute = RouteProp<RootTabParamList, "Rituel">;
@@ -56,7 +56,7 @@ export default function RitualScreen() {
 
     const load = async () => {
       try {
-        const data = await getTodayRitual();
+        const data = getRitualForDate();
         if (!active) return;
         setRitual(data.ritual);
         setMonthFile(data.month);

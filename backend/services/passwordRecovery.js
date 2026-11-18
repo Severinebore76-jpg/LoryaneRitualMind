@@ -5,8 +5,8 @@ import { validatePassword } from "../utils/accountValidation.js";
 import { createRecoveryMailer, passwordChangedMail, RecoveryUnavailableError, resetPasswordMail } from "./recoveryMail.js";
 
 export const RECOVERY_MESSAGE = "Si un compte correspond à cette adresse, vous recevrez un lien pour réinitialiser votre mot de passe. Vérifiez aussi vos courriers indésirables.";
-export const RESET_MESSAGE = "Votre mot de passe a été modifié. Vous pouvez vous reconnecter dans l’application.";
-export const INVALID_RESET_MESSAGE = "Ce lien est invalide ou a expiré. Demandez un nouveau lien depuis « Mot de passe oublié » dans l’application.";
+const RESET_MESSAGE = "Votre mot de passe a été modifié. Vous pouvez vous reconnecter dans l’application.";
+const INVALID_RESET_MESSAGE = "Ce lien est invalide ou a expiré. Demandez un nouveau lien depuis « Mot de passe oublié » dans l’application.";
 const TOKEN_PATTERN = /^[a-f0-9]{64}$/;
 export const tokenDigest = (token) => createHash("sha256").update(token).digest("hex");
 

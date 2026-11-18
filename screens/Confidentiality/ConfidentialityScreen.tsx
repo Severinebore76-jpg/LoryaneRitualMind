@@ -48,6 +48,8 @@ export default function ConfidentialityScreen() {
           • favoris{"\n"}
           • historique des rituels{"\n"}
           • préférence du rappel quotidien{"\n"}
+          Les textes des rituels sont aussi embarqués dans l’application pour permettre
+          leur consultation hors connexion avec un accès Loryane+ actif.
           Le jeton de connexion est protégé par le stockage sécurisé du système.
           Ces données locales peuvent être effacées en supprimant l’app ; supprimer le
           compte depuis le profil efface également les données de compte du serveur.
@@ -57,7 +59,9 @@ export default function ConfidentialityScreen() {
         <ThemedText style={styles.sectionTitle}>Connexion au serveur</ThemedText>
         <ThemedText style={styles.text}>
           L’application se connecte à l’API Loryane pour authentifier le compte et
-          récupérer les contenus. L’e-mail et le pseudo sont transmis uniquement lors
+          récupérer le message du jour. Le compte est facultatif pour acheter,
+          restaurer et utiliser Loryane+. Sans compte, RevenueCat utilise un identifiant
+          technique anonyme. L’e-mail et le pseudo sont transmis uniquement lors
           des opérations de compte. L’identifiant Loryane et le statut d’abonnement sont
           traités par RevenueCat ; Apple traite le paiement. Lors de la migration depuis
           la 1.0.7, l’e-mail peut être utilisé une fois pour relier l’ancien achat à

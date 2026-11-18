@@ -1,12 +1,19 @@
 // screens/CGV/SubscriptionPolicyScreen.tsx
 import React from "react";
-import { ScrollView, StyleSheet } from "react-native";
+import { Platform, ScrollView, StyleSheet } from "react-native";
 import { ThemedText } from "../../components/themed-text";
 import { ThemedView } from "../../components/themed-view";
 import { getLoryaneTheme } from "../../constants/theme";
 
 export default function SubscriptionPolicyScreen() {
   const theme = getLoryaneTheme("light");
+  const storeName = Platform.OS === "android" ? "Google Play" : "l’App Store";
+  const paymentPlatform = Platform.OS === "android"
+    ? "Sur Android, le paiement est géré par Google via Google Play."
+    : "Sur iOS, le paiement est géré par Apple via l’App Store.";
+  const cancellationSettings = Platform.OS === "android"
+    ? "Google Play"
+    : "les réglages de ton compte Apple";
 
   return (
     <ThemedView style={[styles.container, { backgroundColor: theme.background }]}>
@@ -48,14 +55,14 @@ export default function SubscriptionPolicyScreen() {
         <ThemedText style={styles.sectionTitle}>3. Prix</ThemedText>
         <ThemedText style={styles.text}>
           Une formule mensuelle et une formule annuelle peuvent être proposées.
-          Le prix contractuel est celui affiché par l’App Store dans l’application
+          Le prix contractuel est celui affiché par {storeName} dans l’application
           au moment de la confirmation ; il peut varier selon le pays, la devise et les taxes.
         </ThemedText>
 
         {/* 4 — Paiement */}
         <ThemedText style={styles.sectionTitle}>4. Paiement</ThemedText>
         <ThemedText style={styles.text}>
-          Sur iOS, le paiement est géré par Apple via l’App Store. RevenueCat transmet
+          {paymentPlatform} RevenueCat transmet
           à l’application le statut du droit d’abonnement. Aucune donnée bancaire n’est
           stockée par Loryane Ritual Mind.
         </ThemedText>
@@ -65,7 +72,7 @@ export default function SubscriptionPolicyScreen() {
         <ThemedText style={styles.text}>
           Les abonnements sont reconduits automatiquement.
           {"\n"}{"\n"}
-          Tu peux annuler le renouvellement depuis les réglages de ton compte Apple.
+          Tu peux annuler le renouvellement depuis {cancellationSettings}.
           L’accès Premium reste actif jusqu’à la fin de la période déjà payée.
         </ThemedText>
 

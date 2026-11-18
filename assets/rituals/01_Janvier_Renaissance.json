@@ -1,0 +1,250 @@
+[
+  {
+    "day": 1,
+    "message": "Laisse le passé s’effacer doucement, comme la brume au lever du jour.",
+    "ritual": "Allume une bougie blanche. Tiens ta sélénite entre les mains et respire l’arôme frais du citron diffusé dans l’air. Laisse ton souffle apaiser ce qui s’éteint.",
+    "stone": "Sélénite",
+    "essential_oil": "Citron",
+    "symbol": "✧"
+  },
+  {
+    "day": 2,
+    "message": "Chaque respiration renouvelle la lumière en toi.",
+    "ritual": "Dépose une goutte de menthe poivrée sur un mouchoir et respire doucement. Tiens ton quartz clair contre ton cœur et imagine la lumière circuler.",
+    "stone": "Quartz clair",
+    "essential_oil": "Menthe poivrée",
+    "symbol": "☀︎"
+  },
+  {
+    "day": 3,
+    "message": "Accueille ce jour comme une page blanche, sans crainte ni attente.",
+    "ritual": "Bois un verre d’eau claire. Respire une goutte de bergamote et garde ton cristal de roche dans la main en formulant ton intention.",
+    "stone": "Cristal de roche",
+    "essential_oil": "Bergamote",
+    "symbol": "⚪︎"
+  },
+  {
+    "day": 4,
+    "message": "Le renouveau ne fait pas de bruit, il pousse doucement à l’intérieur.",
+    "ritual": "Diffuse de la lavande et écris trois mots de renaissance. Pose ta pierre de lune sur la feuille quelques instants pour y déposer son énergie.",
+    "stone": "Pierre de lune",
+    "essential_oil": "Lavande",
+    "symbol": "☽"
+  },
+  {
+    "day": 5,
+    "message": "Laisse la lumière trouver son chemin à travers tes failles.",
+    "ritual": "Tiens ta citrine vers le soleil du matin. Respire une goutte d’orange douce et ressens la chaleur t’envahir.",
+    "stone": "Citrine",
+    "essential_oil": "Orange douce",
+    "symbol": "☀︎"
+  },
+  {
+    "day": 6,
+    "message": "Tu n’as rien à prouver, juste à te retrouver.",
+    "ritual": "Dilue une goutte d’ylang-ylang dans une huile végétale et masse tes poignets. Garde ton améthyste près de toi pendant ce moment de recentrage.",
+    "stone": "Améthyste",
+    "essential_oil": "Ylang-ylang",
+    "symbol": "✦"
+  },
+  {
+    "day": 7,
+    "message": "Chaque silence prépare ton élan.",
+    "ritual": "Diffuse une goutte d’encens. Tiens ta fluorite sur ton plexus et médite quelques minutes sur ton souffle.",
+    "stone": "Fluorite",
+    "essential_oil": "Encens",
+    "symbol": "⚕︎"
+  },
+  {
+    "day": 8,
+    "message": "Pardonne-toi de ne pas avoir su, avant d’avoir compris.",
+    "ritual": "Respire l’arôme doux du géranium. Pose ta calcite orange sur ton cœur, écris une lettre à ton “toi d’hier”, puis brûle-la symboliquement.",
+    "stone": "Calcite orange",
+    "essential_oil": "Géranium",
+    "symbol": "✺"
+  },
+  {
+    "day": 9,
+    "message": "Respire la paix, expire le doute.",
+    "ritual": "Marche lentement, le quartz rose en main. Inspire la fraîcheur de l’eucalyptus sur un mouchoir et sens la paix s’ancrer en toi.",
+    "stone": "Quartz rose",
+    "essential_oil": "Eucalyptus",
+    "symbol": "🜃"
+  },
+  {
+    "day": 10,
+    "message": "Ton renouveau commence par un simple oui.",
+    "ritual": "Devant le miroir, tiens ta cornaline et souris à ton reflet. Respire l’énergie vive du citron vert pour oser dire “oui”.",
+    "stone": "Cornaline",
+    "essential_oil": "Citron vert",
+    "symbol": "✶"
+  },
+  {
+    "day": 11,
+    "message": "L’espoir renaît quand tu t’accordes la douceur d’y croire.",
+    "ritual": "Diffuse une goutte de rose. Garde ton amazonite dans la main et imagine ton cœur s’ouvrir comme une fleur.",
+    "stone": "Amazonite",
+    "essential_oil": "Rose",
+    "symbol": "☁︎"
+  },
+  {
+    "day": 12,
+    "message": "Rien ne pousse sans patience.",
+    "ritual": "Allume une bougie et pose ta jade à côté. Diffuse un peu de patchouli et laisse ton souffle s’harmoniser avec la flamme.",
+    "stone": "Jade",
+    "essential_oil": "Patchouli",
+    "symbol": "🜂"
+  },
+  {
+    "day": 13,
+    "message": "Aujourd’hui est ton nouveau commencement.",
+    "ritual": "Bois une tisane chaude. Respire le parfum épicé de la cannelle diffusée et garde ton aventurine contre ta poitrine.",
+    "stone": "Aventurine",
+    "essential_oil": "Cannelle",
+    "symbol": "🜄"
+  },
+  {
+    "day": 14,
+    "message": "Chaque pas, même petit, te rapproche de toi.",
+    "ritual": "Masse tes poignets avec une goutte de bois de santal diluée. Tiens ton œil de tigre et écris trois petites victoires du jour.",
+    "stone": "Œil de tigre",
+    "essential_oil": "Bois de santal",
+    "symbol": "⚖︎"
+  },
+  {
+    "day": 15,
+    "message": "Laisse-toi traverser par la lumière.",
+    "ritual": "Ouvre la fenêtre et tends les mains vers la lumière. Respire la citronnelle diffusée et garde ton quartz clair tourné vers le ciel.",
+    "stone": "Quartz clair",
+    "essential_oil": "Citronnelle",
+    "symbol": "✧"
+  },
+  {
+    "day": 16,
+    "message": "Tu es ton propre printemps.",
+    "ritual": "Mélange une goutte de bergamote à une huile végétale et masse ton cœur. Garde ta chrysoprase dans l’autre main en respirant lentement.",
+    "stone": "Chrysoprase",
+    "essential_oil": "Bergamote",
+    "symbol": "☀︎"
+  },
+  {
+    "day": 17,
+    "message": "Accepte les saisons de ton âme.",
+    "ritual": "Diffuse une goutte de lavande. Tiens ton agate mousse et contemple un souvenir heureux. Remercie-le d’avoir existé.",
+    "stone": "Agate mousse",
+    "essential_oil": "Lavande",
+    "symbol": "☽"
+  },
+  {
+    "day": 18,
+    "message": "Le calme attire la clarté.",
+    "ritual": "Respire doucement une goutte de néroli sur un mouchoir. Garde ta sodalite dans la main pendant que tu observes le silence.",
+    "stone": "Sodalite",
+    "essential_oil": "Néroli",
+    "symbol": "⚕︎"
+  },
+  {
+    "day": 19,
+    "message": "Ton souffle est ton ancre.",
+    "ritual": "Inspire l’arôme purifiant de l’eucalyptus diffusé. Tiens ton hématite fermement et synchronise ton souffle sur quatre temps.",
+    "stone": "Hématite",
+    "essential_oil": "Eucalyptus",
+    "symbol": "🜃"
+  },
+  {
+    "day": 20,
+    "message": "La douceur est une force.",
+    "ritual": "Respire l’arôme sucré de la vanille. Passe doucement ton quartz rose sur ta joue et accorde-toi un geste de soin.",
+    "stone": "Quartz rose",
+    "essential_oil": "Vanille",
+    "symbol": "✦"
+  },
+  {
+    "day": 21,
+    "message": "Ralentir, c’est déjà renaître.",
+    "ritual": "Diffuse une goutte de bois de cèdre. Tiens ta howlite dans ta paume et savoure une minute de silence total.",
+    "stone": "Howlite",
+    "essential_oil": "Bois de cèdre",
+    "symbol": "☁︎"
+  },
+  {
+    "day": 22,
+    "message": "Tu n’as rien perdu, tu changes de forme.",
+    "ritual": "Respire la myrrhe diffusée et glisse ton lapis-lazuli dans ta poche pour l’accompagner toute la journée.",
+    "stone": "Lapis-lazuli",
+    "essential_oil": "Myrrhe",
+    "symbol": "🜂"
+  },
+  {
+    "day": 23,
+    "message": "Laisse ton cœur te précéder.",
+    "ritual": "Dépose une goutte de jasmin diluée sur ton poignet. Pose ta cornaline sur ton cœur et respire trois fois profondément.",
+    "stone": "Cornaline",
+    "essential_oil": "Jasmin",
+    "symbol": "✶"
+  },
+  {
+    "day": 24,
+    "message": "Les débuts discrets préparent les grandes choses.",
+    "ritual": "Diffuse de l’ylang-ylang. Tiens ta pierre de lune et note une idée de renouveau à garder secrète.",
+    "stone": "Pierre de lune",
+    "essential_oil": "Ylang-ylang",
+    "symbol": "☽"
+  },
+  {
+    "day": 25,
+    "message": "Ta lumière n’attend que ton autorisation.",
+    "ritual": "Respire une goutte de pamplemousse. Tiens ta citrine devant le miroir et dis : “Je suis prête à briller.”",
+    "stone": "Citrine",
+    "essential_oil": "Pamplemousse",
+    "symbol": "☀︎"
+  },
+  {
+    "day": 26,
+    "message": "L’univers te répond à la hauteur de ton calme.",
+    "ritual": "Diffuse de la lavande fine. Garde ton améthyste dans la main et reste cinq minutes dans le silence.",
+    "stone": "Améthyste",
+    "essential_oil": "Lavande fine",
+    "symbol": "✦"
+  },
+  {
+    "day": 27,
+    "message": "Tout recommence quand tu cesses de résister.",
+    "ritual": "Respire une goutte de romarin diffusée et tends les bras vers le ciel, ton aventurine posée sur le cœur.",
+    "stone": "Aventurine",
+    "essential_oil": "Romarin",
+    "symbol": "⚕︎"
+  },
+  {
+    "day": 28,
+    "message": "Tu es le centre tranquille de ta propre tempête.",
+    "ritual": "Respire calmement la sauge sclarée. Tiens ton hématite dans chaque main et répète : “Je suis calme, je suis stable.”",
+    "stone": "Hématite",
+    "essential_oil": "Sauge sclarée",
+    "symbol": "⚖︎"
+  },
+  {
+    "day": 29,
+    "message": "Chaque jour est un nouveau souffle.",
+    "ritual": "Dépose une goutte de bois de rose sur un mouchoir, respire profondément, puis garde ton quartz clair en écrivant ta gratitude du jour.",
+    "stone": "Quartz clair",
+    "essential_oil": "Bois de rose",
+    "symbol": "🜄"
+  },
+  {
+    "day": 30,
+    "message": "Reviens à toi. Toujours.",
+    "ritual": "Diffuse un peu d’encens. Tiens ta sélénite dans la main, ferme les yeux et dis simplement “merci”.",
+    "stone": "Sélénite",
+    "essential_oil": "Encens",
+    "symbol": "✧"
+  },
+  {
+    "day": 31,
+    "message": "Ce n’est pas la fin d’un mois, mais la naissance d’un toi plus vrai.",
+    "ritual": "Allume une bougie, tiens ta pierre de lune et diffuse du géranium rosat. Respire doucement en formulant ton intention pour février.",
+    "stone": "Pierre de lune",
+    "essential_oil": "Géranium rosat",
+    "symbol": "☽"
+  }
+]

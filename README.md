@@ -10,8 +10,11 @@ Application mobile Expo / React Native et API Node.js. La branche de durcissemen
 - `backend/` : API Express, comptes MongoDB et contenus quotidiens.
 - `backend/data/` : messages et rituels éditoriaux.
 
-Le message du jour reste public. Le rituel complet de la 1.0.8 passe par une route
-authentifiée et vérifie le droit Loryane+ auprès de RevenueCat. Les favoris et
+Le message du jour reste public. Depuis le correctif 1.0.10, l’achat, la restauration
+et l’accès à Loryane+ fonctionnent sans compte. Les douze mois de rituels sont
+embarqués dans l’app, comme les méditations, et accessibles hors connexion une fois
+le droit RevenueCat reconnu. L’API authentifiée reste disponible pour les anciens
+binaires. Le compte Loryane est facultatif. Les favoris et
 l’historique restent exclusivement sur l’appareil.
 
 ## Configuration locale
@@ -93,6 +96,9 @@ notifications GitHub du propriétaire du dépôt.
    La route 1.0.8 `/api/rituals/today/premium` restera la seule route du rituel.
 
 ## Comptes et abonnements
+
+Le correctif 1.0.10 et sa procédure de livraison sont décrits dans
+[`docs/ACHAT_SANS_COMPTE_1.0.10.md`](docs/ACHAT_SANS_COMPTE_1.0.10.md).
 
 - Les mots de passe sont hachés avec bcrypt et ne sont jamais renvoyés par l’API.
 - Le jeton de session est conservé dans le trousseau sécurisé iOS/Android.

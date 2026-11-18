@@ -34,3 +34,13 @@ README.md
 npm-debug.*
 yarn-debug.*
 yarn-error.*
+
+# Artefacts locaux et copies inutilisées
+*.jks
+/.artifacts/
+/docs/
+/store-assets/
+/README 2.md
+/navigation/* 2.tsx
+/screens/* 2.tsx
+/assets/symbols/* 2.png

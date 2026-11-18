@@ -1,7 +1,7 @@
 {
   "name": "Loryaneritualmind",
   "main": "index.js",
-  "version": "1.0.8",
+  "version": "1.0.10",
   "scripts": {
     "start": "expo start",
     "android": "expo run:android",
@@ -12,7 +12,9 @@
     "deadcode": "knip --reporter compact",
     "contentcheck": "node scripts/verifyContent.mjs",
     "test": "npm --prefix backend test",
-    "verify": "npm run typecheck && npm run lint && npm run deadcode && npm run contentcheck && npm test"
+    "verify": "npm run typecheck && npm run lint && npm run deadcode && npm run contentcheck && npm run android-offercheck && npm run subscriptioncheck && npm test",
+    "subscriptioncheck": "node --test scripts/subscriptions.test.cjs",
+    "android-offercheck": "node scripts/verifyAndroidSubscriptionOffers.cjs"
   },
   "dependencies": {
     "@react-native-async-storage/async-storage": "2.2.0",
@@ -42,7 +44,8 @@
     "eslint": "^9.25.0",
     "eslint-config-expo": "~10.0.0",
     "knip": "^5.88.1",
-    "typescript": "~5.9.2"
+    "typescript": "~5.9.2",
+    "@revenuecat/purchases-typescript-internal": "17.55.1"
   },
   "overrides": {
     "postcss": "8.5.24",

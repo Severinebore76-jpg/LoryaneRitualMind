@@ -1,0 +1,242 @@
+[
+  {
+    "day": 1,
+    "message": "Le silence ouvre la porte de l’intuition.",
+    "ritual": "Diffuse de l’encens, tiens ton améthyste et observe ton souffle.",
+    "stone": "Améthyste",
+    "essential_oil": "Encens",
+    "symbol": "☽"
+  },
+  {
+    "day": 2,
+    "message": "Ton corps perçoit avant ton esprit.",
+    "ritual": "Respire le bois de hô, garde ta labradorite sur le plexus.",
+    "stone": "Labradorite",
+    "essential_oil": "Bois de hô",
+    "symbol": "✧"
+  },
+  {
+    "day": 3,
+    "message": "L’alignement commence dans l’écoute.",
+    "ritual": "Diffuse de la lavande, tiens ta sodalite et ralentis ton souffle.",
+    "stone": "Sodalite",
+    "essential_oil": "Lavande",
+    "symbol": "🜃"
+  },
+  {
+    "day": 4,
+    "message": "L’intuition se ressent plus qu’elle ne s’explique.",
+    "ritual": "Respire la myrrhe, tiens ton lapis-lazuli et écris une pensée spontanée.",
+    "stone": "Lapis-lazuli",
+    "essential_oil": "Myrrhe",
+    "symbol": "⚕︎"
+  },
+  {
+    "day": 5,
+    "message": "Ce qui est juste laisse une paix durable.",
+    "ritual": "Diffuse du néroli, garde ta fluorite et reste immobile un instant.",
+    "stone": "Fluorite",
+    "essential_oil": "Néroli",
+    "symbol": "☽"
+  },
+  {
+    "day": 6,
+    "message": "Dire oui à ce qui est apaise l’intérieur.",
+    "ritual": "Respire la sauge sclarée, tiens ton améthyste dans la main.",
+    "stone": "Améthyste",
+    "essential_oil": "Sauge sclarée",
+    "symbol": "✧"
+  },
+  {
+    "day": 7,
+    "message": "Ton cœur connaît la direction.",
+    "ritual": "Diffuse du bois de hô, tiens ta labradorite et pose la main sur ton cœur.",
+    "stone": "Labradorite",
+    "essential_oil": "Bois de hô",
+    "symbol": "🜃"
+  },
+  {
+    "day": 8,
+    "message": "L’intuition murmure quand le mental se tait.",
+    "ritual": "Respire l’encens, garde ta sodalite et ferme les yeux doucement.",
+    "stone": "Sodalite",
+    "essential_oil": "Encens",
+    "symbol": "⚕︎"
+  },
+  {
+    "day": 9,
+    "message": "L’alignement est une paix intérieure.",
+    "ritual": "Diffuse de la lavande, tiens ton lapis-lazuli et observe tes pensées.",
+    "stone": "Lapis-lazuli",
+    "essential_oil": "Lavande",
+    "symbol": "☽"
+  },
+  {
+    "day": 10,
+    "message": "Le doute diminue quand le silence s’installe.",
+    "ritual": "Respire la sauge sclarée, garde ta fluorite sur le front.",
+    "stone": "Fluorite",
+    "essential_oil": "Sauge sclarée",
+    "symbol": "✧"
+  },
+  {
+    "day": 11,
+    "message": "Ce qui résonne profondément est souvent vrai.",
+    "ritual": "Diffuse du néroli, tiens ton améthyste et pose une main sur ton ventre.",
+    "stone": "Améthyste",
+    "essential_oil": "Néroli",
+    "symbol": "🜃"
+  },
+  {
+    "day": 12,
+    "message": "Quand le souffle s’aligne, l’esprit suit.",
+    "ritual": "Respire le bois de hô, garde ta labradorite et ralentis.",
+    "stone": "Labradorite",
+    "essential_oil": "Bois de hô",
+    "symbol": "⚕︎"
+  },
+  {
+    "day": 13,
+    "message": "La cohérence intérieure libère.",
+    "ritual": "Diffuse de l’encens, tiens ta sodalite et reste en silence.",
+    "stone": "Sodalite",
+    "essential_oil": "Encens",
+    "symbol": "☽"
+  },
+  {
+    "day": 14,
+    "message": "L’intuition n’a pas besoin d’approbation.",
+    "ritual": "Respire la myrrhe, garde ton lapis-lazuli dans la main.",
+    "stone": "Lapis-lazuli",
+    "essential_oil": "Myrrhe",
+    "symbol": "✧"
+  },
+  {
+    "day": 15,
+    "message": "Quand le cœur et la raison s’accordent, tout s’éclaire.",
+    "ritual": "Diffuse de la lavande, tiens ta fluorite sur le plexus.",
+    "stone": "Fluorite",
+    "essential_oil": "Lavande",
+    "symbol": "🜃"
+  },
+  {
+    "day": 16,
+    "message": "Ce que tu ressens profondément mérite confiance.",
+    "ritual": "Respire le bois de hô, tiens ton améthyste et accueille une image intérieure.",
+    "stone": "Améthyste",
+    "essential_oil": "Bois de hô",
+    "symbol": "⚕︎"
+  },
+  {
+    "day": 17,
+    "message": "Le silence est un guide fidèle.",
+    "ritual": "Diffuse du néroli, garde ta labradorite et observe sans analyser.",
+    "stone": "Labradorite",
+    "essential_oil": "Néroli",
+    "symbol": "☽"
+  },
+  {
+    "day": 18,
+    "message": "Quand l’alignement est là, le choix devient simple.",
+    "ritual": "Respire la sauge sclarée, tiens ta sodalite dans la main.",
+    "stone": "Sodalite",
+    "essential_oil": "Sauge sclarée",
+    "symbol": "✧"
+  },
+  {
+    "day": 19,
+    "message": "L’alignement n’a pas besoin de convaincre.",
+    "ritual": "Diffuse de la myrrhe, tiens ton lapis-lazuli et respire lentement.",
+    "stone": "Lapis-lazuli",
+    "essential_oil": "Myrrhe",
+    "symbol": "🜃"
+  },
+  {
+    "day": 20,
+    "message": "L’intuition relie ce que le mental sépare.",
+    "ritual": "Respire la lavande, garde ta fluorite sur le cœur.",
+    "stone": "Fluorite",
+    "essential_oil": "Lavande",
+    "symbol": "⚕︎"
+  },
+  {
+    "day": 21,
+    "message": "L’alignement est un ancrage intérieur.",
+    "ritual": "Diffuse de l’encens, tiens ton améthyste et observe ton souffle.",
+    "stone": "Améthyste",
+    "essential_oil": "Encens",
+    "symbol": "☽"
+  },
+  {
+    "day": 22,
+    "message": "La vérité laisse une sensation de paix.",
+    "ritual": "Respire le bois de hô, garde ta labradorite sur le plexus.",
+    "stone": "Labradorite",
+    "essential_oil": "Bois de hô",
+    "symbol": "✧"
+  },
+  {
+    "day": 23,
+    "message": "Ton intuition est une mémoire ancienne.",
+    "ritual": "Diffuse du néroli, tiens ta sodalite et souris intérieurement.",
+    "stone": "Sodalite",
+    "essential_oil": "Néroli",
+    "symbol": "🜃"
+  },
+  {
+    "day": 24,
+    "message": "La sagesse naît du silence.",
+    "ritual": "Respire la sauge sclarée, garde ton lapis-lazuli dans la main.",
+    "stone": "Lapis-lazuli",
+    "essential_oil": "Sauge sclarée",
+    "symbol": "⚕︎"
+  },
+  {
+    "day": 25,
+    "message": "Le calme incarne l’alignement.",
+    "ritual": "Diffuse de la lavande, tiens ta fluorite et reste immobile.",
+    "stone": "Fluorite",
+    "essential_oil": "Lavande",
+    "symbol": "☽"
+  },
+  {
+    "day": 26,
+    "message": "Marcher sans forcer clarifie la voie.",
+    "ritual": "Respire la myrrhe, garde ton améthyste sur le cœur.",
+    "stone": "Améthyste",
+    "essential_oil": "Myrrhe",
+    "symbol": "✧"
+  },
+  {
+    "day": 27,
+    "message": "L’intuition est la voix de ton essence.",
+    "ritual": "Diffuse du bois de hô, tiens ta labradorite et ferme les yeux.",
+    "stone": "Labradorite",
+    "essential_oil": "Bois de hô",
+    "symbol": "🜃"
+  },
+  {
+    "day": 28,
+    "message": "L’harmonie se ressent avant de se comprendre.",
+    "ritual": "Respire l’encens, garde ta sodalite sur le plexus.",
+    "stone": "Sodalite",
+    "essential_oil": "Encens",
+    "symbol": "⚕︎"
+  },
+  {
+    "day": 29,
+    "message": "La paix guide l’action juste.",
+    "ritual": "Diffuse du néroli, tiens ton lapis-lazuli et écris ton intention.",
+    "stone": "Lapis-lazuli",
+    "essential_oil": "Néroli",
+    "symbol": "☽"
+  },
+  {
+    "day": 30,
+    "message": "Quand tout se tait, l’essentiel apparaît.",
+    "ritual": "Respire la lavande, garde ta fluorite et remercie ce silence.",
+    "stone": "Fluorite",
+    "essential_oil": "Lavande",
+    "symbol": "✧"
+  }
+]

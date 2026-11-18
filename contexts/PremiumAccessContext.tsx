@@ -5,6 +5,7 @@ import {
   useContext,
   useEffect,
   useMemo,
+  useRef,
   useState,
 } from "react";
 import { AppState } from "react-native";
@@ -18,6 +19,7 @@ import {
 } from "../services/authSession";
 import {
   ensureRevenueCatIdentity,
+  getDeviceCustomerInfo,
   hasPremiumEntitlement,
 } from "../services/revenueCatIdentity";
 
@@ -30,12 +32,18 @@ const PremiumAccessContext = createContext<PremiumAccessValue | null>(null);
 
 export function PremiumAccessProvider({ children }: PropsWithChildren) {
   const [isPremium, setIsPremium] = useState<boolean | null>(null);
+  const refreshSequence = useRef(0);
 
   const refreshPremiumAccess = useCallback(async () => {
+    const sequence = ++refreshSequence.current;
+    const updateAccess = (value: boolean) => {
+      if (sequence === refreshSequence.current) setIsPremium(value);
+    };
     try {
       const session = await readAuthSession();
       if (!session) {
-        setIsPremium(false);
+        // Sans compte : l'abonnement acheté sur cet appareil suffit.
+        updateAccess(hasPremiumEntitlement(await getDeviceCustomerInfo()));
         return;
       }
 
@@ -46,7 +54,7 @@ export function PremiumAccessProvider({ children }: PropsWithChildren) {
       } catch (error) {
         if (error instanceof ApiError && error.status === 401) {
           await clearAuthSession();
-          setIsPremium(false);
+          updateAccess(hasPremiumEntitlement(await getDeviceCustomerInfo()));
           return;
         }
 
@@ -54,7 +62,7 @@ export function PremiumAccessProvider({ children }: PropsWithChildren) {
       }
 
       if (profile.role === "founder") {
-        setIsPremium(true);
+        updateAccess(true);
         return;
       }
 
@@ -62,9 +70,14 @@ export function PremiumAccessProvider({ children }: PropsWithChildren) {
         profile.loryaneId,
         profile.email
       );
-      setIsPremium(hasPremiumEntitlement(customerInfo));
+      updateAccess(hasPremiumEntitlement(customerInfo));
     } catch {
-      setIsPremium(false);
+      // Account-service failures must not lock a purchase already known by the SDK.
+      try {
+        updateAccess(hasPremiumEntitlement(await getDeviceCustomerInfo()));
+      } catch {
+        updateAccess(false);
+      }
     }
   }, []);
 

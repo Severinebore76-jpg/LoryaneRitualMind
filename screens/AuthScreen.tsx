@@ -5,10 +5,10 @@ import {
   KeyboardAvoidingView,
   Linking,
   Platform,
+  ScrollView,
   StyleSheet,
   Text,
   TextInput,
-  View,
 } from "react-native";
 
 import ScreenContainer from "../components/layout/ScreenContainer";
@@ -129,7 +129,9 @@ export default function AuthScreen({ navigation, route }: Props) {
   const handleDeleteAccount = () => {
     Alert.alert(
       "Supprimer définitivement le compte ?",
-      "Le compte et ses données d’identification seront supprimés. Un abonnement Apple actif doit être annulé séparément dans les réglages de l’App Store.",
+      Platform.OS === "android"
+        ? "Le compte et ses données d’identification seront supprimés. Un abonnement Google Play actif doit être annulé séparément dans Google Play."
+        : "Le compte et ses données d’identification seront supprimés. Un abonnement Apple actif doit être annulé séparément dans les réglages de l’App Store.",
       [
         { text: "Annuler", style: "cancel" },
         {
@@ -179,7 +181,7 @@ export default function AuthScreen({ navigation, route }: Props) {
         style={styles.flex}
         behavior={Platform.OS === "ios" ? "padding" : undefined}
       >
-        <View style={styles.container}>
+        <ScrollView contentContainerStyle={styles.container} keyboardShouldPersistTaps="handled">
           <Text style={[styles.title, { color: theme.primary }]}>
             {mode === "edit" ? "Modifier mon profil" : "Connexion / Inscription"}
           </Text>
@@ -233,11 +235,26 @@ export default function AuthScreen({ navigation, route }: Props) {
           />
 
           {mode !== "edit" && (
-            <SecondaryButton
-              label="Créer un compte"
-              onPress={handleRegister}
-              disabled={loading}
-            />
+            <>
+              <SecondaryButton
+                label="Mot de passe oublié ?"
+                onPress={() => {
+                  const recoveryEmail = email.trim();
+                  setPassword("");
+                  navigation.navigate("ForgotPassword", {
+                    email: /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(recoveryEmail)
+                      ? recoveryEmail
+                      : undefined,
+                  });
+                }}
+                disabled={loading}
+              />
+              <SecondaryButton
+                label="Créer un compte"
+                onPress={handleRegister}
+                disabled={loading}
+              />
+            </>
           )}
 
           {mode === "edit" && (
@@ -254,7 +271,7 @@ export default function AuthScreen({ navigation, route }: Props) {
               />
             </>
           )}
-        </View>
+        </ScrollView>
       </KeyboardAvoidingView>
     </ScreenContainer>
   );
@@ -263,8 +280,9 @@ export default function AuthScreen({ navigation, route }: Props) {
 const styles = StyleSheet.create({
   flex: { flex: 1 },
   container: {
-    flex: 1,
+    flexGrow: 1,
     paddingHorizontal: 24,
+    paddingVertical: 24,
     justifyContent: "center",
     alignItems: "stretch",
     gap: 16,

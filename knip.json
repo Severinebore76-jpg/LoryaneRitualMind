@@ -8,6 +8,7 @@
     "!backend/**"
   ],
   "ignoreFiles": [
+    "plugins/withAndroidPlayManifest.js",
     "hooks/use-color-scheme.web.ts",
     "metro.config.js"
   ],

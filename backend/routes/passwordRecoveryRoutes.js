@@ -1,5 +1,5 @@
 import express from "express";
-import rateLimit from "express-rate-limit";
+import { rateLimit } from "express-rate-limit";
 import { createHash } from "node:crypto";
 import { fileURLToPath } from "node:url";
 import { createPasswordRecoveryHandlers } from "../controllers/passwordRecoveryController.js";

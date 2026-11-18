@@ -1,7 +1,11 @@
-import { type NavigationProp, useNavigation } from "@react-navigation/native";
-import { useEffect, useState } from "react";
-import { Alert, ScrollView, StyleSheet } from "react-native";
-import Purchases, { type PurchasesPackage } from "react-native-purchases";
+import { type NavigationProp, useFocusEffect, useNavigation } from "@react-navigation/native";
+import { useCallback, useState } from "react";
+import { Alert, Platform, ScrollView, StyleSheet } from "react-native";
+import Purchases, {
+  PACKAGE_TYPE,
+  PURCHASES_ERROR_CODE,
+  type PurchasesPackage,
+} from "react-native-purchases";
 
 import ScreenContainer from "../components/layout/ScreenContainer";
 import { ThemedText } from "../components/themed-text";
@@ -11,14 +15,17 @@ import { getLoryaneTheme } from "../constants/theme";
 import { usePremiumAccess } from "../contexts/PremiumAccessContext";
 import type { ProfileStackParamList, RootTabParamList } from "../navigation/types";
 import { ApiError, getCurrentProfile } from "../services/api";
+import { getAndroidSubscriptionOffer } from "../services/androidSubscriptionOffer";
 import {
   clearAuthSession,
   readAuthSession,
   updateStoredUser,
 } from "../services/authSession";
 import {
+  ensureRevenueCatConfigured,
   ensureRevenueCatIdentity,
   hasPremiumEntitlement,
+  restoreRevenueCatPurchases,
 } from "../services/revenueCatIdentity";
 
 type PremiumNavigation = NavigationProp<RootTabParamList & ProfileStackParamList>;
@@ -32,6 +39,15 @@ function wasCancelled(error: unknown): boolean {
   );
 }
 
+function isPaymentPending(error: unknown): boolean {
+  return (
+    typeof error === "object" &&
+    error !== null &&
+    "code" in error &&
+    error.code === PURCHASES_ERROR_CODE.PAYMENT_PENDING_ERROR
+  );
+}
+
 export default function PremiumScreen() {
   const theme = getLoryaneTheme("light");
   const navigation = useNavigation<PremiumNavigation>();
@@ -40,47 +56,73 @@ export default function PremiumScreen() {
   const [hasAccount, setHasAccount] = useState<boolean | null>(null);
   const [loading, setLoading] = useState(true);
   const [activeAction, setActiveAction] = useState<string | null>(null);
+  const storeInstructions = Platform.OS === "android" ? "de Google Play" : "d’Apple";
+  const pendingPurchaseMessage =
+    `Suis les instructions ${storeInstructions} pour finaliser ton achat. ` +
+    "L’accès sera activé après validation.";
+  const subscriptionTerms = Platform.OS === "android"
+    ? "Prix affichés par Google Play. L’abonnement est renouvelé automatiquement sauf résiliation depuis Google Play. Les conditions Google Play s’appliquent."
+    : "Prix affichés par l’App Store. L’abonnement est renouvelé automatiquement sauf résiliation depuis les réglages Apple. Les conditions Apple s’appliquent.";
 
-  useEffect(() => {
+  useFocusEffect(useCallback(() => {
     let active = true;
 
     const loadOffers = async () => {
+      setHasAccount(null);
+      setPackages([]);
+      setLoading(true);
       try {
         const session = await readAuthSession();
         if (!active) return;
 
         setHasAccount(Boolean(session));
-        if (!session) return;
+        if (!session) {
+          // Achat possible sans compte (règle App Store 5.1.1(v)).
+          await ensureRevenueCatConfigured();
+          if (!active) return;
+          const offerings = await Purchases.getOfferings();
+          if (active) setPackages(offerings.current?.availablePackages ?? []);
+          return;
+        }
 
         let profile = session.user;
         try {
           profile = await getCurrentProfile();
+          if (!active) return;
           await updateStoredUser(profile);
         } catch (error) {
+          if (!active) return;
           if (error instanceof ApiError && error.status === 401) {
             await clearAuthSession();
             if (active) {
               setHasAccount(false);
               Alert.alert(
                 "Session expirée",
-                "Reconnectez-vous pour charger les formules d’abonnement."
+                "Tu peux te reconnecter depuis ton profil. Les formules restent disponibles sans compte."
               );
             }
+            await ensureRevenueCatConfigured();
+            if (!active) return;
+            const offerings = await Purchases.getOfferings();
+            if (active) setPackages(offerings.current?.availablePackages ?? []);
             return;
           }
 
           if (!profile.loryaneId) {
-            if (active) {
-              Alert.alert(
-                "Connexion requise",
-                "Reconnectez-vous lorsque vous avez accès à Internet."
-              );
-            }
+            await clearAuthSession();
+            if (!active) return;
+            setHasAccount(false);
+            await ensureRevenueCatConfigured();
+            const offerings = await Purchases.getOfferings();
+            if (active) setPackages(offerings.current?.availablePackages ?? []);
             return;
           }
         }
 
-        await ensureRevenueCatIdentity(profile.loryaneId, profile.email);
+        if (!active) return;
+        await ensureRevenueCatIdentity(profile.loryaneId, profile.email)
+          .catch(() => ensureRevenueCatConfigured());
+        if (!active) return;
         const offerings = await Purchases.getOfferings();
         if (active) setPackages(offerings.current?.availablePackages ?? []);
       } catch {
@@ -99,30 +141,54 @@ export default function PremiumScreen() {
     return () => {
       active = false;
     };
-  }, []);
+  }, []));
 
-  const handleSubscribe = async (productId: string) => {
+  const monthly = packages.find(
+    (item) => item.packageType === PACKAGE_TYPE.MONTHLY
+  );
+  const yearly = packages.find(
+    (item) => item.packageType === PACKAGE_TYPE.ANNUAL
+  );
+  const monthlyOffer = Platform.OS === "android"
+    ? getAndroidSubscriptionOffer(monthly) : null;
+  const yearlyOffer = Platform.OS === "android"
+    ? getAndroidSubscriptionOffer(yearly) : null;
+
+  const handleSubscribe = async (packageType: PACKAGE_TYPE) => {
     const selectedPackage = packages.find(
-      (item) => item.product.identifier === productId
+      (item) => item.packageType === packageType
     );
-    if (!selectedPackage) {
+    const displayedOffer = packageType === PACKAGE_TYPE.MONTHLY
+      ? monthlyOffer : yearlyOffer;
+    if (!selectedPackage || (Platform.OS === "android" && !displayedOffer)) {
       Alert.alert("Offre indisponible", "Rechargez cette page et réessayez.");
       return;
     }
 
-    setActiveAction(productId);
+    setActiveAction(packageType);
     try {
-      const { customerInfo } = await Purchases.purchasePackage(selectedPackage);
+      const { customerInfo } = Platform.OS === "android" && displayedOffer
+        ? await Purchases.purchaseSubscriptionOption(displayedOffer.option)
+        : await Purchases.purchasePackage(selectedPackage);
       if (!hasPremiumEntitlement(customerInfo)) {
-        Alert.alert("Achat en attente", "L’accès sera activé après validation par Apple.");
+        Alert.alert("Achat en attente", pendingPurchaseMessage);
         return;
       }
 
       await refreshPremiumAccess();
       navigation.navigate("Accueil");
-      Alert.alert("Loryane+ activé", "Votre accès premium est maintenant actif.");
+      if (hasAccount) {
+        Alert.alert("Loryane+ activé", "Votre accès premium est maintenant actif.");
+      } else {
+        Alert.alert("Loryane+ activé", "Votre accès est actif sans compte. Vous pouvez créer un compte Loryane maintenant ou plus tard depuis Profil.", [
+          { text: "Plus tard", style: "cancel" },
+          { text: "Créer un compte / Se connecter", onPress: () => navigation.navigate("Profil", { screen: "Auth" }) },
+        ]);
+      }
     } catch (error) {
-      if (!wasCancelled(error)) {
+      if (isPaymentPending(error)) {
+        Alert.alert("Achat en attente", pendingPurchaseMessage);
+      } else if (!wasCancelled(error)) {
         Alert.alert("Paiement impossible", "Aucun débit n’a été confirmé. Réessayez plus tard.");
       }
     } finally {
@@ -133,7 +199,8 @@ export default function PremiumScreen() {
   const handleRestore = async () => {
     setActiveAction("restore");
     try {
-      const customerInfo = await Purchases.restorePurchases();
+      const session = await readAuthSession();
+      const customerInfo = await restoreRevenueCatPurchases(session?.user.loryaneId);
       if (!hasPremiumEntitlement(customerInfo)) {
         Alert.alert("Aucun achat actif", "Aucun abonnement Loryane+ actif n’a été trouvé.");
         return;
@@ -148,13 +215,6 @@ export default function PremiumScreen() {
       setActiveAction(null);
     }
   };
-
-  const monthly = packages.find(
-    (item) => item.product.identifier === "loryane.premium.monthly"
-  );
-  const yearly = packages.find(
-    (item) => item.product.identifier === "loryane.premium.yearly"
-  );
 
   return (
     <ScreenContainer>
@@ -189,36 +249,38 @@ export default function PremiumScreen() {
           <ThemedView style={styles.card}>
             <ThemedText style={styles.sectionTitle}>Choisis ton rythme</ThemedText>
 
-            {hasAccount === null ? (
+            {loading ? (
               <ThemedText style={styles.heroText}>Chargement des offres…</ThemedText>
-            ) : !hasAccount ? (
-              <>
-                <ThemedText style={styles.heroText}>
-                  Connecte-toi ou crée un compte avant de choisir une formule. Cela permet de
-                  rattacher correctement ton achat à ton compte Loryane.
-                </ThemedText>
-                <SecondaryButton
-                  label="Créer un compte / Se connecter"
-                  onPress={() => navigation.navigate("Profil", { screen: "Auth" })}
-                />
-              </>
             ) : (
               <>
                 <SecondaryButton
-                  label={`Formule mensuelle — ${monthly?.product.priceString ?? "indisponible"}`}
-                  onPress={() => handleSubscribe("loryane.premium.monthly")}
-                  disabled={!monthly || loading || activeAction !== null}
-                  loading={activeAction === "loryane.premium.monthly"}
+                  label={Platform.OS === "android"
+                    ? `Formule mensuelle — ${monthlyOffer
+                      ? `${monthlyOffer.trialDays ? "7 jours gratuits, puis " : ""}${monthlyOffer.priceLabel}`
+                      : "indisponible"}`
+                    : `Formule mensuelle — ${monthly?.product.priceString ?? "indisponible"}`}
+                  onPress={() => handleSubscribe(PACKAGE_TYPE.MONTHLY)}
+                  disabled={!monthly || (Platform.OS === "android" && !monthlyOffer) || loading || activeAction !== null}
+                  loading={activeAction === PACKAGE_TYPE.MONTHLY}
                 />
+                {monthlyOffer && (
+                  <ThemedText style={styles.legalNote}>{monthlyOffer.terms}</ThemedText>
+                )}
                 <SecondaryButton
-                  label={`Formule annuelle — ${yearly?.product.priceString ?? "indisponible"}`}
-                  onPress={() => handleSubscribe("loryane.premium.yearly")}
-                  disabled={!yearly || loading || activeAction !== null}
-                  loading={activeAction === "loryane.premium.yearly"}
+                  label={Platform.OS === "android"
+                    ? `Formule annuelle — ${yearlyOffer
+                      ? `${yearlyOffer.trialDays ? "7 jours gratuits, puis " : ""}${yearlyOffer.priceLabel}`
+                      : "indisponible"}`
+                    : `Formule annuelle — ${yearly?.product.priceString ?? "indisponible"}`}
+                  onPress={() => handleSubscribe(PACKAGE_TYPE.ANNUAL)}
+                  disabled={!yearly || (Platform.OS === "android" && !yearlyOffer) || loading || activeAction !== null}
+                  loading={activeAction === PACKAGE_TYPE.ANNUAL}
                 />
+                {yearlyOffer && (
+                  <ThemedText style={styles.legalNote}>{yearlyOffer.terms}</ThemedText>
+                )}
                 <ThemedText style={styles.legalNote}>
-                  Prix affichés par l’App Store. L’abonnement est renouvelé automatiquement sauf
-                  résiliation depuis les réglages Apple. Les conditions Apple s’appliquent.
+                  {subscriptionTerms}
                 </ThemedText>
                 <SecondaryButton
                   label="Restaurer mes achats"
@@ -226,6 +288,21 @@ export default function PremiumScreen() {
                   disabled={loading || activeAction !== null}
                   loading={activeAction === "restore"}
                 />
+                {!hasAccount && (
+                  <>
+                    <ThemedText style={styles.legalNote}>
+                      Aucun compte n’est nécessaire pour t’abonner. Si tu le souhaites, crée un
+                      compte Loryane, à tout moment, pour y rattacher ton abonnement.
+                      Si nécessaire, utilise ensuite « Restaurer mes achats ».
+                      Les favoris et l’historique restent enregistrés sur cet appareil.
+                    </ThemedText>
+                    <SecondaryButton
+                      label="Créer un compte (facultatif)"
+                      onPress={() => navigation.navigate("Profil", { screen: "Auth" })}
+                      disabled={activeAction !== null}
+                    />
+                  </>
+                )}
               </>
             )}
           </ThemedView>

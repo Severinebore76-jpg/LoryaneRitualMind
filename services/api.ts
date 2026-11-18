@@ -150,6 +150,21 @@ export async function register(
   return assertAuthResponse(response);
 }
 
+export async function requestPasswordReset(email: string): Promise<string> {
+  const response = await request<unknown>("/auth/forgot-password", {
+    method: "POST",
+    body: JSON.stringify({ email: email.trim().toLowerCase() }),
+  });
+  if (
+    !isRecord(response) ||
+    typeof response.message !== "string" ||
+    !response.message.trim()
+  ) {
+    throw new ApiError("Réponse du service de récupération invalide. Réessayez.", 502);
+  }
+  return response.message;
+}
+
 export async function getCurrentProfile(): Promise<AuthenticatedUser> {
   return assertUser(
     await request<unknown>("/auth/profile", { authenticated: true })
@@ -180,10 +195,4 @@ export function deleteProfile(): Promise<void> {
 
 export function getTodayMessage(): Promise<DailyContent> {
   return request<DailyContent>("/messages/today");
-}
-
-export function getTodayRitual(): Promise<TodayRitualResponse> {
-  return request<TodayRitualResponse>("/rituals/today/premium", {
-    authenticated: true,
-  });
 }

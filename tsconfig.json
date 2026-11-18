@@ -12,8 +12,13 @@
     "allowSyntheticDefaultImports": true,
     "forceConsistentCasingInFileNames": true,
     "noEmit": true,
-    "lib": ["DOM", "ESNext"],
-    "types": ["react-native"]
+    "lib": [
+      "DOM",
+      "ESNext"
+    ],
+    "types": [
+      "react-native"
+    ]
   },
   "include": [
     "**/*.ts",
@@ -26,6 +31,8 @@
     "node_modules",
     "babel.config.js",
     "metro.config.js",
-    "jest.config.js"
+    "jest.config.js",
+    "navigation/* 2.tsx",
+    "screens/* 2.tsx"
   ]
 }

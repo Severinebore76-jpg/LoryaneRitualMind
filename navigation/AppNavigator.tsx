@@ -13,6 +13,7 @@ import SubscriptionPolicyScreen from "../screens/CGV/SubscriptionPolicyScreen";
 import ConfidentialityScreen from "../screens/Confidentiality/ConfidentialityScreen";
 import DataPolicyScreen from "../screens/Data/DataPolicyScreen";
 import FavoritesScreen from "../screens/FavoritesScreen";
+import ForgotPasswordScreen from "../screens/ForgotPasswordScreen";
 import HistoryScreen from "../screens/HistoryScreen";
 import HomeScreen from "../screens/HomeScreen";
 import LegalScreen from "../screens/Legal/LegalScreen";
@@ -76,6 +77,11 @@ function ProfileStack() {
       <Stack.Screen
         name="Auth"
         component={AuthScreen}
+        options={{ headerShown: false }}
+      />
+      <Stack.Screen
+        name="ForgotPassword"
+        component={ForgotPasswordScreen}
         options={{ headerShown: false }}
       />
     </Stack.Navigator>

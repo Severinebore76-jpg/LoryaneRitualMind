@@ -4,8 +4,6 @@ import http from "node:http";
 import test from "node:test";
 import { createRequire } from "node:module";
 
-const { version: serviceVersion } = createRequire(import.meta.url)("../package.json");
-
 import { loadEnvironment } from "../config/env.js";
 import User from "../models/User.js";
 import {
@@ -19,6 +17,8 @@ import {
 } from "../utils/accountValidation.js";
 import { getParisCalendarDate } from "../utils/parisDate.js";
 import { isEntitlementActive } from "../services/revenueCat.js";
+
+const { version: serviceVersion } = createRequire(import.meta.url)("../package.json");
 
 test("la configuration refuse les secrets absents ou trop courts", () => {
   assert.throws(() => loadEnvironment({}), /MONGO_URI/);

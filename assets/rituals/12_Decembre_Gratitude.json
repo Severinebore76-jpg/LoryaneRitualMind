@@ -1,0 +1,250 @@
+[
+  {
+    "day": 1,
+    "message": "La transformation commence par l’acceptation.",
+    "ritual": "Diffuse du patchouli, tiens ton obsidienne et observe ce qui se présente sans juger.",
+    "stone": "Obsidienne",
+    "essential_oil": "Patchouli",
+    "symbol": "🜂"
+  },
+  {
+    "day": 2,
+    "message": "Ce que tu laisses mourir libère l’essentiel.",
+    "ritual": "Respire le cyprès, garde ton jaspe rouge sur le cœur et accueille le changement.",
+    "stone": "Jaspe rouge",
+    "essential_oil": "Cyprès",
+    "symbol": "⚖︎"
+  },
+  {
+    "day": 3,
+    "message": "La fin révèle ce qui compte vraiment.",
+    "ritual": "Diffuse de l’encens, tiens ton œil de tigre et pose un regard lucide sur ton parcours.",
+    "stone": "Œil de tigre",
+    "essential_oil": "Encens",
+    "symbol": "✦"
+  },
+  {
+    "day": 4,
+    "message": "Changer, c’est s’alléger.",
+    "ritual": "Respire le romarin, garde ta malachite dans la main et ressens la libération.",
+    "stone": "Malachite",
+    "essential_oil": "Romarin",
+    "symbol": "☽"
+  },
+  {
+    "day": 5,
+    "message": "Ce que tu accueilles se transforme.",
+    "ritual": "Diffuse du bois de cèdre, tiens ton grenat et relâche le contrôle.",
+    "stone": "Grenat",
+    "essential_oil": "Bois de cèdre",
+    "symbol": "🜂"
+  },
+  {
+    "day": 6,
+    "message": "La transformation demande du courage, pas de force.",
+    "ritual": "Respire le patchouli, garde ton obsidienne sur le plexus et ralentis.",
+    "stone": "Obsidienne",
+    "essential_oil": "Patchouli",
+    "symbol": "⚖︎"
+  },
+  {
+    "day": 7,
+    "message": "Lâcher le contrôle ouvre l’espace intérieur.",
+    "ritual": "Diffuse du cyprès, tiens ton œil de tigre et ferme les yeux lentement.",
+    "stone": "Œil de tigre",
+    "essential_oil": "Cyprès",
+    "symbol": "✦"
+  },
+  {
+    "day": 8,
+    "message": "Le feu intérieur purifie.",
+    "ritual": "Respire le gingembre, garde ton jaspe rouge et ressens l’énergie circuler.",
+    "stone": "Jaspe rouge",
+    "essential_oil": "Gingembre",
+    "symbol": "☽"
+  },
+  {
+    "day": 9,
+    "message": "Toute fin commence par une intention.",
+    "ritual": "Diffuse du romarin, tiens ta malachite et formule une phrase de clôture.",
+    "stone": "Malachite",
+    "essential_oil": "Romarin",
+    "symbol": "🜂"
+  },
+  {
+    "day": 10,
+    "message": "Ce que tu traverses te façonne.",
+    "ritual": "Respire le bois de cèdre, garde ton grenat sur le cœur et observe ton souffle.",
+    "stone": "Grenat",
+    "essential_oil": "Bois de cèdre",
+    "symbol": "⚖︎"
+  },
+  {
+    "day": 11,
+    "message": "Chaque fin porte une semence.",
+    "ritual": "Diffuse de l’encens, tiens ton obsidienne et remercie le cycle accompli.",
+    "stone": "Obsidienne",
+    "essential_oil": "Encens",
+    "symbol": "✦"
+  },
+  {
+    "day": 12,
+    "message": "Le changement est un mouvement naturel.",
+    "ritual": "Respire le cyprès, garde ton œil de tigre et marche lentement.",
+    "stone": "Œil de tigre",
+    "essential_oil": "Cyprès",
+    "symbol": "☽"
+  },
+  {
+    "day": 13,
+    "message": "Tu peux honorer ce que tu n’es plus.",
+    "ritual": "Diffuse du romarin, tiens ton jaspe rouge et ancre-toi.",
+    "stone": "Jaspe rouge",
+    "essential_oil": "Romarin",
+    "symbol": "🜂"
+  },
+  {
+    "day": 14,
+    "message": "Les racines profondes soutiennent la transformation.",
+    "ritual": "Respire le bois de cèdre, garde ta malachite et ressens ta stabilité.",
+    "stone": "Malachite",
+    "essential_oil": "Bois de cèdre",
+    "symbol": "⚖︎"
+  },
+  {
+    "day": 15,
+    "message": "Transformer, c’est intégrer.",
+    "ritual": "Diffuse du patchouli, tiens ton grenat et observe ce qui a changé.",
+    "stone": "Grenat",
+    "essential_oil": "Patchouli",
+    "symbol": "✦"
+  },
+  {
+    "day": 16,
+    "message": "La mue est une libération.",
+    "ritual": "Respire le cyprès, garde ton obsidienne sur le cœur.",
+    "stone": "Obsidienne",
+    "essential_oil": "Cyprès",
+    "symbol": "☽"
+  },
+  {
+    "day": 17,
+    "message": "Les masques tombent quand l’année s’achève.",
+    "ritual": "Diffuse du gingembre, tiens ton œil de tigre et respire profondément.",
+    "stone": "Œil de tigre",
+    "essential_oil": "Gingembre",
+    "symbol": "🜂"
+  },
+  {
+    "day": 18,
+    "message": "Laisser être transforme plus que l’effort.",
+    "ritual": "Respire l’encens, garde ton jaspe rouge et ferme les yeux.",
+    "stone": "Jaspe rouge",
+    "essential_oil": "Encens",
+    "symbol": "⚖︎"
+  },
+  {
+    "day": 19,
+    "message": "Le feu intérieur éclaire la suite.",
+    "ritual": "Diffuse du romarin, tiens ta malachite et accueille la clarté.",
+    "stone": "Malachite",
+    "essential_oil": "Romarin",
+    "symbol": "✦"
+  },
+  {
+    "day": 20,
+    "message": "Les cycles enseignent la patience.",
+    "ritual": "Respire le bois de cèdre, garde ton grenat et observe ton rythme.",
+    "stone": "Grenat",
+    "essential_oil": "Bois de cèdre",
+    "symbol": "☽"
+  },
+  {
+    "day": 21,
+    "message": "La transformation consciente est un choix.",
+    "ritual": "Diffuse du patchouli, tiens ton obsidienne et formule ton engagement.",
+    "stone": "Obsidienne",
+    "essential_oil": "Patchouli",
+    "symbol": "🜂"
+  },
+  {
+    "day": 22,
+    "message": "Le changement réécrit l’essentiel.",
+    "ritual": "Respire le cyprès, garde ton œil de tigre sur le plexus.",
+    "stone": "Œil de tigre",
+    "essential_oil": "Cyprès",
+    "symbol": "⚖︎"
+  },
+  {
+    "day": 23,
+    "message": "Devenir soi ne retire rien.",
+    "ritual": "Diffuse de l’encens, tiens ton jaspe rouge et reste immobile.",
+    "stone": "Jaspe rouge",
+    "essential_oil": "Encens",
+    "symbol": "✦"
+  },
+  {
+    "day": 24,
+    "message": "Le lâcher-prise est une alchimie intérieure.",
+    "ritual": "Respire le gingembre, garde ta malachite et souris au présent.",
+    "stone": "Malachite",
+    "essential_oil": "Gingembre",
+    "symbol": "☽"
+  },
+  {
+    "day": 25,
+    "message": "La transformation s’ancre dans la douceur.",
+    "ritual": "Diffuse du bois de cèdre, tiens ton grenat et respire lentement.",
+    "stone": "Grenat",
+    "essential_oil": "Bois de cèdre",
+    "symbol": "🜂"
+  },
+  {
+    "day": 26,
+    "message": "Ce qui brûle éclaire la suite.",
+    "ritual": "Respire le patchouli, garde ton obsidienne dans la main.",
+    "stone": "Obsidienne",
+    "essential_oil": "Patchouli",
+    "symbol": "⚖︎"
+  },
+  {
+    "day": 27,
+    "message": "L’intérieur précède toujours l’extérieur.",
+    "ritual": "Diffuse du romarin, tiens ton œil de tigre et écris une intention.",
+    "stone": "Œil de tigre",
+    "essential_oil": "Romarin",
+    "symbol": "✦"
+  },
+  {
+    "day": 28,
+    "message": "Le feu du cœur purifie sans détruire.",
+    "ritual": "Respire le cyprès, garde ton jaspe rouge et ressens la chaleur.",
+    "stone": "Jaspe rouge",
+    "essential_oil": "Cyprès",
+    "symbol": "☽"
+  },
+  {
+    "day": 29,
+    "message": "La transformation rend plus juste.",
+    "ritual": "Prends un temps de silence et remercie intérieurement l’année écoulée.",
+    "stone": "Malachite",
+    "essential_oil": "Gingembre",
+    "symbol": "🜂"
+  },
+  {
+    "day": 30,
+    "message": "Ce qui se clôt nourrit l’avenir.",
+    "ritual": "Respire l’encens, garde ton grenat et honore ce chemin.",
+    "stone": "Grenat",
+    "essential_oil": "Encens",
+    "symbol": "⚖︎"
+  },
+  {
+    "day": 31,
+    "message": "L’année s’achève, l’essentiel demeure.",
+    "ritual": "Diffuse du bois de cèdre, tiens ton obsidienne et remercie ce cycle.",
+    "stone": "Obsidienne",
+    "essential_oil": "Bois de cèdre",
+    "symbol": "✦"
+  }
+]

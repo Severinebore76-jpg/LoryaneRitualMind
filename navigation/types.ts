@@ -20,6 +20,7 @@ export type ProfileStackParamList = {
   Billing: undefined;
   Subscription: undefined;
   Auth: { mode?: "auth" | "edit" } | undefined;
+  ForgotPassword: { email?: string } | undefined;
 };
 
 export type RootTabParamList = {
