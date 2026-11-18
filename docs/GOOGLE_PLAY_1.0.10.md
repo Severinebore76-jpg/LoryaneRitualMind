@@ -62,3 +62,18 @@ eas build --platform android --profile production
 ```
 
 Cette commande compile le code local avec le projet Expo existant. Réutiliser la signature Android existante ; ne pas créer une nouvelle clé ni déclencher un build iOS. Conserver l'URL du build et vérifier son code de version avant import dans Google Play.
+
+## Suite du 18 novembre 2026
+
+- Séverine a lancé la commande dans son terminal VS Code.
+- Build Android : `0d2e4d20-390d-4824-9d2d-65db83911c11` — [suivi Expo](https://expo.dev/accounts/loryane/projects/Loryane-Ritual-Mind/builds/0d2e4d20-390d-4824-9d2d-65db83911c11).
+- Expo confirme le commit `b55cb0e`, le profil production et la version **1.0.10 (6)**. La clé de signature Android existante a été réutilisée.
+- Le projet a été téléversé. Le build attend dans la file gratuite Expo ; aucun résultat natif n'est encore disponible au moment de cette note.
+- Conditions IARC acceptées après l'accord explicite de Séverine. Nouveau questionnaire terminé et enregistré dans Google Play : contenu en ligne contrôlé, pas de communication entre utilisateurs ni de contenu sensible, achats intégrés sans récompenses aléatoires. Classification Europe : PEGI 3, achats intégrés. Modification prête pour l'examen, non encore examinée par Google.
+- Sécurité des données : l'adresse e-mail est déclarée facultative avec le compte optionnel. La finalité Analyse de l'historique des achats a été ajoutée conformément à la documentation RevenueCat. Ces modifications sont enregistrées dans la vue d'ensemble de publication.
+- La page publique `https://loryane.com/confidentialite` a été lue. Les paragraphes Ritual Mind/RevenueCat décrivent en partie un futur compte central et un rattachement OAuth qui ne correspondent pas à la version mobile autonome 1.0.10. La page reste accessible mais nécessite une clarification avant utilisation comme politique dédiée à cette version.
+- Le dépôt public `Severinebore76-jpg/loryane-privacy` contient un texte de décembre 2025 ; son URL GitHub Pages habituelle renvoie 404. Aucun déploiement n'a été déclenché.
+- Une proposition de politique dédiée, limitée aux comportements vérifiés dans le code 1.0.10, est préparée dans `PRIVACY_PUBLIC_1.0.10.html` et sa version texte. Aucun remplacement de la politique publique n'a été effectué.
+- Les adresses des testeurs n'ont pas été modifiées.
+
+Référence sur l'historique des achats RevenueCat : https://www.revenuecat.com/docs/platform-resources/google-platform-resources/google-plays-data-safety
