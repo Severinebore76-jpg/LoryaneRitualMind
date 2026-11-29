@@ -1,0 +1,712 @@
+{
+  "id": "C72",
+  "title": "Retrouver un rythme à soi",
+  "questions": [
+    {
+      "id": "C72-Q01",
+      "day": 1,
+      "text": "En pensant au rythme qui me convient aujourd'hui, quelle impression vous vient en premier ?",
+      "options": [
+        {
+          "id": "C72-Q01-A",
+          "label": "Une sensation d'espace quand je pense au rythme qui me convient",
+          "type": "RESSENTI",
+          "orientation": "SATISFACTION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En retrouvant un moment où tu avais de la place pour toi,"
+        },
+        {
+          "id": "C72-Q01-B",
+          "label": "De l'hésitation face à la comparaison avec le tempo des autres",
+          "type": "RESSENTI",
+          "orientation": "HÉSITATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir d’un instant où tu hésitais,"
+        },
+        {
+          "id": "C72-Q01-C",
+          "label": "Un intérêt tranquille pour une cadence qui respecte mes choix",
+          "type": "RESSENTI",
+          "orientation": "APAISEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En revenant à ce qui t’a intéressée,"
+        },
+        {
+          "id": "C72-Q01-D",
+          "label": "Aucune impression très nette aujourd'hui",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir de ce que tu peux observer ici,"
+        }
+      ]
+    },
+    {
+      "id": "C72-Q02",
+      "day": 1,
+      "text": "De quoi auriez-vous envie pour aborder plus sereinement le rythme qui me convient ?",
+      "options": [
+        {
+          "id": "C72-Q02-A",
+          "label": "M'accorder de ne rien ajouter à mes obligations liées au rythme qui me convient",
+          "type": "INTENTION",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "une obligation qui peut attendre."
+        },
+        {
+          "id": "C72-Q02-B",
+          "label": "Distinguer une seule priorité dans le rythme qui me convient",
+          "type": "INTENTION",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "la seule priorité à laquelle tu tiens."
+        },
+        {
+          "id": "C72-Q02-C",
+          "label": "Choisir une seule petite étape à propos du rythme qui me convient",
+          "type": "INTENTION",
+          "orientation": "PETIT_PAS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "PETIT_PAS",
+          "practiceCue": "la prochaine petite étape à ta portée."
+        },
+        {
+          "id": "C72-Q02-D",
+          "label": "Retrouver un repère concret autour du rythme qui me convient",
+          "type": "INTENTION",
+          "orientation": "ANCRAGE",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "ANCRAGE",
+          "practiceCue": "un repère concret, tout près de toi."
+        }
+      ]
+    },
+    {
+      "id": "C72-Q03",
+      "day": 1,
+      "text": "Quelle forme de pause vous conviendrait pour explorer le rythme qui me convient ?",
+      "options": [
+        {
+          "id": "C72-Q03-A",
+          "label": "Rester en silence un instant en pensant au rythme qui me convient",
+          "type": "PRÉFÉRENCE",
+          "orientation": "SILENCE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "nomme intérieurement"
+        },
+        {
+          "id": "C72-Q03-B",
+          "label": "Écrire quelques mots sur le rythme qui me convient",
+          "type": "PRÉFÉRENCE",
+          "orientation": "ÉCRITURE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "trace sur le papier quelques mots qui évoquent"
+        },
+        {
+          "id": "C72-Q03-C",
+          "label": "Faire un mouvement doux autour du geste « ajuster mes horaires quand c'est possible », si cela me convient",
+          "type": "PRÉFÉRENCE",
+          "orientation": "MOUVEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "esquisse un mouvement, réel ou imaginé, qui représente"
+        },
+        {
+          "id": "C72-Q03-D",
+          "label": "Observer un détail lié à une cadence qui respecte mes choix, sans consigne physique",
+          "type": "PRÉFÉRENCE",
+          "orientation": "OBSERVATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "cherche du regard un détail qui évoque"
+        }
+      ]
+    },
+    {
+      "id": "C72-Q04",
+      "day": 2,
+      "text": "À quel moment de la journée remarquez-vous le plus la comparaison avec le tempo des autres ?",
+      "options": [
+        {
+          "id": "C72-Q04-A",
+          "label": "Au début de ma journée",
+          "type": "CONTEXTE",
+          "orientation": "DÉBUT DE JOURNÉE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En revenant au début de ta journée,"
+        },
+        {
+          "id": "C72-Q04-B",
+          "label": "Lorsque je remarque la comparaison avec le tempo des autres",
+          "type": "CONTEXTE",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "En repensant au moment où la difficulté se manifeste,"
+        },
+        {
+          "id": "C72-Q04-C",
+          "label": "Lors d'un changement d'activité",
+          "type": "CONTEXTE",
+          "orientation": "TRANSITION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Au passage entre deux activités,"
+        },
+        {
+          "id": "C72-Q04-D",
+          "label": "À aucun moment précis que je puisse nommer",
+          "type": "CONTEXTE",
+          "orientation": "ABSENCE DE REPÈRE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En partant de ce qui se passe ici,"
+        }
+      ]
+    },
+    {
+      "id": "C72-Q05",
+      "day": 2,
+      "text": "Quel contexte influence le plus votre rapport au rythme qui me convient aujourd'hui ?",
+      "options": [
+        {
+          "id": "C72-Q05-A",
+          "label": "Les contraintes du jour laissent peu d'espace au rythme qui me convient",
+          "type": "CONTEXTE",
+          "orientation": "CONTRAINTES",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "cherche où desserrer une contrainte."
+        },
+        {
+          "id": "C72-Q05-B",
+          "label": "Je peux trouver un petit moment pour une cadence qui respecte mes choix",
+          "type": "CONTEXTE",
+          "orientation": "MOMENT DISPONIBLE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "délimite un petit moment déjà disponible."
+        },
+        {
+          "id": "C72-Q05-C",
+          "label": "Les échanges avec mon entourage influencent le rythme qui me convient",
+          "type": "CONTEXTE",
+          "orientation": "RELATIONS",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "reprends un échange qui a influencé ta journée."
+        },
+        {
+          "id": "C72-Q05-D",
+          "label": "Je ne repère pas de circonstance particulière aujourd'hui",
+          "type": "CONTEXTE",
+          "orientation": "ABSENCE DE REPÈRE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "choisis librement une scène ordinaire."
+        }
+      ]
+    },
+    {
+      "id": "C72-Q06",
+      "day": 2,
+      "text": "Face à la comparaison avec le tempo des autres, que souhaiteriez-vous vous offrir, sans obligation ?",
+      "options": [
+        {
+          "id": "C72-Q06-A",
+          "label": "Me parler avec davantage de douceur face à la comparaison avec le tempo des autres",
+          "type": "INTENTION",
+          "orientation": "DOUCEUR",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "DOUCEUR",
+          "practiceCue": "Essaie des mots plus doux à ton égard."
+        },
+        {
+          "id": "C72-Q06-B",
+          "label": "Donner une direction choisie au geste « ajuster mes horaires quand c'est possible »",
+          "type": "INTENTION",
+          "orientation": "CLARTÉ",
+          "source": "REGLE_LEXICALE_PROPOSEE",
+          "family": "CLARTÉ",
+          "practiceCue": "Choisis un cap pour la suite du geste."
+        },
+        {
+          "id": "C72-Q06-C",
+          "label": "Prendre le temps d'apprécier une cadence qui respecte mes choix",
+          "type": "INTENTION",
+          "orientation": "SAVOURER",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "SAVOURER",
+          "practiceCue": "Attarde-toi sur un détail qui te plaît."
+        },
+        {
+          "id": "C72-Q06-D",
+          "label": "Choisir une pause tranquille malgré la comparaison avec le tempo des autres",
+          "type": "INTENTION",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "Mets une demande en attente le temps d’une pause."
+        }
+      ]
+    },
+    {
+      "id": "C72-Q07",
+      "day": 3,
+      "text": "Quel détail concret avez-vous remarqué en observant le rythme qui me convient ?",
+      "options": [
+        {
+          "id": "C72-Q07-A",
+          "label": "Un élément agréable lié à une cadence qui respecte mes choix",
+          "type": "RESSENTI",
+          "orientation": "SATISFACTION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En revenant au détail qui t’a plu,"
+        },
+        {
+          "id": "C72-Q07-B",
+          "label": "Une difficulté concrète autour de la comparaison avec le tempo des autres",
+          "type": "RESSENTI",
+          "orientation": "DIFFICULTÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À l’endroit précis où tu as rencontré une difficulté,"
+        },
+        {
+          "id": "C72-Q07-C",
+          "label": "Une possibilité simple de ajuster mes horaires quand c'est possible",
+          "type": "RESSENTI",
+          "orientation": "ÉLAN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir d’une possibilité que tu as entrevue,"
+        },
+        {
+          "id": "C72-Q07-D",
+          "label": "Je n'ai pas repéré de détail particulier",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En découvrant ce qui se présente maintenant,"
+        }
+      ]
+    },
+    {
+      "id": "C72-Q08",
+      "day": 3,
+      "text": "Si vous pouviez ajuster un détail lié à la comparaison avec le tempo des autres, que souhaiteriez-vous favoriser ?",
+      "options": [
+        {
+          "id": "C72-Q08-A",
+          "label": "Faire de la place à une idée plus claire à propos de la comparaison avec le tempo des autres",
+          "type": "INTENTION",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "l’idée que tu voudrais éclaircir."
+        },
+        {
+          "id": "C72-Q08-B",
+          "label": "Essayer une petite action en lien avec « ajuster mes horaires quand c'est possible »",
+          "type": "INTENTION",
+          "orientation": "PETIT_PAS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "PETIT_PAS",
+          "practiceCue": "une action minuscule à essayer."
+        },
+        {
+          "id": "C72-Q08-C",
+          "label": "Revenir à un point d'appui face à la comparaison avec le tempo des autres",
+          "type": "INTENTION",
+          "orientation": "ANCRAGE",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "ANCRAGE",
+          "practiceCue": "un point d’appui facile à retrouver."
+        },
+        {
+          "id": "C72-Q08-D",
+          "label": "Préserver une vraie pause lorsque je pense à la comparaison avec le tempo des autres",
+          "type": "INTENTION",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "un temps à garder libre."
+        }
+      ]
+    },
+    {
+      "id": "C72-Q09",
+      "day": 3,
+      "text": "Pour mettre à l’essai le geste « ajuster mes horaires quand c'est possible », quelle façon de pratiquer choisiriez-vous ?",
+      "options": [
+        {
+          "id": "C72-Q09-A",
+          "label": "Rester en silence un instant en pensant au rythme qui me convient",
+          "type": "PRÉFÉRENCE",
+          "orientation": "SILENCE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "nomme en silence",
+          "practiceFormat": "SILENCE"
+        },
+        {
+          "id": "C72-Q09-B",
+          "label": "Écrire quelques mots sur le rythme qui me convient",
+          "type": "PRÉFÉRENCE",
+          "orientation": "ÉCRITURE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "décris en quelques mots sur une feuille",
+          "practiceFormat": "ÉCRITURE"
+        },
+        {
+          "id": "C72-Q09-C",
+          "label": "Faire un mouvement doux autour du geste « ajuster mes horaires quand c'est possible », si cela me convient",
+          "type": "PRÉFÉRENCE",
+          "orientation": "MOUVEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "évoque par un geste très simple, même imaginé,",
+          "practiceFormat": "MOUVEMENT"
+        },
+        {
+          "id": "C72-Q09-D",
+          "label": "Observer un détail lié à une cadence qui respecte mes choix, sans consigne physique",
+          "type": "PRÉFÉRENCE",
+          "orientation": "OBSERVATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "cherche dans ce qui t’entoure un signe qui évoque",
+          "practiceFormat": "OBSERVATION"
+        }
+      ]
+    },
+    {
+      "id": "C72-Q10",
+      "day": 4,
+      "text": "Depuis le début de ce cycle, quel constat faites-vous sur le rythme qui me convient, même sans changement ?",
+      "options": [
+        {
+          "id": "C72-Q10-A",
+          "label": "J'ai remarqué une nuance nouvelle autour du rythme qui me convient",
+          "type": "RESSENTI",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "Pour explorer la nuance que tu as aperçue,"
+        },
+        {
+          "id": "C72-Q10-B",
+          "label": "Mon rapport à la comparaison avec le tempo des autres me paraît semblable",
+          "type": "RESSENTI",
+          "orientation": "HÉSITATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Pour revoir un détail qui te semble familier,"
+        },
+        {
+          "id": "C72-Q10-C",
+          "label": "J'ai surtout prêté attention à une cadence qui respecte mes choix",
+          "type": "RESSENTI",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "Pour revenir à ce qui a retenu ton attention,"
+        },
+        {
+          "id": "C72-Q10-D",
+          "label": "Je ne distingue aucun changement particulier",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Pour découvrir ce que cet instant peut t’apporter,"
+        }
+      ]
+    },
+    {
+      "id": "C72-Q11",
+      "day": 4,
+      "text": "Quel cadre rendrait le geste « ajuster mes horaires quand c'est possible » plus facile à envisager librement ?",
+      "options": [
+        {
+          "id": "C72-Q11-A",
+          "label": "Un lieu familier me permettrait de ajuster mes horaires quand c'est possible",
+          "type": "PRÉFÉRENCE",
+          "orientation": "CADRE FAMILIER",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "choisis un repère dans un lieu familier."
+        },
+        {
+          "id": "C72-Q11-B",
+          "label": "Un moment seul me conviendrait pour explorer le rythme qui me convient",
+          "type": "PRÉFÉRENCE",
+          "orientation": "SOLITUDE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "garde ce moment pour toi seule."
+        },
+        {
+          "id": "C72-Q11-C",
+          "label": "Une activité partagée pourrait accompagner une cadence qui respecte mes choix",
+          "type": "PRÉFÉRENCE",
+          "orientation": "PARTAGE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "imagine comment partager ce geste avec quelqu’un."
+        },
+        {
+          "id": "C72-Q11-D",
+          "label": "Je ne sais pas encore quel cadre choisir pour le rythme qui me convient",
+          "type": "PRÉFÉRENCE",
+          "orientation": "INDÉCISE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "essaie depuis l’endroit où tu te trouves."
+        }
+      ]
+    },
+    {
+      "id": "C72-Q12",
+      "day": 4,
+      "text": "Quelle durée vous conviendrait pour une parenthèse autour du rythme qui me convient ?",
+      "options": [
+        {
+          "id": "C72-Q12-A",
+          "label": "3 minutes pour un moment choisi autour du rythme qui me convient",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 3 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Fais un seul essai et retiens le premier détail remarqué."
+        },
+        {
+          "id": "C72-Q12-B",
+          "label": "5 minutes pour un moment choisi autour du rythme qui me convient",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 5 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Essaie le geste, marque une pause et retrouve le détail qui t’est resté."
+        },
+        {
+          "id": "C72-Q12-C",
+          "label": "8 minutes pour un moment choisi autour du rythme qui me convient",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 8 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Reprends le geste en changeant un détail. Observe la différence entre les deux essais."
+        },
+        {
+          "id": "C72-Q12-D",
+          "label": "12 minutes pour un moment choisi autour du rythme qui me convient",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 12 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Explore deux façons de faire. Reviens à celle qui te convient et prends le temps de la refaire."
+        }
+      ]
+    },
+    {
+      "id": "C72-Q13",
+      "day": 5,
+      "text": "À l'issue de ces cinq jours, comment décririez-vous votre rapport au rythme qui me convient ?",
+      "options": [
+        {
+          "id": "C72-Q13-A",
+          "label": "J'observe plus facilement quelques détails du rythme qui me convient",
+          "type": "RESSENTI",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "À partir d’un détail que tu repères plus facilement,"
+        },
+        {
+          "id": "C72-Q13-B",
+          "label": "Je garde une hésitation concernant la comparaison avec le tempo des autres",
+          "type": "RESSENTI",
+          "orientation": "HÉSITATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En laissant ouverte la question qui te fait hésiter,"
+        },
+        {
+          "id": "C72-Q13-C",
+          "label": "J'ai envie de préserver une cadence qui respecte mes choix",
+          "type": "RESSENTI",
+          "orientation": "ÉLAN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En retrouvant ce que tu voudrais préserver,"
+        },
+        {
+          "id": "C72-Q13-D",
+          "label": "Je ne souhaite pas tirer de conclusion pour l'instant",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Avant de quitter cet instant tel qu’il est,"
+        }
+      ]
+    },
+    {
+      "id": "C72-Q14",
+      "day": 5,
+      "text": "Pour prolonger votre réflexion sur le rythme qui me convient, quel besoin souhaitez-vous faire passer en premier ?",
+      "options": [
+        {
+          "id": "C72-Q14-A",
+          "label": "Choisir une seule petite étape à propos du rythme qui me convient",
+          "type": "BESOIN",
+          "orientation": "PETIT_PAS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "PETIT_PAS",
+          "practiceCue": "essaie seulement la première étape."
+        },
+        {
+          "id": "C72-Q14-B",
+          "label": "Retrouver un repère concret autour du rythme qui me convient",
+          "type": "BESOIN",
+          "orientation": "ANCRAGE",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "ANCRAGE",
+          "practiceCue": "reviens à un élément familier autour de toi."
+        },
+        {
+          "id": "C72-Q14-C",
+          "label": "M'accorder de ne rien ajouter à mes obligations liées au rythme qui me convient",
+          "type": "BESOIN",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "mets de côté une chose que tu allais ajouter."
+        },
+        {
+          "id": "C72-Q14-D",
+          "label": "Distinguer une seule priorité dans le rythme qui me convient",
+          "type": "BESOIN",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "retiens une chose à laquelle consacrer ton attention."
+        }
+      ]
+    },
+    {
+      "id": "C72-Q15",
+      "day": 5,
+      "text": "Quelle intention librement choisie voudriez-vous retenir à propos du rythme qui me convient ?",
+      "options": [
+        {
+          "id": "C72-Q15-A",
+          "label": "J’aimerais choisir une seule petite étape à propos du rythme qui me convient",
+          "type": "INTENTION",
+          "orientation": "PETIT_PAS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "PETIT_PAS",
+          "practiceCue": "Imagine le moment précis où tu reprendras ce geste."
+        },
+        {
+          "id": "C72-Q15-B",
+          "label": "J’aimerais retrouver un repère concret autour du rythme qui me convient",
+          "type": "INTENTION",
+          "orientation": "ANCRAGE",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "ANCRAGE",
+          "practiceCue": "Repère où tu pourras retrouver cet appui."
+        },
+        {
+          "id": "C72-Q15-C",
+          "label": "J’aimerais m'accorder de ne rien ajouter à mes obligations liées au rythme qui me convient",
+          "type": "INTENTION",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "Repère ce qui peut encore attendre à la fin de la pause."
+        },
+        {
+          "id": "C72-Q15-D",
+          "label": "J’aimerais distinguer une seule priorité dans le rythme qui me convient",
+          "type": "INTENTION",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "Donne un nom à ce qui passe en premier."
+        }
+      ]
+    }
+  ],
+  "rituals": [
+    {
+      "id": "C72-ANCRAGE",
+      "family": "ANCRAGE",
+      "practiceId": "ANCRAGE-V02",
+      "title": "L’allure qui m’appartient",
+      "guide": "Fais ou imagine deux mouvements simples à la suite. Règle toi-même la durée de l’intervalle entre eux. Retrouve l’allure qui te semble la plus naturelle."
+    },
+    {
+      "id": "C72-CALME",
+      "family": "CALME",
+      "practiceId": "CALME-V03",
+      "title": "Ma cadence sous les autres",
+      "guide": "Écoute un rythme ambiant, réel ou évoqué. Dessine ensuite un rythme plus personnel du bout d’un doigt. Laisse-les coexister quelques instants."
+    },
+    {
+      "id": "C72-CLARTÉ",
+      "family": "CLARTÉ",
+      "practiceId": "CLARTÉ-V04",
+      "title": "Mon heure favorable",
+      "guide": "Repense à une activité que tu aimes et au moment où elle vient le plus facilement. À quel signe reconnais-tu cette heure favorable dans ta journée ?"
+    },
+    {
+      "id": "C72-REPOS",
+      "family": "REPOS",
+      "practiceId": "REPOS-V05",
+      "title": "Ralentir au bon endroit",
+      "guide": "Parcours mentalement ta journée jusqu’au premier moment où tu aurais aimé lever le pied. Reste un instant à cet endroit et imagine la pause qui aurait convenu."
+    },
+    {
+      "id": "C72-DOUCEUR",
+      "family": "DOUCEUR",
+      "practiceId": "DOUCEUR-V01",
+      "title": "La cadence d’aujourd’hui",
+      "guide": "Compare en pensée deux journées très différentes de ta vie récente. Laquelle ressemble davantage à celle d’aujourd’hui ? Emprunte-lui l’allure qui te paraît juste."
+    },
+    {
+      "id": "C72-SAVOURER",
+      "family": "SAVOURER",
+      "practiceId": "SAVOURER-V02",
+      "title": "Le plaisir d’un rythme familier",
+      "guide": "Retrouve un geste répétitif dont tu aimes la cadence. Rejoue-le lentement, puis à sa vitesse familière. Savoure l’instant où tu reconnais ton rythme."
+    },
+    {
+      "id": "C72-PETIT_PAS",
+      "family": "PETIT_PAS",
+      "practiceId": "PETIT_PAS-V01",
+      "title": "Un repère à mon heure",
+      "guide": "Choisis une activité dont tu peux déplacer légèrement le début. À quelle heure t’y sentirais-tu plus disponible ? Représente-toi son premier geste à ce nouveau moment."
+    }
+  ],
+  "formats": {
+    "ÉCRITURE": "Décris le rythme qui te convient aujourd’hui avec une image ou une comparaison personnelle.",
+    "MOUVEMENT": "Alterne deux gestes simples en réglant toi-même leur cadence.",
+    "OBSERVATION": "Repère un mouvement autour de toi dont l’allure se rapproche de la tienne.",
+    "SILENCE": "Écoute ton rythme intérieur quelques instants à côté du rythme de la pièce."
+  }
+}

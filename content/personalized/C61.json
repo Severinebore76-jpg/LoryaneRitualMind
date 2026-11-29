@@ -1,0 +1,726 @@
+{
+  "id": "C61",
+  "title": "Entretenir un moment agréable",
+  "questions": [
+    {
+      "id": "C61-Q01",
+      "day": 1,
+      "text": "Que remarquez-vous aujourd'hui lorsque vous considérez les moments agréables déjà présents ?",
+      "options": [
+        {
+          "id": "C61-Q01-A",
+          "label": "Une sensation d'espace quand je pense aux moments agréables déjà présents",
+          "type": "RESSENTI",
+          "orientation": "SATISFACTION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En retrouvant un moment où tu avais de la place pour toi,"
+        },
+        {
+          "id": "C61-Q01-B",
+          "label": "De l'hésitation face à la tendance à passer à la suite",
+          "type": "RESSENTI",
+          "orientation": "HÉSITATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir d’un instant où tu hésitais,"
+        },
+        {
+          "id": "C61-Q01-C",
+          "label": "Un intérêt tranquille pour un instant plaisant qui mérite une pause",
+          "type": "RESSENTI",
+          "orientation": "APAISEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En revenant à ce qui t’a intéressée,"
+        },
+        {
+          "id": "C61-Q01-D",
+          "label": "Aucune impression très nette aujourd'hui",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir de ce que tu peux observer ici,"
+        }
+      ]
+    },
+    {
+      "id": "C61-Q02",
+      "day": 1,
+      "text": "Qu'aimeriez-vous vous accorder pour explorer les moments agréables déjà présents à votre rythme ?",
+      "options": [
+        {
+          "id": "C61-Q02-A",
+          "label": "Me donner un moment sans sollicitations autour des moments agréables déjà présents",
+          "type": "INTENTION",
+          "orientation": "CALME",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CALME",
+          "practiceCue": "un moment à l’écart des sollicitations."
+        },
+        {
+          "id": "C61-Q02-B",
+          "label": "Accueillir mes limites avec bienveillance autour des moments agréables déjà présents",
+          "type": "INTENTION",
+          "orientation": "DOUCEUR",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "DOUCEUR",
+          "practiceCue": "une limite à respecter aujourd’hui."
+        },
+        {
+          "id": "C61-Q02-C",
+          "label": "Explorer librement une envie en lien avec un instant plaisant qui mérite une pause",
+          "type": "INTENTION",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "une envie que tu aimerais explorer."
+        },
+        {
+          "id": "C61-Q02-D",
+          "label": "Prolonger doucement le plaisir de un instant plaisant qui mérite une pause",
+          "type": "INTENTION",
+          "orientation": "SAVOURER",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "SAVOURER",
+          "practiceCue": "une sensation agréable à faire durer."
+        }
+      ]
+    },
+    {
+      "id": "C61-Q03",
+      "day": 1,
+      "text": "Si vous aviez un instant pour envisager le geste « prolonger doucement un plaisir simple », quelle pratique choisiriez-vous ?",
+      "options": [
+        {
+          "id": "C61-Q03-A",
+          "label": "Rester en silence un instant en pensant aux moments agréables déjà présents",
+          "type": "PRÉFÉRENCE",
+          "orientation": "SILENCE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "nomme intérieurement"
+        },
+        {
+          "id": "C61-Q03-B",
+          "label": "Écrire quelques mots sur les moments agréables déjà présents",
+          "type": "PRÉFÉRENCE",
+          "orientation": "ÉCRITURE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "trace sur le papier quelques mots qui évoquent"
+        },
+        {
+          "id": "C61-Q03-C",
+          "label": "Faire un mouvement doux autour du geste « prolonger doucement un plaisir simple », si cela me convient",
+          "type": "PRÉFÉRENCE",
+          "orientation": "MOUVEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "esquisse un mouvement, réel ou imaginé, qui représente"
+        },
+        {
+          "id": "C61-Q03-D",
+          "label": "Observer un détail lié à un instant plaisant qui mérite une pause, sans consigne physique",
+          "type": "PRÉFÉRENCE",
+          "orientation": "OBSERVATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "cherche du regard un détail qui évoque"
+        }
+      ]
+    },
+    {
+      "id": "C61-Q04",
+      "day": 2,
+      "text": "À quel moment remarquez-vous plus particulièrement la tendance à passer à la suite ?",
+      "options": [
+        {
+          "id": "C61-Q04-A",
+          "label": "Au début de ma journée",
+          "type": "CONTEXTE",
+          "orientation": "DÉBUT DE JOURNÉE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En revenant au début de ta journée,"
+        },
+        {
+          "id": "C61-Q04-B",
+          "label": "Lorsque je remarque la tendance à passer à la suite",
+          "type": "CONTEXTE",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "En repensant au moment où la difficulté se manifeste,"
+        },
+        {
+          "id": "C61-Q04-C",
+          "label": "Lors d'un changement d'activité",
+          "type": "CONTEXTE",
+          "orientation": "TRANSITION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Au passage entre deux activités,"
+        },
+        {
+          "id": "C61-Q04-D",
+          "label": "À aucun moment précis que je puisse nommer",
+          "type": "CONTEXTE",
+          "orientation": "ABSENCE DE REPÈRE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En partant de ce qui se passe ici,"
+        }
+      ]
+    },
+    {
+      "id": "C61-Q05",
+      "day": 2,
+      "text": "Autour des moments agréables déjà présents, quel élément de votre journée mérite d'être pris en compte ?",
+      "options": [
+        {
+          "id": "C61-Q05-A",
+          "label": "Les contraintes du jour laissent peu d'espace aux moments agréables déjà présents",
+          "type": "CONTEXTE",
+          "orientation": "CONTRAINTES",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "cherche où desserrer une contrainte."
+        },
+        {
+          "id": "C61-Q05-B",
+          "label": "Je peux trouver un petit moment pour un instant plaisant qui mérite une pause",
+          "type": "CONTEXTE",
+          "orientation": "MOMENT DISPONIBLE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "délimite un petit moment déjà disponible."
+        },
+        {
+          "id": "C61-Q05-C",
+          "label": "Les échanges avec mon entourage influencent les moments agréables déjà présents",
+          "type": "CONTEXTE",
+          "orientation": "RELATIONS",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "reprends un échange qui a influencé ta journée."
+        },
+        {
+          "id": "C61-Q05-D",
+          "label": "Je ne repère pas de circonstance particulière aujourd'hui",
+          "type": "CONTEXTE",
+          "orientation": "ABSENCE DE REPÈRE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "choisis librement une scène ordinaire."
+        }
+      ]
+    },
+    {
+      "id": "C61-Q06",
+      "day": 2,
+      "text": "Qu'aimeriez-vous préserver face à la tendance à passer à la suite ?",
+      "options": [
+        {
+          "id": "C61-Q06-A",
+          "label": "M'accorder de ne rien ajouter à mes obligations liées aux moments agréables déjà présents",
+          "type": "INTENTION",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "Laisse une obligation hors de ce moment."
+        },
+        {
+          "id": "C61-Q06-B",
+          "label": "Distinguer une seule priorité dans les moments agréables déjà présents",
+          "type": "INTENTION",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "Choisis une priorité parmi deux possibilités."
+        },
+        {
+          "id": "C61-Q06-C",
+          "label": "Choisir une seule petite étape à propos des moments agréables déjà présents",
+          "type": "INTENTION",
+          "orientation": "PETIT_PAS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "PETIT_PAS",
+          "practiceCue": "Réduis la suite à un premier geste."
+        },
+        {
+          "id": "C61-Q06-D",
+          "label": "Retrouver un repère concret autour des moments agréables déjà présents",
+          "type": "INTENTION",
+          "orientation": "ANCRAGE",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "ANCRAGE",
+          "practiceCue": "Prends un détail du lieu comme point de repère."
+        }
+      ]
+    },
+    {
+      "id": "C61-Q07",
+      "day": 3,
+      "text": "En regardant les moments agréables déjà présents avec un peu de recul, qu'est-ce qui ressort aujourd'hui ?",
+      "options": [
+        {
+          "id": "C61-Q07-A",
+          "label": "Un élément agréable lié à un instant plaisant qui mérite une pause",
+          "type": "RESSENTI",
+          "orientation": "SATISFACTION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En revenant au détail qui t’a plu,"
+        },
+        {
+          "id": "C61-Q07-B",
+          "label": "Une difficulté concrète autour de la tendance à passer à la suite",
+          "type": "RESSENTI",
+          "orientation": "DIFFICULTÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À l’endroit précis où tu as rencontré une difficulté,"
+        },
+        {
+          "id": "C61-Q07-C",
+          "label": "Une possibilité simple de prolonger doucement un plaisir simple",
+          "type": "RESSENTI",
+          "orientation": "SATISFACTION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir d’une possibilité que tu as entrevue,"
+        },
+        {
+          "id": "C61-Q07-D",
+          "label": "Je n'ai pas repéré de détail particulier",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En découvrant ce qui se présente maintenant,"
+        }
+      ]
+    },
+    {
+      "id": "C61-Q08",
+      "day": 3,
+      "text": "Pour faire une place à un instant plaisant qui mérite une pause, qu'aimeriez-vous choisir maintenant ?",
+      "options": [
+        {
+          "id": "C61-Q08-A",
+          "label": "Me parler avec davantage de douceur face à la tendance à passer à la suite",
+          "type": "INTENTION",
+          "orientation": "DOUCEUR",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "DOUCEUR",
+          "practiceCue": "une phrase que tu aimerais entendre aujourd’hui."
+        },
+        {
+          "id": "C61-Q08-B",
+          "label": "Donner une direction choisie au geste « prolonger doucement un plaisir simple »",
+          "type": "INTENTION",
+          "orientation": "SAVOURER",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "SAVOURER",
+          "practiceCue": "la direction que tu veux donner à ce geste."
+        },
+        {
+          "id": "C61-Q08-C",
+          "label": "Prendre le temps d'apprécier un instant plaisant qui mérite une pause",
+          "type": "INTENTION",
+          "orientation": "SAVOURER",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "SAVOURER",
+          "practiceCue": "un détail agréable qui mérite ton attention."
+        },
+        {
+          "id": "C61-Q08-D",
+          "label": "Choisir une pause tranquille malgré la tendance à passer à la suite",
+          "type": "INTENTION",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "une pause dont tu as envie."
+        }
+      ]
+    },
+    {
+      "id": "C61-Q09",
+      "day": 3,
+      "text": "Quel mode d'exploration vous semble le plus agréable autour de un instant plaisant qui mérite une pause ?",
+      "options": [
+        {
+          "id": "C61-Q09-A",
+          "label": "Rester en silence un instant en pensant aux moments agréables déjà présents",
+          "type": "PRÉFÉRENCE",
+          "orientation": "SILENCE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "nomme en silence",
+          "practiceFormat": "SILENCE"
+        },
+        {
+          "id": "C61-Q09-B",
+          "label": "Écrire quelques mots sur les moments agréables déjà présents",
+          "type": "PRÉFÉRENCE",
+          "orientation": "ÉCRITURE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "décris en quelques mots sur une feuille",
+          "practiceFormat": "ÉCRITURE"
+        },
+        {
+          "id": "C61-Q09-C",
+          "label": "Faire un mouvement doux autour du geste « prolonger doucement un plaisir simple », si cela me convient",
+          "type": "PRÉFÉRENCE",
+          "orientation": "MOUVEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "évoque par un geste très simple, même imaginé,",
+          "practiceFormat": "MOUVEMENT"
+        },
+        {
+          "id": "C61-Q09-D",
+          "label": "Observer un détail lié à un instant plaisant qui mérite une pause, sans consigne physique",
+          "type": "PRÉFÉRENCE",
+          "orientation": "OBSERVATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "cherche dans ce qui t’entoure un signe qui évoque",
+          "practiceFormat": "OBSERVATION"
+        }
+      ]
+    },
+    {
+      "id": "C61-Q10",
+      "day": 4,
+      "text": "Quel regard portez-vous aujourd'hui sur la tendance à passer à la suite, sans chercher à mesurer un progrès ?",
+      "options": [
+        {
+          "id": "C61-Q10-A",
+          "label": "J'ai remarqué une nuance nouvelle autour des moments agréables déjà présents",
+          "type": "RESSENTI",
+          "orientation": "SATISFACTION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Pour explorer la nuance que tu as aperçue,"
+        },
+        {
+          "id": "C61-Q10-B",
+          "label": "Mon rapport à la tendance à passer à la suite me paraît semblable",
+          "type": "RESSENTI",
+          "orientation": "HÉSITATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Pour revoir un détail qui te semble familier,"
+        },
+        {
+          "id": "C61-Q10-C",
+          "label": "J'ai surtout prêté attention à un instant plaisant qui mérite une pause",
+          "type": "RESSENTI",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "Pour revenir à ce qui a retenu ton attention,"
+        },
+        {
+          "id": "C61-Q10-D",
+          "label": "Je ne distingue aucun changement particulier",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Pour découvrir ce que cet instant peut t’apporter,"
+        }
+      ]
+    },
+    {
+      "id": "C61-Q11",
+      "day": 4,
+      "text": "Quel environnement vous conviendrait pour vous accorder un instant plaisant qui mérite une pause ?",
+      "options": [
+        {
+          "id": "C61-Q11-A",
+          "label": "Un lieu familier me permettrait de prolonger doucement un plaisir simple",
+          "type": "PRÉFÉRENCE",
+          "orientation": "CADRE FAMILIER",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "choisis un repère dans un lieu familier."
+        },
+        {
+          "id": "C61-Q11-B",
+          "label": "Un moment seul me conviendrait pour explorer les moments agréables déjà présents",
+          "type": "PRÉFÉRENCE",
+          "orientation": "SOLITUDE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "garde ce moment pour toi seule."
+        },
+        {
+          "id": "C61-Q11-C",
+          "label": "Une activité partagée pourrait accompagner un instant plaisant qui mérite une pause",
+          "type": "PRÉFÉRENCE",
+          "orientation": "PARTAGE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "imagine comment partager ce geste avec quelqu’un."
+        },
+        {
+          "id": "C61-Q11-D",
+          "label": "Je ne sais pas encore quel cadre choisir pour les moments agréables déjà présents",
+          "type": "PRÉFÉRENCE",
+          "orientation": "INDÉCISE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "essaie depuis l’endroit où tu te trouves."
+        }
+      ]
+    },
+    {
+      "id": "C61-Q12",
+      "day": 4,
+      "text": "Quel temps pourriez-vous choisir librement pour envisager le geste « prolonger doucement un plaisir simple » ?",
+      "options": [
+        {
+          "id": "C61-Q12-A",
+          "label": "3 minutes pour un moment choisi autour des moments agréables déjà présents",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 3 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Fais un seul essai et retiens le premier détail remarqué."
+        },
+        {
+          "id": "C61-Q12-B",
+          "label": "5 minutes pour un moment choisi autour des moments agréables déjà présents",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 5 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Essaie le geste, marque une pause et retrouve le détail qui t’est resté."
+        },
+        {
+          "id": "C61-Q12-C",
+          "label": "8 minutes pour un moment choisi autour des moments agréables déjà présents",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 8 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Reprends le geste en changeant un détail. Observe la différence entre les deux essais."
+        },
+        {
+          "id": "C61-Q12-D",
+          "label": "12 minutes pour un moment choisi autour des moments agréables déjà présents",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 12 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Explore deux façons de faire. Reviens à celle qui te convient et prends le temps de la refaire."
+        }
+      ]
+    },
+    {
+      "id": "C61-Q13",
+      "day": 5,
+      "text": "Quel regard avez-vous aujourd'hui sur les moments agréables déjà présents, sans vous imposer un résultat ?",
+      "options": [
+        {
+          "id": "C61-Q13-A",
+          "label": "J'observe plus facilement quelques détails des moments agréables déjà présents",
+          "type": "RESSENTI",
+          "orientation": "SATISFACTION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir d’un détail que tu repères plus facilement,"
+        },
+        {
+          "id": "C61-Q13-B",
+          "label": "Je garde une hésitation concernant la tendance à passer à la suite",
+          "type": "RESSENTI",
+          "orientation": "HÉSITATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En laissant ouverte la question qui te fait hésiter,"
+        },
+        {
+          "id": "C61-Q13-C",
+          "label": "J'ai envie de préserver un instant plaisant qui mérite une pause",
+          "type": "RESSENTI",
+          "orientation": "ÉLAN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En retrouvant ce que tu voudrais préserver,"
+        },
+        {
+          "id": "C61-Q13-D",
+          "label": "Je ne souhaite pas tirer de conclusion pour l'instant",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Avant de quitter cet instant tel qu’il est,"
+        }
+      ]
+    },
+    {
+      "id": "C61-Q14",
+      "day": 5,
+      "text": "Que voudriez-vous vous accorder après ces cinq jours consacrés aux moments agréables déjà présents ?",
+      "options": [
+        {
+          "id": "C61-Q14-A",
+          "label": "Explorer librement une envie en lien avec un instant plaisant qui mérite une pause",
+          "type": "INTENTION",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "garde la piste qui te donne envie de poursuivre."
+        },
+        {
+          "id": "C61-Q14-B",
+          "label": "Prolonger doucement le plaisir de un instant plaisant qui mérite une pause",
+          "type": "INTENTION",
+          "orientation": "SAVOURER",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "SAVOURER",
+          "practiceCue": "attarde-toi sur ce que tu goûtes encore."
+        },
+        {
+          "id": "C61-Q14-C",
+          "label": "Me donner un moment sans sollicitations autour des moments agréables déjà présents",
+          "type": "INTENTION",
+          "orientation": "CALME",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CALME",
+          "practiceCue": "éloigne ce qui risque de t’interrompre."
+        },
+        {
+          "id": "C61-Q14-D",
+          "label": "Accueillir mes limites avec bienveillance autour des moments agréables déjà présents",
+          "type": "INTENTION",
+          "orientation": "DOUCEUR",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "DOUCEUR",
+          "practiceCue": "choisis l’endroit où tu souhaites t’arrêter."
+        }
+      ]
+    },
+    {
+      "id": "C61-Q15",
+      "day": 5,
+      "text": "Pour la suite, quelle orientation personnelle vous attire autour des moments agréables déjà présents ?",
+      "options": [
+        {
+          "id": "C61-Q15-A",
+          "label": "J’aimerais explorer librement une envie en lien avec un instant plaisant qui mérite une pause",
+          "type": "INTENTION",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "Choisis ce que tu aimerais découvrir la prochaine fois."
+        },
+        {
+          "id": "C61-Q15-B",
+          "label": "J’aimerais prolonger doucement le plaisir de un instant plaisant qui mérite une pause",
+          "type": "INTENTION",
+          "orientation": "SAVOURER",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "SAVOURER",
+          "practiceCue": "Retrouve le détail qui prolonge ce plaisir."
+        },
+        {
+          "id": "C61-Q15-C",
+          "label": "J’aimerais m’autoriser à me donner un moment sans sollicitations autour des moments agréables déjà présents",
+          "type": "INTENTION",
+          "orientation": "CALME",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CALME",
+          "practiceCue": "Accorde un dernier instant à ce que tu fais pour toi."
+        },
+        {
+          "id": "C61-Q15-D",
+          "label": "J’aimerais accueillir mes limites avec bienveillance autour des moments agréables déjà présents",
+          "type": "INTENTION",
+          "orientation": "DOUCEUR",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "DOUCEUR",
+          "practiceCue": "Garde en mémoire le signe qui t’a indiqué ta limite."
+        }
+      ]
+    }
+  ],
+  "rituals": [
+    {
+      "id": "C61-SAVOURER",
+      "family": "SAVOURER",
+      "practiceId": "SAVOURER-V01",
+      "title": "Rester après le plaisir",
+      "guide": "Reviens à la fin d’un moment agréable. Retrouve la sensation qui était encore là juste après. Prends le temps de la reconnaître avant qu’un autre souvenir arrive."
+    },
+    {
+      "id": "C61-DOUCEUR",
+      "family": "DOUCEUR",
+      "practiceId": "DOUCEUR-V02",
+      "title": "Une joie à ma façon",
+      "guide": "Pense à un petit plaisir bien à toi. Si tu le décrivais à quelqu’un qui t’écoute avec affection, quel détail lui ferais-tu découvrir en premier ?"
+    },
+    {
+      "id": "C61-ANCRAGE",
+      "family": "ANCRAGE",
+      "practiceId": "ANCRAGE-V03",
+      "title": "La sensation à retrouver",
+      "guide": "Dans un souvenir agréable, isole un contact concret, chaleur, fraîcheur ou matière. Cherche une sensation voisine ici. Laisse la ressemblance t’apparaître ou te surprendre."
+    },
+    {
+      "id": "C61-CALME",
+      "family": "CALME",
+      "practiceId": "CALME-V04",
+      "title": "Le souvenir qui s’installe",
+      "guide": "Choisis dans une scène heureuse un détail immobile. Pose-y ton regard intérieur. Laisse le reste de la scène apparaître doucement autour de ce point."
+    },
+    {
+      "id": "C61-ELAN",
+      "family": "ELAN",
+      "practiceId": "ELAN-V05",
+      "title": "Une petite variation du plaisir",
+      "guide": "Imagine retrouver un moment aimé dans un autre lieu ou à une autre heure. Quel détail aimerais-tu garder absolument et lequel aurais-tu plaisir à changer ?"
+    },
+    {
+      "id": "C61-LIEN",
+      "family": "LIEN",
+      "practiceId": "LIEN-V01",
+      "title": "Le plaisir qui circule",
+      "guide": "Retrouve quelque chose de plaisant découvert grâce à une autre personne. Imagine le lui raconter maintenant. Quel détail de ton expérience aimerais-tu lui rendre en retour ?"
+    },
+    {
+      "id": "C61-CLARTÉ",
+      "family": "CLARTÉ",
+      "practiceId": "CLARTÉ-V02",
+      "title": "Ce que j’aimerais retrouver",
+      "guide": "Revois un moment heureux et demande-toi ce qui le rendait possible. Repère une condition accessible aujourd’hui, aussi modeste qu’un peu de lumière ou de disponibilité."
+    },
+    {
+      "id": "C61-PETIT_PAS",
+      "family": "PETIT_PAS",
+      "practiceId": "PETIT_PAS-V05",
+      "title": "La trace du beau moment",
+      "guide": "Choisis un mot ou un petit signe qui te ramènera à un instant plaisant. Associe-le à un détail précis du souvenir en les évoquant ensemble."
+    },
+    {
+      "id": "C61-REPOS",
+      "family": "REPOS",
+      "practiceId": "REPOS-V01",
+      "title": "Le plaisir de s’attarder",
+      "guide": "Replace-toi en pensée à la table, sur le banc ou dans le lieu d’un moment aimé. Imagine qu’on t’y laisse encore un peu de temps. Comment en profiterais-tu ?"
+    }
+  ],
+  "formats": {
+    "ÉCRITURE": "Choisis quelques mots capables de te rendre la saveur d’un moment aimé.",
+    "MOUVEMENT": "Reprends en douceur le geste associé à ce souvenir agréable.",
+    "OBSERVATION": "Regarde mentalement le dernier détail visible de la scène que tu veux garder.",
+    "SILENCE": "Retrouve le fond sonore qui redonnerait vie à ce moment."
+  }
+}

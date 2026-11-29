@@ -21,6 +21,7 @@ import { typography } from "../constants/typography";
 import type { RootTabParamList } from "../navigation/types";
 import { getTodayMessage, type DailyContent } from "../services/api";
 import SymbolDisplay from "../components/SymbolDisplay";
+import SecondaryButton from "../components/ui/buttons/SecondaryButton";
 import PrimaryButton from "../components/ui/buttons/PrimaryButton";
 import { SYMBOLS_MAP } from "../constants/symbols";
 
@@ -176,6 +177,8 @@ export default function HomeScreen() {
             onPress={() => nav.navigate("Rituel")}
             size="md"
           />
+
+          <SecondaryButton label="Mon rituel personnalisé" onPress={() => nav.navigate("Profil", { screen: "Personalized", initial: false })} />
 
           <Text style={styles.footer}>
             🕊️ Prendre un instant pour soi 🕊️

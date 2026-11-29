@@ -1,0 +1,719 @@
+{
+  "id": "C14",
+  "title": "Habiter son espace personnel",
+  "questions": [
+    {
+      "id": "C14-Q01",
+      "day": 1,
+      "text": "Quand vous pensez aux espaces qui m'appartiennent, comment décririez-vous cet instant ?",
+      "options": [
+        {
+          "id": "C14-Q01-A",
+          "label": "Une sensation d'espace quand je pense aux espaces qui m'appartiennent",
+          "type": "RESSENTI",
+          "orientation": "SATISFACTION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En retrouvant un moment où tu avais de la place pour toi,"
+        },
+        {
+          "id": "C14-Q01-B",
+          "label": "De l'hésitation face au manque d'intimité dans mon quotidien",
+          "type": "RESSENTI",
+          "orientation": "HÉSITATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir d’un instant où tu hésitais,"
+        },
+        {
+          "id": "C14-Q01-C",
+          "label": "Un intérêt tranquille pour un coin où je me sens libre",
+          "type": "RESSENTI",
+          "orientation": "APAISEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En revenant à ce qui t’a intéressée,"
+        },
+        {
+          "id": "C14-Q01-D",
+          "label": "Aucune impression très nette aujourd'hui",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir de ce que tu peux observer ici,"
+        }
+      ]
+    },
+    {
+      "id": "C14-Q02",
+      "day": 1,
+      "text": "Quel besoin choisissez-vous d'écouter aujourd'hui à propos des espaces qui m'appartiennent ?",
+      "options": [
+        {
+          "id": "C14-Q02-A",
+          "label": "Faire de la place à une idée plus claire à propos du manque d'intimité dans mon quotidien",
+          "type": "BESOIN",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "l’idée que tu voudrais éclaircir."
+        },
+        {
+          "id": "C14-Q02-B",
+          "label": "Essayer une petite action en lien avec « aménager un repère de confort »",
+          "type": "BESOIN",
+          "orientation": "ANCRAGE",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "ANCRAGE",
+          "practiceCue": "une action minuscule à essayer."
+        },
+        {
+          "id": "C14-Q02-C",
+          "label": "Revenir à un point d'appui face au manque d'intimité dans mon quotidien",
+          "type": "BESOIN",
+          "orientation": "ANCRAGE",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "ANCRAGE",
+          "practiceCue": "un point d’appui facile à retrouver."
+        },
+        {
+          "id": "C14-Q02-D",
+          "label": "Préserver une vraie pause lorsque je pense au manque d'intimité dans mon quotidien",
+          "type": "BESOIN",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "un temps à garder libre."
+        }
+      ]
+    },
+    {
+      "id": "C14-Q03",
+      "day": 1,
+      "text": "Quel format vous donnerait envie d'approcher les espaces qui m'appartiennent sans contrainte ?",
+      "options": [
+        {
+          "id": "C14-Q03-A",
+          "label": "Rester en silence un instant en pensant aux espaces qui m'appartiennent",
+          "type": "PRÉFÉRENCE",
+          "orientation": "SILENCE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "nomme intérieurement"
+        },
+        {
+          "id": "C14-Q03-B",
+          "label": "Écrire quelques mots sur les espaces qui m'appartiennent",
+          "type": "PRÉFÉRENCE",
+          "orientation": "ÉCRITURE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "trace sur le papier quelques mots qui évoquent"
+        },
+        {
+          "id": "C14-Q03-C",
+          "label": "Faire un mouvement doux autour du geste « aménager un repère de confort », si cela me convient",
+          "type": "PRÉFÉRENCE",
+          "orientation": "MOUVEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "esquisse un mouvement, réel ou imaginé, qui représente"
+        },
+        {
+          "id": "C14-Q03-D",
+          "label": "Observer un détail lié à un coin où je me sens libre, sans consigne physique",
+          "type": "PRÉFÉRENCE",
+          "orientation": "OBSERVATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "cherche du regard un détail qui évoque"
+        }
+      ]
+    },
+    {
+      "id": "C14-Q04",
+      "day": 2,
+      "text": "À quel passage de votre quotidien prêtez-vous davantage attention en pensant aux espaces qui m'appartiennent ?",
+      "options": [
+        {
+          "id": "C14-Q04-A",
+          "label": "Au début de ma journée",
+          "type": "CONTEXTE",
+          "orientation": "DÉBUT DE JOURNÉE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En revenant au début de ta journée,"
+        },
+        {
+          "id": "C14-Q04-B",
+          "label": "Lorsque je remarque le manque d'intimité dans mon quotidien",
+          "type": "CONTEXTE",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "En repensant au moment où la difficulté se manifeste,"
+        },
+        {
+          "id": "C14-Q04-C",
+          "label": "Lors d'un changement d'activité",
+          "type": "CONTEXTE",
+          "orientation": "TRANSITION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Au passage entre deux activités,"
+        },
+        {
+          "id": "C14-Q04-D",
+          "label": "À aucun moment précis que je puisse nommer",
+          "type": "CONTEXTE",
+          "orientation": "ABSENCE DE REPÈRE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En partant de ce qui se passe ici,"
+        }
+      ]
+    },
+    {
+      "id": "C14-Q05",
+      "day": 2,
+      "text": "Dans quelles circonstances remarquez-vous davantage le manque d'intimité dans mon quotidien ?",
+      "options": [
+        {
+          "id": "C14-Q05-A",
+          "label": "Les contraintes du jour laissent peu d'espace aux espaces qui m'appartiennent",
+          "type": "CONTEXTE",
+          "orientation": "CONTRAINTES",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "cherche où desserrer une contrainte."
+        },
+        {
+          "id": "C14-Q05-B",
+          "label": "Je peux trouver un petit moment pour un coin où je me sens libre",
+          "type": "CONTEXTE",
+          "orientation": "MOMENT DISPONIBLE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "délimite un petit moment déjà disponible."
+        },
+        {
+          "id": "C14-Q05-C",
+          "label": "Les échanges avec mon entourage influencent les espaces qui m'appartiennent",
+          "type": "CONTEXTE",
+          "orientation": "RELATIONS",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "reprends un échange qui a influencé ta journée."
+        },
+        {
+          "id": "C14-Q05-D",
+          "label": "Je ne repère pas de circonstance particulière aujourd'hui",
+          "type": "CONTEXTE",
+          "orientation": "ABSENCE DE REPÈRE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "choisis librement une scène ordinaire."
+        }
+      ]
+    },
+    {
+      "id": "C14-Q06",
+      "day": 2,
+      "text": "Pour traverser plus librement le manque d'intimité dans mon quotidien, quel besoin exprimez-vous ?",
+      "options": [
+        {
+          "id": "C14-Q06-A",
+          "label": "Explorer librement une envie en lien avec un coin où je me sens libre",
+          "type": "BESOIN",
+          "orientation": "ELAN",
+          "source": "REGLE_LEXICALE_PROPOSEE",
+          "family": "ELAN",
+          "practiceCue": "Suis un instant ce qui attise ta curiosité."
+        },
+        {
+          "id": "C14-Q06-B",
+          "label": "Prolonger doucement le plaisir de un coin où je me sens libre",
+          "type": "BESOIN",
+          "orientation": "SAVOURER",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "SAVOURER",
+          "practiceCue": "Laisse se prolonger la partie la plus agréable."
+        },
+        {
+          "id": "C14-Q06-C",
+          "label": "Me donner un moment sans sollicitations autour des espaces qui m'appartiennent",
+          "type": "BESOIN",
+          "orientation": "CALME",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CALME",
+          "practiceCue": "Laisse une sollicitation attendre."
+        },
+        {
+          "id": "C14-Q06-D",
+          "label": "Accueillir mes limites avec bienveillance autour des espaces qui m'appartiennent",
+          "type": "BESOIN",
+          "orientation": "DOUCEUR",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "DOUCEUR",
+          "practiceCue": "Allège la partie qui te coûte trop aujourd’hui."
+        }
+      ]
+    },
+    {
+      "id": "C14-Q07",
+      "day": 3,
+      "text": "Que constatez-vous lorsque vous prenez un instant pour considérer un coin où je me sens libre ?",
+      "options": [
+        {
+          "id": "C14-Q07-A",
+          "label": "Un élément agréable lié à un coin où je me sens libre",
+          "type": "RESSENTI",
+          "orientation": "SATISFACTION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En revenant au détail qui t’a plu,"
+        },
+        {
+          "id": "C14-Q07-B",
+          "label": "Une difficulté concrète autour du manque d'intimité dans mon quotidien",
+          "type": "RESSENTI",
+          "orientation": "DIFFICULTÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À l’endroit précis où tu as rencontré une difficulté,"
+        },
+        {
+          "id": "C14-Q07-C",
+          "label": "Une possibilité simple de aménager un repère de confort",
+          "type": "RESSENTI",
+          "orientation": "ÉLAN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir d’une possibilité que tu as entrevue,"
+        },
+        {
+          "id": "C14-Q07-D",
+          "label": "Je n'ai pas repéré de détail particulier",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En découvrant ce qui se présente maintenant,"
+        }
+      ]
+    },
+    {
+      "id": "C14-Q08",
+      "day": 3,
+      "text": "Quel besoin mérite votre attention lorsque vous envisagez le geste « aménager un repère de confort » ?",
+      "options": [
+        {
+          "id": "C14-Q08-A",
+          "label": "Choisir une seule petite étape à propos des espaces qui m'appartiennent",
+          "type": "BESOIN",
+          "orientation": "PETIT_PAS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "PETIT_PAS",
+          "practiceCue": "la prochaine petite étape à ta portée."
+        },
+        {
+          "id": "C14-Q08-B",
+          "label": "Retrouver un repère concret autour des espaces qui m'appartiennent",
+          "type": "BESOIN",
+          "orientation": "ANCRAGE",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "ANCRAGE",
+          "practiceCue": "un repère concret, tout près de toi."
+        },
+        {
+          "id": "C14-Q08-C",
+          "label": "M'accorder de ne rien ajouter à mes obligations liées aux espaces qui m'appartiennent",
+          "type": "BESOIN",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "une obligation qui peut attendre."
+        },
+        {
+          "id": "C14-Q08-D",
+          "label": "Distinguer une seule priorité dans les espaces qui m'appartiennent",
+          "type": "BESOIN",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "la seule priorité à laquelle tu tiens."
+        }
+      ]
+    },
+    {
+      "id": "C14-Q09",
+      "day": 3,
+      "text": "Si vous preniez un moment dédié aux espaces qui m'appartiennent, sous quelle forme l'imagineriez-vous ?",
+      "options": [
+        {
+          "id": "C14-Q09-A",
+          "label": "Rester en silence un instant en pensant aux espaces qui m'appartiennent",
+          "type": "PRÉFÉRENCE",
+          "orientation": "SILENCE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "nomme en silence",
+          "practiceFormat": "SILENCE"
+        },
+        {
+          "id": "C14-Q09-B",
+          "label": "Écrire quelques mots sur les espaces qui m'appartiennent",
+          "type": "PRÉFÉRENCE",
+          "orientation": "ÉCRITURE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "décris en quelques mots sur une feuille",
+          "practiceFormat": "ÉCRITURE"
+        },
+        {
+          "id": "C14-Q09-C",
+          "label": "Faire un mouvement doux autour du geste « aménager un repère de confort », si cela me convient",
+          "type": "PRÉFÉRENCE",
+          "orientation": "MOUVEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "évoque par un geste très simple, même imaginé,",
+          "practiceFormat": "MOUVEMENT"
+        },
+        {
+          "id": "C14-Q09-D",
+          "label": "Observer un détail lié à un coin où je me sens libre, sans consigne physique",
+          "type": "PRÉFÉRENCE",
+          "orientation": "OBSERVATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "cherche dans ce qui t’entoure un signe qui évoque",
+          "practiceFormat": "OBSERVATION"
+        }
+      ]
+    },
+    {
+      "id": "C14-Q10",
+      "day": 4,
+      "text": "Quand vous repensez aux jours précédents autour des espaces qui m'appartiennent, que constatez-vous ?",
+      "options": [
+        {
+          "id": "C14-Q10-A",
+          "label": "J'ai remarqué une nuance nouvelle autour des espaces qui m'appartiennent",
+          "type": "RESSENTI",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "Pour explorer la nuance que tu as aperçue,"
+        },
+        {
+          "id": "C14-Q10-B",
+          "label": "Mon rapport au manque d'intimité dans mon quotidien me paraît semblable",
+          "type": "RESSENTI",
+          "orientation": "HÉSITATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Pour revoir un détail qui te semble familier,"
+        },
+        {
+          "id": "C14-Q10-C",
+          "label": "J'ai surtout prêté attention à un coin où je me sens libre",
+          "type": "RESSENTI",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "Pour revenir à ce qui a retenu ton attention,"
+        },
+        {
+          "id": "C14-Q10-D",
+          "label": "Je ne distingue aucun changement particulier",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Pour découvrir ce que cet instant peut t’apporter,"
+        }
+      ]
+    },
+    {
+      "id": "C14-Q11",
+      "day": 4,
+      "text": "Quelles conditions personnelles vous aideraient à explorer les espaces qui m'appartiennent sans pression ?",
+      "options": [
+        {
+          "id": "C14-Q11-A",
+          "label": "Un lieu familier me permettrait de aménager un repère de confort",
+          "type": "PRÉFÉRENCE",
+          "orientation": "CADRE FAMILIER",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "choisis un repère dans un lieu familier."
+        },
+        {
+          "id": "C14-Q11-B",
+          "label": "Un moment seul me conviendrait pour explorer les espaces qui m'appartiennent",
+          "type": "PRÉFÉRENCE",
+          "orientation": "SOLITUDE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "garde ce moment pour toi seule."
+        },
+        {
+          "id": "C14-Q11-C",
+          "label": "Une activité partagée pourrait accompagner un coin où je me sens libre",
+          "type": "PRÉFÉRENCE",
+          "orientation": "PARTAGE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "imagine comment partager ce geste avec quelqu’un."
+        },
+        {
+          "id": "C14-Q11-D",
+          "label": "Je ne sais pas encore quel cadre choisir pour les espaces qui m'appartiennent",
+          "type": "PRÉFÉRENCE",
+          "orientation": "INDÉCISE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "essaie depuis l’endroit où tu te trouves."
+        }
+      ]
+    },
+    {
+      "id": "C14-Q12",
+      "day": 4,
+      "text": "Pour prendre un moment lié à un coin où je me sens libre, quelle durée serait confortable ?",
+      "options": [
+        {
+          "id": "C14-Q12-A",
+          "label": "3 minutes pour un moment choisi autour des espaces qui m'appartiennent",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 3 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Fais un seul essai et retiens le premier détail remarqué."
+        },
+        {
+          "id": "C14-Q12-B",
+          "label": "5 minutes pour un moment choisi autour des espaces qui m'appartiennent",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 5 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Essaie le geste, marque une pause et retrouve le détail qui t’est resté."
+        },
+        {
+          "id": "C14-Q12-C",
+          "label": "8 minutes pour un moment choisi autour des espaces qui m'appartiennent",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 8 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Reprends le geste en changeant un détail. Observe la différence entre les deux essais."
+        },
+        {
+          "id": "C14-Q12-D",
+          "label": "12 minutes pour un moment choisi autour des espaces qui m'appartiennent",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 12 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Explore deux façons de faire. Reviens à celle qui te convient et prends le temps de la refaire."
+        }
+      ]
+    },
+    {
+      "id": "C14-Q13",
+      "day": 5,
+      "text": "Après plusieurs jours d'attention aux espaces qui m'appartiennent, que souhaitez-vous constater simplement ?",
+      "options": [
+        {
+          "id": "C14-Q13-A",
+          "label": "J'observe plus facilement quelques détails des espaces qui m'appartiennent",
+          "type": "RESSENTI",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "À partir d’un détail que tu repères plus facilement,"
+        },
+        {
+          "id": "C14-Q13-B",
+          "label": "Je garde une hésitation concernant le manque d'intimité dans mon quotidien",
+          "type": "RESSENTI",
+          "orientation": "HÉSITATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En laissant ouverte la question qui te fait hésiter,"
+        },
+        {
+          "id": "C14-Q13-C",
+          "label": "J'ai envie de préserver un coin où je me sens libre",
+          "type": "RESSENTI",
+          "orientation": "ÉLAN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En retrouvant ce que tu voudrais préserver,"
+        },
+        {
+          "id": "C14-Q13-D",
+          "label": "Je ne souhaite pas tirer de conclusion pour l'instant",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Avant de quitter cet instant tel qu’il est,"
+        }
+      ]
+    },
+    {
+      "id": "C14-Q14",
+      "day": 5,
+      "text": "Pour accompagner le geste « aménager un repère de confort » dans les prochains jours, que souhaiteriez-vous privilégier ?",
+      "options": [
+        {
+          "id": "C14-Q14-A",
+          "label": "Revenir à un point d'appui face au manque d'intimité dans mon quotidien",
+          "type": "INTENTION",
+          "orientation": "ANCRAGE",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "ANCRAGE",
+          "practiceCue": "reviens un instant à ton point d’appui."
+        },
+        {
+          "id": "C14-Q14-B",
+          "label": "Préserver une vraie pause lorsque je pense au manque d'intimité dans mon quotidien",
+          "type": "INTENTION",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "garde un intervalle avant de reprendre."
+        },
+        {
+          "id": "C14-Q14-C",
+          "label": "Faire de la place à une idée plus claire à propos du manque d'intimité dans mon quotidien",
+          "type": "INTENTION",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "garde la formulation la plus claire."
+        },
+        {
+          "id": "C14-Q14-D",
+          "label": "Essayer une petite action en lien avec « aménager un repère de confort »",
+          "type": "INTENTION",
+          "orientation": "ANCRAGE",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "ANCRAGE",
+          "practiceCue": "tente la première partie du geste."
+        }
+      ]
+    },
+    {
+      "id": "C14-Q15",
+      "day": 5,
+      "text": "Sans vous fixer de devoir, quelle intention aimeriez-vous associer à un coin où je me sens libre ?",
+      "options": [
+        {
+          "id": "C14-Q15-A",
+          "label": "J’aimerais revenir à un point d'appui face au manque d'intimité dans mon quotidien",
+          "type": "INTENTION",
+          "orientation": "ANCRAGE",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "ANCRAGE",
+          "practiceCue": "Retrouve ce repère une dernière fois."
+        },
+        {
+          "id": "C14-Q15-B",
+          "label": "J’aimerais préserver une vraie pause lorsque je pense au manque d'intimité dans mon quotidien",
+          "type": "INTENTION",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "Laisse le reste de cette pause disponible."
+        },
+        {
+          "id": "C14-Q15-C",
+          "label": "J’aimerais faire de la place à une idée plus claire à propos du manque d'intimité dans mon quotidien",
+          "type": "INTENTION",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "Retiens les mots qui éclairent le mieux ta pensée."
+        },
+        {
+          "id": "C14-Q15-D",
+          "label": "J’aimerais essayer une petite action en lien avec « aménager un repère de confort »",
+          "type": "INTENTION",
+          "orientation": "ANCRAGE",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "ANCRAGE",
+          "practiceCue": "Choisis où tu pourrais renouveler ce premier essai."
+        }
+      ]
+    }
+  ],
+  "rituals": [
+    {
+      "id": "C14-ANCRAGE",
+      "family": "ANCRAGE",
+      "practiceId": "ANCRAGE-V04",
+      "title": "Ma place dans la pièce",
+      "guide": "Depuis l’endroit où tu es, repère la surface qui t’accueille et l’espace juste au-dessus. Étends mentalement ce petit territoire jusqu’à sa limite confortable."
+    },
+    {
+      "id": "C14-CALME",
+      "family": "CALME",
+      "practiceId": "CALME-V05",
+      "title": "Le coin hors champ",
+      "guide": "Trouve dans la pièce un coin qui sollicite peu ton regard. Oriente-toi vers lui. Laisse un peu de temps à tes yeux pour s’y poser."
+    },
+    {
+      "id": "C14-CLARTÉ",
+      "family": "CLARTÉ",
+      "practiceId": "CLARTÉ-V01",
+      "title": "À portée de moi",
+      "guide": "Parmi les objets proches, lequel veux-tu vraiment avoir sous la main ? Choisis-lui une place. Observe ce que ce seul choix change dans ton espace."
+    },
+    {
+      "id": "C14-REPOS",
+      "family": "REPOS",
+      "practiceId": "REPOS-V02",
+      "title": "Une assise pour la pause",
+      "guide": "Observe un endroit où tu pourrais t’asseoir confortablement. Imagine comment tu y poserais ton dos et tes mains. Si l’envie est là, prends cette place."
+    },
+    {
+      "id": "C14-DOUCEUR",
+      "family": "DOUCEUR",
+      "practiceId": "DOUCEUR-V03",
+      "title": "Une place habitée",
+      "guide": "Repère chez toi un détail que tu arrangerais avant une visite. Regarde-le une fois avec tes seuls yeux d’habitante. Quelle histoire de ta vie s’y trouve ?"
+    },
+    {
+      "id": "C14-SAVOURER",
+      "family": "SAVOURER",
+      "practiceId": "SAVOURER-V04",
+      "title": "Mon détail préféré ici",
+      "guide": "Cherche dans ton espace une forme, une matière ou une teinte qui te plaît depuis longtemps. Regarde-la comme si tu devais la faire découvrir à quelqu’un."
+    },
+    {
+      "id": "C14-ELAN",
+      "family": "ELAN",
+      "practiceId": "ELAN-V03",
+      "title": "Changer la perspective",
+      "guide": "Observe ta pièce depuis une autre hauteur, réelle ou imaginée. Un élément familier prend-il une allure inattendue ? Explore ce nouvel angle quelques instants."
+    },
+    {
+      "id": "C14-PETIT_PAS",
+      "family": "PETIT_PAS",
+      "practiceId": "PETIT_PAS-V03",
+      "title": "Un objet déplacé",
+      "guide": "Rapproche une chose qui te ferait plaisir ou mets de côté celle qui te gêne. Laisse le reste en place pour sentir l’effet de ce seul déplacement."
+    }
+  ],
+  "formats": {
+    "ÉCRITURE": "Donne un nom au coin de la pièce où tu te sens le mieux et dis ce qui t’y accueille.",
+    "MOUVEMENT": "Ajuste légèrement l’orientation de ton corps pour regarder dans la direction qui te plaît.",
+    "OBSERVATION": "Cherche la couleur qui donne le plus de caractère à ton espace.",
+    "SILENCE": "Identifie le bruit qui te fait reconnaître ce lieu entre tous."
+  }
+}

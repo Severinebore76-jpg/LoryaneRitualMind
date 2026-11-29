@@ -1,0 +1,726 @@
+{
+  "id": "C67",
+  "title": "Terminer une journée sans bilan sévère",
+  "questions": [
+    {
+      "id": "C67-Q01",
+      "day": 1,
+      "text": "Quelle impression accompagne aujourd'hui votre relation à votre regard sur la journée écoulée ?",
+      "options": [
+        {
+          "id": "C67-Q01-A",
+          "label": "Une sensation d'espace quand je pense à mon regard sur la journée écoulée",
+          "type": "RESSENTI",
+          "orientation": "SATISFACTION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En retrouvant un moment où tu avais de la place pour toi,"
+        },
+        {
+          "id": "C67-Q01-B",
+          "label": "De l'hésitation face à la liste des choses non faites",
+          "type": "RESSENTI",
+          "orientation": "HÉSITATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir d’un instant où tu hésitais,"
+        },
+        {
+          "id": "C67-Q01-C",
+          "label": "Un intérêt tranquille pour un moment qui mérite d'être reconnu",
+          "type": "RESSENTI",
+          "orientation": "APAISEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En revenant à ce qui t’a intéressée,"
+        },
+        {
+          "id": "C67-Q01-D",
+          "label": "Aucune impression très nette aujourd'hui",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir de ce que tu peux observer ici,"
+        }
+      ]
+    },
+    {
+      "id": "C67-Q02",
+      "day": 1,
+      "text": "Pour prendre soin de votre relation à votre regard sur la journée écoulée, qu'aimeriez-vous privilégier ?",
+      "options": [
+        {
+          "id": "C67-Q02-A",
+          "label": "Me parler avec davantage de douceur face à la liste des choses non faites",
+          "type": "INTENTION",
+          "orientation": "DOUCEUR",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "DOUCEUR",
+          "practiceCue": "une phrase que tu aimerais entendre aujourd’hui."
+        },
+        {
+          "id": "C67-Q02-B",
+          "label": "Donner une direction choisie au geste « terminer sans me juger »",
+          "type": "INTENTION",
+          "orientation": "DOUCEUR",
+          "source": "REGLE_LEXICALE_PROPOSEE",
+          "family": "DOUCEUR",
+          "practiceCue": "la direction que tu veux donner à ce geste."
+        },
+        {
+          "id": "C67-Q02-C",
+          "label": "Prendre le temps d'apprécier un moment qui mérite d'être reconnu",
+          "type": "INTENTION",
+          "orientation": "SAVOURER",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "SAVOURER",
+          "practiceCue": "un détail agréable qui mérite ton attention."
+        },
+        {
+          "id": "C67-Q02-D",
+          "label": "Choisir une pause tranquille malgré la liste des choses non faites",
+          "type": "INTENTION",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "une pause dont tu as envie."
+        }
+      ]
+    },
+    {
+      "id": "C67-Q03",
+      "day": 1,
+      "text": "Comment aimeriez-vous vivre une courte expérience autour de votre regard sur la journée écoulée ?",
+      "options": [
+        {
+          "id": "C67-Q03-A",
+          "label": "Rester en silence un instant en pensant à mon regard sur la journée écoulée",
+          "type": "PRÉFÉRENCE",
+          "orientation": "SILENCE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "nomme intérieurement"
+        },
+        {
+          "id": "C67-Q03-B",
+          "label": "Écrire quelques mots sur mon regard sur la journée écoulée",
+          "type": "PRÉFÉRENCE",
+          "orientation": "ÉCRITURE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "trace sur le papier quelques mots qui évoquent"
+        },
+        {
+          "id": "C67-Q03-C",
+          "label": "Faire un mouvement doux autour du geste « terminer sans me juger », si cela me convient",
+          "type": "PRÉFÉRENCE",
+          "orientation": "MOUVEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "esquisse un mouvement, réel ou imaginé, qui représente"
+        },
+        {
+          "id": "C67-Q03-D",
+          "label": "Observer un détail lié à un moment qui mérite d'être reconnu, sans consigne physique",
+          "type": "PRÉFÉRENCE",
+          "orientation": "OBSERVATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "cherche du regard un détail qui évoque"
+        }
+      ]
+    },
+    {
+      "id": "C67-Q04",
+      "day": 2,
+      "text": "À quel moment identifiez-vous le plus clairement la place de votre regard sur la journée écoulée ?",
+      "options": [
+        {
+          "id": "C67-Q04-A",
+          "label": "Au début de ma journée",
+          "type": "CONTEXTE",
+          "orientation": "DÉBUT DE JOURNÉE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En revenant au début de ta journée,"
+        },
+        {
+          "id": "C67-Q04-B",
+          "label": "Lorsque je remarque la liste des choses non faites",
+          "type": "CONTEXTE",
+          "orientation": "CONTRAINTES",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En repensant au moment où la difficulté se manifeste,"
+        },
+        {
+          "id": "C67-Q04-C",
+          "label": "Lors d'un changement d'activité",
+          "type": "CONTEXTE",
+          "orientation": "TRANSITION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Au passage entre deux activités,"
+        },
+        {
+          "id": "C67-Q04-D",
+          "label": "À aucun moment précis que je puisse nommer",
+          "type": "CONTEXTE",
+          "orientation": "ABSENCE DE REPÈRE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En partant de ce qui se passe ici,"
+        }
+      ]
+    },
+    {
+      "id": "C67-Q05",
+      "day": 2,
+      "text": "Quel détail de votre environnement compte le plus lorsque vous pensez à votre regard sur la journée écoulée ?",
+      "options": [
+        {
+          "id": "C67-Q05-A",
+          "label": "Les contraintes du jour laissent peu d'espace à mon regard sur la journée écoulée",
+          "type": "CONTEXTE",
+          "orientation": "CONTRAINTES",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "cherche où desserrer une contrainte."
+        },
+        {
+          "id": "C67-Q05-B",
+          "label": "Je peux trouver un petit moment pour un moment qui mérite d'être reconnu",
+          "type": "CONTEXTE",
+          "orientation": "MOMENT DISPONIBLE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "délimite un petit moment déjà disponible."
+        },
+        {
+          "id": "C67-Q05-C",
+          "label": "Les échanges avec mon entourage influencent mon regard sur la journée écoulée",
+          "type": "CONTEXTE",
+          "orientation": "RELATIONS",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "reprends un échange qui a influencé ta journée."
+        },
+        {
+          "id": "C67-Q05-D",
+          "label": "Je ne repère pas de circonstance particulière aujourd'hui",
+          "type": "CONTEXTE",
+          "orientation": "ABSENCE DE REPÈRE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "choisis librement une scène ordinaire."
+        }
+      ]
+    },
+    {
+      "id": "C67-Q06",
+      "day": 2,
+      "text": "Quel soutien souhaiteriez-vous choisir pour vous-même autour de la liste des choses non faites ?",
+      "options": [
+        {
+          "id": "C67-Q06-A",
+          "label": "Faire de la place à une idée plus claire à propos de la liste des choses non faites",
+          "type": "BESOIN",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "Sépare deux idées qui se chevauchent."
+        },
+        {
+          "id": "C67-Q06-B",
+          "label": "Essayer une petite action en lien avec « terminer sans me juger »",
+          "type": "BESOIN",
+          "orientation": "PETIT_PAS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "PETIT_PAS",
+          "practiceCue": "Essaie le début du geste envisagé."
+        },
+        {
+          "id": "C67-Q06-C",
+          "label": "Revenir à un point d'appui face à la liste des choses non faites",
+          "type": "BESOIN",
+          "orientation": "ANCRAGE",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "ANCRAGE",
+          "practiceCue": "Rappelle-toi ce qui te sert d’appui ici."
+        },
+        {
+          "id": "C67-Q06-D",
+          "label": "Préserver une vraie pause lorsque je pense à la liste des choses non faites",
+          "type": "BESOIN",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "Interromps ce que tu préparais pour la suite."
+        }
+      ]
+    },
+    {
+      "id": "C67-Q07",
+      "day": 3,
+      "text": "À propos de votre regard sur la journée écoulée, quel élément vous paraît le plus juste à décrire aujourd'hui ?",
+      "options": [
+        {
+          "id": "C67-Q07-A",
+          "label": "Un élément agréable lié à un moment qui mérite d'être reconnu",
+          "type": "RESSENTI",
+          "orientation": "SATISFACTION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En revenant au détail qui t’a plu,"
+        },
+        {
+          "id": "C67-Q07-B",
+          "label": "Une difficulté concrète autour de la liste des choses non faites",
+          "type": "RESSENTI",
+          "orientation": "DIFFICULTÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À l’endroit précis où tu as rencontré une difficulté,"
+        },
+        {
+          "id": "C67-Q07-C",
+          "label": "Une possibilité simple de terminer sans me juger",
+          "type": "RESSENTI",
+          "orientation": "ÉLAN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir d’une possibilité que tu as entrevue,"
+        },
+        {
+          "id": "C67-Q07-D",
+          "label": "Je n'ai pas repéré de détail particulier",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En découvrant ce qui se présente maintenant,"
+        }
+      ]
+    },
+    {
+      "id": "C67-Q08",
+      "day": 3,
+      "text": "Qu'auriez-vous envie de privilégier pour aborder votre regard sur la journée écoulée avec davantage de liberté ?",
+      "options": [
+        {
+          "id": "C67-Q08-A",
+          "label": "Explorer librement une envie en lien avec un moment qui mérite d'être reconnu",
+          "type": "INTENTION",
+          "orientation": "ELAN",
+          "source": "REGLE_LEXICALE_PROPOSEE",
+          "family": "ELAN",
+          "practiceCue": "une envie que tu aimerais explorer."
+        },
+        {
+          "id": "C67-Q08-B",
+          "label": "Prolonger doucement le plaisir de un moment qui mérite d'être reconnu",
+          "type": "INTENTION",
+          "orientation": "SAVOURER",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "SAVOURER",
+          "practiceCue": "une sensation agréable à faire durer."
+        },
+        {
+          "id": "C67-Q08-C",
+          "label": "Me donner un moment sans sollicitations autour de mon regard sur la journée écoulée",
+          "type": "INTENTION",
+          "orientation": "CALME",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CALME",
+          "practiceCue": "un moment à l’écart des sollicitations."
+        },
+        {
+          "id": "C67-Q08-D",
+          "label": "Accueillir mes limites avec bienveillance autour de mon regard sur la journée écoulée",
+          "type": "INTENTION",
+          "orientation": "DOUCEUR",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "DOUCEUR",
+          "practiceCue": "une limite à respecter aujourd’hui."
+        }
+      ]
+    },
+    {
+      "id": "C67-Q09",
+      "day": 3,
+      "text": "Comment préféreriez-vous exprimer votre attention à votre regard sur la journée écoulée ?",
+      "options": [
+        {
+          "id": "C67-Q09-A",
+          "label": "Rester en silence un instant en pensant à mon regard sur la journée écoulée",
+          "type": "PRÉFÉRENCE",
+          "orientation": "SILENCE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "nomme en silence",
+          "practiceFormat": "SILENCE"
+        },
+        {
+          "id": "C67-Q09-B",
+          "label": "Écrire quelques mots sur mon regard sur la journée écoulée",
+          "type": "PRÉFÉRENCE",
+          "orientation": "ÉCRITURE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "décris en quelques mots sur une feuille",
+          "practiceFormat": "ÉCRITURE"
+        },
+        {
+          "id": "C67-Q09-C",
+          "label": "Faire un mouvement doux autour du geste « terminer sans me juger », si cela me convient",
+          "type": "PRÉFÉRENCE",
+          "orientation": "MOUVEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "évoque par un geste très simple, même imaginé,",
+          "practiceFormat": "MOUVEMENT"
+        },
+        {
+          "id": "C67-Q09-D",
+          "label": "Observer un détail lié à un moment qui mérite d'être reconnu, sans consigne physique",
+          "type": "PRÉFÉRENCE",
+          "orientation": "OBSERVATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "cherche dans ce qui t’entoure un signe qui évoque",
+          "practiceFormat": "OBSERVATION"
+        }
+      ]
+    },
+    {
+      "id": "C67-Q10",
+      "day": 4,
+      "text": "À propos de votre regard sur la journée écoulée, quelle observation vous semble fidèle à votre expérience actuelle ?",
+      "options": [
+        {
+          "id": "C67-Q10-A",
+          "label": "J'ai remarqué une nuance nouvelle autour de mon regard sur la journée écoulée",
+          "type": "RESSENTI",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "Pour explorer la nuance que tu as aperçue,"
+        },
+        {
+          "id": "C67-Q10-B",
+          "label": "Mon rapport à la liste des choses non faites me paraît semblable",
+          "type": "RESSENTI",
+          "orientation": "HÉSITATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Pour revoir un détail qui te semble familier,"
+        },
+        {
+          "id": "C67-Q10-C",
+          "label": "J'ai surtout prêté attention à un moment qui mérite d'être reconnu",
+          "type": "RESSENTI",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "Pour revenir à ce qui a retenu ton attention,"
+        },
+        {
+          "id": "C67-Q10-D",
+          "label": "Je ne distingue aucun changement particulier",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Pour découvrir ce que cet instant peut t’apporter,"
+        }
+      ]
+    },
+    {
+      "id": "C67-Q11",
+      "day": 4,
+      "text": "Quel détail pratique voudriez-vous respecter si vous essayiez ce geste : « terminer sans me juger » ?",
+      "options": [
+        {
+          "id": "C67-Q11-A",
+          "label": "Un lieu familier me permettrait de terminer sans me juger",
+          "type": "PRÉFÉRENCE",
+          "orientation": "CADRE FAMILIER",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "choisis un repère dans un lieu familier."
+        },
+        {
+          "id": "C67-Q11-B",
+          "label": "Un moment seul me conviendrait pour explorer mon regard sur la journée écoulée",
+          "type": "PRÉFÉRENCE",
+          "orientation": "SOLITUDE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "garde ce moment pour toi seule."
+        },
+        {
+          "id": "C67-Q11-C",
+          "label": "Une activité partagée pourrait accompagner un moment qui mérite d'être reconnu",
+          "type": "PRÉFÉRENCE",
+          "orientation": "PARTAGE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "imagine comment partager ce geste avec quelqu’un."
+        },
+        {
+          "id": "C67-Q11-D",
+          "label": "Je ne sais pas encore quel cadre choisir pour mon regard sur la journée écoulée",
+          "type": "PRÉFÉRENCE",
+          "orientation": "INDÉCISE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "essaie depuis l’endroit où tu te trouves."
+        }
+      ]
+    },
+    {
+      "id": "C67-Q12",
+      "day": 4,
+      "text": "Sans obligation de performance, combien de minutes consacreriez-vous à votre regard sur la journée écoulée ?",
+      "options": [
+        {
+          "id": "C67-Q12-A",
+          "label": "3 minutes pour un moment choisi autour de mon regard sur la journée écoulée",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 3 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Fais un seul essai et retiens le premier détail remarqué."
+        },
+        {
+          "id": "C67-Q12-B",
+          "label": "5 minutes pour un moment choisi autour de mon regard sur la journée écoulée",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 5 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Essaie le geste, marque une pause et retrouve le détail qui t’est resté."
+        },
+        {
+          "id": "C67-Q12-C",
+          "label": "8 minutes pour un moment choisi autour de mon regard sur la journée écoulée",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 8 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Reprends le geste en changeant un détail. Observe la différence entre les deux essais."
+        },
+        {
+          "id": "C67-Q12-D",
+          "label": "12 minutes pour un moment choisi autour de mon regard sur la journée écoulée",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 12 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Explore deux façons de faire. Reviens à celle qui te convient et prends le temps de la refaire."
+        }
+      ]
+    },
+    {
+      "id": "C67-Q13",
+      "day": 5,
+      "text": "Que retenez-vous de votre observation de votre regard sur la journée écoulée au cinquième jour ?",
+      "options": [
+        {
+          "id": "C67-Q13-A",
+          "label": "J'observe plus facilement quelques détails de mon regard sur la journée écoulée",
+          "type": "RESSENTI",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "À partir d’un détail que tu repères plus facilement,"
+        },
+        {
+          "id": "C67-Q13-B",
+          "label": "Je garde une hésitation concernant la liste des choses non faites",
+          "type": "RESSENTI",
+          "orientation": "HÉSITATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En laissant ouverte la question qui te fait hésiter,"
+        },
+        {
+          "id": "C67-Q13-C",
+          "label": "J'ai envie de préserver un moment qui mérite d'être reconnu",
+          "type": "RESSENTI",
+          "orientation": "ÉLAN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En retrouvant ce que tu voudrais préserver,"
+        },
+        {
+          "id": "C67-Q13-D",
+          "label": "Je ne souhaite pas tirer de conclusion pour l'instant",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Avant de quitter cet instant tel qu’il est,"
+        }
+      ]
+    },
+    {
+      "id": "C67-Q14",
+      "day": 5,
+      "text": "Quel besoin souhaitez-vous garder présent lorsque vous penserez à votre regard sur la journée écoulée ?",
+      "options": [
+        {
+          "id": "C67-Q14-A",
+          "label": "Prendre le temps d'apprécier un moment qui mérite d'être reconnu",
+          "type": "BESOIN",
+          "orientation": "SAVOURER",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "SAVOURER",
+          "practiceCue": "retrouve la partie la plus agréable de la scène."
+        },
+        {
+          "id": "C67-Q14-B",
+          "label": "Choisir une pause tranquille malgré la liste des choses non faites",
+          "type": "BESOIN",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "délimite un moment tranquille."
+        },
+        {
+          "id": "C67-Q14-C",
+          "label": "Me parler avec davantage de douceur face à la liste des choses non faites",
+          "type": "BESOIN",
+          "orientation": "DOUCEUR",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "DOUCEUR",
+          "practiceCue": "reformule une exigence avec tes propres mots."
+        },
+        {
+          "id": "C67-Q14-D",
+          "label": "Donner une direction choisie au geste « terminer sans me juger »",
+          "type": "BESOIN",
+          "orientation": "DOUCEUR",
+          "source": "REGLE_LEXICALE_PROPOSEE",
+          "family": "DOUCEUR",
+          "practiceCue": "précise ce que tu aimerais privilégier."
+        }
+      ]
+    },
+    {
+      "id": "C67-Q15",
+      "day": 5,
+      "text": "Quel petit engagement envers vous-même voudriez-vous envisager autour de votre regard sur la journée écoulée ?",
+      "options": [
+        {
+          "id": "C67-Q15-A",
+          "label": "J’aimerais prendre le temps d'apprécier un moment qui mérite d'être reconnu",
+          "type": "INTENTION",
+          "orientation": "SAVOURER",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "SAVOURER",
+          "practiceCue": "Garde le souvenir précis de ce plaisir."
+        },
+        {
+          "id": "C67-Q15-B",
+          "label": "J’aimerais choisir une pause tranquille malgré la liste des choses non faites",
+          "type": "INTENTION",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "Décide à quel moment tu aimerais retrouver ce calme."
+        },
+        {
+          "id": "C67-Q15-C",
+          "label": "J’aimerais m’autoriser à me parler avec davantage de douceur face à la liste des choses non faites",
+          "type": "INTENTION",
+          "orientation": "DOUCEUR",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "DOUCEUR",
+          "practiceCue": "Reprends la phrase qui t’a paru la plus juste."
+        },
+        {
+          "id": "C67-Q15-D",
+          "label": "J’aimerais donner une direction choisie au geste « terminer sans me juger »",
+          "type": "INTENTION",
+          "orientation": "DOUCEUR",
+          "source": "REGLE_LEXICALE_PROPOSEE",
+          "family": "DOUCEUR",
+          "practiceCue": "Garde en tête le signe qui t’indiquera cette direction."
+        }
+      ]
+    }
+  ],
+  "rituals": [
+    {
+      "id": "C67-DOUCEUR",
+      "family": "DOUCEUR",
+      "practiceId": "DOUCEUR-V02",
+      "title": "Le soir en mots justes",
+      "guide": "Raconte un instant de ta journée à la manière d’une amie attentive. Garde les faits et la chaleur de sa voix. Comment la scène résonne-t-elle ainsi racontée ?"
+    },
+    {
+      "id": "C67-REPOS",
+      "family": "REPOS",
+      "practiceId": "REPOS-V03",
+      "title": "Fermer le cahier du jour",
+      "guide": "Imagine refermer le cahier de ta journée avant d’en écrire l’appréciation. Pose la main sur sa couverture. Accorde à la soirée le droit de commencer ici."
+    },
+    {
+      "id": "C67-CALME",
+      "family": "CALME",
+      "practiceId": "CALME-V04",
+      "title": "Baisser le volume du bilan",
+      "guide": "Repère la phrase qui commente le plus fort ta journée. Imagine l’entendre depuis la pièce voisine. Reviens alors aux sons réellement présents dans ta soirée."
+    },
+    {
+      "id": "C67-CONFIANCE",
+      "family": "CONFIANCE",
+      "practiceId": "CONFIANCE-V05",
+      "title": "Un choix que je reconnais",
+      "guide": "Parmi les décisions d’aujourd’hui, retrouve celle qui correspondait à ce que tu savais alors. Donne à ce choix sa place dans le souvenir de la journée."
+    },
+    {
+      "id": "C67-ANCRAGE",
+      "family": "ANCRAGE",
+      "practiceId": "ANCRAGE-V01",
+      "title": "La journée finit ici",
+      "guide": "Regarde l’endroit concret où tu te trouves maintenant. Repère une couleur et un point d’appui. Laisse ces deux éléments te ramener de la journée racontée au soir vécu."
+    },
+    {
+      "id": "C67-SAVOURER",
+      "family": "SAVOURER",
+      "practiceId": "SAVOURER-V02",
+      "title": "Le souvenir à emporter",
+      "guide": "Si tu gardais une seule image de cette journée pour son goût agréable, laquelle choisirais-tu ? Revois-la un peu plus lentement, jusque dans son dernier détail."
+    },
+    {
+      "id": "C67-CLARTÉ",
+      "family": "CLARTÉ",
+      "practiceId": "CLARTÉ-V03",
+      "title": "Le fait, le commentaire",
+      "guide": "Choisis un événement du jour. Dis d’abord ce qui s’est passé, puis écoute le commentaire que tu y ajoutes. Lequel de ces mots veux-tu vraiment emporter ce soir ?"
+    },
+    {
+      "id": "C67-ELAN",
+      "family": "ELAN",
+      "practiceId": "ELAN-V01",
+      "title": "Un autre angle pour raconter",
+      "guide": "Revois ta journée depuis un point de vue inhabituel, celui d’une personne croisée ou d’un lieu traversé. Quel détail surgirait dans cette autre façon de raconter ?"
+    },
+    {
+      "id": "C67-PETIT_PAS",
+      "family": "PETIT_PAS",
+      "practiceId": "PETIT_PAS-V01",
+      "title": "Le geste de clôture",
+      "guide": "Choisis un geste simple pour signifier que la journée est suffisamment regardée. Essaie-le à ton rythme, puis tourne les yeux vers un détail de la soirée."
+    }
+  ],
+  "formats": {
+    "ÉCRITURE": "Raconte un fait du jour avec les mots que tu choisirais pour une amie.",
+    "MOUVEMENT": "Pose ou referme quelque chose pour marquer physiquement la fin du bilan.",
+    "OBSERVATION": "Repère la lumière qui appartient déjà à la soirée.",
+    "SILENCE": "Laisse s’éloigner le commentaire sur ta journée et retrouve le bruit de la pièce."
+  }
+}

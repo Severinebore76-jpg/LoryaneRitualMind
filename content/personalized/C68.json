@@ -1,0 +1,783 @@
+{
+  "id": "C68",
+  "title": "Se rapprocher de ses priorités",
+  "questions": [
+    {
+      "id": "C68-Q01",
+      "day": 1,
+      "text": "En pensant aux priorités qui me ressemblent aujourd'hui, quelle impression vous vient en premier ?",
+      "options": [
+        {
+          "id": "C68-Q01-A",
+          "label": "Une sensation d'espace quand je pense aux priorités qui me ressemblent",
+          "type": "RESSENTI",
+          "orientation": "SATISFACTION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En retrouvant un moment où tu avais de la place pour toi,"
+        },
+        {
+          "id": "C68-Q01-B",
+          "label": "De l'hésitation face aux demandes qui éloignent de mon cap",
+          "type": "RESSENTI",
+          "orientation": "HÉSITATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir d’un instant où tu hésitais,"
+        },
+        {
+          "id": "C68-Q01-C",
+          "label": "Un intérêt tranquille pour une activité importante pour moi",
+          "type": "RESSENTI",
+          "orientation": "APAISEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En revenant à ce qui t’a intéressée,"
+        },
+        {
+          "id": "C68-Q01-D",
+          "label": "Aucune impression très nette aujourd'hui",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir de ce que tu peux observer ici,"
+        }
+      ]
+    },
+    {
+      "id": "C68-Q02",
+      "day": 1,
+      "text": "De quoi auriez-vous envie pour aborder plus sereinement les priorités qui me ressemblent ?",
+      "options": [
+        {
+          "id": "C68-Q02-A",
+          "label": "Choisir une seule petite étape à propos des priorités qui me ressemblent",
+          "type": "INTENTION",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "la prochaine petite étape à ta portée.",
+          "reviewedFamily": "PETIT_PAS"
+        },
+        {
+          "id": "C68-Q02-B",
+          "label": "Retrouver un repère concret autour des priorités qui me ressemblent",
+          "type": "INTENTION",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "un repère concret, tout près de toi.",
+          "reviewedFamily": "ANCRAGE"
+        },
+        {
+          "id": "C68-Q02-C",
+          "label": "M'accorder de ne rien ajouter à mes obligations liées aux priorités qui me ressemblent",
+          "type": "INTENTION",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "une obligation qui peut attendre.",
+          "reviewedFamily": "REPOS"
+        },
+        {
+          "id": "C68-Q02-D",
+          "label": "Distinguer une seule priorité dans les priorités qui me ressemblent",
+          "type": "INTENTION",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "la seule priorité à laquelle tu tiens."
+        }
+      ]
+    },
+    {
+      "id": "C68-Q03",
+      "day": 1,
+      "text": "Quelle forme de pause vous conviendrait pour explorer les priorités qui me ressemblent ?",
+      "options": [
+        {
+          "id": "C68-Q03-A",
+          "label": "Rester en silence un instant en pensant aux priorités qui me ressemblent",
+          "type": "PRÉFÉRENCE",
+          "orientation": "SILENCE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "nomme intérieurement"
+        },
+        {
+          "id": "C68-Q03-B",
+          "label": "Écrire quelques mots sur les priorités qui me ressemblent",
+          "type": "PRÉFÉRENCE",
+          "orientation": "ÉCRITURE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "trace sur le papier quelques mots qui évoquent"
+        },
+        {
+          "id": "C68-Q03-C",
+          "label": "Faire un mouvement doux autour du geste « choisir une action alignée », si cela me convient",
+          "type": "PRÉFÉRENCE",
+          "orientation": "MOUVEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "esquisse un mouvement, réel ou imaginé, qui représente"
+        },
+        {
+          "id": "C68-Q03-D",
+          "label": "Observer un détail lié à une activité importante pour moi, sans consigne physique",
+          "type": "PRÉFÉRENCE",
+          "orientation": "OBSERVATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "cherche du regard un détail qui évoque"
+        }
+      ]
+    },
+    {
+      "id": "C68-Q04",
+      "day": 2,
+      "text": "À quel moment de la journée remarquez-vous le plus les demandes qui éloignent de mon cap ?",
+      "options": [
+        {
+          "id": "C68-Q04-A",
+          "label": "Au début de ma journée",
+          "type": "CONTEXTE",
+          "orientation": "DÉBUT DE JOURNÉE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En revenant au début de ta journée,"
+        },
+        {
+          "id": "C68-Q04-B",
+          "label": "Lorsque je remarque les demandes qui éloignent de mon cap",
+          "type": "CONTEXTE",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "En repensant au moment où la difficulté se manifeste,"
+        },
+        {
+          "id": "C68-Q04-C",
+          "label": "Lors d'un changement d'activité",
+          "type": "CONTEXTE",
+          "orientation": "TRANSITION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Au passage entre deux activités,"
+        },
+        {
+          "id": "C68-Q04-D",
+          "label": "À aucun moment précis que je puisse nommer",
+          "type": "CONTEXTE",
+          "orientation": "ABSENCE DE REPÈRE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En partant de ce qui se passe ici,"
+        }
+      ]
+    },
+    {
+      "id": "C68-Q05",
+      "day": 2,
+      "text": "Quel contexte influence le plus votre rapport aux priorités qui me ressemblent aujourd'hui ?",
+      "options": [
+        {
+          "id": "C68-Q05-A",
+          "label": "Les contraintes du jour laissent peu d'espace aux priorités qui me ressemblent",
+          "type": "CONTEXTE",
+          "orientation": "CONTRAINTES",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "cherche où desserrer une contrainte."
+        },
+        {
+          "id": "C68-Q05-B",
+          "label": "Je peux trouver un petit moment pour une activité importante pour moi",
+          "type": "CONTEXTE",
+          "orientation": "MOMENT DISPONIBLE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "délimite un petit moment déjà disponible."
+        },
+        {
+          "id": "C68-Q05-C",
+          "label": "Les échanges avec mon entourage influencent les priorités qui me ressemblent",
+          "type": "CONTEXTE",
+          "orientation": "RELATIONS",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "reprends un échange qui a influencé ta journée."
+        },
+        {
+          "id": "C68-Q05-D",
+          "label": "Je ne repère pas de circonstance particulière aujourd'hui",
+          "type": "CONTEXTE",
+          "orientation": "ABSENCE DE REPÈRE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "choisis librement une scène ordinaire."
+        }
+      ]
+    },
+    {
+      "id": "C68-Q06",
+      "day": 2,
+      "text": "Face aux demandes qui éloignent de mon cap, que souhaiteriez-vous vous offrir, sans obligation ?",
+      "options": [
+        {
+          "id": "C68-Q06-A",
+          "label": "Prendre le temps d'apprécier une activité importante pour moi",
+          "type": "INTENTION",
+          "orientation": "SAVOURER",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "SAVOURER",
+          "practiceCue": "Attarde-toi sur un détail qui te plaît."
+        },
+        {
+          "id": "C68-Q06-B",
+          "label": "Choisir une pause tranquille malgré les demandes qui éloignent de mon cap",
+          "type": "INTENTION",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "Mets une demande en attente le temps d’une pause."
+        },
+        {
+          "id": "C68-Q06-C",
+          "label": "Me parler avec davantage de douceur face aux demandes qui éloignent de mon cap",
+          "type": "INTENTION",
+          "orientation": "DOUCEUR",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "DOUCEUR",
+          "practiceCue": "Essaie des mots plus doux à ton égard."
+        },
+        {
+          "id": "C68-Q06-D",
+          "label": "Donner une direction choisie au geste « choisir une action alignée »",
+          "type": "INTENTION",
+          "orientation": "PETIT_PAS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "PETIT_PAS",
+          "practiceCue": "Choisis un cap pour la suite du geste."
+        }
+      ]
+    },
+    {
+      "id": "C68-Q07",
+      "day": 3,
+      "text": "Quel détail concret avez-vous remarqué en observant les priorités qui me ressemblent ?",
+      "options": [
+        {
+          "id": "C68-Q07-A",
+          "label": "Un élément agréable lié à une activité importante pour moi",
+          "type": "RESSENTI",
+          "orientation": "SATISFACTION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En revenant au détail qui t’a plu,"
+        },
+        {
+          "id": "C68-Q07-B",
+          "label": "Une difficulté concrète autour des demandes qui éloignent de mon cap",
+          "type": "RESSENTI",
+          "orientation": "DIFFICULTÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À l’endroit précis où tu as rencontré une difficulté,"
+        },
+        {
+          "id": "C68-Q07-C",
+          "label": "Une possibilité simple de choisir une action alignée",
+          "type": "RESSENTI",
+          "orientation": "ÉLAN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir d’une possibilité que tu as entrevue,"
+        },
+        {
+          "id": "C68-Q07-D",
+          "label": "Je n'ai pas repéré de détail particulier",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En découvrant ce qui se présente maintenant,"
+        }
+      ]
+    },
+    {
+      "id": "C68-Q08",
+      "day": 3,
+      "text": "Si vous pouviez ajuster un détail lié aux demandes qui éloignent de mon cap, que souhaiteriez-vous favoriser ?",
+      "options": [
+        {
+          "id": "C68-Q08-A",
+          "label": "Revenir à un point d'appui face aux demandes qui éloignent de mon cap",
+          "type": "INTENTION",
+          "orientation": "ANCRAGE",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "ANCRAGE",
+          "practiceCue": "un point d’appui facile à retrouver."
+        },
+        {
+          "id": "C68-Q08-B",
+          "label": "Préserver une vraie pause lorsque je pense aux demandes qui éloignent de mon cap",
+          "type": "INTENTION",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "un temps à garder libre."
+        },
+        {
+          "id": "C68-Q08-C",
+          "label": "Faire de la place à une idée plus claire à propos des demandes qui éloignent de mon cap",
+          "type": "INTENTION",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "l’idée que tu voudrais éclaircir."
+        },
+        {
+          "id": "C68-Q08-D",
+          "label": "Essayer une petite action en lien avec « choisir une action alignée »",
+          "type": "INTENTION",
+          "orientation": "PETIT_PAS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "PETIT_PAS",
+          "practiceCue": "une action minuscule à essayer."
+        }
+      ]
+    },
+    {
+      "id": "C68-Q09",
+      "day": 3,
+      "text": "Pour mettre à l’essai le geste « choisir une action alignée », quelle façon de pratiquer choisiriez-vous ?",
+      "options": [
+        {
+          "id": "C68-Q09-A",
+          "label": "Rester en silence un instant en pensant aux priorités qui me ressemblent",
+          "type": "PRÉFÉRENCE",
+          "orientation": "SILENCE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "nomme en silence",
+          "practiceFormat": "SILENCE"
+        },
+        {
+          "id": "C68-Q09-B",
+          "label": "Écrire quelques mots sur les priorités qui me ressemblent",
+          "type": "PRÉFÉRENCE",
+          "orientation": "ÉCRITURE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "décris en quelques mots sur une feuille",
+          "practiceFormat": "ÉCRITURE"
+        },
+        {
+          "id": "C68-Q09-C",
+          "label": "Faire un mouvement doux autour du geste « choisir une action alignée », si cela me convient",
+          "type": "PRÉFÉRENCE",
+          "orientation": "MOUVEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "évoque par un geste très simple, même imaginé,",
+          "practiceFormat": "MOUVEMENT"
+        },
+        {
+          "id": "C68-Q09-D",
+          "label": "Observer un détail lié à une activité importante pour moi, sans consigne physique",
+          "type": "PRÉFÉRENCE",
+          "orientation": "OBSERVATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "cherche dans ce qui t’entoure un signe qui évoque",
+          "practiceFormat": "OBSERVATION"
+        }
+      ]
+    },
+    {
+      "id": "C68-Q10",
+      "day": 4,
+      "text": "Depuis le début de ce cycle, quel constat faites-vous sur les priorités qui me ressemblent, même sans changement ?",
+      "options": [
+        {
+          "id": "C68-Q10-A",
+          "label": "J'ai remarqué une nuance nouvelle autour des priorités qui me ressemblent",
+          "type": "RESSENTI",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "Pour explorer la nuance que tu as aperçue,"
+        },
+        {
+          "id": "C68-Q10-B",
+          "label": "Mon rapport aux demandes qui éloignent de mon cap me paraît semblable",
+          "type": "RESSENTI",
+          "orientation": "HÉSITATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Pour revoir un détail qui te semble familier,"
+        },
+        {
+          "id": "C68-Q10-C",
+          "label": "J'ai surtout prêté attention à une activité importante pour moi",
+          "type": "RESSENTI",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "Pour revenir à ce qui a retenu ton attention,"
+        },
+        {
+          "id": "C68-Q10-D",
+          "label": "Je ne distingue aucun changement particulier",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Pour découvrir ce que cet instant peut t’apporter,"
+        }
+      ]
+    },
+    {
+      "id": "C68-Q11",
+      "day": 4,
+      "text": "Quel cadre rendrait le geste « choisir une action alignée » plus facile à envisager librement ?",
+      "options": [
+        {
+          "id": "C68-Q11-A",
+          "label": "Un lieu familier me permettrait de choisir une action alignée",
+          "type": "PRÉFÉRENCE",
+          "orientation": "CADRE FAMILIER",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "choisis un repère dans un lieu familier."
+        },
+        {
+          "id": "C68-Q11-B",
+          "label": "Un moment seul me conviendrait pour explorer les priorités qui me ressemblent",
+          "type": "PRÉFÉRENCE",
+          "orientation": "SOLITUDE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "garde ce moment pour toi seule."
+        },
+        {
+          "id": "C68-Q11-C",
+          "label": "Une activité partagée pourrait accompagner une activité importante pour moi",
+          "type": "PRÉFÉRENCE",
+          "orientation": "PARTAGE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "imagine comment partager ce geste avec quelqu’un."
+        },
+        {
+          "id": "C68-Q11-D",
+          "label": "Je ne sais pas encore quel cadre choisir pour les priorités qui me ressemblent",
+          "type": "PRÉFÉRENCE",
+          "orientation": "INDÉCISE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "essaie depuis l’endroit où tu te trouves."
+        }
+      ]
+    },
+    {
+      "id": "C68-Q12",
+      "day": 4,
+      "text": "Quelle durée vous conviendrait pour une parenthèse autour des priorités qui me ressemblent ?",
+      "options": [
+        {
+          "id": "C68-Q12-A",
+          "label": "3 minutes pour un moment choisi autour des priorités qui me ressemblent",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 3 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Fais un seul essai et retiens le premier détail remarqué."
+        },
+        {
+          "id": "C68-Q12-B",
+          "label": "5 minutes pour un moment choisi autour des priorités qui me ressemblent",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 5 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Essaie le geste, marque une pause et retrouve le détail qui t’est resté."
+        },
+        {
+          "id": "C68-Q12-C",
+          "label": "8 minutes pour un moment choisi autour des priorités qui me ressemblent",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 8 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Reprends le geste en changeant un détail. Observe la différence entre les deux essais."
+        },
+        {
+          "id": "C68-Q12-D",
+          "label": "12 minutes pour un moment choisi autour des priorités qui me ressemblent",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 12 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Explore deux façons de faire. Reviens à celle qui te convient et prends le temps de la refaire."
+        }
+      ]
+    },
+    {
+      "id": "C68-Q13",
+      "day": 5,
+      "text": "À l'issue de ces cinq jours, comment décririez-vous votre rapport aux priorités qui me ressemblent ?",
+      "options": [
+        {
+          "id": "C68-Q13-A",
+          "label": "J'observe plus facilement quelques détails des priorités qui me ressemblent",
+          "type": "RESSENTI",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "À partir d’un détail que tu repères plus facilement,"
+        },
+        {
+          "id": "C68-Q13-B",
+          "label": "Je garde une hésitation concernant les demandes qui éloignent de mon cap",
+          "type": "RESSENTI",
+          "orientation": "HÉSITATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En laissant ouverte la question qui te fait hésiter,"
+        },
+        {
+          "id": "C68-Q13-C",
+          "label": "J'ai envie de préserver une activité importante pour moi",
+          "type": "RESSENTI",
+          "orientation": "ÉLAN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En retrouvant ce que tu voudrais préserver,"
+        },
+        {
+          "id": "C68-Q13-D",
+          "label": "Je ne souhaite pas tirer de conclusion pour l'instant",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Avant de quitter cet instant tel qu’il est,"
+        }
+      ]
+    },
+    {
+      "id": "C68-Q14",
+      "day": 5,
+      "text": "Pour prolonger votre réflexion sur les priorités qui me ressemblent, quel besoin souhaitez-vous faire passer en premier ?",
+      "options": [
+        {
+          "id": "C68-Q14-A",
+          "label": "M'accorder de ne rien ajouter à mes obligations liées aux priorités qui me ressemblent",
+          "type": "BESOIN",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "mets de côté une chose que tu allais ajouter.",
+          "reviewedFamily": "REPOS"
+        },
+        {
+          "id": "C68-Q14-B",
+          "label": "Distinguer une seule priorité dans les priorités qui me ressemblent",
+          "type": "BESOIN",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "retiens une chose à laquelle consacrer ton attention."
+        },
+        {
+          "id": "C68-Q14-C",
+          "label": "Choisir une seule petite étape à propos des priorités qui me ressemblent",
+          "type": "BESOIN",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "essaie seulement la première étape.",
+          "reviewedFamily": "PETIT_PAS"
+        },
+        {
+          "id": "C68-Q14-D",
+          "label": "Retrouver un repère concret autour des priorités qui me ressemblent",
+          "type": "BESOIN",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "reviens à un élément familier autour de toi.",
+          "reviewedFamily": "ANCRAGE"
+        }
+      ]
+    },
+    {
+      "id": "C68-Q15",
+      "day": 5,
+      "text": "Quelle intention librement choisie voudriez-vous retenir à propos des priorités qui me ressemblent ?",
+      "options": [
+        {
+          "id": "C68-Q15-A",
+          "label": "J’aimerais m'accorder de ne rien ajouter à mes obligations liées aux priorités qui me ressemblent",
+          "type": "INTENTION",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "Repère ce qui peut encore attendre à la fin de la pause.",
+          "reviewedFamily": "REPOS"
+        },
+        {
+          "id": "C68-Q15-B",
+          "label": "J’aimerais distinguer une seule priorité dans les priorités qui me ressemblent",
+          "type": "INTENTION",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "Donne un nom à ce qui passe en premier."
+        },
+        {
+          "id": "C68-Q15-C",
+          "label": "J’aimerais choisir une seule petite étape à propos des priorités qui me ressemblent",
+          "type": "INTENTION",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "Imagine le moment précis où tu reprendras ce geste.",
+          "reviewedFamily": "PETIT_PAS"
+        },
+        {
+          "id": "C68-Q15-D",
+          "label": "J’aimerais retrouver un repère concret autour des priorités qui me ressemblent",
+          "type": "INTENTION",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "Repère où tu pourras retrouver cet appui.",
+          "reviewedFamily": "ANCRAGE"
+        }
+      ]
+    }
+  ],
+  "rituals": [
+    {
+      "id": "C68-PETIT_PAS",
+      "family": "PETIT_PAS",
+      "practiceId": "PETIT_PAS-V03",
+      "title": "Le premier pas vers ce qui compte",
+      "guide": "Nomme une priorité que tu voudrais sentir plus présente. Quel geste visible pourrais-tu lui consacrer aujourd’hui ? Représente-toi le moment où ce geste sera fait."
+    },
+    {
+      "id": "C68-ELAN",
+      "family": "ELAN",
+      "practiceId": "ELAN-V04",
+      "title": "L’envie derrière la priorité",
+      "guide": "Retrouve ce qui t’avait attirée vers cette priorité avant qu’elle devienne une obligation. Quel détail pourrait te redonner un peu de cet élan initial ?"
+    },
+    {
+      "id": "C68-CONFIANCE",
+      "family": "CONFIANCE",
+      "practiceId": "CONFIANCE-V05",
+      "title": "Une priorité que je choisis",
+      "guide": "Pense à une chose importante pour toi et à la raison personnelle qui la rend précieuse. Essaie de dire cette raison comme à quelqu’un qui découvre ton univers."
+    },
+    {
+      "id": "C68-CLARTÉ",
+      "family": "CLARTÉ",
+      "practiceId": "CLARTÉ-V01",
+      "title": "Ce qui peut passer après",
+      "guide": "Place mentalement ta priorité au milieu de la journée. Regarde ce qui l’entoure. Quelle petite occupation pourrait passer après pour lui laisser la place nécessaire ?",
+      "situations": {
+        "C68-Q05-A": {
+          "title": "Une place dans une journée déjà pleine",
+          "opening": "Pense à une activité qui compte pour toi et qui trouve difficilement sa place aujourd’hui. Retrouve ce qui te plaît au moment où tu t’y mets.",
+          "actions": {
+            "ÉCRITURE": "Écris deux versions de cette activité. La première telle que tu l’aimes, la seconde telle qu’elle pourrait tenir dans ta journée. Entoure le détail commun qui te tient à cœur.",
+            "SILENCE": "Imagine ton activité réduite à son moment préféré. Quel fragment reconnaîtrais-tu encore comme un vrai rendez-vous avec ce qui compte pour toi ?",
+            "MOUVEMENT": "Esquisse le tout premier geste de cette activité, ou représente-toi ce geste. Jusqu’où aurais-tu envie de le prolonger dans le temps dont tu disposes ?",
+            "OBSERVATION": "Cherche un élément qui évoque ton activité. Observe le détail qui te la rend familière, même quand tu ne peux lui donner que peu de temps."
+          },
+          "longer": "Reprends la version courte et vois si elle te donne encore envie. Ajuste un seul détail pour qu’elle garde son intérêt.",
+          "closing": "Choisis où ce fragment pourrait trouver sa place. Tu peux aussi lui réserver un autre jour si c’est là que tu en profiteras vraiment."
+        },
+        "C68-Q05-B": {
+          "title": "Reprendre une activité que j’aime",
+          "opening": "Imagine l’activité à laquelle tu voudrais consacrer le petit moment disponible. Retrouve la dernière fois où tu avais eu envie d’y revenir.",
+          "actions": {
+            "ÉCRITURE": "Écris une courte invitation à toi-même. Précise ce que tu voudrais reprendre et le détail par lequel il te plairait de commencer.",
+            "SILENCE": "Laisse revenir la sensation des premières secondes de cette activité. À quel instant reconnais-tu que ce moment t’appartient ?",
+            "MOUVEMENT": "Essaie le mouvement par lequel tu commencerais, ou répète-le en pensée. Puis laisse venir le geste suivant, à ton rythme.",
+            "OBSERVATION": "Observe le lieu ou l’objet par lequel tu reprendrais cette activité. Quel détail te donne envie de t’en approcher ?"
+          },
+          "longer": "Accorde un peu de ce créneau à ce début, dans les faits ou en imagination. Repère l’endroit où tu aimerais reprendre la prochaine fois.",
+          "closing": "Garde ce point de reprise. Il te permettra de retrouver ton activité là où tu as eu plaisir à la laisser."
+        },
+        "C68-Q05-C": {
+          "title": "Ce que je tiens à garder pour moi",
+          "opening": "Rappelle-toi un échange qui a fait bouger tes priorités. Qu’avais-tu envie de faire avant cette conversation ? Qu’as-tu eu envie de garder ensuite ?",
+          "actions": {
+            "ÉCRITURE": "Écris une phrase que tu pourrais dire à l’autre personne pour faire une place à ton activité. Relis-la avec les mots que tu emploies d’habitude.",
+            "SILENCE": "Imagine que la conversation reprenne. Fais-toi entendre intérieurement le nom de l’activité que tu tiens à préserver et le moment que tu aimerais lui donner.",
+            "MOUVEMENT": "Marque devant toi la place de ton activité, avec la main ou en pensée. Représente l’échange à côté. Quel agencement laisserait suffisamment de place à chacun ?",
+            "OBSERVATION": "Cherche dans le souvenir de cet échange un signe d’accord ou un point resté ouvert. Où pourrais-tu glisser ce qui compte pour toi ?"
+          },
+          "longer": "Imagine deux suites possibles à cet échange. Dans laquelle pourrais-tu tenir à la fois ta parole et le rendez-vous que tu veux prendre avec toi-même ?",
+          "closing": "Choisis les mots avec lesquels tu réserverais cette place. Tu pourras les reprendre au moment qui te conviendra."
+        }
+      }
+    },
+    {
+      "id": "C68-DOUCEUR",
+      "family": "DOUCEUR",
+      "practiceId": "DOUCEUR-V02",
+      "title": "Une priorité accessible aujourd’hui",
+      "guide": "Reprends une priorité de longue haleine. Donne-lui une forme compatible avec cette journée précise. Quels mots permettraient de reconnaître une avancée à ta mesure ?"
+    },
+    {
+      "id": "C68-REPOS",
+      "family": "REPOS",
+      "practiceId": "REPOS-V03",
+      "title": "La priorité qui attendra mieux",
+      "guide": "Cherche une chose importante à laquelle tu veux revenir avec de la disponibilité. Situe un moment plus favorable. Protège d’abord la pause qui t’y conduira."
+    },
+    {
+      "id": "C68-ANCRAGE",
+      "family": "ANCRAGE",
+      "practiceId": "ANCRAGE-V05",
+      "title": "L’objet de ma priorité",
+      "guide": "Choisis un objet qui évoque ce qui compte pour toi. Pose-le en pensée à un endroit visible. Laisse sa présence te rappeler la raison de ton choix."
+    },
+    {
+      "id": "C68-SAVOURER",
+      "family": "SAVOURER",
+      "practiceId": "SAVOURER-V01",
+      "title": "Le plaisir d’avoir avancé",
+      "guide": "Reviens à une petite action déjà faite dans le sens de ta priorité. Retrouve le moment où tu as senti qu’elle comptait. Savoure cette trace concrète."
+    }
+  ],
+  "formats": {
+    "ÉCRITURE": "Note un seul geste observable qui te rapprocherait de ta priorité du jour.",
+    "MOUVEMENT": "Approche de toi un objet qui évoque cette priorité ou imagine ce mouvement.",
+    "OBSERVATION": "Regarde le détail qui permettrait de voir qu’un petit pas a été fait.",
+    "SILENCE": "Laisse résonner ta raison personnelle de tenir à cette priorité."
+  },
+  "exampleAnswers": {
+    "C68-Q01": "C68-Q01-A",
+    "C68-Q02": "C68-Q02-D",
+    "C68-Q03": "C68-Q03-B",
+    "C68-Q04": "C68-Q04-A",
+    "C68-Q05": "C68-Q05-A",
+    "C68-Q06": "C68-Q06-D",
+    "C68-Q07": "C68-Q07-B",
+    "C68-Q08": "C68-Q08-C",
+    "C68-Q09": "C68-Q09-B",
+    "C68-Q10": "C68-Q10-D",
+    "C68-Q11": "C68-Q11-A",
+    "C68-Q12": "C68-Q12-C",
+    "C68-Q13": "C68-Q13-B",
+    "C68-Q14": "C68-Q14-B",
+    "C68-Q15": "C68-Q15-B"
+  }
+}

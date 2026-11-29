@@ -1,0 +1,783 @@
+{
+  "id": "C12",
+  "title": "Distinguer urgence et importance",
+  "questions": [
+    {
+      "id": "C12-Q01",
+      "day": 1,
+      "text": "En pensant à vos priorités du moment aujourd'hui, quelle impression vous vient en premier ?",
+      "options": [
+        {
+          "id": "C12-Q01-A",
+          "label": "Une sensation d'espace quand je pense à mes priorités du moment",
+          "type": "RESSENTI",
+          "orientation": "SATISFACTION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En retrouvant un moment où tu avais de la place pour toi,"
+        },
+        {
+          "id": "C12-Q01-B",
+          "label": "De l'hésitation face aux demandes présentées comme urgentes",
+          "type": "RESSENTI",
+          "orientation": "HÉSITATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir d’un instant où tu hésitais,"
+        },
+        {
+          "id": "C12-Q01-C",
+          "label": "Un intérêt tranquille pour une tâche réellement importante pour moi",
+          "type": "RESSENTI",
+          "orientation": "APAISEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En revenant à ce qui t’a intéressée,"
+        },
+        {
+          "id": "C12-Q01-D",
+          "label": "Aucune impression très nette aujourd'hui",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir de ce que tu peux observer ici,"
+        }
+      ]
+    },
+    {
+      "id": "C12-Q02",
+      "day": 1,
+      "text": "De quoi auriez-vous envie pour aborder plus sereinement vos priorités du moment ?",
+      "options": [
+        {
+          "id": "C12-Q02-A",
+          "label": "Choisir une seule petite étape à propos de mes priorités du moment",
+          "type": "INTENTION",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "la prochaine petite étape à ta portée.",
+          "reviewedFamily": "PETIT_PAS"
+        },
+        {
+          "id": "C12-Q02-B",
+          "label": "Retrouver un repère concret autour de mes priorités du moment",
+          "type": "INTENTION",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "un repère concret, tout près de toi.",
+          "reviewedFamily": "ANCRAGE"
+        },
+        {
+          "id": "C12-Q02-C",
+          "label": "M'accorder de ne rien ajouter à mes obligations liées à mes priorités du moment",
+          "type": "INTENTION",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "une obligation qui peut attendre.",
+          "reviewedFamily": "REPOS"
+        },
+        {
+          "id": "C12-Q02-D",
+          "label": "Distinguer une seule priorité dans mes priorités du moment",
+          "type": "INTENTION",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "la seule priorité à laquelle tu tiens."
+        }
+      ]
+    },
+    {
+      "id": "C12-Q03",
+      "day": 1,
+      "text": "Quelle forme de pause vous conviendrait pour explorer vos priorités du moment ?",
+      "options": [
+        {
+          "id": "C12-Q03-A",
+          "label": "Rester en silence un instant en pensant à mes priorités du moment",
+          "type": "PRÉFÉRENCE",
+          "orientation": "SILENCE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "nomme intérieurement"
+        },
+        {
+          "id": "C12-Q03-B",
+          "label": "Écrire quelques mots sur mes priorités du moment",
+          "type": "PRÉFÉRENCE",
+          "orientation": "ÉCRITURE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "trace sur le papier quelques mots qui évoquent"
+        },
+        {
+          "id": "C12-Q03-C",
+          "label": "Faire un mouvement doux autour du geste « séparer une urgence d'un souhait », si cela me convient",
+          "type": "PRÉFÉRENCE",
+          "orientation": "MOUVEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "esquisse un mouvement, réel ou imaginé, qui représente"
+        },
+        {
+          "id": "C12-Q03-D",
+          "label": "Observer un détail lié à une tâche réellement importante pour moi, sans consigne physique",
+          "type": "PRÉFÉRENCE",
+          "orientation": "OBSERVATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "cherche du regard un détail qui évoque"
+        }
+      ]
+    },
+    {
+      "id": "C12-Q04",
+      "day": 2,
+      "text": "À quel moment de la journée remarquez-vous le plus les demandes présentées comme urgentes ?",
+      "options": [
+        {
+          "id": "C12-Q04-A",
+          "label": "Au début de ma journée",
+          "type": "CONTEXTE",
+          "orientation": "DÉBUT DE JOURNÉE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En revenant au début de ta journée,"
+        },
+        {
+          "id": "C12-Q04-B",
+          "label": "Lorsque je remarque les demandes présentées comme urgentes",
+          "type": "CONTEXTE",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "En repensant au moment où la difficulté se manifeste,"
+        },
+        {
+          "id": "C12-Q04-C",
+          "label": "Lors d'un changement d'activité",
+          "type": "CONTEXTE",
+          "orientation": "TRANSITION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Au passage entre deux activités,"
+        },
+        {
+          "id": "C12-Q04-D",
+          "label": "À aucun moment précis que je puisse nommer",
+          "type": "CONTEXTE",
+          "orientation": "ABSENCE DE REPÈRE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En partant de ce qui se passe ici,"
+        }
+      ]
+    },
+    {
+      "id": "C12-Q05",
+      "day": 2,
+      "text": "Quel contexte influence le plus votre rapport à vos priorités du moment aujourd'hui ?",
+      "options": [
+        {
+          "id": "C12-Q05-A",
+          "label": "Les contraintes du jour laissent peu d'espace à mes priorités du moment",
+          "type": "CONTEXTE",
+          "orientation": "CONTRAINTES",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "cherche où desserrer une contrainte."
+        },
+        {
+          "id": "C12-Q05-B",
+          "label": "Je peux trouver un petit moment pour une tâche réellement importante pour moi",
+          "type": "CONTEXTE",
+          "orientation": "MOMENT DISPONIBLE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "délimite un petit moment déjà disponible."
+        },
+        {
+          "id": "C12-Q05-C",
+          "label": "Les échanges avec mon entourage influencent mes priorités du moment",
+          "type": "CONTEXTE",
+          "orientation": "RELATIONS",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "reprends un échange qui a influencé ta journée."
+        },
+        {
+          "id": "C12-Q05-D",
+          "label": "Je ne repère pas de circonstance particulière aujourd'hui",
+          "type": "CONTEXTE",
+          "orientation": "ABSENCE DE REPÈRE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "choisis librement une scène ordinaire."
+        }
+      ]
+    },
+    {
+      "id": "C12-Q06",
+      "day": 2,
+      "text": "Face aux demandes présentées comme urgentes, que souhaiteriez-vous vous offrir, sans obligation ?",
+      "options": [
+        {
+          "id": "C12-Q06-A",
+          "label": "Prendre le temps d'apprécier une tâche réellement importante pour moi",
+          "type": "INTENTION",
+          "orientation": "SAVOURER",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "SAVOURER",
+          "practiceCue": "Attarde-toi sur un détail qui te plaît."
+        },
+        {
+          "id": "C12-Q06-B",
+          "label": "Choisir une pause tranquille malgré les demandes présentées comme urgentes",
+          "type": "INTENTION",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "Mets une demande en attente le temps d’une pause."
+        },
+        {
+          "id": "C12-Q06-C",
+          "label": "Me parler avec davantage de douceur face aux demandes présentées comme urgentes",
+          "type": "INTENTION",
+          "orientation": "DOUCEUR",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "DOUCEUR",
+          "practiceCue": "Essaie des mots plus doux à ton égard."
+        },
+        {
+          "id": "C12-Q06-D",
+          "label": "Donner une direction choisie au geste « séparer une urgence d'un souhait »",
+          "type": "INTENTION",
+          "orientation": "CLARTÉ",
+          "source": "REGLE_LEXICALE_PROPOSEE",
+          "family": "CLARTÉ",
+          "practiceCue": "Choisis un cap pour la suite du geste."
+        }
+      ]
+    },
+    {
+      "id": "C12-Q07",
+      "day": 3,
+      "text": "Quel détail concret avez-vous remarqué en observant vos priorités du moment ?",
+      "options": [
+        {
+          "id": "C12-Q07-A",
+          "label": "Un élément agréable lié à une tâche réellement importante pour moi",
+          "type": "RESSENTI",
+          "orientation": "SATISFACTION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En revenant au détail qui t’a plu,"
+        },
+        {
+          "id": "C12-Q07-B",
+          "label": "Une difficulté concrète autour des demandes présentées comme urgentes",
+          "type": "RESSENTI",
+          "orientation": "DIFFICULTÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À l’endroit précis où tu as rencontré une difficulté,"
+        },
+        {
+          "id": "C12-Q07-C",
+          "label": "Une possibilité simple de séparer une urgence d'un souhait",
+          "type": "RESSENTI",
+          "orientation": "ÉLAN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir d’une possibilité que tu as entrevue,"
+        },
+        {
+          "id": "C12-Q07-D",
+          "label": "Je n'ai pas repéré de détail particulier",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En découvrant ce qui se présente maintenant,"
+        }
+      ]
+    },
+    {
+      "id": "C12-Q08",
+      "day": 3,
+      "text": "Si vous pouviez ajuster un détail lié aux demandes présentées comme urgentes, que souhaiteriez-vous favoriser ?",
+      "options": [
+        {
+          "id": "C12-Q08-A",
+          "label": "Revenir à un point d'appui face aux demandes présentées comme urgentes",
+          "type": "INTENTION",
+          "orientation": "ANCRAGE",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "ANCRAGE",
+          "practiceCue": "un point d’appui facile à retrouver."
+        },
+        {
+          "id": "C12-Q08-B",
+          "label": "Préserver une vraie pause lorsque je pense aux demandes présentées comme urgentes",
+          "type": "INTENTION",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "un temps à garder libre."
+        },
+        {
+          "id": "C12-Q08-C",
+          "label": "Faire de la place à une idée plus claire à propos des demandes présentées comme urgentes",
+          "type": "INTENTION",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "l’idée que tu voudrais éclaircir."
+        },
+        {
+          "id": "C12-Q08-D",
+          "label": "Essayer une petite action en lien avec « séparer une urgence d'un souhait »",
+          "type": "INTENTION",
+          "orientation": "PETIT_PAS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "PETIT_PAS",
+          "practiceCue": "une action minuscule à essayer."
+        }
+      ]
+    },
+    {
+      "id": "C12-Q09",
+      "day": 3,
+      "text": "Pour mettre à l’essai le geste « séparer une urgence d'un souhait », quelle façon de pratiquer choisiriez-vous ?",
+      "options": [
+        {
+          "id": "C12-Q09-A",
+          "label": "Rester en silence un instant en pensant à mes priorités du moment",
+          "type": "PRÉFÉRENCE",
+          "orientation": "SILENCE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "nomme en silence",
+          "practiceFormat": "SILENCE"
+        },
+        {
+          "id": "C12-Q09-B",
+          "label": "Écrire quelques mots sur mes priorités du moment",
+          "type": "PRÉFÉRENCE",
+          "orientation": "ÉCRITURE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "décris en quelques mots sur une feuille",
+          "practiceFormat": "ÉCRITURE"
+        },
+        {
+          "id": "C12-Q09-C",
+          "label": "Faire un mouvement doux autour du geste « séparer une urgence d'un souhait », si cela me convient",
+          "type": "PRÉFÉRENCE",
+          "orientation": "MOUVEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "évoque par un geste très simple, même imaginé,",
+          "practiceFormat": "MOUVEMENT"
+        },
+        {
+          "id": "C12-Q09-D",
+          "label": "Observer un détail lié à une tâche réellement importante pour moi, sans consigne physique",
+          "type": "PRÉFÉRENCE",
+          "orientation": "OBSERVATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "cherche dans ce qui t’entoure un signe qui évoque",
+          "practiceFormat": "OBSERVATION"
+        }
+      ]
+    },
+    {
+      "id": "C12-Q10",
+      "day": 4,
+      "text": "Depuis le début de ce cycle, quel constat faites-vous sur vos priorités du moment, même sans changement ?",
+      "options": [
+        {
+          "id": "C12-Q10-A",
+          "label": "J'ai remarqué une nuance nouvelle autour de mes priorités du moment",
+          "type": "RESSENTI",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "Pour explorer la nuance que tu as aperçue,"
+        },
+        {
+          "id": "C12-Q10-B",
+          "label": "Mon rapport aux demandes présentées comme urgentes me paraît semblable",
+          "type": "RESSENTI",
+          "orientation": "HÉSITATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Pour revoir un détail qui te semble familier,"
+        },
+        {
+          "id": "C12-Q10-C",
+          "label": "J'ai surtout prêté attention à une tâche réellement importante pour moi",
+          "type": "RESSENTI",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "Pour revenir à ce qui a retenu ton attention,"
+        },
+        {
+          "id": "C12-Q10-D",
+          "label": "Je ne distingue aucun changement particulier",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Pour découvrir ce que cet instant peut t’apporter,"
+        }
+      ]
+    },
+    {
+      "id": "C12-Q11",
+      "day": 4,
+      "text": "Quel cadre rendrait le geste « séparer une urgence d'un souhait » plus facile à envisager librement ?",
+      "options": [
+        {
+          "id": "C12-Q11-A",
+          "label": "Un lieu familier me permettrait de séparer une urgence d'un souhait",
+          "type": "PRÉFÉRENCE",
+          "orientation": "CADRE FAMILIER",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "choisis un repère dans un lieu familier."
+        },
+        {
+          "id": "C12-Q11-B",
+          "label": "Un moment seul me conviendrait pour explorer mes priorités du moment",
+          "type": "PRÉFÉRENCE",
+          "orientation": "SOLITUDE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "garde ce moment pour toi seule."
+        },
+        {
+          "id": "C12-Q11-C",
+          "label": "Une activité partagée pourrait accompagner une tâche réellement importante pour moi",
+          "type": "PRÉFÉRENCE",
+          "orientation": "PARTAGE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "imagine comment partager ce geste avec quelqu’un."
+        },
+        {
+          "id": "C12-Q11-D",
+          "label": "Je ne sais pas encore quel cadre choisir pour mes priorités du moment",
+          "type": "PRÉFÉRENCE",
+          "orientation": "INDÉCISE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "essaie depuis l’endroit où tu te trouves."
+        }
+      ]
+    },
+    {
+      "id": "C12-Q12",
+      "day": 4,
+      "text": "Quelle durée vous conviendrait pour une parenthèse autour de vos priorités du moment ?",
+      "options": [
+        {
+          "id": "C12-Q12-A",
+          "label": "3 minutes pour un moment choisi autour de mes priorités du moment",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 3 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Fais un seul essai et retiens le premier détail remarqué."
+        },
+        {
+          "id": "C12-Q12-B",
+          "label": "5 minutes pour un moment choisi autour de mes priorités du moment",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 5 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Essaie le geste, marque une pause et retrouve le détail qui t’est resté."
+        },
+        {
+          "id": "C12-Q12-C",
+          "label": "8 minutes pour un moment choisi autour de mes priorités du moment",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 8 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Reprends le geste en changeant un détail. Observe la différence entre les deux essais."
+        },
+        {
+          "id": "C12-Q12-D",
+          "label": "12 minutes pour un moment choisi autour de mes priorités du moment",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 12 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Explore deux façons de faire. Reviens à celle qui te convient et prends le temps de la refaire."
+        }
+      ]
+    },
+    {
+      "id": "C12-Q13",
+      "day": 5,
+      "text": "À l'issue de ces cinq jours, comment décririez-vous votre rapport à vos priorités du moment ?",
+      "options": [
+        {
+          "id": "C12-Q13-A",
+          "label": "J'observe plus facilement quelques détails de mes priorités du moment",
+          "type": "RESSENTI",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "À partir d’un détail que tu repères plus facilement,"
+        },
+        {
+          "id": "C12-Q13-B",
+          "label": "Je garde une hésitation concernant les demandes présentées comme urgentes",
+          "type": "RESSENTI",
+          "orientation": "HÉSITATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En laissant ouverte la question qui te fait hésiter,"
+        },
+        {
+          "id": "C12-Q13-C",
+          "label": "J'ai envie de préserver une tâche réellement importante pour moi",
+          "type": "RESSENTI",
+          "orientation": "ÉLAN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En retrouvant ce que tu voudrais préserver,"
+        },
+        {
+          "id": "C12-Q13-D",
+          "label": "Je ne souhaite pas tirer de conclusion pour l'instant",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Avant de quitter cet instant tel qu’il est,"
+        }
+      ]
+    },
+    {
+      "id": "C12-Q14",
+      "day": 5,
+      "text": "Pour prolonger votre réflexion sur vos priorités du moment, quel besoin souhaitez-vous faire passer en premier ?",
+      "options": [
+        {
+          "id": "C12-Q14-A",
+          "label": "M'accorder de ne rien ajouter à mes obligations liées à mes priorités du moment",
+          "type": "BESOIN",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "mets de côté une chose que tu allais ajouter.",
+          "reviewedFamily": "REPOS"
+        },
+        {
+          "id": "C12-Q14-B",
+          "label": "Distinguer une seule priorité dans mes priorités du moment",
+          "type": "BESOIN",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "retiens une chose à laquelle consacrer ton attention."
+        },
+        {
+          "id": "C12-Q14-C",
+          "label": "Choisir une seule petite étape à propos de mes priorités du moment",
+          "type": "BESOIN",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "essaie seulement la première étape.",
+          "reviewedFamily": "PETIT_PAS"
+        },
+        {
+          "id": "C12-Q14-D",
+          "label": "Retrouver un repère concret autour de mes priorités du moment",
+          "type": "BESOIN",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "reviens à un élément familier autour de toi.",
+          "reviewedFamily": "ANCRAGE"
+        }
+      ]
+    },
+    {
+      "id": "C12-Q15",
+      "day": 5,
+      "text": "Quelle intention librement choisie voudriez-vous retenir à propos de vos priorités du moment ?",
+      "options": [
+        {
+          "id": "C12-Q15-A",
+          "label": "J’aimerais m'accorder de ne rien ajouter à mes obligations liées à mes priorités du moment",
+          "type": "INTENTION",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "Repère ce qui peut encore attendre à la fin de la pause.",
+          "reviewedFamily": "REPOS"
+        },
+        {
+          "id": "C12-Q15-B",
+          "label": "J’aimerais distinguer une seule priorité dans mes priorités du moment",
+          "type": "INTENTION",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "Donne un nom à ce qui passe en premier."
+        },
+        {
+          "id": "C12-Q15-C",
+          "label": "J’aimerais choisir une seule petite étape à propos de mes priorités du moment",
+          "type": "INTENTION",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "Imagine le moment précis où tu reprendras ce geste.",
+          "reviewedFamily": "PETIT_PAS"
+        },
+        {
+          "id": "C12-Q15-D",
+          "label": "J’aimerais retrouver un repère concret autour de mes priorités du moment",
+          "type": "INTENTION",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "Repère où tu pourras retrouver cet appui.",
+          "reviewedFamily": "ANCRAGE"
+        }
+      ]
+    }
+  ],
+  "rituals": [
+    {
+      "id": "C12-CLARTÉ",
+      "family": "CLARTÉ",
+      "practiceId": "CLARTÉ-V02",
+      "title": "L’heure réelle",
+      "guide": "Prends une demande qui te presse. À quel moment une réponse devient-elle réellement nécessaire ? Situe cette heure, puis regarde ce que tu voudrais faire de l’intervalle.",
+      "situations": {
+        "C12-Q05-A": {
+          "title": "Ce qui a vraiment une échéance",
+          "opening": "Parmi les demandes qui se pressent aujourd’hui, choisis-en une. Essaie de te rappeler les mots exacts avec lesquels elle t’est arrivée.",
+          "actions": {
+            "ÉCRITURE": "Écris le délai annoncé, s’il y en a un. À côté, note le délai que tu t’étais donné. Lequel mérite de guider ta journée ?",
+            "SILENCE": "Remets côte à côte l’heure à laquelle on t’a sollicitée et celle où ta réponse est réellement attendue. Si la seconde est inconnue, garde cette question ouverte.",
+            "MOUVEMENT": "Place une main, ou imagine-la, à l’endroit où commence la demande. Marque plus loin le moment où une réponse sera utile. Regarde l’espace entre ces deux repères.",
+            "OBSERVATION": "Cherche sur la demande ou dans ton agenda l’indication de temps la plus précise. Si elle manque, repère simplement ce qu’il te faudrait demander."
+          },
+          "longer": "Pense à la personne qui attend ta réponse. De quoi aurait-elle réellement besoin pour pouvoir poursuivre de son côté ?",
+          "closing": "Décide du moment où tu reprendras cette demande, ou de la question qui te permettra de le fixer."
+        },
+        "C12-Q05-B": {
+          "title": "À quoi offrir ce créneau",
+          "opening": "Tu as repéré un petit moment disponible. Imagine ses deux bords, ce qui vient de finir et ce qui commencera juste après.",
+          "actions": {
+            "ÉCRITURE": "Écris deux usages possibles de ce créneau. Sous chacun, note ce que ce moment t’apporterait. Lequel as-tu envie d’inscrire dans cet espace ?",
+            "SILENCE": "Imagine ce petit moment consacré tour à tour à deux choses différentes. Dans quelle scène reconnais-tu le mieux ce qui compte pour toi ?",
+            "MOUVEMENT": "Délimite devant toi un petit espace, des mains ou en imagination. Attribue-le d’abord à une occupation, puis à une autre. Laquelle voudrais-tu y laisser ?",
+            "OBSERVATION": "Regarde l’endroit où se passerait ce moment. Quel détail est déjà là et te permettrait de commencer ce qui t’importe ?"
+          },
+          "longer": "Laisse la scène se dérouler jusqu’à la fin du créneau. À quel endroit pourrais-tu t’arrêter tranquillement ?",
+          "closing": "Choisis comment entrera ta priorité dans ce moment précis. Un début et une fin lui donnent déjà une place."
+        },
+        "C12-Q05-C": {
+          "title": "Avant de promettre un délai",
+          "opening": "Reviens à un échange qui a influencé ton programme. Retrouve ce qui a vraiment été demandé et le délai que tu as compris.",
+          "actions": {
+            "ÉCRITURE": "Sur une ligne, écris ce que l’autre personne a demandé. En dessous, rédige la question qui éclaircirait l’échéance ou ce que tu peux proposer.",
+            "SILENCE": "Écoute en mémoire les mots échangés. À quel endroit aurais-tu aimé marquer une pause pour demander une précision ? Essaie ta question en silence.",
+            "MOUVEMENT": "Imagine la demande dans une main et ta réponse dans l’autre. Garde un instant les deux mains écartées, ou représente-toi ce geste, le temps de trouver ta question.",
+            "OBSERVATION": "Repère un mot de l’échange qui t’a donné une impression d’urgence. Indiquait-il une date, une attente ou simplement un ton ?"
+          },
+          "longer": "Essaie ta question avec deux formulations. Laquelle te ressemble assez pour que tu puisses réellement t’en servir ?",
+          "closing": "Garde la formulation que tu pourrais reprendre dans cet échange. Tu pourras choisir un délai une fois la demande éclaircie."
+        }
+      }
+    },
+    {
+      "id": "C12-ANCRAGE",
+      "family": "ANCRAGE",
+      "practiceId": "ANCRAGE-V03",
+      "title": "L’urgence sur la table",
+      "guide": "Imagine déposer devant toi la chose urgente et, à côté, celle qui compte. Regarde leurs places respectives. Vers laquelle souhaites-tu tourner ta chaise maintenant ?"
+    },
+    {
+      "id": "C12-PETIT_PAS",
+      "family": "PETIT_PAS",
+      "practiceId": "PETIT_PAS-V04",
+      "title": "D’abord l’action utile",
+      "guide": "Choisis une priorité dont le premier geste prend moins longtemps que d’y repenser encore. Représente-toi ce geste en détail, puis amorce-le s’il est à ta portée."
+    },
+    {
+      "id": "C12-CALME",
+      "family": "CALME",
+      "practiceId": "CALME-V05",
+      "title": "Avant de répondre oui",
+      "guide": "Laisse résonner une demande pressante dans ta tête. Prends le temps d’une expiration ordinaire avant de répondre. Quels mots viennent après ce petit délai ?"
+    },
+    {
+      "id": "C12-CONFIANCE",
+      "family": "CONFIANCE",
+      "practiceId": "CONFIANCE-V01",
+      "title": "Le droit de vérifier",
+      "guide": "Essaie la phrase « Pour quand en as-tu besoin ? ». Prononce-la comme tu le ferais dans une vraie conversation. Observe ce qu’elle t’autorise à décider."
+    },
+    {
+      "id": "C12-DOUCEUR",
+      "family": "DOUCEUR",
+      "practiceId": "DOUCEUR-V02",
+      "title": "Une chose suffisamment faite",
+      "guide": "Retrouve une tâche à laquelle tu donnes beaucoup plus de soin qu’elle n’en demande. Choisis le détail que tu peux laisser de côté aujourd’hui."
+    },
+    {
+      "id": "C12-REPOS",
+      "family": "REPOS",
+      "practiceId": "REPOS-V02",
+      "title": "Un délai pour souffler",
+      "guide": "Pense à un sujet qui peut attendre la fin de ta pause. Donne-lui un rendez-vous précis pour plus tard. Profite de l’espace que tu viens de délimiter."
+    },
+    {
+      "id": "C12-SAVOURER",
+      "family": "SAVOURER",
+      "practiceId": "SAVOURER-V05",
+      "title": "Le temps donné à bon escient",
+      "guide": "Retrouve une minute consacrée à quelque chose d’important pour toi. Qu’en reste-t-il dans ta mémoire ? Laisse ce souvenir peser dans le choix de ta prochaine priorité."
+    }
+  ],
+  "formats": {
+    "ÉCRITURE": "Inscris côte à côte l’heure réellement attendue et le moment où tu veux commencer.",
+    "MOUVEMENT": "Indique deux places distinctes pour ce qui presse et ce qui compte, puis rapproche-toi de celle que tu choisis.",
+    "OBSERVATION": "Repère le signe concret d’une échéance, puis regarde la marge autour d’elle.",
+    "SILENCE": "Laisse s’achever une phrase intérieure pressante avant de lui répondre."
+  },
+  "exampleAnswers": {
+    "C12-Q01": "C12-Q01-A",
+    "C12-Q02": "C12-Q02-D",
+    "C12-Q03": "C12-Q03-B",
+    "C12-Q04": "C12-Q04-A",
+    "C12-Q05": "C12-Q05-A",
+    "C12-Q06": "C12-Q06-D",
+    "C12-Q07": "C12-Q07-B",
+    "C12-Q08": "C12-Q08-C",
+    "C12-Q09": "C12-Q09-B",
+    "C12-Q10": "C12-Q10-D",
+    "C12-Q11": "C12-Q11-A",
+    "C12-Q12": "C12-Q12-C",
+    "C12-Q13": "C12-Q13-B",
+    "C12-Q14": "C12-Q14-B",
+    "C12-Q15": "C12-Q15-B"
+  }
+}

@@ -1,0 +1,712 @@
+{
+  "id": "C10",
+  "title": "Préserver une énergie douce",
+  "questions": [
+    {
+      "id": "C10-Q01",
+      "day": 1,
+      "text": "Quand vous pensez à votre réserve d'énergie quotidienne, comment décririez-vous cet instant ?",
+      "options": [
+        {
+          "id": "C10-Q01-A",
+          "label": "Une sensation d'espace quand je pense à ma réserve d'énergie quotidienne",
+          "type": "RESSENTI",
+          "orientation": "SATISFACTION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En retrouvant un moment où tu avais de la place pour toi,"
+        },
+        {
+          "id": "C10-Q01-B",
+          "label": "De l'hésitation face à la tentation de trop en faire",
+          "type": "RESSENTI",
+          "orientation": "HÉSITATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir d’un instant où tu hésitais,"
+        },
+        {
+          "id": "C10-Q01-C",
+          "label": "Un intérêt tranquille pour un rythme supportable aujourd'hui",
+          "type": "RESSENTI",
+          "orientation": "APAISEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En revenant à ce qui t’a intéressée,"
+        },
+        {
+          "id": "C10-Q01-D",
+          "label": "Aucune impression très nette aujourd'hui",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir de ce que tu peux observer ici,"
+        }
+      ]
+    },
+    {
+      "id": "C10-Q02",
+      "day": 1,
+      "text": "Quel besoin choisissez-vous d'écouter aujourd'hui à propos de votre réserve d'énergie quotidienne ?",
+      "options": [
+        {
+          "id": "C10-Q02-A",
+          "label": "Revenir à un point d'appui face à la tentation de trop en faire",
+          "type": "BESOIN",
+          "orientation": "ANCRAGE",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "ANCRAGE",
+          "practiceCue": "un point d’appui facile à retrouver."
+        },
+        {
+          "id": "C10-Q02-B",
+          "label": "Préserver une vraie pause lorsque je pense à la tentation de trop en faire",
+          "type": "BESOIN",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "un temps à garder libre."
+        },
+        {
+          "id": "C10-Q02-C",
+          "label": "Faire de la place à une idée plus claire à propos de la tentation de trop en faire",
+          "type": "BESOIN",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "l’idée que tu voudrais éclaircir."
+        },
+        {
+          "id": "C10-Q02-D",
+          "label": "Essayer une petite action en lien avec « choisir une activité à ma mesure »",
+          "type": "BESOIN",
+          "orientation": "PETIT_PAS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "PETIT_PAS",
+          "practiceCue": "une action minuscule à essayer."
+        }
+      ]
+    },
+    {
+      "id": "C10-Q03",
+      "day": 1,
+      "text": "Quel format vous donnerait envie d'approcher votre réserve d'énergie quotidienne sans contrainte ?",
+      "options": [
+        {
+          "id": "C10-Q03-A",
+          "label": "Rester en silence un instant en pensant à ma réserve d'énergie quotidienne",
+          "type": "PRÉFÉRENCE",
+          "orientation": "SILENCE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "nomme intérieurement"
+        },
+        {
+          "id": "C10-Q03-B",
+          "label": "Écrire quelques mots sur ma réserve d'énergie quotidienne",
+          "type": "PRÉFÉRENCE",
+          "orientation": "ÉCRITURE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "trace sur le papier quelques mots qui évoquent"
+        },
+        {
+          "id": "C10-Q03-C",
+          "label": "Faire un mouvement doux autour du geste « choisir une activité à ma mesure », si cela me convient",
+          "type": "PRÉFÉRENCE",
+          "orientation": "MOUVEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "esquisse un mouvement, réel ou imaginé, qui représente"
+        },
+        {
+          "id": "C10-Q03-D",
+          "label": "Observer un détail lié à un rythme supportable aujourd'hui, sans consigne physique",
+          "type": "PRÉFÉRENCE",
+          "orientation": "OBSERVATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "cherche du regard un détail qui évoque"
+        }
+      ]
+    },
+    {
+      "id": "C10-Q04",
+      "day": 2,
+      "text": "À quel passage de votre quotidien prêtez-vous davantage attention en pensant à votre réserve d'énergie quotidienne ?",
+      "options": [
+        {
+          "id": "C10-Q04-A",
+          "label": "Au début de ma journée",
+          "type": "CONTEXTE",
+          "orientation": "DÉBUT DE JOURNÉE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En revenant au début de ta journée,"
+        },
+        {
+          "id": "C10-Q04-B",
+          "label": "Lorsque je remarque la tentation de trop en faire",
+          "type": "CONTEXTE",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "En repensant au moment où la difficulté se manifeste,"
+        },
+        {
+          "id": "C10-Q04-C",
+          "label": "Lors d'un changement d'activité",
+          "type": "CONTEXTE",
+          "orientation": "TRANSITION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Au passage entre deux activités,"
+        },
+        {
+          "id": "C10-Q04-D",
+          "label": "À aucun moment précis que je puisse nommer",
+          "type": "CONTEXTE",
+          "orientation": "ABSENCE DE REPÈRE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En partant de ce qui se passe ici,"
+        }
+      ]
+    },
+    {
+      "id": "C10-Q05",
+      "day": 2,
+      "text": "Dans quelles circonstances remarquez-vous davantage la tentation de trop en faire ?",
+      "options": [
+        {
+          "id": "C10-Q05-A",
+          "label": "Les contraintes du jour laissent peu d'espace à ma réserve d'énergie quotidienne",
+          "type": "CONTEXTE",
+          "orientation": "CONTRAINTES",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "cherche où desserrer une contrainte."
+        },
+        {
+          "id": "C10-Q05-B",
+          "label": "Je peux trouver un petit moment pour un rythme supportable aujourd'hui",
+          "type": "CONTEXTE",
+          "orientation": "MOMENT DISPONIBLE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "délimite un petit moment déjà disponible."
+        },
+        {
+          "id": "C10-Q05-C",
+          "label": "Les échanges avec mon entourage influencent ma réserve d'énergie quotidienne",
+          "type": "CONTEXTE",
+          "orientation": "RELATIONS",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "reprends un échange qui a influencé ta journée."
+        },
+        {
+          "id": "C10-Q05-D",
+          "label": "Je ne repère pas de circonstance particulière aujourd'hui",
+          "type": "CONTEXTE",
+          "orientation": "ABSENCE DE REPÈRE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "choisis librement une scène ordinaire."
+        }
+      ]
+    },
+    {
+      "id": "C10-Q06",
+      "day": 2,
+      "text": "Pour traverser plus librement la tentation de trop en faire, quel besoin exprimez-vous ?",
+      "options": [
+        {
+          "id": "C10-Q06-A",
+          "label": "Me donner un moment sans sollicitations autour de ma réserve d'énergie quotidienne",
+          "type": "BESOIN",
+          "orientation": "CALME",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CALME",
+          "practiceCue": "Laisse une sollicitation attendre."
+        },
+        {
+          "id": "C10-Q06-B",
+          "label": "Accueillir mes limites avec bienveillance autour de ma réserve d'énergie quotidienne",
+          "type": "BESOIN",
+          "orientation": "DOUCEUR",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "DOUCEUR",
+          "practiceCue": "Allège la partie qui te coûte trop aujourd’hui."
+        },
+        {
+          "id": "C10-Q06-C",
+          "label": "Explorer librement une envie en lien avec un rythme supportable aujourd'hui",
+          "type": "BESOIN",
+          "orientation": "REPOS",
+          "source": "REGLE_LEXICALE_PROPOSEE",
+          "family": "REPOS",
+          "practiceCue": "Suis un instant ce qui attise ta curiosité."
+        },
+        {
+          "id": "C10-Q06-D",
+          "label": "Prolonger doucement le plaisir de un rythme supportable aujourd'hui",
+          "type": "BESOIN",
+          "orientation": "SAVOURER",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "SAVOURER",
+          "practiceCue": "Laisse se prolonger la partie la plus agréable."
+        }
+      ]
+    },
+    {
+      "id": "C10-Q07",
+      "day": 3,
+      "text": "Que constatez-vous lorsque vous prenez un instant pour considérer un rythme supportable aujourd'hui ?",
+      "options": [
+        {
+          "id": "C10-Q07-A",
+          "label": "Un élément agréable lié à un rythme supportable aujourd'hui",
+          "type": "RESSENTI",
+          "orientation": "SATISFACTION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En revenant au détail qui t’a plu,"
+        },
+        {
+          "id": "C10-Q07-B",
+          "label": "Une difficulté concrète autour de la tentation de trop en faire",
+          "type": "RESSENTI",
+          "orientation": "DIFFICULTÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À l’endroit précis où tu as rencontré une difficulté,"
+        },
+        {
+          "id": "C10-Q07-C",
+          "label": "Une possibilité simple de choisir une activité à ma mesure",
+          "type": "RESSENTI",
+          "orientation": "ÉLAN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir d’une possibilité que tu as entrevue,"
+        },
+        {
+          "id": "C10-Q07-D",
+          "label": "Je n'ai pas repéré de détail particulier",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En découvrant ce qui se présente maintenant,"
+        }
+      ]
+    },
+    {
+      "id": "C10-Q08",
+      "day": 3,
+      "text": "Quel besoin mérite votre attention lorsque vous envisagez le geste « choisir une activité à ma mesure » ?",
+      "options": [
+        {
+          "id": "C10-Q08-A",
+          "label": "M'accorder de ne rien ajouter à mes obligations liées à ma réserve d'énergie quotidienne",
+          "type": "BESOIN",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "une obligation qui peut attendre."
+        },
+        {
+          "id": "C10-Q08-B",
+          "label": "Distinguer une seule priorité dans ma réserve d'énergie quotidienne",
+          "type": "BESOIN",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "la seule priorité à laquelle tu tiens."
+        },
+        {
+          "id": "C10-Q08-C",
+          "label": "Choisir une seule petite étape à propos de ma réserve d'énergie quotidienne",
+          "type": "BESOIN",
+          "orientation": "PETIT_PAS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "PETIT_PAS",
+          "practiceCue": "la prochaine petite étape à ta portée."
+        },
+        {
+          "id": "C10-Q08-D",
+          "label": "Retrouver un repère concret autour de ma réserve d'énergie quotidienne",
+          "type": "BESOIN",
+          "orientation": "ANCRAGE",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "ANCRAGE",
+          "practiceCue": "un repère concret, tout près de toi."
+        }
+      ]
+    },
+    {
+      "id": "C10-Q09",
+      "day": 3,
+      "text": "Si vous preniez un moment dédié à votre réserve d'énergie quotidienne, sous quelle forme l'imagineriez-vous ?",
+      "options": [
+        {
+          "id": "C10-Q09-A",
+          "label": "Rester en silence un instant en pensant à ma réserve d'énergie quotidienne",
+          "type": "PRÉFÉRENCE",
+          "orientation": "SILENCE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "nomme en silence",
+          "practiceFormat": "SILENCE"
+        },
+        {
+          "id": "C10-Q09-B",
+          "label": "Écrire quelques mots sur ma réserve d'énergie quotidienne",
+          "type": "PRÉFÉRENCE",
+          "orientation": "ÉCRITURE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "décris en quelques mots sur une feuille",
+          "practiceFormat": "ÉCRITURE"
+        },
+        {
+          "id": "C10-Q09-C",
+          "label": "Faire un mouvement doux autour du geste « choisir une activité à ma mesure », si cela me convient",
+          "type": "PRÉFÉRENCE",
+          "orientation": "MOUVEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "évoque par un geste très simple, même imaginé,",
+          "practiceFormat": "MOUVEMENT"
+        },
+        {
+          "id": "C10-Q09-D",
+          "label": "Observer un détail lié à un rythme supportable aujourd'hui, sans consigne physique",
+          "type": "PRÉFÉRENCE",
+          "orientation": "OBSERVATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "cherche dans ce qui t’entoure un signe qui évoque",
+          "practiceFormat": "OBSERVATION"
+        }
+      ]
+    },
+    {
+      "id": "C10-Q10",
+      "day": 4,
+      "text": "Quand vous repensez aux jours précédents autour de votre réserve d'énergie quotidienne, que constatez-vous ?",
+      "options": [
+        {
+          "id": "C10-Q10-A",
+          "label": "J'ai remarqué une nuance nouvelle autour de ma réserve d'énergie quotidienne",
+          "type": "RESSENTI",
+          "orientation": "ÉLAN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Pour explorer la nuance que tu as aperçue,"
+        },
+        {
+          "id": "C10-Q10-B",
+          "label": "Mon rapport à la tentation de trop en faire me paraît semblable",
+          "type": "RESSENTI",
+          "orientation": "HÉSITATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Pour revoir un détail qui te semble familier,"
+        },
+        {
+          "id": "C10-Q10-C",
+          "label": "J'ai surtout prêté attention à un rythme supportable aujourd'hui",
+          "type": "RESSENTI",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "Pour revenir à ce qui a retenu ton attention,"
+        },
+        {
+          "id": "C10-Q10-D",
+          "label": "Je ne distingue aucun changement particulier",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Pour découvrir ce que cet instant peut t’apporter,"
+        }
+      ]
+    },
+    {
+      "id": "C10-Q11",
+      "day": 4,
+      "text": "Quelles conditions personnelles vous aideraient à explorer votre réserve d'énergie quotidienne sans pression ?",
+      "options": [
+        {
+          "id": "C10-Q11-A",
+          "label": "Un lieu familier me permettrait de choisir une activité à ma mesure",
+          "type": "PRÉFÉRENCE",
+          "orientation": "CADRE FAMILIER",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "choisis un repère dans un lieu familier."
+        },
+        {
+          "id": "C10-Q11-B",
+          "label": "Un moment seul me conviendrait pour explorer ma réserve d'énergie quotidienne",
+          "type": "PRÉFÉRENCE",
+          "orientation": "SOLITUDE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "garde ce moment pour toi seule."
+        },
+        {
+          "id": "C10-Q11-C",
+          "label": "Une activité partagée pourrait accompagner un rythme supportable aujourd'hui",
+          "type": "PRÉFÉRENCE",
+          "orientation": "PARTAGE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "imagine comment partager ce geste avec quelqu’un."
+        },
+        {
+          "id": "C10-Q11-D",
+          "label": "Je ne sais pas encore quel cadre choisir pour ma réserve d'énergie quotidienne",
+          "type": "PRÉFÉRENCE",
+          "orientation": "INDÉCISE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "essaie depuis l’endroit où tu te trouves."
+        }
+      ]
+    },
+    {
+      "id": "C10-Q12",
+      "day": 4,
+      "text": "Pour prendre un moment lié à un rythme supportable aujourd'hui, quelle durée serait confortable ?",
+      "options": [
+        {
+          "id": "C10-Q12-A",
+          "label": "3 minutes pour un moment choisi autour de ma réserve d'énergie quotidienne",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 3 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Fais un seul essai et retiens le premier détail remarqué."
+        },
+        {
+          "id": "C10-Q12-B",
+          "label": "5 minutes pour un moment choisi autour de ma réserve d'énergie quotidienne",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 5 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Essaie le geste, marque une pause et retrouve le détail qui t’est resté."
+        },
+        {
+          "id": "C10-Q12-C",
+          "label": "8 minutes pour un moment choisi autour de ma réserve d'énergie quotidienne",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 8 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Reprends le geste en changeant un détail. Observe la différence entre les deux essais."
+        },
+        {
+          "id": "C10-Q12-D",
+          "label": "12 minutes pour un moment choisi autour de ma réserve d'énergie quotidienne",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 12 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Explore deux façons de faire. Reviens à celle qui te convient et prends le temps de la refaire."
+        }
+      ]
+    },
+    {
+      "id": "C10-Q13",
+      "day": 5,
+      "text": "Après plusieurs jours d'attention à votre réserve d'énergie quotidienne, que souhaitez-vous constater simplement ?",
+      "options": [
+        {
+          "id": "C10-Q13-A",
+          "label": "J'observe plus facilement quelques détails de ma réserve d'énergie quotidienne",
+          "type": "RESSENTI",
+          "orientation": "ÉLAN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir d’un détail que tu repères plus facilement,"
+        },
+        {
+          "id": "C10-Q13-B",
+          "label": "Je garde une hésitation concernant la tentation de trop en faire",
+          "type": "RESSENTI",
+          "orientation": "HÉSITATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En laissant ouverte la question qui te fait hésiter,"
+        },
+        {
+          "id": "C10-Q13-C",
+          "label": "J'ai envie de préserver un rythme supportable aujourd'hui",
+          "type": "RESSENTI",
+          "orientation": "ÉLAN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En retrouvant ce que tu voudrais préserver,"
+        },
+        {
+          "id": "C10-Q13-D",
+          "label": "Je ne souhaite pas tirer de conclusion pour l'instant",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Avant de quitter cet instant tel qu’il est,"
+        }
+      ]
+    },
+    {
+      "id": "C10-Q14",
+      "day": 5,
+      "text": "Pour accompagner le geste « choisir une activité à ma mesure » dans les prochains jours, que souhaiteriez-vous privilégier ?",
+      "options": [
+        {
+          "id": "C10-Q14-A",
+          "label": "Faire de la place à une idée plus claire à propos de la tentation de trop en faire",
+          "type": "INTENTION",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "garde la formulation la plus claire."
+        },
+        {
+          "id": "C10-Q14-B",
+          "label": "Essayer une petite action en lien avec « choisir une activité à ma mesure »",
+          "type": "INTENTION",
+          "orientation": "PETIT_PAS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "PETIT_PAS",
+          "practiceCue": "tente la première partie du geste."
+        },
+        {
+          "id": "C10-Q14-C",
+          "label": "Revenir à un point d'appui face à la tentation de trop en faire",
+          "type": "INTENTION",
+          "orientation": "ANCRAGE",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "ANCRAGE",
+          "practiceCue": "reviens un instant à ton point d’appui."
+        },
+        {
+          "id": "C10-Q14-D",
+          "label": "Préserver une vraie pause lorsque je pense à la tentation de trop en faire",
+          "type": "INTENTION",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "garde un intervalle avant de reprendre."
+        }
+      ]
+    },
+    {
+      "id": "C10-Q15",
+      "day": 5,
+      "text": "Sans vous fixer de devoir, quelle intention aimeriez-vous associer à un rythme supportable aujourd'hui ?",
+      "options": [
+        {
+          "id": "C10-Q15-A",
+          "label": "J’aimerais faire de la place à une idée plus claire à propos de la tentation de trop en faire",
+          "type": "INTENTION",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "Retiens les mots qui éclairent le mieux ta pensée."
+        },
+        {
+          "id": "C10-Q15-B",
+          "label": "J’aimerais essayer une petite action en lien avec « choisir une activité à ma mesure »",
+          "type": "INTENTION",
+          "orientation": "PETIT_PAS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "PETIT_PAS",
+          "practiceCue": "Choisis où tu pourrais renouveler ce premier essai."
+        },
+        {
+          "id": "C10-Q15-C",
+          "label": "J’aimerais revenir à un point d'appui face à la tentation de trop en faire",
+          "type": "INTENTION",
+          "orientation": "ANCRAGE",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "ANCRAGE",
+          "practiceCue": "Retrouve ce repère une dernière fois."
+        },
+        {
+          "id": "C10-Q15-D",
+          "label": "J’aimerais préserver une vraie pause lorsque je pense à la tentation de trop en faire",
+          "type": "INTENTION",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "Laisse le reste de cette pause disponible."
+        }
+      ]
+    }
+  ],
+  "rituals": [
+    {
+      "id": "C10-REPOS",
+      "family": "REPOS",
+      "practiceId": "REPOS-V05",
+      "title": "La réserve du soir",
+      "guide": "Imagine une activité que tu aimerais encore pouvoir apprécier ce soir. Regarde le reste de ta journée depuis cet instant. Où aimerais-tu alléger l’effort demandé ?"
+    },
+    {
+      "id": "C10-CALME",
+      "family": "CALME",
+      "practiceId": "CALME-V01",
+      "title": "Un geste plus fluide",
+      "guide": "Reprends un geste familier en réduisant un peu sa vitesse. Cherche l’endroit où tu pourrais employer moins de force. Recommence en gardant cette économie de mouvement."
+    },
+    {
+      "id": "C10-DOUCEUR",
+      "family": "DOUCEUR",
+      "practiceId": "DOUCEUR-V02",
+      "title": "La mesure d’aujourd’hui",
+      "guide": "Repense à ce que tu pensais pouvoir faire en commençant ta journée. Avec ce que tu sais maintenant, quelle attente aimerais-tu ajuster ? Accorde-toi cette révision."
+    },
+    {
+      "id": "C10-ANCRAGE",
+      "family": "ANCRAGE",
+      "practiceId": "ANCRAGE-V03",
+      "title": "Ma façon de tenir",
+      "guide": "Observe la pression avec laquelle tu tiens un objet, ou poses ta main sur un appui. Allège-la juste assez pour garder un contact confortable."
+    },
+    {
+      "id": "C10-CLARTÉ",
+      "family": "CLARTÉ",
+      "practiceId": "CLARTÉ-V04",
+      "title": "Le coût invisible",
+      "guide": "Compare deux activités qui occupent à peu près la même durée. Laquelle te laisse habituellement plus disponible ensuite ? Tiens compte de cette différence dans ton prochain choix."
+    },
+    {
+      "id": "C10-SAVOURER",
+      "family": "SAVOURER",
+      "practiceId": "SAVOURER-V05",
+      "title": "Un instant qui me nourrit",
+      "guide": "Retrouve une minute de ta journée qui t’a laissé de l’élan. Revois la scène avec ses détails concrets. Lequel pourrais-tu retrouver tout près de toi ?"
+    },
+    {
+      "id": "C10-PETIT_PAS",
+      "family": "PETIT_PAS",
+      "practiceId": "PETIT_PAS-V04",
+      "title": "Une dépense en moins",
+      "guide": "Choisis une petite chose que tu compliques par habitude. Imagine le même geste avec une étape en moins, puis essaie cette version si elle te convient."
+    }
+  ],
+  "formats": {
+    "ÉCRITURE": "Note une chose qui t’a donné de l’élan et une autre à laquelle tu aimerais consacrer moins d’effort.",
+    "MOUVEMENT": "Refais un geste courant en utilisant juste la force qui te convient.",
+    "OBSERVATION": "Repère dans ta journée un endroit ou un objet qui te facilite déjà la vie.",
+    "SILENCE": "Accueille un son dont le rythme est assez doux pour que tu aies envie de le suivre."
+  }
+}

@@ -1,0 +1,726 @@
+{
+  "id": "C53",
+  "title": "Accueillir la joie discrète",
+  "questions": [
+    {
+      "id": "C53-Q01",
+      "day": 1,
+      "text": "Que remarquez-vous aujourd'hui lorsque vous considérez les instants joyeux et modestes ?",
+      "options": [
+        {
+          "id": "C53-Q01-A",
+          "label": "Une sensation d'espace quand je pense aux instants joyeux et modestes",
+          "type": "RESSENTI",
+          "orientation": "SATISFACTION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En retrouvant un moment où tu avais de la place pour toi,"
+        },
+        {
+          "id": "C53-Q01-B",
+          "label": "De l'hésitation face au réflexe d'attendre une grande occasion",
+          "type": "RESSENTI",
+          "orientation": "HÉSITATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir d’un instant où tu hésitais,"
+        },
+        {
+          "id": "C53-Q01-C",
+          "label": "Un intérêt tranquille pour un sourire ou un échange agréable",
+          "type": "RESSENTI",
+          "orientation": "APAISEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En revenant à ce qui t’a intéressée,"
+        },
+        {
+          "id": "C53-Q01-D",
+          "label": "Aucune impression très nette aujourd'hui",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir de ce que tu peux observer ici,"
+        }
+      ]
+    },
+    {
+      "id": "C53-Q02",
+      "day": 1,
+      "text": "Qu'aimeriez-vous vous accorder pour explorer les instants joyeux et modestes à votre rythme ?",
+      "options": [
+        {
+          "id": "C53-Q02-A",
+          "label": "Me donner un moment sans sollicitations autour des instants joyeux et modestes",
+          "type": "INTENTION",
+          "orientation": "CALME",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CALME",
+          "practiceCue": "un moment à l’écart des sollicitations."
+        },
+        {
+          "id": "C53-Q02-B",
+          "label": "Accueillir mes limites avec bienveillance autour des instants joyeux et modestes",
+          "type": "INTENTION",
+          "orientation": "DOUCEUR",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "DOUCEUR",
+          "practiceCue": "une limite à respecter aujourd’hui."
+        },
+        {
+          "id": "C53-Q02-C",
+          "label": "Explorer librement une envie en lien avec un sourire ou un échange agréable",
+          "type": "INTENTION",
+          "orientation": "SAVOURER",
+          "source": "REGLE_LEXICALE_PROPOSEE",
+          "family": "SAVOURER",
+          "practiceCue": "une envie que tu aimerais explorer."
+        },
+        {
+          "id": "C53-Q02-D",
+          "label": "Prolonger doucement le plaisir de un sourire ou un échange agréable",
+          "type": "INTENTION",
+          "orientation": "SAVOURER",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "SAVOURER",
+          "practiceCue": "une sensation agréable à faire durer."
+        }
+      ]
+    },
+    {
+      "id": "C53-Q03",
+      "day": 1,
+      "text": "Si vous aviez un instant pour envisager le geste « savourer une petite joie », quelle pratique choisiriez-vous ?",
+      "options": [
+        {
+          "id": "C53-Q03-A",
+          "label": "Rester en silence un instant en pensant aux instants joyeux et modestes",
+          "type": "PRÉFÉRENCE",
+          "orientation": "SILENCE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "nomme intérieurement"
+        },
+        {
+          "id": "C53-Q03-B",
+          "label": "Écrire quelques mots sur les instants joyeux et modestes",
+          "type": "PRÉFÉRENCE",
+          "orientation": "ÉCRITURE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "trace sur le papier quelques mots qui évoquent"
+        },
+        {
+          "id": "C53-Q03-C",
+          "label": "Faire un mouvement doux autour du geste « savourer une petite joie », si cela me convient",
+          "type": "PRÉFÉRENCE",
+          "orientation": "MOUVEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "esquisse un mouvement, réel ou imaginé, qui représente"
+        },
+        {
+          "id": "C53-Q03-D",
+          "label": "Observer un détail lié à un sourire ou un échange agréable, sans consigne physique",
+          "type": "PRÉFÉRENCE",
+          "orientation": "OBSERVATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "cherche du regard un détail qui évoque"
+        }
+      ]
+    },
+    {
+      "id": "C53-Q04",
+      "day": 2,
+      "text": "À quel moment remarquez-vous plus particulièrement le réflexe d'attendre une grande occasion ?",
+      "options": [
+        {
+          "id": "C53-Q04-A",
+          "label": "Au début de ma journée",
+          "type": "CONTEXTE",
+          "orientation": "DÉBUT DE JOURNÉE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En revenant au début de ta journée,"
+        },
+        {
+          "id": "C53-Q04-B",
+          "label": "Lorsque je remarque le réflexe d'attendre une grande occasion",
+          "type": "CONTEXTE",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "En repensant au moment où la difficulté se manifeste,"
+        },
+        {
+          "id": "C53-Q04-C",
+          "label": "Lors d'un changement d'activité",
+          "type": "CONTEXTE",
+          "orientation": "TRANSITION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Au passage entre deux activités,"
+        },
+        {
+          "id": "C53-Q04-D",
+          "label": "À aucun moment précis que je puisse nommer",
+          "type": "CONTEXTE",
+          "orientation": "ABSENCE DE REPÈRE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En partant de ce qui se passe ici,"
+        }
+      ]
+    },
+    {
+      "id": "C53-Q05",
+      "day": 2,
+      "text": "Autour des instants joyeux et modestes, quel élément de votre journée mérite d'être pris en compte ?",
+      "options": [
+        {
+          "id": "C53-Q05-A",
+          "label": "Les contraintes du jour laissent peu d'espace aux instants joyeux et modestes",
+          "type": "CONTEXTE",
+          "orientation": "CONTRAINTES",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "cherche où desserrer une contrainte."
+        },
+        {
+          "id": "C53-Q05-B",
+          "label": "Je peux trouver un petit moment pour un sourire ou un échange agréable",
+          "type": "CONTEXTE",
+          "orientation": "MOMENT DISPONIBLE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "délimite un petit moment déjà disponible."
+        },
+        {
+          "id": "C53-Q05-C",
+          "label": "Les échanges avec mon entourage influencent les instants joyeux et modestes",
+          "type": "CONTEXTE",
+          "orientation": "RELATIONS",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "reprends un échange qui a influencé ta journée."
+        },
+        {
+          "id": "C53-Q05-D",
+          "label": "Je ne repère pas de circonstance particulière aujourd'hui",
+          "type": "CONTEXTE",
+          "orientation": "ABSENCE DE REPÈRE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "choisis librement une scène ordinaire."
+        }
+      ]
+    },
+    {
+      "id": "C53-Q06",
+      "day": 2,
+      "text": "Qu'aimeriez-vous préserver face au réflexe d'attendre une grande occasion ?",
+      "options": [
+        {
+          "id": "C53-Q06-A",
+          "label": "M'accorder de ne rien ajouter à mes obligations liées aux instants joyeux et modestes",
+          "type": "INTENTION",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "Laisse une obligation hors de ce moment."
+        },
+        {
+          "id": "C53-Q06-B",
+          "label": "Distinguer une seule priorité dans les instants joyeux et modestes",
+          "type": "INTENTION",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "Choisis une priorité parmi deux possibilités."
+        },
+        {
+          "id": "C53-Q06-C",
+          "label": "Choisir une seule petite étape à propos des instants joyeux et modestes",
+          "type": "INTENTION",
+          "orientation": "PETIT_PAS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "PETIT_PAS",
+          "practiceCue": "Réduis la suite à un premier geste."
+        },
+        {
+          "id": "C53-Q06-D",
+          "label": "Retrouver un repère concret autour des instants joyeux et modestes",
+          "type": "INTENTION",
+          "orientation": "ANCRAGE",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "ANCRAGE",
+          "practiceCue": "Prends un détail du lieu comme point de repère."
+        }
+      ]
+    },
+    {
+      "id": "C53-Q07",
+      "day": 3,
+      "text": "En regardant les instants joyeux et modestes avec un peu de recul, qu'est-ce qui ressort aujourd'hui ?",
+      "options": [
+        {
+          "id": "C53-Q07-A",
+          "label": "Un élément agréable lié à un sourire ou un échange agréable",
+          "type": "RESSENTI",
+          "orientation": "SATISFACTION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En revenant au détail qui t’a plu,"
+        },
+        {
+          "id": "C53-Q07-B",
+          "label": "Une difficulté concrète autour du réflexe d'attendre une grande occasion",
+          "type": "RESSENTI",
+          "orientation": "DIFFICULTÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À l’endroit précis où tu as rencontré une difficulté,"
+        },
+        {
+          "id": "C53-Q07-C",
+          "label": "Une possibilité simple de savourer une petite joie",
+          "type": "RESSENTI",
+          "orientation": "SATISFACTION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir d’une possibilité que tu as entrevue,"
+        },
+        {
+          "id": "C53-Q07-D",
+          "label": "Je n'ai pas repéré de détail particulier",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En découvrant ce qui se présente maintenant,"
+        }
+      ]
+    },
+    {
+      "id": "C53-Q08",
+      "day": 3,
+      "text": "Pour faire une place à un sourire ou un échange agréable, qu'aimeriez-vous choisir maintenant ?",
+      "options": [
+        {
+          "id": "C53-Q08-A",
+          "label": "Me parler avec davantage de douceur face au réflexe d'attendre une grande occasion",
+          "type": "INTENTION",
+          "orientation": "DOUCEUR",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "DOUCEUR",
+          "practiceCue": "une phrase que tu aimerais entendre aujourd’hui."
+        },
+        {
+          "id": "C53-Q08-B",
+          "label": "Donner une direction choisie au geste « savourer une petite joie »",
+          "type": "INTENTION",
+          "orientation": "SAVOURER",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "SAVOURER",
+          "practiceCue": "la direction que tu veux donner à ce geste."
+        },
+        {
+          "id": "C53-Q08-C",
+          "label": "Prendre le temps d'apprécier un sourire ou un échange agréable",
+          "type": "INTENTION",
+          "orientation": "SAVOURER",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "SAVOURER",
+          "practiceCue": "un détail agréable qui mérite ton attention."
+        },
+        {
+          "id": "C53-Q08-D",
+          "label": "Choisir une pause tranquille malgré le réflexe d'attendre une grande occasion",
+          "type": "INTENTION",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "une pause dont tu as envie."
+        }
+      ]
+    },
+    {
+      "id": "C53-Q09",
+      "day": 3,
+      "text": "Quel mode d'exploration vous semble le plus agréable autour de un sourire ou un échange agréable ?",
+      "options": [
+        {
+          "id": "C53-Q09-A",
+          "label": "Rester en silence un instant en pensant aux instants joyeux et modestes",
+          "type": "PRÉFÉRENCE",
+          "orientation": "SILENCE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "nomme en silence",
+          "practiceFormat": "SILENCE"
+        },
+        {
+          "id": "C53-Q09-B",
+          "label": "Écrire quelques mots sur les instants joyeux et modestes",
+          "type": "PRÉFÉRENCE",
+          "orientation": "ÉCRITURE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "décris en quelques mots sur une feuille",
+          "practiceFormat": "ÉCRITURE"
+        },
+        {
+          "id": "C53-Q09-C",
+          "label": "Faire un mouvement doux autour du geste « savourer une petite joie », si cela me convient",
+          "type": "PRÉFÉRENCE",
+          "orientation": "MOUVEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "évoque par un geste très simple, même imaginé,",
+          "practiceFormat": "MOUVEMENT"
+        },
+        {
+          "id": "C53-Q09-D",
+          "label": "Observer un détail lié à un sourire ou un échange agréable, sans consigne physique",
+          "type": "PRÉFÉRENCE",
+          "orientation": "OBSERVATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "cherche dans ce qui t’entoure un signe qui évoque",
+          "practiceFormat": "OBSERVATION"
+        }
+      ]
+    },
+    {
+      "id": "C53-Q10",
+      "day": 4,
+      "text": "Quel regard portez-vous aujourd'hui sur le réflexe d'attendre une grande occasion, sans chercher à mesurer un progrès ?",
+      "options": [
+        {
+          "id": "C53-Q10-A",
+          "label": "J'ai remarqué une nuance nouvelle autour des instants joyeux et modestes",
+          "type": "RESSENTI",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "Pour explorer la nuance que tu as aperçue,"
+        },
+        {
+          "id": "C53-Q10-B",
+          "label": "Mon rapport au réflexe d'attendre une grande occasion me paraît semblable",
+          "type": "RESSENTI",
+          "orientation": "HÉSITATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Pour revoir un détail qui te semble familier,"
+        },
+        {
+          "id": "C53-Q10-C",
+          "label": "J'ai surtout prêté attention à un sourire ou un échange agréable",
+          "type": "RESSENTI",
+          "orientation": "SATISFACTION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Pour revenir à ce qui a retenu ton attention,"
+        },
+        {
+          "id": "C53-Q10-D",
+          "label": "Je ne distingue aucun changement particulier",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Pour découvrir ce que cet instant peut t’apporter,"
+        }
+      ]
+    },
+    {
+      "id": "C53-Q11",
+      "day": 4,
+      "text": "Quel environnement vous conviendrait pour vous accorder un sourire ou un échange agréable ?",
+      "options": [
+        {
+          "id": "C53-Q11-A",
+          "label": "Un lieu familier me permettrait de savourer une petite joie",
+          "type": "PRÉFÉRENCE",
+          "orientation": "CADRE FAMILIER",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "choisis un repère dans un lieu familier."
+        },
+        {
+          "id": "C53-Q11-B",
+          "label": "Un moment seul me conviendrait pour explorer les instants joyeux et modestes",
+          "type": "PRÉFÉRENCE",
+          "orientation": "SOLITUDE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "garde ce moment pour toi seule."
+        },
+        {
+          "id": "C53-Q11-C",
+          "label": "Une activité partagée pourrait accompagner un sourire ou un échange agréable",
+          "type": "PRÉFÉRENCE",
+          "orientation": "PARTAGE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "imagine comment partager ce geste avec quelqu’un."
+        },
+        {
+          "id": "C53-Q11-D",
+          "label": "Je ne sais pas encore quel cadre choisir pour les instants joyeux et modestes",
+          "type": "PRÉFÉRENCE",
+          "orientation": "INDÉCISE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "essaie depuis l’endroit où tu te trouves."
+        }
+      ]
+    },
+    {
+      "id": "C53-Q12",
+      "day": 4,
+      "text": "Quel temps pourriez-vous choisir librement pour envisager le geste « savourer une petite joie » ?",
+      "options": [
+        {
+          "id": "C53-Q12-A",
+          "label": "3 minutes pour un moment choisi autour des instants joyeux et modestes",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 3 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Fais un seul essai et retiens le premier détail remarqué."
+        },
+        {
+          "id": "C53-Q12-B",
+          "label": "5 minutes pour un moment choisi autour des instants joyeux et modestes",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 5 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Essaie le geste, marque une pause et retrouve le détail qui t’est resté."
+        },
+        {
+          "id": "C53-Q12-C",
+          "label": "8 minutes pour un moment choisi autour des instants joyeux et modestes",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 8 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Reprends le geste en changeant un détail. Observe la différence entre les deux essais."
+        },
+        {
+          "id": "C53-Q12-D",
+          "label": "12 minutes pour un moment choisi autour des instants joyeux et modestes",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 12 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Explore deux façons de faire. Reviens à celle qui te convient et prends le temps de la refaire."
+        }
+      ]
+    },
+    {
+      "id": "C53-Q13",
+      "day": 5,
+      "text": "Quel regard avez-vous aujourd'hui sur les instants joyeux et modestes, sans vous imposer un résultat ?",
+      "options": [
+        {
+          "id": "C53-Q13-A",
+          "label": "J'observe plus facilement quelques détails des instants joyeux et modestes",
+          "type": "RESSENTI",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "À partir d’un détail que tu repères plus facilement,"
+        },
+        {
+          "id": "C53-Q13-B",
+          "label": "Je garde une hésitation concernant le réflexe d'attendre une grande occasion",
+          "type": "RESSENTI",
+          "orientation": "HÉSITATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En laissant ouverte la question qui te fait hésiter,"
+        },
+        {
+          "id": "C53-Q13-C",
+          "label": "J'ai envie de préserver un sourire ou un échange agréable",
+          "type": "RESSENTI",
+          "orientation": "SATISFACTION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En retrouvant ce que tu voudrais préserver,"
+        },
+        {
+          "id": "C53-Q13-D",
+          "label": "Je ne souhaite pas tirer de conclusion pour l'instant",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Avant de quitter cet instant tel qu’il est,"
+        }
+      ]
+    },
+    {
+      "id": "C53-Q14",
+      "day": 5,
+      "text": "Que voudriez-vous vous accorder après ces cinq jours consacrés aux instants joyeux et modestes ?",
+      "options": [
+        {
+          "id": "C53-Q14-A",
+          "label": "Explorer librement une envie en lien avec un sourire ou un échange agréable",
+          "type": "INTENTION",
+          "orientation": "SAVOURER",
+          "source": "REGLE_LEXICALE_PROPOSEE",
+          "family": "SAVOURER",
+          "practiceCue": "garde la piste qui te donne envie de poursuivre."
+        },
+        {
+          "id": "C53-Q14-B",
+          "label": "Prolonger doucement le plaisir de un sourire ou un échange agréable",
+          "type": "INTENTION",
+          "orientation": "SAVOURER",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "SAVOURER",
+          "practiceCue": "attarde-toi sur ce que tu goûtes encore."
+        },
+        {
+          "id": "C53-Q14-C",
+          "label": "Me donner un moment sans sollicitations autour des instants joyeux et modestes",
+          "type": "INTENTION",
+          "orientation": "CALME",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CALME",
+          "practiceCue": "éloigne ce qui risque de t’interrompre."
+        },
+        {
+          "id": "C53-Q14-D",
+          "label": "Accueillir mes limites avec bienveillance autour des instants joyeux et modestes",
+          "type": "INTENTION",
+          "orientation": "DOUCEUR",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "DOUCEUR",
+          "practiceCue": "choisis l’endroit où tu souhaites t’arrêter."
+        }
+      ]
+    },
+    {
+      "id": "C53-Q15",
+      "day": 5,
+      "text": "Pour la suite, quelle orientation personnelle vous attire autour des instants joyeux et modestes ?",
+      "options": [
+        {
+          "id": "C53-Q15-A",
+          "label": "J’aimerais explorer librement une envie en lien avec un sourire ou un échange agréable",
+          "type": "INTENTION",
+          "orientation": "SAVOURER",
+          "source": "REGLE_LEXICALE_PROPOSEE",
+          "family": "SAVOURER",
+          "practiceCue": "Choisis ce que tu aimerais découvrir la prochaine fois."
+        },
+        {
+          "id": "C53-Q15-B",
+          "label": "J’aimerais prolonger doucement le plaisir de un sourire ou un échange agréable",
+          "type": "INTENTION",
+          "orientation": "SAVOURER",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "SAVOURER",
+          "practiceCue": "Retrouve le détail qui prolonge ce plaisir."
+        },
+        {
+          "id": "C53-Q15-C",
+          "label": "J’aimerais m’autoriser à me donner un moment sans sollicitations autour des instants joyeux et modestes",
+          "type": "INTENTION",
+          "orientation": "CALME",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CALME",
+          "practiceCue": "Accorde un dernier instant à ce que tu fais pour toi."
+        },
+        {
+          "id": "C53-Q15-D",
+          "label": "J’aimerais accueillir mes limites avec bienveillance autour des instants joyeux et modestes",
+          "type": "INTENTION",
+          "orientation": "DOUCEUR",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "DOUCEUR",
+          "practiceCue": "Garde en mémoire le signe qui t’a indiqué ta limite."
+        }
+      ]
+    }
+  ],
+  "rituals": [
+    {
+      "id": "C53-SAVOURER",
+      "family": "SAVOURER",
+      "practiceId": "SAVOURER-V03",
+      "title": "Le sourire à peine venu",
+      "guide": "Repense à quelque chose qui t’a fait sourire presque à ton insu. Retrouve la seconde juste avant le sourire. Laisse le souvenir aller jusqu’au bout."
+    },
+    {
+      "id": "C53-DOUCEUR",
+      "family": "DOUCEUR",
+      "practiceId": "DOUCEUR-V04",
+      "title": "Le plaisir que je m’autorise",
+      "guide": "Pense à une joie toute simple que tu minimises en la racontant. Raconte-la cette fois avec le détail qui comptait vraiment pour toi."
+    },
+    {
+      "id": "C53-ANCRAGE",
+      "family": "ANCRAGE",
+      "practiceId": "ANCRAGE-V05",
+      "title": "Où se pose la joie",
+      "guide": "Reviens à un moment plaisant et observe le premier petit mouvement qui l’accompagne, un regard qui s’éclaire ou les doigts qui se délient. Retrouve ce geste à ton aise."
+    },
+    {
+      "id": "C53-CALME",
+      "family": "CALME",
+      "practiceId": "CALME-V01",
+      "title": "Un plaisir au calme",
+      "guide": "Laisse un souvenir heureux apparaître comme une image silencieuse. Choisis l’endroit de l’image que tu aimes regarder. Donne à ce plaisir discret quelques instants tranquilles."
+    },
+    {
+      "id": "C53-ELAN",
+      "family": "ELAN",
+      "practiceId": "ELAN-V02",
+      "title": "Suivre ce qui pétille",
+      "guide": "Retrouve quelque chose qui t’a donné envie de t’approcher ou d’en savoir plus. Fais durer cette curiosité en imaginant un seul détail supplémentaire."
+    },
+    {
+      "id": "C53-LIEN",
+      "family": "LIEN",
+      "practiceId": "LIEN-V03",
+      "title": "Celui qui comprendrait",
+      "guide": "Choisis une joie que tu aimerais confier à quelqu’un. Imagine la personne qui en comprendrait le petit détail. Comment commencerais-tu à la lui raconter ?"
+    },
+    {
+      "id": "C53-CLARTÉ",
+      "family": "CLARTÉ",
+      "practiceId": "CLARTÉ-V04",
+      "title": "Ce qui a fait la différence",
+      "guide": "Dans un instant joyeux, distingue le lieu, la compagnie et ce que tu faisais. Qu’est-ce qui a donné à ce moment sa saveur particulière ?"
+    },
+    {
+      "id": "C53-PETIT_PAS",
+      "family": "PETIT_PAS",
+      "practiceId": "PETIT_PAS-V02",
+      "title": "Un geste pour la retrouver",
+      "guide": "Repère une petite joie que tu pourrais inviter à nouveau aujourd’hui. Prépare seulement sa première condition, un morceau de musique, un lieu ou un objet à portée."
+    },
+    {
+      "id": "C53-REPOS",
+      "family": "REPOS",
+      "practiceId": "REPOS-V03",
+      "title": "Se reposer dans un souvenir",
+      "guide": "Reviens à un moment tranquille qui te rend heureuse. Installe-toi en pensée à l’endroit le plus confortable de la scène. Accorde-toi d’y rester un peu."
+    }
+  ],
+  "formats": {
+    "ÉCRITURE": "Raconte une petite joie avec le détail que toi seule aurais remarqué.",
+    "MOUVEMENT": "Retrouve le petit mouvement par lequel ce plaisir s’est manifesté.",
+    "OBSERVATION": "Cherche une image qui te fait sourire discrètement.",
+    "SILENCE": "Fais revenir le son ou la voix qui accompagnait une joie récente."
+  }
+}

@@ -1,0 +1,719 @@
+{
+  "id": "C48",
+  "title": "Garder un cap souple",
+  "questions": [
+    {
+      "id": "C48-Q01",
+      "day": 1,
+      "text": "En pensant à la direction de mes projets aujourd'hui, quelle impression vous vient en premier ?",
+      "options": [
+        {
+          "id": "C48-Q01-A",
+          "label": "Une sensation d'espace quand je pense à la direction de mes projets",
+          "type": "RESSENTI",
+          "orientation": "SATISFACTION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En retrouvant un moment où tu avais de la place pour toi,"
+        },
+        {
+          "id": "C48-Q01-B",
+          "label": "De l'hésitation face aux changements de priorité",
+          "type": "RESSENTI",
+          "orientation": "HÉSITATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir d’un instant où tu hésitais,"
+        },
+        {
+          "id": "C48-Q01-C",
+          "label": "Un intérêt tranquille pour une intention qui reste ouverte",
+          "type": "RESSENTI",
+          "orientation": "APAISEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En revenant à ce qui t’a intéressée,"
+        },
+        {
+          "id": "C48-Q01-D",
+          "label": "Aucune impression très nette aujourd'hui",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir de ce que tu peux observer ici,"
+        }
+      ]
+    },
+    {
+      "id": "C48-Q02",
+      "day": 1,
+      "text": "De quoi auriez-vous envie pour aborder plus sereinement la direction de mes projets ?",
+      "options": [
+        {
+          "id": "C48-Q02-A",
+          "label": "M'accorder de ne rien ajouter à mes obligations liées à la direction de mes projets",
+          "type": "INTENTION",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "une obligation qui peut attendre."
+        },
+        {
+          "id": "C48-Q02-B",
+          "label": "Distinguer une seule priorité dans la direction de mes projets",
+          "type": "INTENTION",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "la seule priorité à laquelle tu tiens."
+        },
+        {
+          "id": "C48-Q02-C",
+          "label": "Choisir une seule petite étape à propos de la direction de mes projets",
+          "type": "INTENTION",
+          "orientation": "PETIT_PAS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "PETIT_PAS",
+          "practiceCue": "la prochaine petite étape à ta portée."
+        },
+        {
+          "id": "C48-Q02-D",
+          "label": "Retrouver un repère concret autour de la direction de mes projets",
+          "type": "INTENTION",
+          "orientation": "ANCRAGE",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "ANCRAGE",
+          "practiceCue": "un repère concret, tout près de toi."
+        }
+      ]
+    },
+    {
+      "id": "C48-Q03",
+      "day": 1,
+      "text": "Quelle forme de pause vous conviendrait pour explorer la direction de mes projets ?",
+      "options": [
+        {
+          "id": "C48-Q03-A",
+          "label": "Rester en silence un instant en pensant à la direction de mes projets",
+          "type": "PRÉFÉRENCE",
+          "orientation": "SILENCE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "nomme intérieurement"
+        },
+        {
+          "id": "C48-Q03-B",
+          "label": "Écrire quelques mots sur la direction de mes projets",
+          "type": "PRÉFÉRENCE",
+          "orientation": "ÉCRITURE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "trace sur le papier quelques mots qui évoquent"
+        },
+        {
+          "id": "C48-Q03-C",
+          "label": "Faire un mouvement doux autour du geste « ajuster un cap sans me juger », si cela me convient",
+          "type": "PRÉFÉRENCE",
+          "orientation": "MOUVEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "esquisse un mouvement, réel ou imaginé, qui représente"
+        },
+        {
+          "id": "C48-Q03-D",
+          "label": "Observer un détail lié à une intention qui reste ouverte, sans consigne physique",
+          "type": "PRÉFÉRENCE",
+          "orientation": "OBSERVATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "cherche du regard un détail qui évoque"
+        }
+      ]
+    },
+    {
+      "id": "C48-Q04",
+      "day": 2,
+      "text": "À quel moment de la journée remarquez-vous le plus les changements de priorité ?",
+      "options": [
+        {
+          "id": "C48-Q04-A",
+          "label": "Au début de ma journée",
+          "type": "CONTEXTE",
+          "orientation": "DÉBUT DE JOURNÉE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En revenant au début de ta journée,"
+        },
+        {
+          "id": "C48-Q04-B",
+          "label": "Lorsque je remarque les changements de priorité",
+          "type": "CONTEXTE",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "En repensant au moment où la difficulté se manifeste,"
+        },
+        {
+          "id": "C48-Q04-C",
+          "label": "Lors d'un changement d'activité",
+          "type": "CONTEXTE",
+          "orientation": "TRANSITION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Au passage entre deux activités,"
+        },
+        {
+          "id": "C48-Q04-D",
+          "label": "À aucun moment précis que je puisse nommer",
+          "type": "CONTEXTE",
+          "orientation": "ABSENCE DE REPÈRE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En partant de ce qui se passe ici,"
+        }
+      ]
+    },
+    {
+      "id": "C48-Q05",
+      "day": 2,
+      "text": "Quel contexte influence le plus votre rapport à la direction de mes projets aujourd'hui ?",
+      "options": [
+        {
+          "id": "C48-Q05-A",
+          "label": "Les contraintes du jour laissent peu d'espace à la direction de mes projets",
+          "type": "CONTEXTE",
+          "orientation": "CONTRAINTES",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "cherche où desserrer une contrainte."
+        },
+        {
+          "id": "C48-Q05-B",
+          "label": "Je peux trouver un petit moment pour une intention qui reste ouverte",
+          "type": "CONTEXTE",
+          "orientation": "MOMENT DISPONIBLE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "délimite un petit moment déjà disponible."
+        },
+        {
+          "id": "C48-Q05-C",
+          "label": "Les échanges avec mon entourage influencent la direction de mes projets",
+          "type": "CONTEXTE",
+          "orientation": "RELATIONS",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "reprends un échange qui a influencé ta journée."
+        },
+        {
+          "id": "C48-Q05-D",
+          "label": "Je ne repère pas de circonstance particulière aujourd'hui",
+          "type": "CONTEXTE",
+          "orientation": "ABSENCE DE REPÈRE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "choisis librement une scène ordinaire."
+        }
+      ]
+    },
+    {
+      "id": "C48-Q06",
+      "day": 2,
+      "text": "Face aux changements de priorité, que souhaiteriez-vous vous offrir, sans obligation ?",
+      "options": [
+        {
+          "id": "C48-Q06-A",
+          "label": "Me parler avec davantage de douceur face aux changements de priorité",
+          "type": "INTENTION",
+          "orientation": "DOUCEUR",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "DOUCEUR",
+          "practiceCue": "Essaie des mots plus doux à ton égard."
+        },
+        {
+          "id": "C48-Q06-B",
+          "label": "Donner une direction choisie au geste « ajuster un cap sans me juger »",
+          "type": "INTENTION",
+          "orientation": "DOUCEUR",
+          "source": "REGLE_LEXICALE_PROPOSEE",
+          "family": "DOUCEUR",
+          "practiceCue": "Choisis un cap pour la suite du geste."
+        },
+        {
+          "id": "C48-Q06-C",
+          "label": "Prendre le temps d'apprécier une intention qui reste ouverte",
+          "type": "INTENTION",
+          "orientation": "SAVOURER",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "SAVOURER",
+          "practiceCue": "Attarde-toi sur un détail qui te plaît."
+        },
+        {
+          "id": "C48-Q06-D",
+          "label": "Choisir une pause tranquille malgré les changements de priorité",
+          "type": "INTENTION",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "Mets une demande en attente le temps d’une pause."
+        }
+      ]
+    },
+    {
+      "id": "C48-Q07",
+      "day": 3,
+      "text": "Quel détail concret avez-vous remarqué en observant la direction de mes projets ?",
+      "options": [
+        {
+          "id": "C48-Q07-A",
+          "label": "Un élément agréable lié à une intention qui reste ouverte",
+          "type": "RESSENTI",
+          "orientation": "SATISFACTION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En revenant au détail qui t’a plu,"
+        },
+        {
+          "id": "C48-Q07-B",
+          "label": "Une difficulté concrète autour des changements de priorité",
+          "type": "RESSENTI",
+          "orientation": "DIFFICULTÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À l’endroit précis où tu as rencontré une difficulté,"
+        },
+        {
+          "id": "C48-Q07-C",
+          "label": "Une possibilité simple de ajuster un cap sans me juger",
+          "type": "RESSENTI",
+          "orientation": "ÉLAN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir d’une possibilité que tu as entrevue,"
+        },
+        {
+          "id": "C48-Q07-D",
+          "label": "Je n'ai pas repéré de détail particulier",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En découvrant ce qui se présente maintenant,"
+        }
+      ]
+    },
+    {
+      "id": "C48-Q08",
+      "day": 3,
+      "text": "Si vous pouviez ajuster un détail lié aux changements de priorité, que souhaiteriez-vous favoriser ?",
+      "options": [
+        {
+          "id": "C48-Q08-A",
+          "label": "Faire de la place à une idée plus claire à propos des changements de priorité",
+          "type": "INTENTION",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "l’idée que tu voudrais éclaircir."
+        },
+        {
+          "id": "C48-Q08-B",
+          "label": "Essayer une petite action en lien avec « ajuster un cap sans me juger »",
+          "type": "INTENTION",
+          "orientation": "PETIT_PAS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "PETIT_PAS",
+          "practiceCue": "une action minuscule à essayer."
+        },
+        {
+          "id": "C48-Q08-C",
+          "label": "Revenir à un point d'appui face aux changements de priorité",
+          "type": "INTENTION",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "un point d’appui facile à retrouver."
+        },
+        {
+          "id": "C48-Q08-D",
+          "label": "Préserver une vraie pause lorsque je pense aux changements de priorité",
+          "type": "INTENTION",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "un temps à garder libre."
+        }
+      ]
+    },
+    {
+      "id": "C48-Q09",
+      "day": 3,
+      "text": "Pour mettre à l’essai le geste « ajuster un cap sans me juger », quelle façon de pratiquer choisiriez-vous ?",
+      "options": [
+        {
+          "id": "C48-Q09-A",
+          "label": "Rester en silence un instant en pensant à la direction de mes projets",
+          "type": "PRÉFÉRENCE",
+          "orientation": "SILENCE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "nomme en silence",
+          "practiceFormat": "SILENCE"
+        },
+        {
+          "id": "C48-Q09-B",
+          "label": "Écrire quelques mots sur la direction de mes projets",
+          "type": "PRÉFÉRENCE",
+          "orientation": "ÉCRITURE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "décris en quelques mots sur une feuille",
+          "practiceFormat": "ÉCRITURE"
+        },
+        {
+          "id": "C48-Q09-C",
+          "label": "Faire un mouvement doux autour du geste « ajuster un cap sans me juger », si cela me convient",
+          "type": "PRÉFÉRENCE",
+          "orientation": "MOUVEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "évoque par un geste très simple, même imaginé,",
+          "practiceFormat": "MOUVEMENT"
+        },
+        {
+          "id": "C48-Q09-D",
+          "label": "Observer un détail lié à une intention qui reste ouverte, sans consigne physique",
+          "type": "PRÉFÉRENCE",
+          "orientation": "OBSERVATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "cherche dans ce qui t’entoure un signe qui évoque",
+          "practiceFormat": "OBSERVATION"
+        }
+      ]
+    },
+    {
+      "id": "C48-Q10",
+      "day": 4,
+      "text": "Depuis le début de ce cycle, quel constat faites-vous sur la direction de mes projets, même sans changement ?",
+      "options": [
+        {
+          "id": "C48-Q10-A",
+          "label": "J'ai remarqué une nuance nouvelle autour de la direction de mes projets",
+          "type": "RESSENTI",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "Pour explorer la nuance que tu as aperçue,"
+        },
+        {
+          "id": "C48-Q10-B",
+          "label": "Mon rapport aux changements de priorité me paraît semblable",
+          "type": "RESSENTI",
+          "orientation": "HÉSITATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Pour revoir un détail qui te semble familier,"
+        },
+        {
+          "id": "C48-Q10-C",
+          "label": "J'ai surtout prêté attention à une intention qui reste ouverte",
+          "type": "RESSENTI",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "Pour revenir à ce qui a retenu ton attention,"
+        },
+        {
+          "id": "C48-Q10-D",
+          "label": "Je ne distingue aucun changement particulier",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Pour découvrir ce que cet instant peut t’apporter,"
+        }
+      ]
+    },
+    {
+      "id": "C48-Q11",
+      "day": 4,
+      "text": "Quel cadre rendrait le geste « ajuster un cap sans me juger » plus facile à envisager librement ?",
+      "options": [
+        {
+          "id": "C48-Q11-A",
+          "label": "Un lieu familier me permettrait de ajuster un cap sans me juger",
+          "type": "PRÉFÉRENCE",
+          "orientation": "CADRE FAMILIER",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "choisis un repère dans un lieu familier."
+        },
+        {
+          "id": "C48-Q11-B",
+          "label": "Un moment seul me conviendrait pour explorer la direction de mes projets",
+          "type": "PRÉFÉRENCE",
+          "orientation": "SOLITUDE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "garde ce moment pour toi seule."
+        },
+        {
+          "id": "C48-Q11-C",
+          "label": "Une activité partagée pourrait accompagner une intention qui reste ouverte",
+          "type": "PRÉFÉRENCE",
+          "orientation": "PARTAGE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "imagine comment partager ce geste avec quelqu’un."
+        },
+        {
+          "id": "C48-Q11-D",
+          "label": "Je ne sais pas encore quel cadre choisir pour la direction de mes projets",
+          "type": "PRÉFÉRENCE",
+          "orientation": "INDÉCISE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "essaie depuis l’endroit où tu te trouves."
+        }
+      ]
+    },
+    {
+      "id": "C48-Q12",
+      "day": 4,
+      "text": "Quelle durée vous conviendrait pour une parenthèse autour de la direction de mes projets ?",
+      "options": [
+        {
+          "id": "C48-Q12-A",
+          "label": "3 minutes pour un moment choisi autour de la direction de mes projets",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 3 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Fais un seul essai et retiens le premier détail remarqué."
+        },
+        {
+          "id": "C48-Q12-B",
+          "label": "5 minutes pour un moment choisi autour de la direction de mes projets",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 5 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Essaie le geste, marque une pause et retrouve le détail qui t’est resté."
+        },
+        {
+          "id": "C48-Q12-C",
+          "label": "8 minutes pour un moment choisi autour de la direction de mes projets",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 8 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Reprends le geste en changeant un détail. Observe la différence entre les deux essais."
+        },
+        {
+          "id": "C48-Q12-D",
+          "label": "12 minutes pour un moment choisi autour de la direction de mes projets",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 12 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Explore deux façons de faire. Reviens à celle qui te convient et prends le temps de la refaire."
+        }
+      ]
+    },
+    {
+      "id": "C48-Q13",
+      "day": 5,
+      "text": "À l'issue de ces cinq jours, comment décririez-vous votre rapport à la direction de mes projets ?",
+      "options": [
+        {
+          "id": "C48-Q13-A",
+          "label": "J'observe plus facilement quelques détails de la direction de mes projets",
+          "type": "RESSENTI",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "À partir d’un détail que tu repères plus facilement,"
+        },
+        {
+          "id": "C48-Q13-B",
+          "label": "Je garde une hésitation concernant les changements de priorité",
+          "type": "RESSENTI",
+          "orientation": "HÉSITATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En laissant ouverte la question qui te fait hésiter,"
+        },
+        {
+          "id": "C48-Q13-C",
+          "label": "J'ai envie de préserver une intention qui reste ouverte",
+          "type": "RESSENTI",
+          "orientation": "ÉLAN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En retrouvant ce que tu voudrais préserver,"
+        },
+        {
+          "id": "C48-Q13-D",
+          "label": "Je ne souhaite pas tirer de conclusion pour l'instant",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Avant de quitter cet instant tel qu’il est,"
+        }
+      ]
+    },
+    {
+      "id": "C48-Q14",
+      "day": 5,
+      "text": "Pour prolonger votre réflexion sur la direction de mes projets, quel besoin souhaitez-vous faire passer en premier ?",
+      "options": [
+        {
+          "id": "C48-Q14-A",
+          "label": "Choisir une seule petite étape à propos de la direction de mes projets",
+          "type": "BESOIN",
+          "orientation": "PETIT_PAS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "PETIT_PAS",
+          "practiceCue": "essaie seulement la première étape."
+        },
+        {
+          "id": "C48-Q14-B",
+          "label": "Retrouver un repère concret autour de la direction de mes projets",
+          "type": "BESOIN",
+          "orientation": "ANCRAGE",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "ANCRAGE",
+          "practiceCue": "reviens à un élément familier autour de toi."
+        },
+        {
+          "id": "C48-Q14-C",
+          "label": "M'accorder de ne rien ajouter à mes obligations liées à la direction de mes projets",
+          "type": "BESOIN",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "mets de côté une chose que tu allais ajouter."
+        },
+        {
+          "id": "C48-Q14-D",
+          "label": "Distinguer une seule priorité dans la direction de mes projets",
+          "type": "BESOIN",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "retiens une chose à laquelle consacrer ton attention."
+        }
+      ]
+    },
+    {
+      "id": "C48-Q15",
+      "day": 5,
+      "text": "Quelle intention librement choisie voudriez-vous retenir à propos de la direction de mes projets ?",
+      "options": [
+        {
+          "id": "C48-Q15-A",
+          "label": "J’aimerais choisir une seule petite étape à propos de la direction de mes projets",
+          "type": "INTENTION",
+          "orientation": "PETIT_PAS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "PETIT_PAS",
+          "practiceCue": "Imagine le moment précis où tu reprendras ce geste."
+        },
+        {
+          "id": "C48-Q15-B",
+          "label": "J’aimerais retrouver un repère concret autour de la direction de mes projets",
+          "type": "INTENTION",
+          "orientation": "ANCRAGE",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "ANCRAGE",
+          "practiceCue": "Repère où tu pourras retrouver cet appui."
+        },
+        {
+          "id": "C48-Q15-C",
+          "label": "J’aimerais m'accorder de ne rien ajouter à mes obligations liées à la direction de mes projets",
+          "type": "INTENTION",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "Repère ce qui peut encore attendre à la fin de la pause."
+        },
+        {
+          "id": "C48-Q15-D",
+          "label": "J’aimerais distinguer une seule priorité dans la direction de mes projets",
+          "type": "INTENTION",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "Donne un nom à ce qui passe en premier."
+        }
+      ]
+    }
+  ],
+  "rituals": [
+    {
+      "id": "C48-CLARTÉ",
+      "family": "CLARTÉ",
+      "practiceId": "CLARTÉ-V03",
+      "title": "Le cap en quelques mots",
+      "guide": "Pense à une direction importante pour toi. Dis-la sans fixer le chemin pour y parvenir. Quels mots resteraient vrais même si ton itinéraire changeait ?"
+    },
+    {
+      "id": "C48-ANCRAGE",
+      "family": "ANCRAGE",
+      "practiceId": "ANCRAGE-V04",
+      "title": "Un point à l’horizon",
+      "guide": "Choisis du regard un point éloigné, puis retrouve un appui tout proche. Passe de l’un à l’autre. Laisse coexister l’endroit où tu es et celui vers lequel tu regardes."
+    },
+    {
+      "id": "C48-PETIT_PAS",
+      "family": "PETIT_PAS",
+      "practiceId": "PETIT_PAS-V05",
+      "title": "Le prochain virage",
+      "guide": "Figure-toi ton projet comme une route dont tu ne vois que le prochain virage. Quel geste suffit pour t’en approcher ? Visualise seulement ce bout du trajet."
+    },
+    {
+      "id": "C48-CALME",
+      "family": "CALME",
+      "practiceId": "CALME-V01",
+      "title": "Le chemin tranquille",
+      "guide": "Imagine avancer vers un lieu familier par une rue plus calme. Observe ce qui change dans ton allure quand le chemin peut varier et que la destination reste connue."
+    },
+    {
+      "id": "C48-CONFIANCE",
+      "family": "CONFIANCE",
+      "practiceId": "CONFIANCE-V02",
+      "title": "Le détour déjà réussi",
+      "guide": "Retrouve une fois où tu as modifié tes plans tout en gardant ce qui comptait. Quelle décision t’a permis de préserver le cap ?"
+    },
+    {
+      "id": "C48-DOUCEUR",
+      "family": "DOUCEUR",
+      "practiceId": "DOUCEUR-V03",
+      "title": "Le chemin d’aujourd’hui",
+      "guide": "Regarde la direction que tu t’es donnée et les conditions de cette journée. Si tu pouvais adapter une seule chose au trajet, laquelle le rendrait plus accueillant ?"
+    },
+    {
+      "id": "C48-REPOS",
+      "family": "REPOS",
+      "practiceId": "REPOS-V03",
+      "title": "La halte fait partie du voyage",
+      "guide": "Imagine un endroit où te reposer sur le chemin vers ton objectif. Depuis cette halte, regarde ce qui est déjà derrière toi. Accorde-toi le temps de la vue."
+    },
+    {
+      "id": "C48-SAVOURER",
+      "family": "SAVOURER",
+      "practiceId": "SAVOURER-V01",
+      "title": "Le paysage en chemin",
+      "guide": "Rappelle-toi une belle chose découverte grâce à un détour. Garde-la un instant au premier plan. Qu’as-tu eu le plaisir de rencontrer en allant autrement vers ton but ?"
+    }
+  ],
+  "formats": {
+    "ÉCRITURE": "Écris ta direction en une phrase assez large pour admettre plusieurs chemins.",
+    "MOUVEMENT": "Trace deux trajets différents qui rejoignent en douceur le même point.",
+    "OBSERVATION": "Choisis un point éloigné puis regarde ce qui se trouve juste devant toi.",
+    "SILENCE": "Imagine un lieu d’arrivée et écoute l’ambiance qui te le rend reconnaissable."
+  }
+}

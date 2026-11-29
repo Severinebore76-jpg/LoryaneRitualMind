@@ -1,0 +1,719 @@
+{
+  "id": "C38",
+  "title": "Marquer les fins de journée",
+  "questions": [
+    {
+      "id": "C38-Q01",
+      "day": 1,
+      "text": "Quand vous pensez à vos dernières minutes d'activité, comment décririez-vous cet instant ?",
+      "options": [
+        {
+          "id": "C38-Q01-A",
+          "label": "Une sensation d'espace quand je pense à mes dernières minutes d'activité",
+          "type": "RESSENTI",
+          "orientation": "SATISFACTION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En retrouvant un moment où tu avais de la place pour toi,"
+        },
+        {
+          "id": "C38-Q01-B",
+          "label": "De l'hésitation face aux tâches qui débordent sur le soir",
+          "type": "RESSENTI",
+          "orientation": "HÉSITATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir d’un instant où tu hésitais,"
+        },
+        {
+          "id": "C38-Q01-C",
+          "label": "Un intérêt tranquille pour un signal de fin de journée",
+          "type": "RESSENTI",
+          "orientation": "APAISEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En revenant à ce qui t’a intéressée,"
+        },
+        {
+          "id": "C38-Q01-D",
+          "label": "Aucune impression très nette aujourd'hui",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir de ce que tu peux observer ici,"
+        }
+      ]
+    },
+    {
+      "id": "C38-Q02",
+      "day": 1,
+      "text": "Quel besoin choisissez-vous d'écouter aujourd'hui à propos de vos dernières minutes d'activité ?",
+      "options": [
+        {
+          "id": "C38-Q02-A",
+          "label": "Faire de la place à une idée plus claire à propos des tâches qui débordent sur le soir",
+          "type": "BESOIN",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "l’idée que tu voudrais éclaircir."
+        },
+        {
+          "id": "C38-Q02-B",
+          "label": "Essayer une petite action en lien avec « créer une petite clôture »",
+          "type": "BESOIN",
+          "orientation": "PETIT_PAS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "PETIT_PAS",
+          "practiceCue": "une action minuscule à essayer."
+        },
+        {
+          "id": "C38-Q02-C",
+          "label": "Revenir à un point d'appui face aux tâches qui débordent sur le soir",
+          "type": "BESOIN",
+          "orientation": "ANCRAGE",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "ANCRAGE",
+          "practiceCue": "un point d’appui facile à retrouver."
+        },
+        {
+          "id": "C38-Q02-D",
+          "label": "Préserver une vraie pause lorsque je pense aux tâches qui débordent sur le soir",
+          "type": "BESOIN",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "un temps à garder libre."
+        }
+      ]
+    },
+    {
+      "id": "C38-Q03",
+      "day": 1,
+      "text": "Quel format vous donnerait envie d'approcher vos dernières minutes d'activité sans contrainte ?",
+      "options": [
+        {
+          "id": "C38-Q03-A",
+          "label": "Rester en silence un instant en pensant à mes dernières minutes d'activité",
+          "type": "PRÉFÉRENCE",
+          "orientation": "SILENCE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "nomme intérieurement"
+        },
+        {
+          "id": "C38-Q03-B",
+          "label": "Écrire quelques mots sur mes dernières minutes d'activité",
+          "type": "PRÉFÉRENCE",
+          "orientation": "ÉCRITURE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "trace sur le papier quelques mots qui évoquent"
+        },
+        {
+          "id": "C38-Q03-C",
+          "label": "Faire un mouvement doux autour du geste « créer une petite clôture », si cela me convient",
+          "type": "PRÉFÉRENCE",
+          "orientation": "MOUVEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "esquisse un mouvement, réel ou imaginé, qui représente"
+        },
+        {
+          "id": "C38-Q03-D",
+          "label": "Observer un détail lié à un signal de fin de journée, sans consigne physique",
+          "type": "PRÉFÉRENCE",
+          "orientation": "OBSERVATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "cherche du regard un détail qui évoque"
+        }
+      ]
+    },
+    {
+      "id": "C38-Q04",
+      "day": 2,
+      "text": "À quel passage de votre quotidien prêtez-vous davantage attention en pensant à vos dernières minutes d'activité ?",
+      "options": [
+        {
+          "id": "C38-Q04-A",
+          "label": "Au début de ma journée",
+          "type": "CONTEXTE",
+          "orientation": "DÉBUT DE JOURNÉE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En revenant au début de ta journée,"
+        },
+        {
+          "id": "C38-Q04-B",
+          "label": "Lorsque je remarque les tâches qui débordent sur le soir",
+          "type": "CONTEXTE",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "En repensant au moment où la difficulté se manifeste,"
+        },
+        {
+          "id": "C38-Q04-C",
+          "label": "Lors d'un changement d'activité",
+          "type": "CONTEXTE",
+          "orientation": "TRANSITION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Au passage entre deux activités,"
+        },
+        {
+          "id": "C38-Q04-D",
+          "label": "À aucun moment précis que je puisse nommer",
+          "type": "CONTEXTE",
+          "orientation": "ABSENCE DE REPÈRE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En partant de ce qui se passe ici,"
+        }
+      ]
+    },
+    {
+      "id": "C38-Q05",
+      "day": 2,
+      "text": "Dans quelles circonstances remarquez-vous davantage les tâches qui débordent sur le soir ?",
+      "options": [
+        {
+          "id": "C38-Q05-A",
+          "label": "Les contraintes du jour laissent peu d'espace à mes dernières minutes d'activité",
+          "type": "CONTEXTE",
+          "orientation": "CONTRAINTES",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "cherche où desserrer une contrainte."
+        },
+        {
+          "id": "C38-Q05-B",
+          "label": "Je peux trouver un petit moment pour un signal de fin de journée",
+          "type": "CONTEXTE",
+          "orientation": "MOMENT DISPONIBLE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "délimite un petit moment déjà disponible."
+        },
+        {
+          "id": "C38-Q05-C",
+          "label": "Les échanges avec mon entourage influencent mes dernières minutes d'activité",
+          "type": "CONTEXTE",
+          "orientation": "RELATIONS",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "reprends un échange qui a influencé ta journée."
+        },
+        {
+          "id": "C38-Q05-D",
+          "label": "Je ne repère pas de circonstance particulière aujourd'hui",
+          "type": "CONTEXTE",
+          "orientation": "ABSENCE DE REPÈRE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "choisis librement une scène ordinaire."
+        }
+      ]
+    },
+    {
+      "id": "C38-Q06",
+      "day": 2,
+      "text": "Pour traverser plus librement les tâches qui débordent sur le soir, quel besoin exprimez-vous ?",
+      "options": [
+        {
+          "id": "C38-Q06-A",
+          "label": "Explorer librement une envie en lien avec un signal de fin de journée",
+          "type": "BESOIN",
+          "orientation": "ELAN",
+          "source": "REGLE_LEXICALE_PROPOSEE",
+          "family": "ELAN",
+          "practiceCue": "Suis un instant ce qui attise ta curiosité."
+        },
+        {
+          "id": "C38-Q06-B",
+          "label": "Prolonger doucement le plaisir de un signal de fin de journée",
+          "type": "BESOIN",
+          "orientation": "SAVOURER",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "SAVOURER",
+          "practiceCue": "Laisse se prolonger la partie la plus agréable."
+        },
+        {
+          "id": "C38-Q06-C",
+          "label": "Me donner un moment sans sollicitations autour de mes dernières minutes d'activité",
+          "type": "BESOIN",
+          "orientation": "CALME",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CALME",
+          "practiceCue": "Laisse une sollicitation attendre."
+        },
+        {
+          "id": "C38-Q06-D",
+          "label": "Accueillir mes limites avec bienveillance autour de mes dernières minutes d'activité",
+          "type": "BESOIN",
+          "orientation": "DOUCEUR",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "DOUCEUR",
+          "practiceCue": "Allège la partie qui te coûte trop aujourd’hui."
+        }
+      ]
+    },
+    {
+      "id": "C38-Q07",
+      "day": 3,
+      "text": "Que constatez-vous lorsque vous prenez un instant pour considérer un signal de fin de journée ?",
+      "options": [
+        {
+          "id": "C38-Q07-A",
+          "label": "Un élément agréable lié à un signal de fin de journée",
+          "type": "RESSENTI",
+          "orientation": "SATISFACTION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En revenant au détail qui t’a plu,"
+        },
+        {
+          "id": "C38-Q07-B",
+          "label": "Une difficulté concrète autour des tâches qui débordent sur le soir",
+          "type": "RESSENTI",
+          "orientation": "DIFFICULTÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À l’endroit précis où tu as rencontré une difficulté,"
+        },
+        {
+          "id": "C38-Q07-C",
+          "label": "Une possibilité simple de créer une petite clôture",
+          "type": "RESSENTI",
+          "orientation": "ÉLAN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir d’une possibilité que tu as entrevue,"
+        },
+        {
+          "id": "C38-Q07-D",
+          "label": "Je n'ai pas repéré de détail particulier",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En découvrant ce qui se présente maintenant,"
+        }
+      ]
+    },
+    {
+      "id": "C38-Q08",
+      "day": 3,
+      "text": "Quel besoin mérite votre attention lorsque vous envisagez le geste « créer une petite clôture » ?",
+      "options": [
+        {
+          "id": "C38-Q08-A",
+          "label": "Choisir une seule petite étape à propos de mes dernières minutes d'activité",
+          "type": "BESOIN",
+          "orientation": "PETIT_PAS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "PETIT_PAS",
+          "practiceCue": "la prochaine petite étape à ta portée."
+        },
+        {
+          "id": "C38-Q08-B",
+          "label": "Retrouver un repère concret autour de mes dernières minutes d'activité",
+          "type": "BESOIN",
+          "orientation": "ANCRAGE",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "ANCRAGE",
+          "practiceCue": "un repère concret, tout près de toi."
+        },
+        {
+          "id": "C38-Q08-C",
+          "label": "M'accorder de ne rien ajouter à mes obligations liées à mes dernières minutes d'activité",
+          "type": "BESOIN",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "une obligation qui peut attendre."
+        },
+        {
+          "id": "C38-Q08-D",
+          "label": "Distinguer une seule priorité dans mes dernières minutes d'activité",
+          "type": "BESOIN",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "la seule priorité à laquelle tu tiens."
+        }
+      ]
+    },
+    {
+      "id": "C38-Q09",
+      "day": 3,
+      "text": "Si vous preniez un moment dédié à vos dernières minutes d'activité, sous quelle forme l'imagineriez-vous ?",
+      "options": [
+        {
+          "id": "C38-Q09-A",
+          "label": "Rester en silence un instant en pensant à mes dernières minutes d'activité",
+          "type": "PRÉFÉRENCE",
+          "orientation": "SILENCE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "nomme en silence",
+          "practiceFormat": "SILENCE"
+        },
+        {
+          "id": "C38-Q09-B",
+          "label": "Écrire quelques mots sur mes dernières minutes d'activité",
+          "type": "PRÉFÉRENCE",
+          "orientation": "ÉCRITURE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "décris en quelques mots sur une feuille",
+          "practiceFormat": "ÉCRITURE"
+        },
+        {
+          "id": "C38-Q09-C",
+          "label": "Faire un mouvement doux autour du geste « créer une petite clôture », si cela me convient",
+          "type": "PRÉFÉRENCE",
+          "orientation": "MOUVEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "évoque par un geste très simple, même imaginé,",
+          "practiceFormat": "MOUVEMENT"
+        },
+        {
+          "id": "C38-Q09-D",
+          "label": "Observer un détail lié à un signal de fin de journée, sans consigne physique",
+          "type": "PRÉFÉRENCE",
+          "orientation": "OBSERVATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "cherche dans ce qui t’entoure un signe qui évoque",
+          "practiceFormat": "OBSERVATION"
+        }
+      ]
+    },
+    {
+      "id": "C38-Q10",
+      "day": 4,
+      "text": "Quand vous repensez aux jours précédents autour de vos dernières minutes d'activité, que constatez-vous ?",
+      "options": [
+        {
+          "id": "C38-Q10-A",
+          "label": "J'ai remarqué une nuance nouvelle autour de mes dernières minutes d'activité",
+          "type": "RESSENTI",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "Pour explorer la nuance que tu as aperçue,"
+        },
+        {
+          "id": "C38-Q10-B",
+          "label": "Mon rapport aux tâches qui débordent sur le soir me paraît semblable",
+          "type": "RESSENTI",
+          "orientation": "HÉSITATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Pour revoir un détail qui te semble familier,"
+        },
+        {
+          "id": "C38-Q10-C",
+          "label": "J'ai surtout prêté attention à un signal de fin de journée",
+          "type": "RESSENTI",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "Pour revenir à ce qui a retenu ton attention,"
+        },
+        {
+          "id": "C38-Q10-D",
+          "label": "Je ne distingue aucun changement particulier",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Pour découvrir ce que cet instant peut t’apporter,"
+        }
+      ]
+    },
+    {
+      "id": "C38-Q11",
+      "day": 4,
+      "text": "Quelles conditions personnelles vous aideraient à explorer vos dernières minutes d'activité sans pression ?",
+      "options": [
+        {
+          "id": "C38-Q11-A",
+          "label": "Un lieu familier me permettrait de créer une petite clôture",
+          "type": "PRÉFÉRENCE",
+          "orientation": "CADRE FAMILIER",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "choisis un repère dans un lieu familier."
+        },
+        {
+          "id": "C38-Q11-B",
+          "label": "Un moment seul me conviendrait pour explorer mes dernières minutes d'activité",
+          "type": "PRÉFÉRENCE",
+          "orientation": "SOLITUDE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "garde ce moment pour toi seule."
+        },
+        {
+          "id": "C38-Q11-C",
+          "label": "Une activité partagée pourrait accompagner un signal de fin de journée",
+          "type": "PRÉFÉRENCE",
+          "orientation": "PARTAGE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "imagine comment partager ce geste avec quelqu’un."
+        },
+        {
+          "id": "C38-Q11-D",
+          "label": "Je ne sais pas encore quel cadre choisir pour mes dernières minutes d'activité",
+          "type": "PRÉFÉRENCE",
+          "orientation": "INDÉCISE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "essaie depuis l’endroit où tu te trouves."
+        }
+      ]
+    },
+    {
+      "id": "C38-Q12",
+      "day": 4,
+      "text": "Pour prendre un moment lié à un signal de fin de journée, quelle durée serait confortable ?",
+      "options": [
+        {
+          "id": "C38-Q12-A",
+          "label": "3 minutes pour un moment choisi autour de mes dernières minutes d'activité",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 3 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Fais un seul essai et retiens le premier détail remarqué."
+        },
+        {
+          "id": "C38-Q12-B",
+          "label": "5 minutes pour un moment choisi autour de mes dernières minutes d'activité",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 5 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Essaie le geste, marque une pause et retrouve le détail qui t’est resté."
+        },
+        {
+          "id": "C38-Q12-C",
+          "label": "8 minutes pour un moment choisi autour de mes dernières minutes d'activité",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 8 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Reprends le geste en changeant un détail. Observe la différence entre les deux essais."
+        },
+        {
+          "id": "C38-Q12-D",
+          "label": "12 minutes pour un moment choisi autour de mes dernières minutes d'activité",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 12 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Explore deux façons de faire. Reviens à celle qui te convient et prends le temps de la refaire."
+        }
+      ]
+    },
+    {
+      "id": "C38-Q13",
+      "day": 5,
+      "text": "Après plusieurs jours d'attention à vos dernières minutes d'activité, que souhaitez-vous constater simplement ?",
+      "options": [
+        {
+          "id": "C38-Q13-A",
+          "label": "J'observe plus facilement quelques détails de mes dernières minutes d'activité",
+          "type": "RESSENTI",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "À partir d’un détail que tu repères plus facilement,"
+        },
+        {
+          "id": "C38-Q13-B",
+          "label": "Je garde une hésitation concernant les tâches qui débordent sur le soir",
+          "type": "RESSENTI",
+          "orientation": "HÉSITATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En laissant ouverte la question qui te fait hésiter,"
+        },
+        {
+          "id": "C38-Q13-C",
+          "label": "J'ai envie de préserver un signal de fin de journée",
+          "type": "RESSENTI",
+          "orientation": "ÉLAN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En retrouvant ce que tu voudrais préserver,"
+        },
+        {
+          "id": "C38-Q13-D",
+          "label": "Je ne souhaite pas tirer de conclusion pour l'instant",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Avant de quitter cet instant tel qu’il est,"
+        }
+      ]
+    },
+    {
+      "id": "C38-Q14",
+      "day": 5,
+      "text": "Pour accompagner le geste « créer une petite clôture » dans les prochains jours, que souhaiteriez-vous privilégier ?",
+      "options": [
+        {
+          "id": "C38-Q14-A",
+          "label": "Revenir à un point d'appui face aux tâches qui débordent sur le soir",
+          "type": "INTENTION",
+          "orientation": "ANCRAGE",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "ANCRAGE",
+          "practiceCue": "reviens un instant à ton point d’appui."
+        },
+        {
+          "id": "C38-Q14-B",
+          "label": "Préserver une vraie pause lorsque je pense aux tâches qui débordent sur le soir",
+          "type": "INTENTION",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "garde un intervalle avant de reprendre."
+        },
+        {
+          "id": "C38-Q14-C",
+          "label": "Faire de la place à une idée plus claire à propos des tâches qui débordent sur le soir",
+          "type": "INTENTION",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "garde la formulation la plus claire."
+        },
+        {
+          "id": "C38-Q14-D",
+          "label": "Essayer une petite action en lien avec « créer une petite clôture »",
+          "type": "INTENTION",
+          "orientation": "PETIT_PAS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "PETIT_PAS",
+          "practiceCue": "tente la première partie du geste."
+        }
+      ]
+    },
+    {
+      "id": "C38-Q15",
+      "day": 5,
+      "text": "Sans vous fixer de devoir, quelle intention aimeriez-vous associer à un signal de fin de journée ?",
+      "options": [
+        {
+          "id": "C38-Q15-A",
+          "label": "J’aimerais revenir à un point d'appui face aux tâches qui débordent sur le soir",
+          "type": "INTENTION",
+          "orientation": "ANCRAGE",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "ANCRAGE",
+          "practiceCue": "Retrouve ce repère une dernière fois."
+        },
+        {
+          "id": "C38-Q15-B",
+          "label": "J’aimerais préserver une vraie pause lorsque je pense aux tâches qui débordent sur le soir",
+          "type": "INTENTION",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "Laisse le reste de cette pause disponible."
+        },
+        {
+          "id": "C38-Q15-C",
+          "label": "J’aimerais faire de la place à une idée plus claire à propos des tâches qui débordent sur le soir",
+          "type": "INTENTION",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "Retiens les mots qui éclairent le mieux ta pensée."
+        },
+        {
+          "id": "C38-Q15-D",
+          "label": "J’aimerais essayer une petite action en lien avec « créer une petite clôture »",
+          "type": "INTENTION",
+          "orientation": "PETIT_PAS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "PETIT_PAS",
+          "practiceCue": "Choisis où tu pourrais renouveler ce premier essai."
+        }
+      ]
+    }
+  ],
+  "rituals": [
+    {
+      "id": "C38-REPOS",
+      "family": "REPOS",
+      "practiceId": "REPOS-V03",
+      "title": "Poser la journée",
+      "guide": "Imagine déposer dans l’entrée le poids de ce que tu as porté aujourd’hui. Accorde à tes épaules le temps de retrouver leur position. Laisse la soirée entrer à son tour."
+    },
+    {
+      "id": "C38-CALME",
+      "family": "CALME",
+      "practiceId": "CALME-V04",
+      "title": "Le dernier bruit du jour",
+      "guide": "Choisis un son qui accompagnerait bien la fin de tes activités. Retrouve-le réellement ou en pensée. Écoute ce qui se passe une fois qu’il s’achève."
+    },
+    {
+      "id": "C38-DOUCEUR",
+      "family": "DOUCEUR",
+      "practiceId": "DOUCEUR-V05",
+      "title": "La phrase de l’au revoir",
+      "guide": "Adresse à la journée un au revoir qui tiendrait compte de ce qu’elle a réellement été. Cherche des mots assez doux pour les prononcer tout bas."
+    },
+    {
+      "id": "C38-ANCRAGE",
+      "family": "ANCRAGE",
+      "practiceId": "ANCRAGE-V01",
+      "title": "La lumière du soir",
+      "guide": "Observe ou imagine la lumière qui marque pour toi la fin de journée. Où se pose-t-elle dans la pièce ? Laisse ce repère visuel te conduire vers le soir."
+    },
+    {
+      "id": "C38-CLARTÉ",
+      "family": "CLARTÉ",
+      "practiceId": "CLARTÉ-V02",
+      "title": "Ranger un fil pour demain",
+      "guide": "Nomme une chose inachevée et le geste par lequel tu la reprendras. Imagine ce repère posé bien en vue pour demain. Puis détourne doucement ton attention."
+    },
+    {
+      "id": "C38-SAVOURER",
+      "family": "SAVOURER",
+      "practiceId": "SAVOURER-V03",
+      "title": "Le dernier beau détail",
+      "guide": "Retrouve une image du jour que tu serais heureuse de garder en dernier. Redonne-lui ses couleurs et laisse-la occuper le premier plan quelques instants."
+    },
+    {
+      "id": "C38-ELAN",
+      "family": "ELAN",
+      "practiceId": "ELAN-V02",
+      "title": "Un petit rite du soir",
+      "guide": "Invente un geste de passage vers ta soirée, quelque chose qui te ferait plaisir dès la première seconde. Essaie-le maintenant en miniature."
+    },
+    {
+      "id": "C38-PETIT_PAS",
+      "family": "PETIT_PAS",
+      "practiceId": "PETIT_PAS-V02",
+      "title": "Fermer une seule chose",
+      "guide": "Choisis un objet, un dossier ou un carnet dont la fermeture peut signaler la fin de ta journée. Accompagne le geste jusqu’au moment où ta main s’en retire."
+    }
+  ],
+  "formats": {
+    "ÉCRITURE": "Mets sur la page une chose du jour à garder et une autre à retrouver demain.",
+    "MOUVEMENT": "Fais le geste de refermer ou de poser ce qui marque pour toi la fin des activités.",
+    "OBSERVATION": "Cherche la première couleur du soir dans ton environnement ou dans ton souvenir.",
+    "SILENCE": "Écoute ce qui reste lorsque le bruit de l’activité s’interrompt."
+  }
+}

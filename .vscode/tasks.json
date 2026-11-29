@@ -1,0 +1,60 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "LORYANE · Vérifier les cycles",
+      "type": "process",
+      "command": "npm",
+      "args": ["run", "rituels", "--", "verifier"],
+      "problemMatcher": []
+    },
+    {
+      "label": "LORYANE · Créer un brouillon depuis un cycle",
+      "type": "process",
+      "command": "npm",
+      "args": [
+        "run",
+        "rituels",
+        "--",
+        "nouveau",
+        "${input:nouveau}",
+        "${input:modele}"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "LORYANE · Générer l’atelier pour un cycle",
+      "type": "process",
+      "command": "npm",
+      "args": ["run", "rituels:atelier", "--", "${input:cycle}"],
+      "problemMatcher": []
+    },
+    {
+      "label": "LORYANE · Intégrer un brouillon relu",
+      "type": "process",
+      "command": "npm",
+      "args": ["run", "rituels", "--", "integrer", "${input:nouveau}"],
+      "problemMatcher": []
+    }
+  ],
+  "inputs": [
+    {
+      "id": "nouveau",
+      "type": "promptString",
+      "description": "Identifiant inédit du cycle",
+      "default": "C74"
+    },
+    {
+      "id": "modele",
+      "type": "promptString",
+      "description": "Cycle à prendre comme modèle",
+      "default": "C01"
+    },
+    {
+      "id": "cycle",
+      "type": "promptString",
+      "description": "Cycle ou brouillon à essayer",
+      "default": "C01"
+    }
+  ]
+}

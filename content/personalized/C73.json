@@ -1,0 +1,726 @@
+{
+  "id": "C73",
+  "title": "Accueillir un nouveau départ",
+  "questions": [
+    {
+      "id": "C73-Q01",
+      "day": 1,
+      "text": "Que remarquez-vous aujourd'hui lorsque vous considérez vos commencements possibles ?",
+      "options": [
+        {
+          "id": "C73-Q01-A",
+          "label": "Une sensation d'espace quand je pense à mes commencements possibles",
+          "type": "RESSENTI",
+          "orientation": "SATISFACTION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En retrouvant un moment où tu avais de la place pour toi,"
+        },
+        {
+          "id": "C73-Q01-B",
+          "label": "De l'hésitation face à l'inquiétude de devoir tout réussir",
+          "type": "RESSENTI",
+          "orientation": "HÉSITATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir d’un instant où tu hésitais,"
+        },
+        {
+          "id": "C73-Q01-C",
+          "label": "Un intérêt tranquille pour une ouverture simple vers la suite",
+          "type": "RESSENTI",
+          "orientation": "APAISEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En revenant à ce qui t’a intéressée,"
+        },
+        {
+          "id": "C73-Q01-D",
+          "label": "Aucune impression très nette aujourd'hui",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir de ce que tu peux observer ici,"
+        }
+      ]
+    },
+    {
+      "id": "C73-Q02",
+      "day": 1,
+      "text": "Qu'aimeriez-vous vous accorder pour explorer vos commencements possibles à votre rythme ?",
+      "options": [
+        {
+          "id": "C73-Q02-A",
+          "label": "Explorer librement une envie en lien avec une ouverture simple vers la suite",
+          "type": "INTENTION",
+          "orientation": "ELAN",
+          "source": "REGLE_LEXICALE_PROPOSEE",
+          "family": "ELAN",
+          "practiceCue": "une envie que tu aimerais explorer."
+        },
+        {
+          "id": "C73-Q02-B",
+          "label": "Prolonger doucement le plaisir de une ouverture simple vers la suite",
+          "type": "INTENTION",
+          "orientation": "SAVOURER",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "SAVOURER",
+          "practiceCue": "une sensation agréable à faire durer."
+        },
+        {
+          "id": "C73-Q02-C",
+          "label": "Me donner un moment sans sollicitations autour de mes commencements possibles",
+          "type": "INTENTION",
+          "orientation": "CALME",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CALME",
+          "practiceCue": "un moment à l’écart des sollicitations."
+        },
+        {
+          "id": "C73-Q02-D",
+          "label": "Accueillir mes limites avec bienveillance autour de mes commencements possibles",
+          "type": "INTENTION",
+          "orientation": "DOUCEUR",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "DOUCEUR",
+          "practiceCue": "une limite à respecter aujourd’hui."
+        }
+      ]
+    },
+    {
+      "id": "C73-Q03",
+      "day": 1,
+      "text": "Si vous aviez un instant pour envisager le geste « faire un premier pas librement », quelle pratique choisiriez-vous ?",
+      "options": [
+        {
+          "id": "C73-Q03-A",
+          "label": "Rester en silence un instant en pensant à mes commencements possibles",
+          "type": "PRÉFÉRENCE",
+          "orientation": "SILENCE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "nomme intérieurement"
+        },
+        {
+          "id": "C73-Q03-B",
+          "label": "Écrire quelques mots sur mes commencements possibles",
+          "type": "PRÉFÉRENCE",
+          "orientation": "ÉCRITURE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "trace sur le papier quelques mots qui évoquent"
+        },
+        {
+          "id": "C73-Q03-C",
+          "label": "Faire un mouvement doux autour du geste « faire un premier pas librement », si cela me convient",
+          "type": "PRÉFÉRENCE",
+          "orientation": "MOUVEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "esquisse un mouvement, réel ou imaginé, qui représente"
+        },
+        {
+          "id": "C73-Q03-D",
+          "label": "Observer un détail lié à une ouverture simple vers la suite, sans consigne physique",
+          "type": "PRÉFÉRENCE",
+          "orientation": "OBSERVATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "cherche du regard un détail qui évoque"
+        }
+      ]
+    },
+    {
+      "id": "C73-Q04",
+      "day": 2,
+      "text": "À quel moment remarquez-vous plus particulièrement l'inquiétude de devoir tout réussir ?",
+      "options": [
+        {
+          "id": "C73-Q04-A",
+          "label": "Au début de ma journée",
+          "type": "CONTEXTE",
+          "orientation": "DÉBUT DE JOURNÉE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En revenant au début de ta journée,"
+        },
+        {
+          "id": "C73-Q04-B",
+          "label": "Lorsque je remarque l'inquiétude de devoir tout réussir",
+          "type": "CONTEXTE",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "En repensant au moment où la difficulté se manifeste,"
+        },
+        {
+          "id": "C73-Q04-C",
+          "label": "Lors d'un changement d'activité",
+          "type": "CONTEXTE",
+          "orientation": "TRANSITION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Au passage entre deux activités,"
+        },
+        {
+          "id": "C73-Q04-D",
+          "label": "À aucun moment précis que je puisse nommer",
+          "type": "CONTEXTE",
+          "orientation": "ABSENCE DE REPÈRE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En partant de ce qui se passe ici,"
+        }
+      ]
+    },
+    {
+      "id": "C73-Q05",
+      "day": 2,
+      "text": "Autour de vos commencements possibles, quel élément de votre journée mérite d'être pris en compte ?",
+      "options": [
+        {
+          "id": "C73-Q05-A",
+          "label": "Les contraintes du jour laissent peu d'espace à mes commencements possibles",
+          "type": "CONTEXTE",
+          "orientation": "CONTRAINTES",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "cherche où desserrer une contrainte."
+        },
+        {
+          "id": "C73-Q05-B",
+          "label": "Je peux trouver un petit moment pour une ouverture simple vers la suite",
+          "type": "CONTEXTE",
+          "orientation": "MOMENT DISPONIBLE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "délimite un petit moment déjà disponible."
+        },
+        {
+          "id": "C73-Q05-C",
+          "label": "Les échanges avec mon entourage influencent mes commencements possibles",
+          "type": "CONTEXTE",
+          "orientation": "RELATIONS",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "reprends un échange qui a influencé ta journée."
+        },
+        {
+          "id": "C73-Q05-D",
+          "label": "Je ne repère pas de circonstance particulière aujourd'hui",
+          "type": "CONTEXTE",
+          "orientation": "ABSENCE DE REPÈRE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "choisis librement une scène ordinaire."
+        }
+      ]
+    },
+    {
+      "id": "C73-Q06",
+      "day": 2,
+      "text": "Qu'aimeriez-vous préserver face à l'inquiétude de devoir tout réussir ?",
+      "options": [
+        {
+          "id": "C73-Q06-A",
+          "label": "Choisir une seule petite étape à propos de mes commencements possibles",
+          "type": "INTENTION",
+          "orientation": "PETIT_PAS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "PETIT_PAS",
+          "practiceCue": "Réduis la suite à un premier geste."
+        },
+        {
+          "id": "C73-Q06-B",
+          "label": "Retrouver un repère concret autour de mes commencements possibles",
+          "type": "INTENTION",
+          "orientation": "ANCRAGE",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "ANCRAGE",
+          "practiceCue": "Prends un détail du lieu comme point de repère."
+        },
+        {
+          "id": "C73-Q06-C",
+          "label": "M'accorder de ne rien ajouter à mes obligations liées à mes commencements possibles",
+          "type": "INTENTION",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "Laisse une obligation hors de ce moment."
+        },
+        {
+          "id": "C73-Q06-D",
+          "label": "Distinguer une seule priorité dans mes commencements possibles",
+          "type": "INTENTION",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "Choisis une priorité parmi deux possibilités."
+        }
+      ]
+    },
+    {
+      "id": "C73-Q07",
+      "day": 3,
+      "text": "En regardant vos commencements possibles avec un peu de recul, qu'est-ce qui ressort aujourd'hui ?",
+      "options": [
+        {
+          "id": "C73-Q07-A",
+          "label": "Un élément agréable lié à une ouverture simple vers la suite",
+          "type": "RESSENTI",
+          "orientation": "SATISFACTION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En revenant au détail qui t’a plu,"
+        },
+        {
+          "id": "C73-Q07-B",
+          "label": "Une difficulté concrète autour de l'inquiétude de devoir tout réussir",
+          "type": "RESSENTI",
+          "orientation": "DIFFICULTÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À l’endroit précis où tu as rencontré une difficulté,"
+        },
+        {
+          "id": "C73-Q07-C",
+          "label": "Une possibilité simple de faire un premier pas librement",
+          "type": "RESSENTI",
+          "orientation": "ÉLAN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir d’une possibilité que tu as entrevue,"
+        },
+        {
+          "id": "C73-Q07-D",
+          "label": "Je n'ai pas repéré de détail particulier",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En découvrant ce qui se présente maintenant,"
+        }
+      ]
+    },
+    {
+      "id": "C73-Q08",
+      "day": 3,
+      "text": "Pour faire une place à une ouverture simple vers la suite, qu'aimeriez-vous choisir maintenant ?",
+      "options": [
+        {
+          "id": "C73-Q08-A",
+          "label": "Prendre le temps d'apprécier une ouverture simple vers la suite",
+          "type": "INTENTION",
+          "orientation": "SAVOURER",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "SAVOURER",
+          "practiceCue": "un détail agréable qui mérite ton attention."
+        },
+        {
+          "id": "C73-Q08-B",
+          "label": "Choisir une pause tranquille malgré l'inquiétude de devoir tout réussir",
+          "type": "INTENTION",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "une pause dont tu as envie."
+        },
+        {
+          "id": "C73-Q08-C",
+          "label": "Me parler avec davantage de douceur face à l'inquiétude de devoir tout réussir",
+          "type": "INTENTION",
+          "orientation": "DOUCEUR",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "DOUCEUR",
+          "practiceCue": "une phrase que tu aimerais entendre aujourd’hui."
+        },
+        {
+          "id": "C73-Q08-D",
+          "label": "Donner une direction choisie au geste « faire un premier pas librement »",
+          "type": "INTENTION",
+          "orientation": "PETIT_PAS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "PETIT_PAS",
+          "practiceCue": "la direction que tu veux donner à ce geste."
+        }
+      ]
+    },
+    {
+      "id": "C73-Q09",
+      "day": 3,
+      "text": "Quel mode d'exploration vous semble le plus agréable autour de une ouverture simple vers la suite ?",
+      "options": [
+        {
+          "id": "C73-Q09-A",
+          "label": "Rester en silence un instant en pensant à mes commencements possibles",
+          "type": "PRÉFÉRENCE",
+          "orientation": "SILENCE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "nomme en silence",
+          "practiceFormat": "SILENCE"
+        },
+        {
+          "id": "C73-Q09-B",
+          "label": "Écrire quelques mots sur mes commencements possibles",
+          "type": "PRÉFÉRENCE",
+          "orientation": "ÉCRITURE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "décris en quelques mots sur une feuille",
+          "practiceFormat": "ÉCRITURE"
+        },
+        {
+          "id": "C73-Q09-C",
+          "label": "Faire un mouvement doux autour du geste « faire un premier pas librement », si cela me convient",
+          "type": "PRÉFÉRENCE",
+          "orientation": "MOUVEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "évoque par un geste très simple, même imaginé,",
+          "practiceFormat": "MOUVEMENT"
+        },
+        {
+          "id": "C73-Q09-D",
+          "label": "Observer un détail lié à une ouverture simple vers la suite, sans consigne physique",
+          "type": "PRÉFÉRENCE",
+          "orientation": "OBSERVATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "cherche dans ce qui t’entoure un signe qui évoque",
+          "practiceFormat": "OBSERVATION"
+        }
+      ]
+    },
+    {
+      "id": "C73-Q10",
+      "day": 4,
+      "text": "Quel regard portez-vous aujourd'hui sur l'inquiétude de devoir tout réussir, sans chercher à mesurer un progrès ?",
+      "options": [
+        {
+          "id": "C73-Q10-A",
+          "label": "J'ai remarqué une nuance nouvelle autour de mes commencements possibles",
+          "type": "RESSENTI",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "Pour explorer la nuance que tu as aperçue,"
+        },
+        {
+          "id": "C73-Q10-B",
+          "label": "Mon rapport à l'inquiétude de devoir tout réussir me paraît semblable",
+          "type": "RESSENTI",
+          "orientation": "HÉSITATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Pour revoir un détail qui te semble familier,"
+        },
+        {
+          "id": "C73-Q10-C",
+          "label": "J'ai surtout prêté attention à une ouverture simple vers la suite",
+          "type": "RESSENTI",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "Pour revenir à ce qui a retenu ton attention,"
+        },
+        {
+          "id": "C73-Q10-D",
+          "label": "Je ne distingue aucun changement particulier",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Pour découvrir ce que cet instant peut t’apporter,"
+        }
+      ]
+    },
+    {
+      "id": "C73-Q11",
+      "day": 4,
+      "text": "Quel environnement vous conviendrait pour vous accorder une ouverture simple vers la suite ?",
+      "options": [
+        {
+          "id": "C73-Q11-A",
+          "label": "Un lieu familier me permettrait de faire un premier pas librement",
+          "type": "PRÉFÉRENCE",
+          "orientation": "CADRE FAMILIER",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "choisis un repère dans un lieu familier."
+        },
+        {
+          "id": "C73-Q11-B",
+          "label": "Un moment seul me conviendrait pour explorer mes commencements possibles",
+          "type": "PRÉFÉRENCE",
+          "orientation": "SOLITUDE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "garde ce moment pour toi seule."
+        },
+        {
+          "id": "C73-Q11-C",
+          "label": "Une activité partagée pourrait accompagner une ouverture simple vers la suite",
+          "type": "PRÉFÉRENCE",
+          "orientation": "PARTAGE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "imagine comment partager ce geste avec quelqu’un."
+        },
+        {
+          "id": "C73-Q11-D",
+          "label": "Je ne sais pas encore quel cadre choisir pour mes commencements possibles",
+          "type": "PRÉFÉRENCE",
+          "orientation": "INDÉCISE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "essaie depuis l’endroit où tu te trouves."
+        }
+      ]
+    },
+    {
+      "id": "C73-Q12",
+      "day": 4,
+      "text": "Quel temps pourriez-vous choisir librement pour envisager le geste « faire un premier pas librement » ?",
+      "options": [
+        {
+          "id": "C73-Q12-A",
+          "label": "3 minutes pour un moment choisi autour de mes commencements possibles",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 3 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Fais un seul essai et retiens le premier détail remarqué."
+        },
+        {
+          "id": "C73-Q12-B",
+          "label": "5 minutes pour un moment choisi autour de mes commencements possibles",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 5 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Essaie le geste, marque une pause et retrouve le détail qui t’est resté."
+        },
+        {
+          "id": "C73-Q12-C",
+          "label": "8 minutes pour un moment choisi autour de mes commencements possibles",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 8 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Reprends le geste en changeant un détail. Observe la différence entre les deux essais."
+        },
+        {
+          "id": "C73-Q12-D",
+          "label": "12 minutes pour un moment choisi autour de mes commencements possibles",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 12 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Explore deux façons de faire. Reviens à celle qui te convient et prends le temps de la refaire."
+        }
+      ]
+    },
+    {
+      "id": "C73-Q13",
+      "day": 5,
+      "text": "Quel regard avez-vous aujourd'hui sur vos commencements possibles, sans vous imposer un résultat ?",
+      "options": [
+        {
+          "id": "C73-Q13-A",
+          "label": "J'observe plus facilement quelques détails de mes commencements possibles",
+          "type": "RESSENTI",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "À partir d’un détail que tu repères plus facilement,"
+        },
+        {
+          "id": "C73-Q13-B",
+          "label": "Je garde une hésitation concernant l'inquiétude de devoir tout réussir",
+          "type": "RESSENTI",
+          "orientation": "HÉSITATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En laissant ouverte la question qui te fait hésiter,"
+        },
+        {
+          "id": "C73-Q13-C",
+          "label": "J'ai envie de préserver une ouverture simple vers la suite",
+          "type": "RESSENTI",
+          "orientation": "ÉLAN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En retrouvant ce que tu voudrais préserver,"
+        },
+        {
+          "id": "C73-Q13-D",
+          "label": "Je ne souhaite pas tirer de conclusion pour l'instant",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Avant de quitter cet instant tel qu’il est,"
+        }
+      ]
+    },
+    {
+      "id": "C73-Q14",
+      "day": 5,
+      "text": "Que voudriez-vous vous accorder après ces cinq jours consacrés à vos commencements possibles ?",
+      "options": [
+        {
+          "id": "C73-Q14-A",
+          "label": "Me donner un moment sans sollicitations autour de mes commencements possibles",
+          "type": "INTENTION",
+          "orientation": "CALME",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CALME",
+          "practiceCue": "éloigne ce qui risque de t’interrompre."
+        },
+        {
+          "id": "C73-Q14-B",
+          "label": "Accueillir mes limites avec bienveillance autour de mes commencements possibles",
+          "type": "INTENTION",
+          "orientation": "DOUCEUR",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "DOUCEUR",
+          "practiceCue": "choisis l’endroit où tu souhaites t’arrêter."
+        },
+        {
+          "id": "C73-Q14-C",
+          "label": "Explorer librement une envie en lien avec une ouverture simple vers la suite",
+          "type": "INTENTION",
+          "orientation": "ELAN",
+          "source": "REGLE_LEXICALE_PROPOSEE",
+          "family": "ELAN",
+          "practiceCue": "garde la piste qui te donne envie de poursuivre."
+        },
+        {
+          "id": "C73-Q14-D",
+          "label": "Prolonger doucement le plaisir de une ouverture simple vers la suite",
+          "type": "INTENTION",
+          "orientation": "SAVOURER",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "SAVOURER",
+          "practiceCue": "attarde-toi sur ce que tu goûtes encore."
+        }
+      ]
+    },
+    {
+      "id": "C73-Q15",
+      "day": 5,
+      "text": "Pour la suite, quelle orientation personnelle vous attire autour de vos commencements possibles ?",
+      "options": [
+        {
+          "id": "C73-Q15-A",
+          "label": "J’aimerais m’autoriser à me donner un moment sans sollicitations autour de mes commencements possibles",
+          "type": "INTENTION",
+          "orientation": "CALME",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CALME",
+          "practiceCue": "Accorde un dernier instant à ce que tu fais pour toi."
+        },
+        {
+          "id": "C73-Q15-B",
+          "label": "J’aimerais accueillir mes limites avec bienveillance autour de mes commencements possibles",
+          "type": "INTENTION",
+          "orientation": "DOUCEUR",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "DOUCEUR",
+          "practiceCue": "Garde en mémoire le signe qui t’a indiqué ta limite."
+        },
+        {
+          "id": "C73-Q15-C",
+          "label": "J’aimerais explorer librement une envie en lien avec une ouverture simple vers la suite",
+          "type": "INTENTION",
+          "orientation": "ELAN",
+          "source": "REGLE_LEXICALE_PROPOSEE",
+          "family": "ELAN",
+          "practiceCue": "Choisis ce que tu aimerais découvrir la prochaine fois."
+        },
+        {
+          "id": "C73-Q15-D",
+          "label": "J’aimerais prolonger doucement le plaisir de une ouverture simple vers la suite",
+          "type": "INTENTION",
+          "orientation": "SAVOURER",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "SAVOURER",
+          "practiceCue": "Retrouve le détail qui prolonge ce plaisir."
+        }
+      ]
+    }
+  ],
+  "rituals": [
+    {
+      "id": "C73-ELAN",
+      "family": "ELAN",
+      "practiceId": "ELAN-V03",
+      "title": "Entrer par curiosité",
+      "guide": "Imagine une porte entrouverte sur quelque chose que tu aimerais commencer. Regarde le premier détail que tu distingues de l’autre côté. Qu’est-ce qui te donne envie d’approcher ?"
+    },
+    {
+      "id": "C73-PETIT_PAS",
+      "family": "PETIT_PAS",
+      "practiceId": "PETIT_PAS-V04",
+      "title": "Juste de l’autre côté du seuil",
+      "guide": "Pense à un nouveau départ précis. Quel geste te ferait passer de « j’y pense » à « j’ai commencé » ? Prends le temps d’en imaginer la sensation."
+    },
+    {
+      "id": "C73-CONFIANCE",
+      "family": "CONFIANCE",
+      "practiceId": "CONFIANCE-V05",
+      "title": "Ce que j’emporte au départ",
+      "guide": "Retrouve un savoir-faire ou une qualité que tu possèdes déjà. Imagine l’avoir à portée de main en entrant dans cette nouveauté. Quand pourrais-tu t’en servir pour la première fois ?"
+    },
+    {
+      "id": "C73-SAVOURER",
+      "family": "SAVOURER",
+      "practiceId": "SAVOURER-V01",
+      "title": "Le goût du commencement",
+      "guide": "Repense à l’excitation discrète d’un début aimé. Reviens à un détail du lieu ou à une sensation. Prends le temps de goûter à nouveau cette fraîcheur."
+    },
+    {
+      "id": "C73-CLARTÉ",
+      "family": "CLARTÉ",
+      "practiceId": "CLARTÉ-V02",
+      "title": "Mon intention de départ",
+      "guide": "Cherche une phrase qui dise ce que tu veux explorer dans ce nouveau début. Garde-la assez ouverte pour laisser de la place à ce que tu découvriras."
+    },
+    {
+      "id": "C73-DOUCEUR",
+      "family": "DOUCEUR",
+      "practiceId": "DOUCEUR-V03",
+      "title": "La première tentative",
+      "guide": "Représente-toi au tout début d’un apprentissage. Quelle parole rendrait l’essai accueillant ? Adresse-la-toi avant de te représenter le premier geste."
+    },
+    {
+      "id": "C73-ANCRAGE",
+      "family": "ANCRAGE",
+      "practiceId": "ANCRAGE-V05",
+      "title": "Le point d’où je pars",
+      "guide": "Avant d’imaginer la suite, regarde mentalement le lieu où tu en es aujourd’hui. Nomme une chose déjà là sur laquelle prendre appui. Pars de ce repère concret."
+    },
+    {
+      "id": "C73-CALME",
+      "family": "CALME",
+      "practiceId": "CALME-V03",
+      "title": "L’instant avant d’entrer",
+      "guide": "Reste un moment en imagination devant un seuil nouveau. Sens tes appuis, écoute les bruits de chaque côté. Choisis toi-même la seconde où tu veux avancer."
+    },
+    {
+      "id": "C73-REPOS",
+      "family": "REPOS",
+      "practiceId": "REPOS-V03",
+      "title": "La veille du départ",
+      "guide": "Imagine que tout le nécessaire est prêt pour demain. Où aimerais-tu poser ton attention ce soir ? Accorde à cet instant de veille sa place dans le commencement."
+    }
+  ],
+  "formats": {
+    "ÉCRITURE": "Écris ce que tu aimerais explorer en ouvrant ce nouveau chapitre.",
+    "MOUVEMENT": "Dessine un seuil avec le regard ou la main, puis choisis le geste qui t’y ferait entrer.",
+    "OBSERVATION": "Cherche un signe concret de ce qui est déjà prêt pour ton départ.",
+    "SILENCE": "Écoute en imagination l’ambiance des toutes premières secondes de ce commencement."
+  }
+}

@@ -1,0 +1,712 @@
+{
+  "id": "C45",
+  "title": "Retrouver du souffle dans un planning",
+  "questions": [
+    {
+      "id": "C45-Q01",
+      "day": 1,
+      "text": "Que remarquez-vous aujourd'hui lorsque vous considérez les espaces libres de mon planning ?",
+      "options": [
+        {
+          "id": "C45-Q01-A",
+          "label": "Une sensation d'espace quand je pense aux espaces libres de mon planning",
+          "type": "RESSENTI",
+          "orientation": "SATISFACTION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En retrouvant un moment où tu avais de la place pour toi,"
+        },
+        {
+          "id": "C45-Q01-B",
+          "label": "De l'hésitation face aux rendez-vous trop rapprochés",
+          "type": "RESSENTI",
+          "orientation": "HÉSITATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir d’un instant où tu hésitais,"
+        },
+        {
+          "id": "C45-Q01-C",
+          "label": "Un intérêt tranquille pour un intervalle sans nouvelle tâche",
+          "type": "RESSENTI",
+          "orientation": "APAISEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En revenant à ce qui t’a intéressée,"
+        },
+        {
+          "id": "C45-Q01-D",
+          "label": "Aucune impression très nette aujourd'hui",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir de ce que tu peux observer ici,"
+        }
+      ]
+    },
+    {
+      "id": "C45-Q02",
+      "day": 1,
+      "text": "Qu'aimeriez-vous vous accorder pour explorer les espaces libres de mon planning à votre rythme ?",
+      "options": [
+        {
+          "id": "C45-Q02-A",
+          "label": "Me donner un moment sans sollicitations autour des espaces libres de mon planning",
+          "type": "INTENTION",
+          "orientation": "CALME",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CALME",
+          "practiceCue": "un moment à l’écart des sollicitations."
+        },
+        {
+          "id": "C45-Q02-B",
+          "label": "Accueillir mes limites avec bienveillance autour des espaces libres de mon planning",
+          "type": "INTENTION",
+          "orientation": "DOUCEUR",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "DOUCEUR",
+          "practiceCue": "une limite à respecter aujourd’hui."
+        },
+        {
+          "id": "C45-Q02-C",
+          "label": "Explorer librement une envie en lien avec un intervalle sans nouvelle tâche",
+          "type": "INTENTION",
+          "orientation": "REPOS",
+          "source": "REGLE_LEXICALE_PROPOSEE",
+          "family": "REPOS",
+          "practiceCue": "une envie que tu aimerais explorer."
+        },
+        {
+          "id": "C45-Q02-D",
+          "label": "Prolonger doucement le plaisir de un intervalle sans nouvelle tâche",
+          "type": "INTENTION",
+          "orientation": "SAVOURER",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "SAVOURER",
+          "practiceCue": "une sensation agréable à faire durer."
+        }
+      ]
+    },
+    {
+      "id": "C45-Q03",
+      "day": 1,
+      "text": "Si vous aviez un instant pour envisager le geste « aménager une respiration », quelle pratique choisiriez-vous ?",
+      "options": [
+        {
+          "id": "C45-Q03-A",
+          "label": "Rester en silence un instant en pensant aux espaces libres de mon planning",
+          "type": "PRÉFÉRENCE",
+          "orientation": "SILENCE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "nomme intérieurement"
+        },
+        {
+          "id": "C45-Q03-B",
+          "label": "Écrire quelques mots sur les espaces libres de mon planning",
+          "type": "PRÉFÉRENCE",
+          "orientation": "ÉCRITURE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "trace sur le papier quelques mots qui évoquent"
+        },
+        {
+          "id": "C45-Q03-C",
+          "label": "Faire un mouvement doux autour du geste « aménager une respiration », si cela me convient",
+          "type": "PRÉFÉRENCE",
+          "orientation": "MOUVEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "esquisse un mouvement, réel ou imaginé, qui représente"
+        },
+        {
+          "id": "C45-Q03-D",
+          "label": "Observer un détail lié à un intervalle sans nouvelle tâche, sans consigne physique",
+          "type": "PRÉFÉRENCE",
+          "orientation": "OBSERVATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "cherche du regard un détail qui évoque"
+        }
+      ]
+    },
+    {
+      "id": "C45-Q04",
+      "day": 2,
+      "text": "À quel moment remarquez-vous plus particulièrement les rendez-vous trop rapprochés ?",
+      "options": [
+        {
+          "id": "C45-Q04-A",
+          "label": "Au début de ma journée",
+          "type": "CONTEXTE",
+          "orientation": "DÉBUT DE JOURNÉE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En revenant au début de ta journée,"
+        },
+        {
+          "id": "C45-Q04-B",
+          "label": "Lorsque je remarque les rendez-vous trop rapprochés",
+          "type": "CONTEXTE",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "En repensant au moment où la difficulté se manifeste,"
+        },
+        {
+          "id": "C45-Q04-C",
+          "label": "Lors d'un changement d'activité",
+          "type": "CONTEXTE",
+          "orientation": "TRANSITION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Au passage entre deux activités,"
+        },
+        {
+          "id": "C45-Q04-D",
+          "label": "À aucun moment précis que je puisse nommer",
+          "type": "CONTEXTE",
+          "orientation": "ABSENCE DE REPÈRE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En partant de ce qui se passe ici,"
+        }
+      ]
+    },
+    {
+      "id": "C45-Q05",
+      "day": 2,
+      "text": "Autour des espaces libres de mon planning, quel élément de votre journée mérite d'être pris en compte ?",
+      "options": [
+        {
+          "id": "C45-Q05-A",
+          "label": "Les contraintes du jour laissent peu d'espace aux espaces libres de mon planning",
+          "type": "CONTEXTE",
+          "orientation": "CONTRAINTES",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "cherche où desserrer une contrainte."
+        },
+        {
+          "id": "C45-Q05-B",
+          "label": "Je peux trouver un petit moment pour un intervalle sans nouvelle tâche",
+          "type": "CONTEXTE",
+          "orientation": "MOMENT DISPONIBLE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "délimite un petit moment déjà disponible."
+        },
+        {
+          "id": "C45-Q05-C",
+          "label": "Les échanges avec mon entourage influencent les espaces libres de mon planning",
+          "type": "CONTEXTE",
+          "orientation": "RELATIONS",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "reprends un échange qui a influencé ta journée."
+        },
+        {
+          "id": "C45-Q05-D",
+          "label": "Je ne repère pas de circonstance particulière aujourd'hui",
+          "type": "CONTEXTE",
+          "orientation": "ABSENCE DE REPÈRE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "choisis librement une scène ordinaire."
+        }
+      ]
+    },
+    {
+      "id": "C45-Q06",
+      "day": 2,
+      "text": "Qu'aimeriez-vous préserver face aux rendez-vous trop rapprochés ?",
+      "options": [
+        {
+          "id": "C45-Q06-A",
+          "label": "M'accorder de ne rien ajouter à mes obligations liées aux espaces libres de mon planning",
+          "type": "INTENTION",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "Laisse une obligation hors de ce moment."
+        },
+        {
+          "id": "C45-Q06-B",
+          "label": "Distinguer une seule priorité dans les espaces libres de mon planning",
+          "type": "INTENTION",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "Choisis une priorité parmi deux possibilités."
+        },
+        {
+          "id": "C45-Q06-C",
+          "label": "Choisir une seule petite étape à propos des espaces libres de mon planning",
+          "type": "INTENTION",
+          "orientation": "PETIT_PAS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "PETIT_PAS",
+          "practiceCue": "Réduis la suite à un premier geste."
+        },
+        {
+          "id": "C45-Q06-D",
+          "label": "Retrouver un repère concret autour des espaces libres de mon planning",
+          "type": "INTENTION",
+          "orientation": "ANCRAGE",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "ANCRAGE",
+          "practiceCue": "Prends un détail du lieu comme point de repère."
+        }
+      ]
+    },
+    {
+      "id": "C45-Q07",
+      "day": 3,
+      "text": "En regardant les espaces libres de mon planning avec un peu de recul, qu'est-ce qui ressort aujourd'hui ?",
+      "options": [
+        {
+          "id": "C45-Q07-A",
+          "label": "Un élément agréable lié à un intervalle sans nouvelle tâche",
+          "type": "RESSENTI",
+          "orientation": "SATISFACTION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En revenant au détail qui t’a plu,"
+        },
+        {
+          "id": "C45-Q07-B",
+          "label": "Une difficulté concrète autour des rendez-vous trop rapprochés",
+          "type": "RESSENTI",
+          "orientation": "DIFFICULTÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À l’endroit précis où tu as rencontré une difficulté,"
+        },
+        {
+          "id": "C45-Q07-C",
+          "label": "Une possibilité simple de aménager une respiration",
+          "type": "RESSENTI",
+          "orientation": "ÉLAN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir d’une possibilité que tu as entrevue,"
+        },
+        {
+          "id": "C45-Q07-D",
+          "label": "Je n'ai pas repéré de détail particulier",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En découvrant ce qui se présente maintenant,"
+        }
+      ]
+    },
+    {
+      "id": "C45-Q08",
+      "day": 3,
+      "text": "Pour faire une place à un intervalle sans nouvelle tâche, qu'aimeriez-vous choisir maintenant ?",
+      "options": [
+        {
+          "id": "C45-Q08-A",
+          "label": "Me parler avec davantage de douceur face aux rendez-vous trop rapprochés",
+          "type": "INTENTION",
+          "orientation": "DOUCEUR",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "DOUCEUR",
+          "practiceCue": "une phrase que tu aimerais entendre aujourd’hui."
+        },
+        {
+          "id": "C45-Q08-B",
+          "label": "Donner une direction choisie au geste « aménager une respiration »",
+          "type": "INTENTION",
+          "orientation": "CALME",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CALME",
+          "practiceCue": "la direction que tu veux donner à ce geste."
+        },
+        {
+          "id": "C45-Q08-C",
+          "label": "Prendre le temps d'apprécier un intervalle sans nouvelle tâche",
+          "type": "INTENTION",
+          "orientation": "SAVOURER",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "SAVOURER",
+          "practiceCue": "un détail agréable qui mérite ton attention."
+        },
+        {
+          "id": "C45-Q08-D",
+          "label": "Choisir une pause tranquille malgré les rendez-vous trop rapprochés",
+          "type": "INTENTION",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "une pause dont tu as envie."
+        }
+      ]
+    },
+    {
+      "id": "C45-Q09",
+      "day": 3,
+      "text": "Quel mode d'exploration vous semble le plus agréable autour de un intervalle sans nouvelle tâche ?",
+      "options": [
+        {
+          "id": "C45-Q09-A",
+          "label": "Rester en silence un instant en pensant aux espaces libres de mon planning",
+          "type": "PRÉFÉRENCE",
+          "orientation": "SILENCE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "nomme en silence",
+          "practiceFormat": "SILENCE"
+        },
+        {
+          "id": "C45-Q09-B",
+          "label": "Écrire quelques mots sur les espaces libres de mon planning",
+          "type": "PRÉFÉRENCE",
+          "orientation": "ÉCRITURE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "décris en quelques mots sur une feuille",
+          "practiceFormat": "ÉCRITURE"
+        },
+        {
+          "id": "C45-Q09-C",
+          "label": "Faire un mouvement doux autour du geste « aménager une respiration », si cela me convient",
+          "type": "PRÉFÉRENCE",
+          "orientation": "MOUVEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "évoque par un geste très simple, même imaginé,",
+          "practiceFormat": "MOUVEMENT"
+        },
+        {
+          "id": "C45-Q09-D",
+          "label": "Observer un détail lié à un intervalle sans nouvelle tâche, sans consigne physique",
+          "type": "PRÉFÉRENCE",
+          "orientation": "OBSERVATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "cherche dans ce qui t’entoure un signe qui évoque",
+          "practiceFormat": "OBSERVATION"
+        }
+      ]
+    },
+    {
+      "id": "C45-Q10",
+      "day": 4,
+      "text": "Quel regard portez-vous aujourd'hui sur les rendez-vous trop rapprochés, sans chercher à mesurer un progrès ?",
+      "options": [
+        {
+          "id": "C45-Q10-A",
+          "label": "J'ai remarqué une nuance nouvelle autour des espaces libres de mon planning",
+          "type": "RESSENTI",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "Pour explorer la nuance que tu as aperçue,"
+        },
+        {
+          "id": "C45-Q10-B",
+          "label": "Mon rapport aux rendez-vous trop rapprochés me paraît semblable",
+          "type": "RESSENTI",
+          "orientation": "HÉSITATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Pour revoir un détail qui te semble familier,"
+        },
+        {
+          "id": "C45-Q10-C",
+          "label": "J'ai surtout prêté attention à un intervalle sans nouvelle tâche",
+          "type": "RESSENTI",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "Pour revenir à ce qui a retenu ton attention,"
+        },
+        {
+          "id": "C45-Q10-D",
+          "label": "Je ne distingue aucun changement particulier",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Pour découvrir ce que cet instant peut t’apporter,"
+        }
+      ]
+    },
+    {
+      "id": "C45-Q11",
+      "day": 4,
+      "text": "Quel environnement vous conviendrait pour vous accorder un intervalle sans nouvelle tâche ?",
+      "options": [
+        {
+          "id": "C45-Q11-A",
+          "label": "Un lieu familier me permettrait de aménager une respiration",
+          "type": "PRÉFÉRENCE",
+          "orientation": "CADRE FAMILIER",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "choisis un repère dans un lieu familier."
+        },
+        {
+          "id": "C45-Q11-B",
+          "label": "Un moment seul me conviendrait pour explorer les espaces libres de mon planning",
+          "type": "PRÉFÉRENCE",
+          "orientation": "SOLITUDE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "garde ce moment pour toi seule."
+        },
+        {
+          "id": "C45-Q11-C",
+          "label": "Une activité partagée pourrait accompagner un intervalle sans nouvelle tâche",
+          "type": "PRÉFÉRENCE",
+          "orientation": "PARTAGE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "imagine comment partager ce geste avec quelqu’un."
+        },
+        {
+          "id": "C45-Q11-D",
+          "label": "Je ne sais pas encore quel cadre choisir pour les espaces libres de mon planning",
+          "type": "PRÉFÉRENCE",
+          "orientation": "INDÉCISE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "essaie depuis l’endroit où tu te trouves."
+        }
+      ]
+    },
+    {
+      "id": "C45-Q12",
+      "day": 4,
+      "text": "Quel temps pourriez-vous choisir librement pour envisager le geste « aménager une respiration » ?",
+      "options": [
+        {
+          "id": "C45-Q12-A",
+          "label": "3 minutes pour un moment choisi autour des espaces libres de mon planning",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 3 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Fais un seul essai et retiens le premier détail remarqué."
+        },
+        {
+          "id": "C45-Q12-B",
+          "label": "5 minutes pour un moment choisi autour des espaces libres de mon planning",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 5 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Essaie le geste, marque une pause et retrouve le détail qui t’est resté."
+        },
+        {
+          "id": "C45-Q12-C",
+          "label": "8 minutes pour un moment choisi autour des espaces libres de mon planning",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 8 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Reprends le geste en changeant un détail. Observe la différence entre les deux essais."
+        },
+        {
+          "id": "C45-Q12-D",
+          "label": "12 minutes pour un moment choisi autour des espaces libres de mon planning",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 12 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Explore deux façons de faire. Reviens à celle qui te convient et prends le temps de la refaire."
+        }
+      ]
+    },
+    {
+      "id": "C45-Q13",
+      "day": 5,
+      "text": "Quel regard avez-vous aujourd'hui sur les espaces libres de mon planning, sans vous imposer un résultat ?",
+      "options": [
+        {
+          "id": "C45-Q13-A",
+          "label": "J'observe plus facilement quelques détails des espaces libres de mon planning",
+          "type": "RESSENTI",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "À partir d’un détail que tu repères plus facilement,"
+        },
+        {
+          "id": "C45-Q13-B",
+          "label": "Je garde une hésitation concernant les rendez-vous trop rapprochés",
+          "type": "RESSENTI",
+          "orientation": "HÉSITATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En laissant ouverte la question qui te fait hésiter,"
+        },
+        {
+          "id": "C45-Q13-C",
+          "label": "J'ai envie de préserver un intervalle sans nouvelle tâche",
+          "type": "RESSENTI",
+          "orientation": "ÉLAN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En retrouvant ce que tu voudrais préserver,"
+        },
+        {
+          "id": "C45-Q13-D",
+          "label": "Je ne souhaite pas tirer de conclusion pour l'instant",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Avant de quitter cet instant tel qu’il est,"
+        }
+      ]
+    },
+    {
+      "id": "C45-Q14",
+      "day": 5,
+      "text": "Que voudriez-vous vous accorder après ces cinq jours consacrés aux espaces libres de mon planning ?",
+      "options": [
+        {
+          "id": "C45-Q14-A",
+          "label": "Explorer librement une envie en lien avec un intervalle sans nouvelle tâche",
+          "type": "INTENTION",
+          "orientation": "REPOS",
+          "source": "REGLE_LEXICALE_PROPOSEE",
+          "family": "REPOS",
+          "practiceCue": "garde la piste qui te donne envie de poursuivre."
+        },
+        {
+          "id": "C45-Q14-B",
+          "label": "Prolonger doucement le plaisir de un intervalle sans nouvelle tâche",
+          "type": "INTENTION",
+          "orientation": "SAVOURER",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "SAVOURER",
+          "practiceCue": "attarde-toi sur ce que tu goûtes encore."
+        },
+        {
+          "id": "C45-Q14-C",
+          "label": "Me donner un moment sans sollicitations autour des espaces libres de mon planning",
+          "type": "INTENTION",
+          "orientation": "CALME",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CALME",
+          "practiceCue": "éloigne ce qui risque de t’interrompre."
+        },
+        {
+          "id": "C45-Q14-D",
+          "label": "Accueillir mes limites avec bienveillance autour des espaces libres de mon planning",
+          "type": "INTENTION",
+          "orientation": "DOUCEUR",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "DOUCEUR",
+          "practiceCue": "choisis l’endroit où tu souhaites t’arrêter."
+        }
+      ]
+    },
+    {
+      "id": "C45-Q15",
+      "day": 5,
+      "text": "Pour la suite, quelle orientation personnelle vous attire autour des espaces libres de mon planning ?",
+      "options": [
+        {
+          "id": "C45-Q15-A",
+          "label": "J’aimerais explorer librement une envie en lien avec un intervalle sans nouvelle tâche",
+          "type": "INTENTION",
+          "orientation": "REPOS",
+          "source": "REGLE_LEXICALE_PROPOSEE",
+          "family": "REPOS",
+          "practiceCue": "Choisis ce que tu aimerais découvrir la prochaine fois."
+        },
+        {
+          "id": "C45-Q15-B",
+          "label": "J’aimerais prolonger doucement le plaisir de un intervalle sans nouvelle tâche",
+          "type": "INTENTION",
+          "orientation": "SAVOURER",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "SAVOURER",
+          "practiceCue": "Retrouve le détail qui prolonge ce plaisir."
+        },
+        {
+          "id": "C45-Q15-C",
+          "label": "J’aimerais m’autoriser à me donner un moment sans sollicitations autour des espaces libres de mon planning",
+          "type": "INTENTION",
+          "orientation": "CALME",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CALME",
+          "practiceCue": "Accorde un dernier instant à ce que tu fais pour toi."
+        },
+        {
+          "id": "C45-Q15-D",
+          "label": "J’aimerais accueillir mes limites avec bienveillance autour des espaces libres de mon planning",
+          "type": "INTENTION",
+          "orientation": "DOUCEUR",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "DOUCEUR",
+          "practiceCue": "Garde en mémoire le signe qui t’a indiqué ta limite."
+        }
+      ]
+    }
+  ],
+  "rituals": [
+    {
+      "id": "C45-REPOS",
+      "family": "REPOS",
+      "practiceId": "REPOS-V05",
+      "title": "Une case pour reprendre haleine",
+      "guide": "Visualise ta journée comme des rendez-vous successifs. Choisis une case où tu voudrais simplement reprendre haleine. Imagine la façon concrète dont tu l’occuperais."
+    },
+    {
+      "id": "C45-CALME",
+      "family": "CALME",
+      "practiceId": "CALME-V01",
+      "title": "L’agenda refermé",
+      "guide": "Imagine le bruit discret d’un agenda qui se ferme. Laisse les horaires derrière la couverture pendant quelques instants. Reporte ton regard sur ce qui est devant toi."
+    },
+    {
+      "id": "C45-DOUCEUR",
+      "family": "DOUCEUR",
+      "practiceId": "DOUCEUR-V02",
+      "title": "Un délai réaliste",
+      "guide": "Repère un créneau que tu as rempli trop généreusement. Imagine le confier à une amie avec le même temps disponible. Que retirerais-tu pour lui faciliter la tâche ?"
+    },
+    {
+      "id": "C45-ANCRAGE",
+      "family": "ANCRAGE",
+      "practiceId": "ANCRAGE-V03",
+      "title": "Le trajet fait aussi partie du temps",
+      "guide": "Entre deux points de ton planning, représente-toi le trajet réel. Retrouve le sol, la porte, le changement de lieu. Accorde à ce déplacement toute sa place."
+    },
+    {
+      "id": "C45-CLARTÉ",
+      "family": "CLARTÉ",
+      "practiceId": "CLARTÉ-V04",
+      "title": "Ce que je peux décaler",
+      "guide": "Parcours les moments prévus et trouve celui dont l’heure est réellement souple. Imagine deux emplacements possibles. Lequel dégagerait une pause dont tu profiterais vraiment ?"
+    },
+    {
+      "id": "C45-SAVOURER",
+      "family": "SAVOURER",
+      "practiceId": "SAVOURER-V05",
+      "title": "Mon rendez-vous agréable",
+      "guide": "Repère dans le programme un moment que tu attends avec plaisir. Imagine le détail qui t’y accueillera. Prends quelques instants pour te réjouir de le retrouver."
+    },
+    {
+      "id": "C45-PETIT_PAS",
+      "family": "PETIT_PAS",
+      "practiceId": "PETIT_PAS-V04",
+      "title": "Créer un petit battement",
+      "guide": "Choisis deux activités que tu enchaînes de trop près. Glisse entre elles un geste qui tient en quelques secondes. Essaie mentalement cet enchaînement plus aéré."
+    }
+  ],
+  "formats": {
+    "ÉCRITURE": "Inscris un blanc dans le programme de ta journée et donne-lui une place réelle.",
+    "MOUVEMENT": "Dessine avec les mains la marge dont tu aimerais disposer entre deux obligations.",
+    "OBSERVATION": "Visualise un trajet ordinaire dans sa durée réelle, du départ à l’arrivée.",
+    "SILENCE": "Écoute les quelques secondes qui suivent la fin d’un rendez-vous imaginaire."
+  }
+}

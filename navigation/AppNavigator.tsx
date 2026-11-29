@@ -5,6 +5,7 @@ import { ActivityIndicator, StyleSheet, View } from "react-native";
 
 import { getLoryaneTheme } from "../constants/theme";
 import { usePremiumAccess } from "../contexts/PremiumAccessContext";
+import PersonalizedScreen from "../screens/PersonalizedScreen";
 import AboutScreen from "../screens/AboutScreen";
 import AuthScreen from "../screens/AuthScreen";
 import BillingPolicyScreen from "../screens/Billing/BillingPolicyScreen";
@@ -27,6 +28,7 @@ const Tab = createBottomTabNavigator<RootTabParamList>();
 const Stack = createNativeStackNavigator<ProfileStackParamList>();
 
 function ProfileStack() {
+  const { isPremium } = usePremiumAccess();
   return (
     <Stack.Navigator>
       <Stack.Screen
@@ -34,6 +36,7 @@ function ProfileStack() {
         component={ProfileScreen}
         options={{ headerShown: false }}
       />
+      <Stack.Screen name="Personalized" component={isPremium ? PersonalizedScreen : PremiumScreen} options={{ title: "Mon rituel personnalisé" }}/>
       <Stack.Screen
         name="Apropos"
         component={AboutScreen}

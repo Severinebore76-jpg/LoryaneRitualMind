@@ -1,0 +1,719 @@
+{
+  "id": "C46",
+  "title": "Prendre soin des transitions du matin",
+  "questions": [
+    {
+      "id": "C46-Q01",
+      "day": 1,
+      "text": "Quand vous pensez à vos premiers gestes du matin, comment décririez-vous cet instant ?",
+      "options": [
+        {
+          "id": "C46-Q01-A",
+          "label": "Une sensation d'espace quand je pense à mes premiers gestes du matin",
+          "type": "RESSENTI",
+          "orientation": "SATISFACTION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En retrouvant un moment où tu avais de la place pour toi,"
+        },
+        {
+          "id": "C46-Q01-B",
+          "label": "De l'hésitation face au démarrage précipité de la journée",
+          "type": "RESSENTI",
+          "orientation": "HÉSITATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir d’un instant où tu hésitais,"
+        },
+        {
+          "id": "C46-Q01-C",
+          "label": "Un intérêt tranquille pour un début de journée plus doux",
+          "type": "RESSENTI",
+          "orientation": "APAISEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En revenant à ce qui t’a intéressée,"
+        },
+        {
+          "id": "C46-Q01-D",
+          "label": "Aucune impression très nette aujourd'hui",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir de ce que tu peux observer ici,"
+        }
+      ]
+    },
+    {
+      "id": "C46-Q02",
+      "day": 1,
+      "text": "Quel besoin choisissez-vous d'écouter aujourd'hui à propos de vos premiers gestes du matin ?",
+      "options": [
+        {
+          "id": "C46-Q02-A",
+          "label": "Faire de la place à une idée plus claire à propos du démarrage précipité de la journée",
+          "type": "BESOIN",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "l’idée que tu voudrais éclaircir."
+        },
+        {
+          "id": "C46-Q02-B",
+          "label": "Essayer une petite action en lien avec « choisir un premier geste calme »",
+          "type": "BESOIN",
+          "orientation": "PETIT_PAS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "PETIT_PAS",
+          "practiceCue": "une action minuscule à essayer."
+        },
+        {
+          "id": "C46-Q02-C",
+          "label": "Revenir à un point d'appui face au démarrage précipité de la journée",
+          "type": "BESOIN",
+          "orientation": "ANCRAGE",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "ANCRAGE",
+          "practiceCue": "un point d’appui facile à retrouver."
+        },
+        {
+          "id": "C46-Q02-D",
+          "label": "Préserver une vraie pause lorsque je pense au démarrage précipité de la journée",
+          "type": "BESOIN",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "un temps à garder libre."
+        }
+      ]
+    },
+    {
+      "id": "C46-Q03",
+      "day": 1,
+      "text": "Quel format vous donnerait envie d'approcher vos premiers gestes du matin sans contrainte ?",
+      "options": [
+        {
+          "id": "C46-Q03-A",
+          "label": "Rester en silence un instant en pensant à mes premiers gestes du matin",
+          "type": "PRÉFÉRENCE",
+          "orientation": "SILENCE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "nomme intérieurement"
+        },
+        {
+          "id": "C46-Q03-B",
+          "label": "Écrire quelques mots sur mes premiers gestes du matin",
+          "type": "PRÉFÉRENCE",
+          "orientation": "ÉCRITURE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "trace sur le papier quelques mots qui évoquent"
+        },
+        {
+          "id": "C46-Q03-C",
+          "label": "Faire un mouvement doux autour du geste « choisir un premier geste calme », si cela me convient",
+          "type": "PRÉFÉRENCE",
+          "orientation": "MOUVEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "esquisse un mouvement, réel ou imaginé, qui représente"
+        },
+        {
+          "id": "C46-Q03-D",
+          "label": "Observer un détail lié à un début de journée plus doux, sans consigne physique",
+          "type": "PRÉFÉRENCE",
+          "orientation": "OBSERVATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "cherche du regard un détail qui évoque"
+        }
+      ]
+    },
+    {
+      "id": "C46-Q04",
+      "day": 2,
+      "text": "À quel passage de votre quotidien prêtez-vous davantage attention en pensant à vos premiers gestes du matin ?",
+      "options": [
+        {
+          "id": "C46-Q04-A",
+          "label": "Au début de ma journée",
+          "type": "CONTEXTE",
+          "orientation": "DÉBUT DE JOURNÉE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En revenant au début de ta journée,"
+        },
+        {
+          "id": "C46-Q04-B",
+          "label": "Lorsque je remarque le démarrage précipité de la journée",
+          "type": "CONTEXTE",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "En repensant au moment où la difficulté se manifeste,"
+        },
+        {
+          "id": "C46-Q04-C",
+          "label": "Lors d'un changement d'activité",
+          "type": "CONTEXTE",
+          "orientation": "TRANSITION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Au passage entre deux activités,"
+        },
+        {
+          "id": "C46-Q04-D",
+          "label": "À aucun moment précis que je puisse nommer",
+          "type": "CONTEXTE",
+          "orientation": "ABSENCE DE REPÈRE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En partant de ce qui se passe ici,"
+        }
+      ]
+    },
+    {
+      "id": "C46-Q05",
+      "day": 2,
+      "text": "Dans quelles circonstances remarquez-vous davantage le démarrage précipité de la journée ?",
+      "options": [
+        {
+          "id": "C46-Q05-A",
+          "label": "Les contraintes du jour laissent peu d'espace à mes premiers gestes du matin",
+          "type": "CONTEXTE",
+          "orientation": "DÉBUT DE JOURNÉE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "cherche où desserrer une contrainte."
+        },
+        {
+          "id": "C46-Q05-B",
+          "label": "Je peux trouver un petit moment pour un début de journée plus doux",
+          "type": "CONTEXTE",
+          "orientation": "MOMENT DISPONIBLE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "délimite un petit moment déjà disponible."
+        },
+        {
+          "id": "C46-Q05-C",
+          "label": "Les échanges avec mon entourage influencent mes premiers gestes du matin",
+          "type": "CONTEXTE",
+          "orientation": "DÉBUT DE JOURNÉE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "reprends un échange qui a influencé ta journée."
+        },
+        {
+          "id": "C46-Q05-D",
+          "label": "Je ne repère pas de circonstance particulière aujourd'hui",
+          "type": "CONTEXTE",
+          "orientation": "ABSENCE DE REPÈRE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "choisis librement une scène ordinaire."
+        }
+      ]
+    },
+    {
+      "id": "C46-Q06",
+      "day": 2,
+      "text": "Pour traverser plus librement le démarrage précipité de la journée, quel besoin exprimez-vous ?",
+      "options": [
+        {
+          "id": "C46-Q06-A",
+          "label": "Explorer librement une envie en lien avec un début de journée plus doux",
+          "type": "BESOIN",
+          "orientation": "ELAN",
+          "source": "REGLE_LEXICALE_PROPOSEE",
+          "family": "ELAN",
+          "practiceCue": "Suis un instant ce qui attise ta curiosité."
+        },
+        {
+          "id": "C46-Q06-B",
+          "label": "Prolonger doucement le plaisir de un début de journée plus doux",
+          "type": "BESOIN",
+          "orientation": "SAVOURER",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "SAVOURER",
+          "practiceCue": "Laisse se prolonger la partie la plus agréable."
+        },
+        {
+          "id": "C46-Q06-C",
+          "label": "Me donner un moment sans sollicitations autour de mes premiers gestes du matin",
+          "type": "BESOIN",
+          "orientation": "CALME",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CALME",
+          "practiceCue": "Laisse une sollicitation attendre."
+        },
+        {
+          "id": "C46-Q06-D",
+          "label": "Accueillir mes limites avec bienveillance autour de mes premiers gestes du matin",
+          "type": "BESOIN",
+          "orientation": "DOUCEUR",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "DOUCEUR",
+          "practiceCue": "Allège la partie qui te coûte trop aujourd’hui."
+        }
+      ]
+    },
+    {
+      "id": "C46-Q07",
+      "day": 3,
+      "text": "Que constatez-vous lorsque vous prenez un instant pour considérer un début de journée plus doux ?",
+      "options": [
+        {
+          "id": "C46-Q07-A",
+          "label": "Un élément agréable lié à un début de journée plus doux",
+          "type": "RESSENTI",
+          "orientation": "SATISFACTION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En revenant au détail qui t’a plu,"
+        },
+        {
+          "id": "C46-Q07-B",
+          "label": "Une difficulté concrète autour du démarrage précipité de la journée",
+          "type": "RESSENTI",
+          "orientation": "DIFFICULTÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À l’endroit précis où tu as rencontré une difficulté,"
+        },
+        {
+          "id": "C46-Q07-C",
+          "label": "Une possibilité simple de choisir un premier geste calme",
+          "type": "RESSENTI",
+          "orientation": "APAISEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir d’une possibilité que tu as entrevue,"
+        },
+        {
+          "id": "C46-Q07-D",
+          "label": "Je n'ai pas repéré de détail particulier",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En découvrant ce qui se présente maintenant,"
+        }
+      ]
+    },
+    {
+      "id": "C46-Q08",
+      "day": 3,
+      "text": "Quel besoin mérite votre attention lorsque vous envisagez le geste « choisir un premier geste calme » ?",
+      "options": [
+        {
+          "id": "C46-Q08-A",
+          "label": "Choisir une seule petite étape à propos de mes premiers gestes du matin",
+          "type": "BESOIN",
+          "orientation": "PETIT_PAS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "PETIT_PAS",
+          "practiceCue": "la prochaine petite étape à ta portée."
+        },
+        {
+          "id": "C46-Q08-B",
+          "label": "Retrouver un repère concret autour de mes premiers gestes du matin",
+          "type": "BESOIN",
+          "orientation": "ANCRAGE",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "ANCRAGE",
+          "practiceCue": "un repère concret, tout près de toi."
+        },
+        {
+          "id": "C46-Q08-C",
+          "label": "M'accorder de ne rien ajouter à mes obligations liées à mes premiers gestes du matin",
+          "type": "BESOIN",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "une obligation qui peut attendre."
+        },
+        {
+          "id": "C46-Q08-D",
+          "label": "Distinguer une seule priorité dans mes premiers gestes du matin",
+          "type": "BESOIN",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "la seule priorité à laquelle tu tiens."
+        }
+      ]
+    },
+    {
+      "id": "C46-Q09",
+      "day": 3,
+      "text": "Si vous preniez un moment dédié à vos premiers gestes du matin, sous quelle forme l'imagineriez-vous ?",
+      "options": [
+        {
+          "id": "C46-Q09-A",
+          "label": "Rester en silence un instant en pensant à mes premiers gestes du matin",
+          "type": "PRÉFÉRENCE",
+          "orientation": "SILENCE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "nomme en silence",
+          "practiceFormat": "SILENCE"
+        },
+        {
+          "id": "C46-Q09-B",
+          "label": "Écrire quelques mots sur mes premiers gestes du matin",
+          "type": "PRÉFÉRENCE",
+          "orientation": "ÉCRITURE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "décris en quelques mots sur une feuille",
+          "practiceFormat": "ÉCRITURE"
+        },
+        {
+          "id": "C46-Q09-C",
+          "label": "Faire un mouvement doux autour du geste « choisir un premier geste calme », si cela me convient",
+          "type": "PRÉFÉRENCE",
+          "orientation": "MOUVEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "évoque par un geste très simple, même imaginé,",
+          "practiceFormat": "MOUVEMENT"
+        },
+        {
+          "id": "C46-Q09-D",
+          "label": "Observer un détail lié à un début de journée plus doux, sans consigne physique",
+          "type": "PRÉFÉRENCE",
+          "orientation": "OBSERVATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "cherche dans ce qui t’entoure un signe qui évoque",
+          "practiceFormat": "OBSERVATION"
+        }
+      ]
+    },
+    {
+      "id": "C46-Q10",
+      "day": 4,
+      "text": "Quand vous repensez aux jours précédents autour de vos premiers gestes du matin, que constatez-vous ?",
+      "options": [
+        {
+          "id": "C46-Q10-A",
+          "label": "J'ai remarqué une nuance nouvelle autour de mes premiers gestes du matin",
+          "type": "RESSENTI",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "Pour explorer la nuance que tu as aperçue,"
+        },
+        {
+          "id": "C46-Q10-B",
+          "label": "Mon rapport au démarrage précipité de la journée me paraît semblable",
+          "type": "RESSENTI",
+          "orientation": "HÉSITATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Pour revoir un détail qui te semble familier,"
+        },
+        {
+          "id": "C46-Q10-C",
+          "label": "J'ai surtout prêté attention à un début de journée plus doux",
+          "type": "RESSENTI",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "Pour revenir à ce qui a retenu ton attention,"
+        },
+        {
+          "id": "C46-Q10-D",
+          "label": "Je ne distingue aucun changement particulier",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Pour découvrir ce que cet instant peut t’apporter,"
+        }
+      ]
+    },
+    {
+      "id": "C46-Q11",
+      "day": 4,
+      "text": "Quelles conditions personnelles vous aideraient à explorer vos premiers gestes du matin sans pression ?",
+      "options": [
+        {
+          "id": "C46-Q11-A",
+          "label": "Un lieu familier me permettrait de choisir un premier geste calme",
+          "type": "PRÉFÉRENCE",
+          "orientation": "CADRE FAMILIER",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "choisis un repère dans un lieu familier."
+        },
+        {
+          "id": "C46-Q11-B",
+          "label": "Un moment seul me conviendrait pour explorer mes premiers gestes du matin",
+          "type": "PRÉFÉRENCE",
+          "orientation": "SOLITUDE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "garde ce moment pour toi seule."
+        },
+        {
+          "id": "C46-Q11-C",
+          "label": "Une activité partagée pourrait accompagner un début de journée plus doux",
+          "type": "PRÉFÉRENCE",
+          "orientation": "PARTAGE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "imagine comment partager ce geste avec quelqu’un."
+        },
+        {
+          "id": "C46-Q11-D",
+          "label": "Je ne sais pas encore quel cadre choisir pour mes premiers gestes du matin",
+          "type": "PRÉFÉRENCE",
+          "orientation": "INDÉCISE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "essaie depuis l’endroit où tu te trouves."
+        }
+      ]
+    },
+    {
+      "id": "C46-Q12",
+      "day": 4,
+      "text": "Pour prendre un moment lié à un début de journée plus doux, quelle durée serait confortable ?",
+      "options": [
+        {
+          "id": "C46-Q12-A",
+          "label": "3 minutes pour un moment choisi autour de mes premiers gestes du matin",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 3 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Fais un seul essai et retiens le premier détail remarqué."
+        },
+        {
+          "id": "C46-Q12-B",
+          "label": "5 minutes pour un moment choisi autour de mes premiers gestes du matin",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 5 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Essaie le geste, marque une pause et retrouve le détail qui t’est resté."
+        },
+        {
+          "id": "C46-Q12-C",
+          "label": "8 minutes pour un moment choisi autour de mes premiers gestes du matin",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 8 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Reprends le geste en changeant un détail. Observe la différence entre les deux essais."
+        },
+        {
+          "id": "C46-Q12-D",
+          "label": "12 minutes pour un moment choisi autour de mes premiers gestes du matin",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 12 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Explore deux façons de faire. Reviens à celle qui te convient et prends le temps de la refaire."
+        }
+      ]
+    },
+    {
+      "id": "C46-Q13",
+      "day": 5,
+      "text": "Après plusieurs jours d'attention à vos premiers gestes du matin, que souhaitez-vous constater simplement ?",
+      "options": [
+        {
+          "id": "C46-Q13-A",
+          "label": "J'observe plus facilement quelques détails de mes premiers gestes du matin",
+          "type": "RESSENTI",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "À partir d’un détail que tu repères plus facilement,"
+        },
+        {
+          "id": "C46-Q13-B",
+          "label": "Je garde une hésitation concernant le démarrage précipité de la journée",
+          "type": "RESSENTI",
+          "orientation": "HÉSITATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En laissant ouverte la question qui te fait hésiter,"
+        },
+        {
+          "id": "C46-Q13-C",
+          "label": "J'ai envie de préserver un début de journée plus doux",
+          "type": "RESSENTI",
+          "orientation": "ÉLAN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En retrouvant ce que tu voudrais préserver,"
+        },
+        {
+          "id": "C46-Q13-D",
+          "label": "Je ne souhaite pas tirer de conclusion pour l'instant",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Avant de quitter cet instant tel qu’il est,"
+        }
+      ]
+    },
+    {
+      "id": "C46-Q14",
+      "day": 5,
+      "text": "Pour accompagner le geste « choisir un premier geste calme » dans les prochains jours, que souhaiteriez-vous privilégier ?",
+      "options": [
+        {
+          "id": "C46-Q14-A",
+          "label": "Revenir à un point d'appui face au démarrage précipité de la journée",
+          "type": "INTENTION",
+          "orientation": "ANCRAGE",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "ANCRAGE",
+          "practiceCue": "reviens un instant à ton point d’appui."
+        },
+        {
+          "id": "C46-Q14-B",
+          "label": "Préserver une vraie pause lorsque je pense au démarrage précipité de la journée",
+          "type": "INTENTION",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "garde un intervalle avant de reprendre."
+        },
+        {
+          "id": "C46-Q14-C",
+          "label": "Faire de la place à une idée plus claire à propos du démarrage précipité de la journée",
+          "type": "INTENTION",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "garde la formulation la plus claire."
+        },
+        {
+          "id": "C46-Q14-D",
+          "label": "Essayer une petite action en lien avec « choisir un premier geste calme »",
+          "type": "INTENTION",
+          "orientation": "PETIT_PAS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "PETIT_PAS",
+          "practiceCue": "tente la première partie du geste."
+        }
+      ]
+    },
+    {
+      "id": "C46-Q15",
+      "day": 5,
+      "text": "Sans vous fixer de devoir, quelle intention aimeriez-vous associer à un début de journée plus doux ?",
+      "options": [
+        {
+          "id": "C46-Q15-A",
+          "label": "J’aimerais revenir à un point d'appui face au démarrage précipité de la journée",
+          "type": "INTENTION",
+          "orientation": "ANCRAGE",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "ANCRAGE",
+          "practiceCue": "Retrouve ce repère une dernière fois."
+        },
+        {
+          "id": "C46-Q15-B",
+          "label": "J’aimerais préserver une vraie pause lorsque je pense au démarrage précipité de la journée",
+          "type": "INTENTION",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "Laisse le reste de cette pause disponible."
+        },
+        {
+          "id": "C46-Q15-C",
+          "label": "J’aimerais faire de la place à une idée plus claire à propos du démarrage précipité de la journée",
+          "type": "INTENTION",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "Retiens les mots qui éclairent le mieux ta pensée."
+        },
+        {
+          "id": "C46-Q15-D",
+          "label": "J’aimerais essayer une petite action en lien avec « choisir un premier geste calme »",
+          "type": "INTENTION",
+          "orientation": "PETIT_PAS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "PETIT_PAS",
+          "practiceCue": "Choisis où tu pourrais renouveler ce premier essai."
+        }
+      ]
+    }
+  ],
+  "rituals": [
+    {
+      "id": "C46-ANCRAGE",
+      "family": "ANCRAGE",
+      "practiceId": "ANCRAGE-V01",
+      "title": "Le premier contact du matin",
+      "guide": "Retrouve la sensation du premier appui de ta journée, un pied posé ou une main sur le drap. Redonne à ce bref instant toute ton attention."
+    },
+    {
+      "id": "C46-CALME",
+      "family": "CALME",
+      "practiceId": "CALME-V02",
+      "title": "Avant les premiers messages",
+      "guide": "Imagine ton matin juste avant de consulter ce qui t’attend. Vers quel bruit ou quelle lumière aimerais-tu d’abord te tourner ? Habite ce premier choix."
+    },
+    {
+      "id": "C46-CLARTÉ",
+      "family": "CLARTÉ",
+      "practiceId": "CLARTÉ-V03",
+      "title": "Le premier geste choisi",
+      "guide": "Laisse défiler les premiers gestes du matin. Lequel est vraiment le tien ? Replace-le à l’endroit où tu aurais le plus de plaisir à le retrouver."
+    },
+    {
+      "id": "C46-REPOS",
+      "family": "REPOS",
+      "practiceId": "REPOS-V04",
+      "title": "Encore un instant",
+      "guide": "Repense au passage entre le réveil et le lever. Imagine y laisser un petit moment pour ajuster ta position. Fais durer un peu cette transition dans ton souvenir."
+    },
+    {
+      "id": "C46-DOUCEUR",
+      "family": "DOUCEUR",
+      "practiceId": "DOUCEUR-V05",
+      "title": "Un matin qui démarre lentement",
+      "guide": "Pense à une matinée où l’élan est arrivé tard. Quel geste d’accueil aurait rendu le début plus doux ? Essaie de le décrire avec précision."
+    },
+    {
+      "id": "C46-SAVOURER",
+      "family": "SAVOURER",
+      "practiceId": "SAVOURER-V01",
+      "title": "La couleur du premier jour",
+      "guide": "Revois la teinte de la pièce au début d’un matin que tu as aimé. Cherche le détail qui révélait cette lumière. Attarde-toi à cet endroit."
+    },
+    {
+      "id": "C46-ELAN",
+      "family": "ELAN",
+      "practiceId": "ELAN-V05",
+      "title": "Modifier l’ouverture",
+      "guide": "Imagine commencer demain par un détail neuf et léger, regarder dehors ou écouter une note de musique. Quelle ouverture te donnerait envie d’entrer dans la journée ?"
+    },
+    {
+      "id": "C46-PETIT_PAS",
+      "family": "PETIT_PAS",
+      "practiceId": "PETIT_PAS-V05",
+      "title": "Un repère prêt au réveil",
+      "guide": "Choisis une chose familière à laisser en évidence pour ton prochain matin. Imagine le moment précis où tu la verras et le geste qu’elle t’invitera à faire."
+    }
+  ],
+  "formats": {
+    "ÉCRITURE": "Note le premier détail que tu aimerais remarquer à ton prochain réveil.",
+    "MOUVEMENT": "Rejoue lentement le premier geste d’installation du matin.",
+    "OBSERVATION": "Repère la source de lumière que tu aperçois en premier en te levant.",
+    "SILENCE": "Retrouve le bruit par lequel tu reconnais le début de ta journée."
+  }
+}

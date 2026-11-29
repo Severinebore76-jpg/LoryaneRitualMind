@@ -1,0 +1,726 @@
+{
+  "id": "C09",
+  "title": "Redonner place à la curiosité",
+  "questions": [
+    {
+      "id": "C09-Q01",
+      "day": 1,
+      "text": "Que remarquez-vous aujourd'hui lorsque vous considérez vos élans de curiosité ?",
+      "options": [
+        {
+          "id": "C09-Q01-A",
+          "label": "Une sensation d'espace quand je pense à mes élans de curiosité",
+          "type": "RESSENTI",
+          "orientation": "SATISFACTION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En retrouvant un moment où tu avais de la place pour toi,"
+        },
+        {
+          "id": "C09-Q01-B",
+          "label": "De l'hésitation face aux habitudes qui occupent toute la place",
+          "type": "RESSENTI",
+          "orientation": "HÉSITATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir d’un instant où tu hésitais,"
+        },
+        {
+          "id": "C09-Q01-C",
+          "label": "Un intérêt tranquille pour une découverte sans objectif",
+          "type": "RESSENTI",
+          "orientation": "APAISEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En revenant à ce qui t’a intéressée,"
+        },
+        {
+          "id": "C09-Q01-D",
+          "label": "Aucune impression très nette aujourd'hui",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir de ce que tu peux observer ici,"
+        }
+      ]
+    },
+    {
+      "id": "C09-Q02",
+      "day": 1,
+      "text": "Qu'aimeriez-vous vous accorder pour explorer vos élans de curiosité à votre rythme ?",
+      "options": [
+        {
+          "id": "C09-Q02-A",
+          "label": "Explorer librement une envie en lien avec une découverte sans objectif",
+          "type": "INTENTION",
+          "orientation": "ELAN",
+          "source": "REGLE_LEXICALE_PROPOSEE",
+          "family": "ELAN",
+          "practiceCue": "une envie que tu aimerais explorer."
+        },
+        {
+          "id": "C09-Q02-B",
+          "label": "Prolonger doucement le plaisir de une découverte sans objectif",
+          "type": "INTENTION",
+          "orientation": "SAVOURER",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "SAVOURER",
+          "practiceCue": "une sensation agréable à faire durer."
+        },
+        {
+          "id": "C09-Q02-C",
+          "label": "Me donner un moment sans sollicitations autour de mes élans de curiosité",
+          "type": "INTENTION",
+          "orientation": "CALME",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CALME",
+          "practiceCue": "un moment à l’écart des sollicitations."
+        },
+        {
+          "id": "C09-Q02-D",
+          "label": "Accueillir mes limites avec bienveillance autour de mes élans de curiosité",
+          "type": "INTENTION",
+          "orientation": "DOUCEUR",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "DOUCEUR",
+          "practiceCue": "une limite à respecter aujourd’hui."
+        }
+      ]
+    },
+    {
+      "id": "C09-Q03",
+      "day": 1,
+      "text": "Si vous aviez un instant pour envisager le geste « observer un détail nouveau », quelle pratique choisiriez-vous ?",
+      "options": [
+        {
+          "id": "C09-Q03-A",
+          "label": "Rester en silence un instant en pensant à mes élans de curiosité",
+          "type": "PRÉFÉRENCE",
+          "orientation": "SILENCE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "nomme intérieurement"
+        },
+        {
+          "id": "C09-Q03-B",
+          "label": "Écrire quelques mots sur mes élans de curiosité",
+          "type": "PRÉFÉRENCE",
+          "orientation": "ÉCRITURE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "trace sur le papier quelques mots qui évoquent"
+        },
+        {
+          "id": "C09-Q03-C",
+          "label": "Faire un mouvement doux autour du geste « observer un détail nouveau », si cela me convient",
+          "type": "PRÉFÉRENCE",
+          "orientation": "MOUVEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "esquisse un mouvement, réel ou imaginé, qui représente"
+        },
+        {
+          "id": "C09-Q03-D",
+          "label": "Observer un détail lié à une découverte sans objectif, sans consigne physique",
+          "type": "PRÉFÉRENCE",
+          "orientation": "OBSERVATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "cherche du regard un détail qui évoque"
+        }
+      ]
+    },
+    {
+      "id": "C09-Q04",
+      "day": 2,
+      "text": "À quel moment remarquez-vous plus particulièrement les habitudes qui occupent toute la place ?",
+      "options": [
+        {
+          "id": "C09-Q04-A",
+          "label": "Au début de ma journée",
+          "type": "CONTEXTE",
+          "orientation": "DÉBUT DE JOURNÉE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En revenant au début de ta journée,"
+        },
+        {
+          "id": "C09-Q04-B",
+          "label": "Lorsque je remarque les habitudes qui occupent toute la place",
+          "type": "CONTEXTE",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "En repensant au moment où la difficulté se manifeste,"
+        },
+        {
+          "id": "C09-Q04-C",
+          "label": "Lors d'un changement d'activité",
+          "type": "CONTEXTE",
+          "orientation": "TRANSITION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Au passage entre deux activités,"
+        },
+        {
+          "id": "C09-Q04-D",
+          "label": "À aucun moment précis que je puisse nommer",
+          "type": "CONTEXTE",
+          "orientation": "ABSENCE DE REPÈRE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En partant de ce qui se passe ici,"
+        }
+      ]
+    },
+    {
+      "id": "C09-Q05",
+      "day": 2,
+      "text": "Autour de vos élans de curiosité, quel élément de votre journée mérite d'être pris en compte ?",
+      "options": [
+        {
+          "id": "C09-Q05-A",
+          "label": "Les contraintes du jour laissent peu d'espace à mes élans de curiosité",
+          "type": "CONTEXTE",
+          "orientation": "CONTRAINTES",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "cherche où desserrer une contrainte."
+        },
+        {
+          "id": "C09-Q05-B",
+          "label": "Je peux trouver un petit moment pour une découverte sans objectif",
+          "type": "CONTEXTE",
+          "orientation": "MOMENT DISPONIBLE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "délimite un petit moment déjà disponible."
+        },
+        {
+          "id": "C09-Q05-C",
+          "label": "Les échanges avec mon entourage influencent mes élans de curiosité",
+          "type": "CONTEXTE",
+          "orientation": "RELATIONS",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "reprends un échange qui a influencé ta journée."
+        },
+        {
+          "id": "C09-Q05-D",
+          "label": "Je ne repère pas de circonstance particulière aujourd'hui",
+          "type": "CONTEXTE",
+          "orientation": "ABSENCE DE REPÈRE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "choisis librement une scène ordinaire."
+        }
+      ]
+    },
+    {
+      "id": "C09-Q06",
+      "day": 2,
+      "text": "Qu'aimeriez-vous préserver face aux habitudes qui occupent toute la place ?",
+      "options": [
+        {
+          "id": "C09-Q06-A",
+          "label": "Choisir une seule petite étape à propos de mes élans de curiosité",
+          "type": "INTENTION",
+          "orientation": "PETIT_PAS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "PETIT_PAS",
+          "practiceCue": "Réduis la suite à un premier geste."
+        },
+        {
+          "id": "C09-Q06-B",
+          "label": "Retrouver un repère concret autour de mes élans de curiosité",
+          "type": "INTENTION",
+          "orientation": "ANCRAGE",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "ANCRAGE",
+          "practiceCue": "Prends un détail du lieu comme point de repère."
+        },
+        {
+          "id": "C09-Q06-C",
+          "label": "M'accorder de ne rien ajouter à mes obligations liées à mes élans de curiosité",
+          "type": "INTENTION",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "Laisse une obligation hors de ce moment."
+        },
+        {
+          "id": "C09-Q06-D",
+          "label": "Distinguer une seule priorité dans mes élans de curiosité",
+          "type": "INTENTION",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "Choisis une priorité parmi deux possibilités."
+        }
+      ]
+    },
+    {
+      "id": "C09-Q07",
+      "day": 3,
+      "text": "En regardant vos élans de curiosité avec un peu de recul, qu'est-ce qui ressort aujourd'hui ?",
+      "options": [
+        {
+          "id": "C09-Q07-A",
+          "label": "Un élément agréable lié à une découverte sans objectif",
+          "type": "RESSENTI",
+          "orientation": "SATISFACTION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En revenant au détail qui t’a plu,"
+        },
+        {
+          "id": "C09-Q07-B",
+          "label": "Une difficulté concrète autour des habitudes qui occupent toute la place",
+          "type": "RESSENTI",
+          "orientation": "DIFFICULTÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À l’endroit précis où tu as rencontré une difficulté,"
+        },
+        {
+          "id": "C09-Q07-C",
+          "label": "Une possibilité simple de observer un détail nouveau",
+          "type": "RESSENTI",
+          "orientation": "ÉLAN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir d’une possibilité que tu as entrevue,"
+        },
+        {
+          "id": "C09-Q07-D",
+          "label": "Je n'ai pas repéré de détail particulier",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En découvrant ce qui se présente maintenant,"
+        }
+      ]
+    },
+    {
+      "id": "C09-Q08",
+      "day": 3,
+      "text": "Pour faire une place à une découverte sans objectif, qu'aimeriez-vous choisir maintenant ?",
+      "options": [
+        {
+          "id": "C09-Q08-A",
+          "label": "Prendre le temps d'apprécier une découverte sans objectif",
+          "type": "INTENTION",
+          "orientation": "SAVOURER",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "SAVOURER",
+          "practiceCue": "un détail agréable qui mérite ton attention."
+        },
+        {
+          "id": "C09-Q08-B",
+          "label": "Choisir une pause tranquille malgré les habitudes qui occupent toute la place",
+          "type": "INTENTION",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "une pause dont tu as envie."
+        },
+        {
+          "id": "C09-Q08-C",
+          "label": "Me parler avec davantage de douceur face aux habitudes qui occupent toute la place",
+          "type": "INTENTION",
+          "orientation": "DOUCEUR",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "DOUCEUR",
+          "practiceCue": "une phrase que tu aimerais entendre aujourd’hui."
+        },
+        {
+          "id": "C09-Q08-D",
+          "label": "Donner une direction choisie au geste « observer un détail nouveau »",
+          "type": "INTENTION",
+          "orientation": "CLARTÉ",
+          "source": "REGLE_LEXICALE_PROPOSEE",
+          "family": "CLARTÉ",
+          "practiceCue": "la direction que tu veux donner à ce geste."
+        }
+      ]
+    },
+    {
+      "id": "C09-Q09",
+      "day": 3,
+      "text": "Quel mode d'exploration vous semble le plus agréable autour de une découverte sans objectif ?",
+      "options": [
+        {
+          "id": "C09-Q09-A",
+          "label": "Rester en silence un instant en pensant à mes élans de curiosité",
+          "type": "PRÉFÉRENCE",
+          "orientation": "SILENCE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "nomme en silence",
+          "practiceFormat": "SILENCE"
+        },
+        {
+          "id": "C09-Q09-B",
+          "label": "Écrire quelques mots sur mes élans de curiosité",
+          "type": "PRÉFÉRENCE",
+          "orientation": "ÉCRITURE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "décris en quelques mots sur une feuille",
+          "practiceFormat": "ÉCRITURE"
+        },
+        {
+          "id": "C09-Q09-C",
+          "label": "Faire un mouvement doux autour du geste « observer un détail nouveau », si cela me convient",
+          "type": "PRÉFÉRENCE",
+          "orientation": "MOUVEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "évoque par un geste très simple, même imaginé,",
+          "practiceFormat": "MOUVEMENT"
+        },
+        {
+          "id": "C09-Q09-D",
+          "label": "Observer un détail lié à une découverte sans objectif, sans consigne physique",
+          "type": "PRÉFÉRENCE",
+          "orientation": "OBSERVATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "cherche dans ce qui t’entoure un signe qui évoque",
+          "practiceFormat": "OBSERVATION"
+        }
+      ]
+    },
+    {
+      "id": "C09-Q10",
+      "day": 4,
+      "text": "Quel regard portez-vous aujourd'hui sur les habitudes qui occupent toute la place, sans chercher à mesurer un progrès ?",
+      "options": [
+        {
+          "id": "C09-Q10-A",
+          "label": "J'ai remarqué une nuance nouvelle autour de mes élans de curiosité",
+          "type": "RESSENTI",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "Pour explorer la nuance que tu as aperçue,"
+        },
+        {
+          "id": "C09-Q10-B",
+          "label": "Mon rapport aux habitudes qui occupent toute la place me paraît semblable",
+          "type": "RESSENTI",
+          "orientation": "HÉSITATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Pour revoir un détail qui te semble familier,"
+        },
+        {
+          "id": "C09-Q10-C",
+          "label": "J'ai surtout prêté attention à une découverte sans objectif",
+          "type": "RESSENTI",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "Pour revenir à ce qui a retenu ton attention,"
+        },
+        {
+          "id": "C09-Q10-D",
+          "label": "Je ne distingue aucun changement particulier",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Pour découvrir ce que cet instant peut t’apporter,"
+        }
+      ]
+    },
+    {
+      "id": "C09-Q11",
+      "day": 4,
+      "text": "Quel environnement vous conviendrait pour vous accorder une découverte sans objectif ?",
+      "options": [
+        {
+          "id": "C09-Q11-A",
+          "label": "Un lieu familier me permettrait de observer un détail nouveau",
+          "type": "PRÉFÉRENCE",
+          "orientation": "OBSERVATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "choisis un repère dans un lieu familier."
+        },
+        {
+          "id": "C09-Q11-B",
+          "label": "Un moment seul me conviendrait pour explorer mes élans de curiosité",
+          "type": "PRÉFÉRENCE",
+          "orientation": "SOLITUDE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "garde ce moment pour toi seule."
+        },
+        {
+          "id": "C09-Q11-C",
+          "label": "Une activité partagée pourrait accompagner une découverte sans objectif",
+          "type": "PRÉFÉRENCE",
+          "orientation": "PARTAGE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "imagine comment partager ce geste avec quelqu’un."
+        },
+        {
+          "id": "C09-Q11-D",
+          "label": "Je ne sais pas encore quel cadre choisir pour mes élans de curiosité",
+          "type": "PRÉFÉRENCE",
+          "orientation": "INDÉCISE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "essaie depuis l’endroit où tu te trouves."
+        }
+      ]
+    },
+    {
+      "id": "C09-Q12",
+      "day": 4,
+      "text": "Quel temps pourriez-vous choisir librement pour envisager le geste « observer un détail nouveau » ?",
+      "options": [
+        {
+          "id": "C09-Q12-A",
+          "label": "3 minutes pour un moment choisi autour de mes élans de curiosité",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 3 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Fais un seul essai et retiens le premier détail remarqué."
+        },
+        {
+          "id": "C09-Q12-B",
+          "label": "5 minutes pour un moment choisi autour de mes élans de curiosité",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 5 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Essaie le geste, marque une pause et retrouve le détail qui t’est resté."
+        },
+        {
+          "id": "C09-Q12-C",
+          "label": "8 minutes pour un moment choisi autour de mes élans de curiosité",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 8 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Reprends le geste en changeant un détail. Observe la différence entre les deux essais."
+        },
+        {
+          "id": "C09-Q12-D",
+          "label": "12 minutes pour un moment choisi autour de mes élans de curiosité",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 12 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Explore deux façons de faire. Reviens à celle qui te convient et prends le temps de la refaire."
+        }
+      ]
+    },
+    {
+      "id": "C09-Q13",
+      "day": 5,
+      "text": "Quel regard avez-vous aujourd'hui sur vos élans de curiosité, sans vous imposer un résultat ?",
+      "options": [
+        {
+          "id": "C09-Q13-A",
+          "label": "J'observe plus facilement quelques détails de mes élans de curiosité",
+          "type": "RESSENTI",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "À partir d’un détail que tu repères plus facilement,"
+        },
+        {
+          "id": "C09-Q13-B",
+          "label": "Je garde une hésitation concernant les habitudes qui occupent toute la place",
+          "type": "RESSENTI",
+          "orientation": "HÉSITATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En laissant ouverte la question qui te fait hésiter,"
+        },
+        {
+          "id": "C09-Q13-C",
+          "label": "J'ai envie de préserver une découverte sans objectif",
+          "type": "RESSENTI",
+          "orientation": "ÉLAN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En retrouvant ce que tu voudrais préserver,"
+        },
+        {
+          "id": "C09-Q13-D",
+          "label": "Je ne souhaite pas tirer de conclusion pour l'instant",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Avant de quitter cet instant tel qu’il est,"
+        }
+      ]
+    },
+    {
+      "id": "C09-Q14",
+      "day": 5,
+      "text": "Que voudriez-vous vous accorder après ces cinq jours consacrés à vos élans de curiosité ?",
+      "options": [
+        {
+          "id": "C09-Q14-A",
+          "label": "Me donner un moment sans sollicitations autour de mes élans de curiosité",
+          "type": "INTENTION",
+          "orientation": "CALME",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CALME",
+          "practiceCue": "éloigne ce qui risque de t’interrompre."
+        },
+        {
+          "id": "C09-Q14-B",
+          "label": "Accueillir mes limites avec bienveillance autour de mes élans de curiosité",
+          "type": "INTENTION",
+          "orientation": "DOUCEUR",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "DOUCEUR",
+          "practiceCue": "choisis l’endroit où tu souhaites t’arrêter."
+        },
+        {
+          "id": "C09-Q14-C",
+          "label": "Explorer librement une envie en lien avec une découverte sans objectif",
+          "type": "INTENTION",
+          "orientation": "ELAN",
+          "source": "REGLE_LEXICALE_PROPOSEE",
+          "family": "ELAN",
+          "practiceCue": "garde la piste qui te donne envie de poursuivre."
+        },
+        {
+          "id": "C09-Q14-D",
+          "label": "Prolonger doucement le plaisir de une découverte sans objectif",
+          "type": "INTENTION",
+          "orientation": "SAVOURER",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "SAVOURER",
+          "practiceCue": "attarde-toi sur ce que tu goûtes encore."
+        }
+      ]
+    },
+    {
+      "id": "C09-Q15",
+      "day": 5,
+      "text": "Pour la suite, quelle orientation personnelle vous attire autour de vos élans de curiosité ?",
+      "options": [
+        {
+          "id": "C09-Q15-A",
+          "label": "J’aimerais m’autoriser à me donner un moment sans sollicitations autour de mes élans de curiosité",
+          "type": "INTENTION",
+          "orientation": "CALME",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CALME",
+          "practiceCue": "Accorde un dernier instant à ce que tu fais pour toi."
+        },
+        {
+          "id": "C09-Q15-B",
+          "label": "J’aimerais accueillir mes limites avec bienveillance autour de mes élans de curiosité",
+          "type": "INTENTION",
+          "orientation": "DOUCEUR",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "DOUCEUR",
+          "practiceCue": "Garde en mémoire le signe qui t’a indiqué ta limite."
+        },
+        {
+          "id": "C09-Q15-C",
+          "label": "J’aimerais explorer librement une envie en lien avec une découverte sans objectif",
+          "type": "INTENTION",
+          "orientation": "ELAN",
+          "source": "REGLE_LEXICALE_PROPOSEE",
+          "family": "ELAN",
+          "practiceCue": "Choisis ce que tu aimerais découvrir la prochaine fois."
+        },
+        {
+          "id": "C09-Q15-D",
+          "label": "J’aimerais prolonger doucement le plaisir de une découverte sans objectif",
+          "type": "INTENTION",
+          "orientation": "SAVOURER",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "SAVOURER",
+          "practiceCue": "Retrouve le détail qui prolonge ce plaisir."
+        }
+      ]
+    }
+  ],
+  "rituals": [
+    {
+      "id": "C09-ELAN",
+      "family": "ELAN",
+      "practiceId": "ELAN-V04",
+      "title": "L’envers d’un objet",
+      "guide": "Choisis un objet que tu vois souvent. Change juste ton angle de vue. Quel détail de sa forme aurais-tu du mal à décrire à quelqu’un qui se trouve en face ?"
+    },
+    {
+      "id": "C09-PETIT_PAS",
+      "family": "PETIT_PAS",
+      "practiceId": "PETIT_PAS-V05",
+      "title": "Une question à suivre",
+      "guide": "Pense à une chose qui t’intrigue depuis peu. Réduis-la à une question que tu pourrais explorer en quelques minutes. Garde le premier indice que tu aimerais chercher."
+    },
+    {
+      "id": "C09-CONFIANCE",
+      "family": "CONFIANCE",
+      "practiceId": "CONFIANCE-V01",
+      "title": "Mon regard de débutante",
+      "guide": "Retrouve une découverte que tu as faite en te permettant de débuter. Revois ton premier essai. Quelle petite audace de ce jour-là aimerais-tu retrouver ?"
+    },
+    {
+      "id": "C09-SAVOURER",
+      "family": "SAVOURER",
+      "practiceId": "SAVOURER-V02",
+      "title": "Une couleur inattendue",
+      "guide": "Pars à la recherche d’une couleur que tu n’avais pas encore remarquée ici. Regarde ce qui se passe à sa frontière avec la couleur voisine."
+    },
+    {
+      "id": "C09-CLARTÉ",
+      "family": "CLARTÉ",
+      "practiceId": "CLARTÉ-V03",
+      "title": "Deux façons de voir",
+      "guide": "Observe quelque chose de familier et distingue un fait d’une supposition. Si tu pouvais poser une seule question sur ce que tu vois, laquelle te ferait vraiment avancer ?"
+    },
+    {
+      "id": "C09-DOUCEUR",
+      "family": "DOUCEUR",
+      "practiceId": "DOUCEUR-V04",
+      "title": "La question toute simple",
+      "guide": "Laisse venir une question que tu n’oserais peut-être pas poser à voix haute. Prononce-la pour toi. Écoute-la avec la même patience que si un enfant te la confiait."
+    },
+    {
+      "id": "C09-ANCRAGE",
+      "family": "ANCRAGE",
+      "practiceId": "ANCRAGE-V01",
+      "title": "Les deux faces",
+      "guide": "Prends un objet sûr à manipuler, ou imagine-le dans ta main. Compare deux faces, deux bords ou deux textures. Laquelle reconnaîtrais-tu sans voir l’ensemble ?"
+    },
+    {
+      "id": "C09-CALME",
+      "family": "CALME",
+      "practiceId": "CALME-V04",
+      "title": "Regarder assez longtemps",
+      "guide": "Choisis un détail ordinaire devant toi. Laisse passer le moment où tu crois en avoir fait le tour. Qu’aperçois-tu lorsque tu lui accordes encore un regard ?"
+    },
+    {
+      "id": "C09-REPOS",
+      "family": "REPOS",
+      "practiceId": "REPOS-V04",
+      "title": "Une curiosité qui peut attendre",
+      "guide": "Pense à une chose intéressante que tu aurais envie de vérifier tout de suite. Donne-lui un mot pour t’en souvenir. Laisse la réponse venir un autre jour."
+    }
+  ],
+  "formats": {
+    "ÉCRITURE": "Note une vraie question dont tu aimerais découvrir la réponse pour le plaisir.",
+    "MOUVEMENT": "Dessine en l’air le contour d’une forme que tu aimerais explorer.",
+    "OBSERVATION": "Regarde un objet connu depuis un angle inhabituel.",
+    "SILENCE": "Écoute un bruit familier comme si tu cherchais à en deviner l’origine."
+  }
+}

@@ -1,0 +1,719 @@
+{
+  "id": "C54",
+  "title": "Prendre un temps de décision",
+  "questions": [
+    {
+      "id": "C54-Q01",
+      "day": 1,
+      "text": "Quand vous pensez à vos décisions ordinaires, comment décririez-vous cet instant ?",
+      "options": [
+        {
+          "id": "C54-Q01-A",
+          "label": "Une sensation d'espace quand je pense à mes décisions ordinaires",
+          "type": "RESSENTI",
+          "orientation": "SATISFACTION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En retrouvant un moment où tu avais de la place pour toi,"
+        },
+        {
+          "id": "C54-Q01-B",
+          "label": "De l'hésitation face aux choix faits trop rapidement",
+          "type": "RESSENTI",
+          "orientation": "HÉSITATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir d’un instant où tu hésitais,"
+        },
+        {
+          "id": "C54-Q01-C",
+          "label": "Un intérêt tranquille pour un temps pour considérer mes options",
+          "type": "RESSENTI",
+          "orientation": "APAISEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En revenant à ce qui t’a intéressée,"
+        },
+        {
+          "id": "C54-Q01-D",
+          "label": "Aucune impression très nette aujourd'hui",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir de ce que tu peux observer ici,"
+        }
+      ]
+    },
+    {
+      "id": "C54-Q02",
+      "day": 1,
+      "text": "Quel besoin choisissez-vous d'écouter aujourd'hui à propos de vos décisions ordinaires ?",
+      "options": [
+        {
+          "id": "C54-Q02-A",
+          "label": "Faire de la place à une idée plus claire à propos des choix faits trop rapidement",
+          "type": "BESOIN",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "l’idée que tu voudrais éclaircir."
+        },
+        {
+          "id": "C54-Q02-B",
+          "label": "Essayer une petite action en lien avec « différer une décision non urgente »",
+          "type": "BESOIN",
+          "orientation": "PETIT_PAS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "PETIT_PAS",
+          "practiceCue": "une action minuscule à essayer."
+        },
+        {
+          "id": "C54-Q02-C",
+          "label": "Revenir à un point d'appui face aux choix faits trop rapidement",
+          "type": "BESOIN",
+          "orientation": "ANCRAGE",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "ANCRAGE",
+          "practiceCue": "un point d’appui facile à retrouver."
+        },
+        {
+          "id": "C54-Q02-D",
+          "label": "Préserver une vraie pause lorsque je pense aux choix faits trop rapidement",
+          "type": "BESOIN",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "un temps à garder libre."
+        }
+      ]
+    },
+    {
+      "id": "C54-Q03",
+      "day": 1,
+      "text": "Quel format vous donnerait envie d'approcher vos décisions ordinaires sans contrainte ?",
+      "options": [
+        {
+          "id": "C54-Q03-A",
+          "label": "Rester en silence un instant en pensant à mes décisions ordinaires",
+          "type": "PRÉFÉRENCE",
+          "orientation": "SILENCE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "nomme intérieurement"
+        },
+        {
+          "id": "C54-Q03-B",
+          "label": "Écrire quelques mots sur mes décisions ordinaires",
+          "type": "PRÉFÉRENCE",
+          "orientation": "ÉCRITURE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "trace sur le papier quelques mots qui évoquent"
+        },
+        {
+          "id": "C54-Q03-C",
+          "label": "Faire un mouvement doux autour du geste « différer une décision non urgente », si cela me convient",
+          "type": "PRÉFÉRENCE",
+          "orientation": "MOUVEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "esquisse un mouvement, réel ou imaginé, qui représente"
+        },
+        {
+          "id": "C54-Q03-D",
+          "label": "Observer un détail lié à un temps pour considérer mes options, sans consigne physique",
+          "type": "PRÉFÉRENCE",
+          "orientation": "OBSERVATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "cherche du regard un détail qui évoque"
+        }
+      ]
+    },
+    {
+      "id": "C54-Q04",
+      "day": 2,
+      "text": "À quel passage de votre quotidien prêtez-vous davantage attention en pensant à vos décisions ordinaires ?",
+      "options": [
+        {
+          "id": "C54-Q04-A",
+          "label": "Au début de ma journée",
+          "type": "CONTEXTE",
+          "orientation": "DÉBUT DE JOURNÉE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En revenant au début de ta journée,"
+        },
+        {
+          "id": "C54-Q04-B",
+          "label": "Lorsque je remarque les choix faits trop rapidement",
+          "type": "CONTEXTE",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "En repensant au moment où la difficulté se manifeste,"
+        },
+        {
+          "id": "C54-Q04-C",
+          "label": "Lors d'un changement d'activité",
+          "type": "CONTEXTE",
+          "orientation": "TRANSITION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Au passage entre deux activités,"
+        },
+        {
+          "id": "C54-Q04-D",
+          "label": "À aucun moment précis que je puisse nommer",
+          "type": "CONTEXTE",
+          "orientation": "ABSENCE DE REPÈRE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En partant de ce qui se passe ici,"
+        }
+      ]
+    },
+    {
+      "id": "C54-Q05",
+      "day": 2,
+      "text": "Dans quelles circonstances remarquez-vous davantage les choix faits trop rapidement ?",
+      "options": [
+        {
+          "id": "C54-Q05-A",
+          "label": "Les contraintes du jour laissent peu d'espace à mes décisions ordinaires",
+          "type": "CONTEXTE",
+          "orientation": "CONTRAINTES",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "cherche où desserrer une contrainte."
+        },
+        {
+          "id": "C54-Q05-B",
+          "label": "Je peux trouver un petit moment pour un temps pour considérer mes options",
+          "type": "CONTEXTE",
+          "orientation": "MOMENT DISPONIBLE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "délimite un petit moment déjà disponible."
+        },
+        {
+          "id": "C54-Q05-C",
+          "label": "Les échanges avec mon entourage influencent mes décisions ordinaires",
+          "type": "CONTEXTE",
+          "orientation": "RELATIONS",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "reprends un échange qui a influencé ta journée."
+        },
+        {
+          "id": "C54-Q05-D",
+          "label": "Je ne repère pas de circonstance particulière aujourd'hui",
+          "type": "CONTEXTE",
+          "orientation": "ABSENCE DE REPÈRE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "choisis librement une scène ordinaire."
+        }
+      ]
+    },
+    {
+      "id": "C54-Q06",
+      "day": 2,
+      "text": "Pour traverser plus librement les choix faits trop rapidement, quel besoin exprimez-vous ?",
+      "options": [
+        {
+          "id": "C54-Q06-A",
+          "label": "Explorer librement une envie en lien avec un temps pour considérer mes options",
+          "type": "BESOIN",
+          "orientation": "REPOS",
+          "source": "REGLE_LEXICALE_PROPOSEE",
+          "family": "REPOS",
+          "practiceCue": "Suis un instant ce qui attise ta curiosité."
+        },
+        {
+          "id": "C54-Q06-B",
+          "label": "Prolonger doucement le plaisir de un temps pour considérer mes options",
+          "type": "BESOIN",
+          "orientation": "SAVOURER",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "SAVOURER",
+          "practiceCue": "Laisse se prolonger la partie la plus agréable."
+        },
+        {
+          "id": "C54-Q06-C",
+          "label": "Me donner un moment sans sollicitations autour de mes décisions ordinaires",
+          "type": "BESOIN",
+          "orientation": "CALME",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CALME",
+          "practiceCue": "Laisse une sollicitation attendre."
+        },
+        {
+          "id": "C54-Q06-D",
+          "label": "Accueillir mes limites avec bienveillance autour de mes décisions ordinaires",
+          "type": "BESOIN",
+          "orientation": "DOUCEUR",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "DOUCEUR",
+          "practiceCue": "Allège la partie qui te coûte trop aujourd’hui."
+        }
+      ]
+    },
+    {
+      "id": "C54-Q07",
+      "day": 3,
+      "text": "Que constatez-vous lorsque vous prenez un instant pour considérer un temps pour considérer mes options ?",
+      "options": [
+        {
+          "id": "C54-Q07-A",
+          "label": "Un élément agréable lié à un temps pour considérer mes options",
+          "type": "RESSENTI",
+          "orientation": "SATISFACTION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En revenant au détail qui t’a plu,"
+        },
+        {
+          "id": "C54-Q07-B",
+          "label": "Une difficulté concrète autour des choix faits trop rapidement",
+          "type": "RESSENTI",
+          "orientation": "DIFFICULTÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À l’endroit précis où tu as rencontré une difficulté,"
+        },
+        {
+          "id": "C54-Q07-C",
+          "label": "Une possibilité simple de différer une décision non urgente",
+          "type": "RESSENTI",
+          "orientation": "ÉLAN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir d’une possibilité que tu as entrevue,"
+        },
+        {
+          "id": "C54-Q07-D",
+          "label": "Je n'ai pas repéré de détail particulier",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En découvrant ce qui se présente maintenant,"
+        }
+      ]
+    },
+    {
+      "id": "C54-Q08",
+      "day": 3,
+      "text": "Quel besoin mérite votre attention lorsque vous envisagez le geste « différer une décision non urgente » ?",
+      "options": [
+        {
+          "id": "C54-Q08-A",
+          "label": "Choisir une seule petite étape à propos de mes décisions ordinaires",
+          "type": "BESOIN",
+          "orientation": "PETIT_PAS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "PETIT_PAS",
+          "practiceCue": "la prochaine petite étape à ta portée."
+        },
+        {
+          "id": "C54-Q08-B",
+          "label": "Retrouver un repère concret autour de mes décisions ordinaires",
+          "type": "BESOIN",
+          "orientation": "ANCRAGE",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "ANCRAGE",
+          "practiceCue": "un repère concret, tout près de toi."
+        },
+        {
+          "id": "C54-Q08-C",
+          "label": "M'accorder de ne rien ajouter à mes obligations liées à mes décisions ordinaires",
+          "type": "BESOIN",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "une obligation qui peut attendre."
+        },
+        {
+          "id": "C54-Q08-D",
+          "label": "Distinguer une seule priorité dans mes décisions ordinaires",
+          "type": "BESOIN",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "la seule priorité à laquelle tu tiens."
+        }
+      ]
+    },
+    {
+      "id": "C54-Q09",
+      "day": 3,
+      "text": "Si vous preniez un moment dédié à vos décisions ordinaires, sous quelle forme l'imagineriez-vous ?",
+      "options": [
+        {
+          "id": "C54-Q09-A",
+          "label": "Rester en silence un instant en pensant à mes décisions ordinaires",
+          "type": "PRÉFÉRENCE",
+          "orientation": "SILENCE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "nomme en silence",
+          "practiceFormat": "SILENCE"
+        },
+        {
+          "id": "C54-Q09-B",
+          "label": "Écrire quelques mots sur mes décisions ordinaires",
+          "type": "PRÉFÉRENCE",
+          "orientation": "ÉCRITURE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "décris en quelques mots sur une feuille",
+          "practiceFormat": "ÉCRITURE"
+        },
+        {
+          "id": "C54-Q09-C",
+          "label": "Faire un mouvement doux autour du geste « différer une décision non urgente », si cela me convient",
+          "type": "PRÉFÉRENCE",
+          "orientation": "MOUVEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "évoque par un geste très simple, même imaginé,",
+          "practiceFormat": "MOUVEMENT"
+        },
+        {
+          "id": "C54-Q09-D",
+          "label": "Observer un détail lié à un temps pour considérer mes options, sans consigne physique",
+          "type": "PRÉFÉRENCE",
+          "orientation": "OBSERVATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "cherche dans ce qui t’entoure un signe qui évoque",
+          "practiceFormat": "OBSERVATION"
+        }
+      ]
+    },
+    {
+      "id": "C54-Q10",
+      "day": 4,
+      "text": "Quand vous repensez aux jours précédents autour de vos décisions ordinaires, que constatez-vous ?",
+      "options": [
+        {
+          "id": "C54-Q10-A",
+          "label": "J'ai remarqué une nuance nouvelle autour de mes décisions ordinaires",
+          "type": "RESSENTI",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "Pour explorer la nuance que tu as aperçue,"
+        },
+        {
+          "id": "C54-Q10-B",
+          "label": "Mon rapport aux choix faits trop rapidement me paraît semblable",
+          "type": "RESSENTI",
+          "orientation": "HÉSITATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Pour revoir un détail qui te semble familier,"
+        },
+        {
+          "id": "C54-Q10-C",
+          "label": "J'ai surtout prêté attention à un temps pour considérer mes options",
+          "type": "RESSENTI",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "Pour revenir à ce qui a retenu ton attention,"
+        },
+        {
+          "id": "C54-Q10-D",
+          "label": "Je ne distingue aucun changement particulier",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Pour découvrir ce que cet instant peut t’apporter,"
+        }
+      ]
+    },
+    {
+      "id": "C54-Q11",
+      "day": 4,
+      "text": "Quelles conditions personnelles vous aideraient à explorer vos décisions ordinaires sans pression ?",
+      "options": [
+        {
+          "id": "C54-Q11-A",
+          "label": "Un lieu familier me permettrait de différer une décision non urgente",
+          "type": "PRÉFÉRENCE",
+          "orientation": "CADRE FAMILIER",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "choisis un repère dans un lieu familier."
+        },
+        {
+          "id": "C54-Q11-B",
+          "label": "Un moment seul me conviendrait pour explorer mes décisions ordinaires",
+          "type": "PRÉFÉRENCE",
+          "orientation": "SOLITUDE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "garde ce moment pour toi seule."
+        },
+        {
+          "id": "C54-Q11-C",
+          "label": "Une activité partagée pourrait accompagner un temps pour considérer mes options",
+          "type": "PRÉFÉRENCE",
+          "orientation": "PARTAGE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "imagine comment partager ce geste avec quelqu’un."
+        },
+        {
+          "id": "C54-Q11-D",
+          "label": "Je ne sais pas encore quel cadre choisir pour mes décisions ordinaires",
+          "type": "PRÉFÉRENCE",
+          "orientation": "INDÉCISE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "essaie depuis l’endroit où tu te trouves."
+        }
+      ]
+    },
+    {
+      "id": "C54-Q12",
+      "day": 4,
+      "text": "Pour prendre un moment lié à un temps pour considérer mes options, quelle durée serait confortable ?",
+      "options": [
+        {
+          "id": "C54-Q12-A",
+          "label": "3 minutes pour un moment choisi autour de mes décisions ordinaires",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 3 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Fais un seul essai et retiens le premier détail remarqué."
+        },
+        {
+          "id": "C54-Q12-B",
+          "label": "5 minutes pour un moment choisi autour de mes décisions ordinaires",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 5 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Essaie le geste, marque une pause et retrouve le détail qui t’est resté."
+        },
+        {
+          "id": "C54-Q12-C",
+          "label": "8 minutes pour un moment choisi autour de mes décisions ordinaires",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 8 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Reprends le geste en changeant un détail. Observe la différence entre les deux essais."
+        },
+        {
+          "id": "C54-Q12-D",
+          "label": "12 minutes pour un moment choisi autour de mes décisions ordinaires",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 12 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Explore deux façons de faire. Reviens à celle qui te convient et prends le temps de la refaire."
+        }
+      ]
+    },
+    {
+      "id": "C54-Q13",
+      "day": 5,
+      "text": "Après plusieurs jours d'attention à vos décisions ordinaires, que souhaitez-vous constater simplement ?",
+      "options": [
+        {
+          "id": "C54-Q13-A",
+          "label": "J'observe plus facilement quelques détails de mes décisions ordinaires",
+          "type": "RESSENTI",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "À partir d’un détail que tu repères plus facilement,"
+        },
+        {
+          "id": "C54-Q13-B",
+          "label": "Je garde une hésitation concernant les choix faits trop rapidement",
+          "type": "RESSENTI",
+          "orientation": "HÉSITATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En laissant ouverte la question qui te fait hésiter,"
+        },
+        {
+          "id": "C54-Q13-C",
+          "label": "J'ai envie de préserver un temps pour considérer mes options",
+          "type": "RESSENTI",
+          "orientation": "ÉLAN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En retrouvant ce que tu voudrais préserver,"
+        },
+        {
+          "id": "C54-Q13-D",
+          "label": "Je ne souhaite pas tirer de conclusion pour l'instant",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Avant de quitter cet instant tel qu’il est,"
+        }
+      ]
+    },
+    {
+      "id": "C54-Q14",
+      "day": 5,
+      "text": "Pour accompagner le geste « différer une décision non urgente » dans les prochains jours, que souhaiteriez-vous privilégier ?",
+      "options": [
+        {
+          "id": "C54-Q14-A",
+          "label": "Revenir à un point d'appui face aux choix faits trop rapidement",
+          "type": "INTENTION",
+          "orientation": "ANCRAGE",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "ANCRAGE",
+          "practiceCue": "reviens un instant à ton point d’appui."
+        },
+        {
+          "id": "C54-Q14-B",
+          "label": "Préserver une vraie pause lorsque je pense aux choix faits trop rapidement",
+          "type": "INTENTION",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "garde un intervalle avant de reprendre."
+        },
+        {
+          "id": "C54-Q14-C",
+          "label": "Faire de la place à une idée plus claire à propos des choix faits trop rapidement",
+          "type": "INTENTION",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "garde la formulation la plus claire."
+        },
+        {
+          "id": "C54-Q14-D",
+          "label": "Essayer une petite action en lien avec « différer une décision non urgente »",
+          "type": "INTENTION",
+          "orientation": "PETIT_PAS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "PETIT_PAS",
+          "practiceCue": "tente la première partie du geste."
+        }
+      ]
+    },
+    {
+      "id": "C54-Q15",
+      "day": 5,
+      "text": "Sans vous fixer de devoir, quelle intention aimeriez-vous associer à un temps pour considérer mes options ?",
+      "options": [
+        {
+          "id": "C54-Q15-A",
+          "label": "J’aimerais revenir à un point d'appui face aux choix faits trop rapidement",
+          "type": "INTENTION",
+          "orientation": "ANCRAGE",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "ANCRAGE",
+          "practiceCue": "Retrouve ce repère une dernière fois."
+        },
+        {
+          "id": "C54-Q15-B",
+          "label": "J’aimerais préserver une vraie pause lorsque je pense aux choix faits trop rapidement",
+          "type": "INTENTION",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "Laisse le reste de cette pause disponible."
+        },
+        {
+          "id": "C54-Q15-C",
+          "label": "J’aimerais faire de la place à une idée plus claire à propos des choix faits trop rapidement",
+          "type": "INTENTION",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "Retiens les mots qui éclairent le mieux ta pensée."
+        },
+        {
+          "id": "C54-Q15-D",
+          "label": "J’aimerais essayer une petite action en lien avec « différer une décision non urgente »",
+          "type": "INTENTION",
+          "orientation": "PETIT_PAS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "PETIT_PAS",
+          "practiceCue": "Choisis où tu pourrais renouveler ce premier essai."
+        }
+      ]
+    }
+  ],
+  "rituals": [
+    {
+      "id": "C54-CLARTÉ",
+      "family": "CLARTÉ",
+      "practiceId": "CLARTÉ-V04",
+      "title": "Les deux options sur la table",
+      "guide": "Donne un nom court à chacune des deux options d’une décision. Pour chacune, formule ce que tu tiens à préserver. La différence entre ces deux phrases t’éclaire-t-elle ?"
+    },
+    {
+      "id": "C54-ANCRAGE",
+      "family": "ANCRAGE",
+      "practiceId": "ANCRAGE-V05",
+      "title": "Donner une place à chaque option",
+      "guide": "Associe deux choix à deux points devant toi. Regarde-les tour à tour en prenant ton temps. Lequel as-tu envie d’examiner de plus près ?"
+    },
+    {
+      "id": "C54-PETIT_PAS",
+      "family": "PETIT_PAS",
+      "practiceId": "PETIT_PAS-V01",
+      "title": "L’essai réversible",
+      "guide": "Pense à une décision que tu peux tester à petite échelle. Quelle expérience te donnerait une information utile ? Décris son début et le moment où tu en ferais le point."
+    },
+    {
+      "id": "C54-CALME",
+      "family": "CALME",
+      "practiceId": "CALME-V02",
+      "title": "Le choix après le silence",
+      "guide": "Énonce ta question une fois, puis laisse-la en suspens. Écoute un bruit proche jusqu’à sa fin avant de revenir aux mots de la décision."
+    },
+    {
+      "id": "C54-CONFIANCE",
+      "family": "CONFIANCE",
+      "practiceId": "CONFIANCE-V03",
+      "title": "Un choix qui m’a ressemblé",
+      "guide": "Retrouve une décision dont tu reconnais encore la justesse pour toi. Quel détail t’avait convaincue à l’époque ? Cherche si ce même repère compte toujours aujourd’hui."
+    },
+    {
+      "id": "C54-DOUCEUR",
+      "family": "DOUCEUR",
+      "practiceId": "DOUCEUR-V04",
+      "title": "Le temps de peser",
+      "guide": "Imagine qu’une amie doive faire ce choix avec les mêmes informations que toi. Quelle question lui poserais-tu avec bienveillance ? Prends ton tour pour y répondre."
+    },
+    {
+      "id": "C54-REPOS",
+      "family": "REPOS",
+      "practiceId": "REPOS-V04",
+      "title": "La nuit porteuse d’espace",
+      "guide": "Imagine différer une décision jusqu’à un moment précis où tu seras disponible. Visualise ce deuxième rendez-vous. Laisse ta question t’y attendre pendant quelques instants."
+    },
+    {
+      "id": "C54-SAVOURER",
+      "family": "SAVOURER",
+      "practiceId": "SAVOURER-V02",
+      "title": "Ce que chaque voie offre",
+      "guide": "Représente-toi un bon moment possible dans chacune des options. Qu’apprécierais-tu concrètement dans ces deux scènes ? Savoure leur différence avant de les comparer."
+    }
+  ],
+  "formats": {
+    "ÉCRITURE": "Écris la question qui, si elle recevait une réponse, ferait avancer ton choix.",
+    "MOUVEMENT": "Situe deux options dans l’espace puis oriente-toi vers celle que tu veux explorer.",
+    "OBSERVATION": "Observe un indice concret en faveur de chacune des possibilités.",
+    "SILENCE": "Accorde un silence de même longueur à chaque option avant de revenir à toi."
+  }
+}

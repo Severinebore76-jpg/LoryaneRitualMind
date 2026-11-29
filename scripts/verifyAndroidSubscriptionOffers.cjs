@@ -258,6 +258,8 @@ async function run() {
     ...reactMocks,
     "react-native-safe-area-context": { useSafeAreaInsets: () => ({ top: 0 }) },
     "../services/dailyReminder": {},
+    "../services/personalized/storage": {},
+    "../services/personalized/reminder": {},
     "../components/ui/buttons/PrimaryButton": Component("PrimaryButton"),
   }).default;
   function renderProfile() { cursor = 0; states = [null, false, false, false]; return ProfileScreen({ navigation: { navigate() {} } }); }

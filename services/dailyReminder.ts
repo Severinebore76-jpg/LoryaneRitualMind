@@ -30,9 +30,15 @@ export async function migrateLegacyAutomaticReminder(): Promise<void> {
   ]);
 }
 
+async function cancelDailyReminders(): Promise<void> {
+  const scheduled = await Notifications.getAllScheduledNotificationsAsync();
+  await Promise.all(scheduled.filter(item => item.content.data?.loryaneDailyReminder === true)
+    .map(item => Notifications.cancelScheduledNotificationAsync(item.identifier)));
+}
+
 export async function setDailyReminderEnabled(enabled: boolean): Promise<boolean> {
   if (!enabled) {
-    await Notifications.cancelAllScheduledNotificationsAsync();
+    await cancelDailyReminders();
     await AsyncStorage.setItem(REMINDER_ENABLED_KEY, "false");
     return false;
   }
@@ -48,7 +54,7 @@ export async function setDailyReminderEnabled(enabled: boolean): Promise<boolean
     return false;
   }
 
-  await Notifications.cancelAllScheduledNotificationsAsync();
+  await cancelDailyReminders();
   await Notifications.scheduleNotificationAsync({
     content: {
       title: "Ton message du jour est prêt ✨",

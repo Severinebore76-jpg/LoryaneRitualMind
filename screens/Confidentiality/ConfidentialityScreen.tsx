@@ -44,6 +44,7 @@ export default function ConfidentialityScreen() {
         {/* DONNÉES LOCALES */}
         <ThemedText style={styles.sectionTitle}>Données stockées localement</ThemedText>
         <ThemedText style={styles.text}>
+          Les réponses du cycle personnalisé et les rituels composés sont conservés sur cet appareil. Tu peux les effacer dans « Mon rituel personnalisé ».{"\n"}{"\n"}
           Certaines informations sont conservées uniquement sur ton appareil :{"\n"}
           • favoris{"\n"}
           • historique des rituels{"\n"}

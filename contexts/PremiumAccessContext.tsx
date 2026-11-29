@@ -25,6 +25,7 @@ import {
 
 type PremiumAccessValue = {
   isPremium: boolean | null;
+  accessOwner: string | null;
   refreshPremiumAccess: () => Promise<void>;
 };
 
@@ -32,15 +33,18 @@ const PremiumAccessContext = createContext<PremiumAccessValue | null>(null);
 
 export function PremiumAccessProvider({ children }: PropsWithChildren) {
   const [isPremium, setIsPremium] = useState<boolean | null>(null);
+  const [accessOwner, setAccessOwner] = useState<string | null>(null);
   const refreshSequence = useRef(0);
 
   const refreshPremiumAccess = useCallback(async () => {
     const sequence = ++refreshSequence.current;
+    let owner: string | null = null;
     const updateAccess = (value: boolean) => {
-      if (sequence === refreshSequence.current) setIsPremium(value);
+      if (sequence === refreshSequence.current) { setAccessOwner(value ? owner : null); setIsPremium(value); }
     };
     try {
       const session = await readAuthSession();
+      owner = session ? "account." + session.user._id : "device";
       if (!session) {
         // Sans compte : l'abonnement acheté sur cet appareil suffit.
         updateAccess(hasPremiumEntitlement(await getDeviceCustomerInfo()));
@@ -53,6 +57,7 @@ export function PremiumAccessProvider({ children }: PropsWithChildren) {
         await updateStoredUser(profile);
       } catch (error) {
         if (error instanceof ApiError && error.status === 401) {
+          owner = "device";
           await clearAuthSession();
           updateAccess(hasPremiumEntitlement(await getDeviceCustomerInfo()));
           return;
@@ -83,7 +88,7 @@ export function PremiumAccessProvider({ children }: PropsWithChildren) {
 
   useEffect(() => {
     void refreshPremiumAccess();
-    return subscribeToAuthSession(() => void refreshPremiumAccess());
+    return subscribeToAuthSession(() => { setAccessOwner(null); void refreshPremiumAccess(); });
   }, [refreshPremiumAccess]);
 
   useEffect(() => {
@@ -94,8 +99,8 @@ export function PremiumAccessProvider({ children }: PropsWithChildren) {
   }, [refreshPremiumAccess]);
 
   const value = useMemo(
-    () => ({ isPremium, refreshPremiumAccess }),
-    [isPremium, refreshPremiumAccess]
+    () => ({ isPremium, accessOwner, refreshPremiumAccess }),
+    [isPremium, accessOwner, refreshPremiumAccess]
   );
 
   return (

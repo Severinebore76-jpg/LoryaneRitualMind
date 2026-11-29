@@ -1,0 +1,726 @@
+{
+  "id": "C63",
+  "title": "Faire le tri sans tout résoudre",
+  "questions": [
+    {
+      "id": "C63-Q01",
+      "day": 1,
+      "text": "Quelle impression accompagne aujourd'hui votre relation aux sujets qui occupent mon esprit ?",
+      "options": [
+        {
+          "id": "C63-Q01-A",
+          "label": "Une sensation d'espace quand je pense aux sujets qui occupent mon esprit",
+          "type": "RESSENTI",
+          "orientation": "SATISFACTION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En retrouvant un moment où tu avais de la place pour toi,"
+        },
+        {
+          "id": "C63-Q01-B",
+          "label": "De l'hésitation face à l'envie de résoudre plusieurs sujets ensemble",
+          "type": "RESSENTI",
+          "orientation": "HÉSITATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir d’un instant où tu hésitais,"
+        },
+        {
+          "id": "C63-Q01-C",
+          "label": "Un intérêt tranquille pour une préoccupation devenue plus lisible",
+          "type": "RESSENTI",
+          "orientation": "APAISEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En revenant à ce qui t’a intéressée,"
+        },
+        {
+          "id": "C63-Q01-D",
+          "label": "Aucune impression très nette aujourd'hui",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir de ce que tu peux observer ici,"
+        }
+      ]
+    },
+    {
+      "id": "C63-Q02",
+      "day": 1,
+      "text": "Pour prendre soin de votre relation aux sujets qui occupent mon esprit, qu'aimeriez-vous privilégier ?",
+      "options": [
+        {
+          "id": "C63-Q02-A",
+          "label": "Prendre le temps d'apprécier une préoccupation devenue plus lisible",
+          "type": "INTENTION",
+          "orientation": "SAVOURER",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "SAVOURER",
+          "practiceCue": "un détail agréable qui mérite ton attention."
+        },
+        {
+          "id": "C63-Q02-B",
+          "label": "Choisir une pause tranquille malgré l'envie de résoudre plusieurs sujets ensemble",
+          "type": "INTENTION",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "une pause dont tu as envie."
+        },
+        {
+          "id": "C63-Q02-C",
+          "label": "Me parler avec davantage de douceur face à l'envie de résoudre plusieurs sujets ensemble",
+          "type": "INTENTION",
+          "orientation": "DOUCEUR",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "DOUCEUR",
+          "practiceCue": "une phrase que tu aimerais entendre aujourd’hui."
+        },
+        {
+          "id": "C63-Q02-D",
+          "label": "Donner une direction choisie au geste « séparer un sujet prioritaire »",
+          "type": "INTENTION",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "la direction que tu veux donner à ce geste."
+        }
+      ]
+    },
+    {
+      "id": "C63-Q03",
+      "day": 1,
+      "text": "Comment aimeriez-vous vivre une courte expérience autour des sujets qui occupent mon esprit ?",
+      "options": [
+        {
+          "id": "C63-Q03-A",
+          "label": "Rester en silence un instant en pensant aux sujets qui occupent mon esprit",
+          "type": "PRÉFÉRENCE",
+          "orientation": "SILENCE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "nomme intérieurement"
+        },
+        {
+          "id": "C63-Q03-B",
+          "label": "Écrire quelques mots sur les sujets qui occupent mon esprit",
+          "type": "PRÉFÉRENCE",
+          "orientation": "ÉCRITURE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "trace sur le papier quelques mots qui évoquent"
+        },
+        {
+          "id": "C63-Q03-C",
+          "label": "Faire un mouvement doux autour du geste « séparer un sujet prioritaire », si cela me convient",
+          "type": "PRÉFÉRENCE",
+          "orientation": "MOUVEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "esquisse un mouvement, réel ou imaginé, qui représente"
+        },
+        {
+          "id": "C63-Q03-D",
+          "label": "Observer un détail lié à une préoccupation devenue plus lisible, sans consigne physique",
+          "type": "PRÉFÉRENCE",
+          "orientation": "OBSERVATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "cherche du regard un détail qui évoque"
+        }
+      ]
+    },
+    {
+      "id": "C63-Q04",
+      "day": 2,
+      "text": "À quel moment identifiez-vous le plus clairement la place des sujets qui occupent mon esprit ?",
+      "options": [
+        {
+          "id": "C63-Q04-A",
+          "label": "Au début de ma journée",
+          "type": "CONTEXTE",
+          "orientation": "DÉBUT DE JOURNÉE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En revenant au début de ta journée,"
+        },
+        {
+          "id": "C63-Q04-B",
+          "label": "Lorsque je remarque l'envie de résoudre plusieurs sujets ensemble",
+          "type": "CONTEXTE",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "En repensant au moment où la difficulté se manifeste,"
+        },
+        {
+          "id": "C63-Q04-C",
+          "label": "Lors d'un changement d'activité",
+          "type": "CONTEXTE",
+          "orientation": "TRANSITION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Au passage entre deux activités,"
+        },
+        {
+          "id": "C63-Q04-D",
+          "label": "À aucun moment précis que je puisse nommer",
+          "type": "CONTEXTE",
+          "orientation": "ABSENCE DE REPÈRE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En partant de ce qui se passe ici,"
+        }
+      ]
+    },
+    {
+      "id": "C63-Q05",
+      "day": 2,
+      "text": "Quel détail de votre environnement compte le plus lorsque vous pensez aux sujets qui occupent mon esprit ?",
+      "options": [
+        {
+          "id": "C63-Q05-A",
+          "label": "Les contraintes du jour laissent peu d'espace aux sujets qui occupent mon esprit",
+          "type": "CONTEXTE",
+          "orientation": "CONTRAINTES",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "cherche où desserrer une contrainte."
+        },
+        {
+          "id": "C63-Q05-B",
+          "label": "Je peux trouver un petit moment pour une préoccupation devenue plus lisible",
+          "type": "CONTEXTE",
+          "orientation": "MOMENT DISPONIBLE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "délimite un petit moment déjà disponible."
+        },
+        {
+          "id": "C63-Q05-C",
+          "label": "Les échanges avec mon entourage influencent les sujets qui occupent mon esprit",
+          "type": "CONTEXTE",
+          "orientation": "RELATIONS",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "reprends un échange qui a influencé ta journée."
+        },
+        {
+          "id": "C63-Q05-D",
+          "label": "Je ne repère pas de circonstance particulière aujourd'hui",
+          "type": "CONTEXTE",
+          "orientation": "ABSENCE DE REPÈRE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "choisis librement une scène ordinaire."
+        }
+      ]
+    },
+    {
+      "id": "C63-Q06",
+      "day": 2,
+      "text": "Quel soutien souhaiteriez-vous choisir pour vous-même autour de l'envie de résoudre plusieurs sujets ensemble ?",
+      "options": [
+        {
+          "id": "C63-Q06-A",
+          "label": "Revenir à un point d'appui face à l'envie de résoudre plusieurs sujets ensemble",
+          "type": "BESOIN",
+          "orientation": "ANCRAGE",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "ANCRAGE",
+          "practiceCue": "Rappelle-toi ce qui te sert d’appui ici."
+        },
+        {
+          "id": "C63-Q06-B",
+          "label": "Préserver une vraie pause lorsque je pense à l'envie de résoudre plusieurs sujets ensemble",
+          "type": "BESOIN",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "Interromps ce que tu préparais pour la suite."
+        },
+        {
+          "id": "C63-Q06-C",
+          "label": "Faire de la place à une idée plus claire à propos de l'envie de résoudre plusieurs sujets ensemble",
+          "type": "BESOIN",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "Sépare deux idées qui se chevauchent."
+        },
+        {
+          "id": "C63-Q06-D",
+          "label": "Essayer une petite action en lien avec « séparer un sujet prioritaire »",
+          "type": "BESOIN",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "Essaie le début du geste envisagé."
+        }
+      ]
+    },
+    {
+      "id": "C63-Q07",
+      "day": 3,
+      "text": "À propos des sujets qui occupent mon esprit, quel élément vous paraît le plus juste à décrire aujourd'hui ?",
+      "options": [
+        {
+          "id": "C63-Q07-A",
+          "label": "Un élément agréable lié à une préoccupation devenue plus lisible",
+          "type": "RESSENTI",
+          "orientation": "SATISFACTION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En revenant au détail qui t’a plu,"
+        },
+        {
+          "id": "C63-Q07-B",
+          "label": "Une difficulté concrète autour de l'envie de résoudre plusieurs sujets ensemble",
+          "type": "RESSENTI",
+          "orientation": "ÉLAN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À l’endroit précis où tu as rencontré une difficulté,"
+        },
+        {
+          "id": "C63-Q07-C",
+          "label": "Une possibilité simple de séparer un sujet prioritaire",
+          "type": "RESSENTI",
+          "orientation": "ÉLAN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir d’une possibilité que tu as entrevue,"
+        },
+        {
+          "id": "C63-Q07-D",
+          "label": "Je n'ai pas repéré de détail particulier",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En découvrant ce qui se présente maintenant,"
+        }
+      ]
+    },
+    {
+      "id": "C63-Q08",
+      "day": 3,
+      "text": "Qu'auriez-vous envie de privilégier pour aborder les sujets qui occupent mon esprit avec davantage de liberté ?",
+      "options": [
+        {
+          "id": "C63-Q08-A",
+          "label": "Me donner un moment sans sollicitations autour des sujets qui occupent mon esprit",
+          "type": "INTENTION",
+          "orientation": "CALME",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CALME",
+          "practiceCue": "un moment à l’écart des sollicitations."
+        },
+        {
+          "id": "C63-Q08-B",
+          "label": "Accueillir mes limites avec bienveillance autour des sujets qui occupent mon esprit",
+          "type": "INTENTION",
+          "orientation": "DOUCEUR",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "DOUCEUR",
+          "practiceCue": "une limite à respecter aujourd’hui."
+        },
+        {
+          "id": "C63-Q08-C",
+          "label": "Explorer librement une envie en lien avec une préoccupation devenue plus lisible",
+          "type": "INTENTION",
+          "orientation": "ELAN",
+          "source": "REGLE_LEXICALE_PROPOSEE",
+          "family": "ELAN",
+          "practiceCue": "une envie que tu aimerais explorer."
+        },
+        {
+          "id": "C63-Q08-D",
+          "label": "Prolonger doucement le plaisir de une préoccupation devenue plus lisible",
+          "type": "INTENTION",
+          "orientation": "SAVOURER",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "SAVOURER",
+          "practiceCue": "une sensation agréable à faire durer."
+        }
+      ]
+    },
+    {
+      "id": "C63-Q09",
+      "day": 3,
+      "text": "Comment préféreriez-vous exprimer votre attention aux sujets qui occupent mon esprit ?",
+      "options": [
+        {
+          "id": "C63-Q09-A",
+          "label": "Rester en silence un instant en pensant aux sujets qui occupent mon esprit",
+          "type": "PRÉFÉRENCE",
+          "orientation": "SILENCE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "nomme en silence",
+          "practiceFormat": "SILENCE"
+        },
+        {
+          "id": "C63-Q09-B",
+          "label": "Écrire quelques mots sur les sujets qui occupent mon esprit",
+          "type": "PRÉFÉRENCE",
+          "orientation": "ÉCRITURE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "décris en quelques mots sur une feuille",
+          "practiceFormat": "ÉCRITURE"
+        },
+        {
+          "id": "C63-Q09-C",
+          "label": "Faire un mouvement doux autour du geste « séparer un sujet prioritaire », si cela me convient",
+          "type": "PRÉFÉRENCE",
+          "orientation": "MOUVEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "évoque par un geste très simple, même imaginé,",
+          "practiceFormat": "MOUVEMENT"
+        },
+        {
+          "id": "C63-Q09-D",
+          "label": "Observer un détail lié à une préoccupation devenue plus lisible, sans consigne physique",
+          "type": "PRÉFÉRENCE",
+          "orientation": "OBSERVATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "cherche dans ce qui t’entoure un signe qui évoque",
+          "practiceFormat": "OBSERVATION"
+        }
+      ]
+    },
+    {
+      "id": "C63-Q10",
+      "day": 4,
+      "text": "À propos des sujets qui occupent mon esprit, quelle observation vous semble fidèle à votre expérience actuelle ?",
+      "options": [
+        {
+          "id": "C63-Q10-A",
+          "label": "J'ai remarqué une nuance nouvelle autour des sujets qui occupent mon esprit",
+          "type": "RESSENTI",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "Pour explorer la nuance que tu as aperçue,"
+        },
+        {
+          "id": "C63-Q10-B",
+          "label": "Mon rapport à l'envie de résoudre plusieurs sujets ensemble me paraît semblable",
+          "type": "RESSENTI",
+          "orientation": "HÉSITATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Pour revoir un détail qui te semble familier,"
+        },
+        {
+          "id": "C63-Q10-C",
+          "label": "J'ai surtout prêté attention à une préoccupation devenue plus lisible",
+          "type": "RESSENTI",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "Pour revenir à ce qui a retenu ton attention,"
+        },
+        {
+          "id": "C63-Q10-D",
+          "label": "Je ne distingue aucun changement particulier",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Pour découvrir ce que cet instant peut t’apporter,"
+        }
+      ]
+    },
+    {
+      "id": "C63-Q11",
+      "day": 4,
+      "text": "Quel détail pratique voudriez-vous respecter si vous essayiez ce geste : « séparer un sujet prioritaire » ?",
+      "options": [
+        {
+          "id": "C63-Q11-A",
+          "label": "Un lieu familier me permettrait de séparer un sujet prioritaire",
+          "type": "PRÉFÉRENCE",
+          "orientation": "CADRE FAMILIER",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "choisis un repère dans un lieu familier."
+        },
+        {
+          "id": "C63-Q11-B",
+          "label": "Un moment seul me conviendrait pour explorer les sujets qui occupent mon esprit",
+          "type": "PRÉFÉRENCE",
+          "orientation": "SOLITUDE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "garde ce moment pour toi seule."
+        },
+        {
+          "id": "C63-Q11-C",
+          "label": "Une activité partagée pourrait accompagner une préoccupation devenue plus lisible",
+          "type": "PRÉFÉRENCE",
+          "orientation": "PARTAGE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "imagine comment partager ce geste avec quelqu’un."
+        },
+        {
+          "id": "C63-Q11-D",
+          "label": "Je ne sais pas encore quel cadre choisir pour les sujets qui occupent mon esprit",
+          "type": "PRÉFÉRENCE",
+          "orientation": "INDÉCISE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "essaie depuis l’endroit où tu te trouves."
+        }
+      ]
+    },
+    {
+      "id": "C63-Q12",
+      "day": 4,
+      "text": "Sans obligation de performance, combien de minutes consacreriez-vous aux sujets qui occupent mon esprit ?",
+      "options": [
+        {
+          "id": "C63-Q12-A",
+          "label": "3 minutes pour un moment choisi autour des sujets qui occupent mon esprit",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 3 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Fais un seul essai et retiens le premier détail remarqué."
+        },
+        {
+          "id": "C63-Q12-B",
+          "label": "5 minutes pour un moment choisi autour des sujets qui occupent mon esprit",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 5 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Essaie le geste, marque une pause et retrouve le détail qui t’est resté."
+        },
+        {
+          "id": "C63-Q12-C",
+          "label": "8 minutes pour un moment choisi autour des sujets qui occupent mon esprit",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 8 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Reprends le geste en changeant un détail. Observe la différence entre les deux essais."
+        },
+        {
+          "id": "C63-Q12-D",
+          "label": "12 minutes pour un moment choisi autour des sujets qui occupent mon esprit",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 12 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Explore deux façons de faire. Reviens à celle qui te convient et prends le temps de la refaire."
+        }
+      ]
+    },
+    {
+      "id": "C63-Q13",
+      "day": 5,
+      "text": "Que retenez-vous de votre observation des sujets qui occupent mon esprit au cinquième jour ?",
+      "options": [
+        {
+          "id": "C63-Q13-A",
+          "label": "J'observe plus facilement quelques détails des sujets qui occupent mon esprit",
+          "type": "RESSENTI",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "À partir d’un détail que tu repères plus facilement,"
+        },
+        {
+          "id": "C63-Q13-B",
+          "label": "Je garde une hésitation concernant l'envie de résoudre plusieurs sujets ensemble",
+          "type": "RESSENTI",
+          "orientation": "HÉSITATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En laissant ouverte la question qui te fait hésiter,"
+        },
+        {
+          "id": "C63-Q13-C",
+          "label": "J'ai envie de préserver une préoccupation devenue plus lisible",
+          "type": "RESSENTI",
+          "orientation": "ÉLAN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En retrouvant ce que tu voudrais préserver,"
+        },
+        {
+          "id": "C63-Q13-D",
+          "label": "Je ne souhaite pas tirer de conclusion pour l'instant",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Avant de quitter cet instant tel qu’il est,"
+        }
+      ]
+    },
+    {
+      "id": "C63-Q14",
+      "day": 5,
+      "text": "Quel besoin souhaitez-vous garder présent lorsque vous penserez aux sujets qui occupent mon esprit ?",
+      "options": [
+        {
+          "id": "C63-Q14-A",
+          "label": "Me parler avec davantage de douceur face à l'envie de résoudre plusieurs sujets ensemble",
+          "type": "BESOIN",
+          "orientation": "DOUCEUR",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "DOUCEUR",
+          "practiceCue": "reformule une exigence avec tes propres mots."
+        },
+        {
+          "id": "C63-Q14-B",
+          "label": "Donner une direction choisie au geste « séparer un sujet prioritaire »",
+          "type": "BESOIN",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "précise ce que tu aimerais privilégier."
+        },
+        {
+          "id": "C63-Q14-C",
+          "label": "Prendre le temps d'apprécier une préoccupation devenue plus lisible",
+          "type": "BESOIN",
+          "orientation": "SAVOURER",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "SAVOURER",
+          "practiceCue": "retrouve la partie la plus agréable de la scène."
+        },
+        {
+          "id": "C63-Q14-D",
+          "label": "Choisir une pause tranquille malgré l'envie de résoudre plusieurs sujets ensemble",
+          "type": "BESOIN",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "délimite un moment tranquille."
+        }
+      ]
+    },
+    {
+      "id": "C63-Q15",
+      "day": 5,
+      "text": "Quel petit engagement envers vous-même voudriez-vous envisager autour des sujets qui occupent mon esprit ?",
+      "options": [
+        {
+          "id": "C63-Q15-A",
+          "label": "J’aimerais m’autoriser à me parler avec davantage de douceur face à l'envie de résoudre plusieurs sujets ensemble",
+          "type": "INTENTION",
+          "orientation": "DOUCEUR",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "DOUCEUR",
+          "practiceCue": "Reprends la phrase qui t’a paru la plus juste."
+        },
+        {
+          "id": "C63-Q15-B",
+          "label": "J’aimerais donner une direction choisie au geste « séparer un sujet prioritaire »",
+          "type": "INTENTION",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "Garde en tête le signe qui t’indiquera cette direction."
+        },
+        {
+          "id": "C63-Q15-C",
+          "label": "J’aimerais prendre le temps d'apprécier une préoccupation devenue plus lisible",
+          "type": "INTENTION",
+          "orientation": "SAVOURER",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "SAVOURER",
+          "practiceCue": "Garde le souvenir précis de ce plaisir."
+        },
+        {
+          "id": "C63-Q15-D",
+          "label": "J’aimerais choisir une pause tranquille malgré l'envie de résoudre plusieurs sujets ensemble",
+          "type": "INTENTION",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "Décide à quel moment tu aimerais retrouver ce calme."
+        }
+      ]
+    }
+  ],
+  "rituals": [
+    {
+      "id": "C63-CLARTÉ",
+      "family": "CLARTÉ",
+      "practiceId": "CLARTÉ-V03",
+      "title": "Trois places sur la table",
+      "guide": "Imagine trois emplacements devant toi, maintenant, plus tard, à éclaircir. Dépose mentalement un seul sujet dans l’un d’eux. Observe ce qui t’a permis de choisir sa place."
+    },
+    {
+      "id": "C63-ANCRAGE",
+      "family": "ANCRAGE",
+      "practiceId": "ANCRAGE-V04",
+      "title": "Mettre de l’espace entre les piles",
+      "guide": "Choisis deux objets qui pourraient représenter deux sujets différents. Situe-les à des endroits distincts. Ramène doucement ton attention vers un seul emplacement."
+    },
+    {
+      "id": "C63-PETIT_PAS",
+      "family": "PETIT_PAS",
+      "practiceId": "PETIT_PAS-V05",
+      "title": "Trier la première chose",
+      "guide": "Prends le premier élément d’une liste qui t’encombre. Décide uniquement de l’endroit où le conserver pour le retrouver. Savoure cette petite décision achevée."
+    },
+    {
+      "id": "C63-CALME",
+      "family": "CALME",
+      "practiceId": "CALME-V01",
+      "title": "Le bruit du tri qui s’apaise",
+      "guide": "Quand plusieurs sujets se présentent, donne un nom très bref à chacun. Choisis ensuite d’en laisser un au premier plan. Prête attention au silence entre les noms."
+    },
+    {
+      "id": "C63-CONFIANCE",
+      "family": "CONFIANCE",
+      "practiceId": "CONFIANCE-V02",
+      "title": "Une décision déjà prise",
+      "guide": "Cherche dans ce qui t’occupe une chose que tu as en réalité déjà décidée. Retrouve l’indice qui te le confirme. Remets-la mentalement à sa place parmi les décisions prises."
+    },
+    {
+      "id": "C63-DOUCEUR",
+      "family": "DOUCEUR",
+      "practiceId": "DOUCEUR-V03",
+      "title": "La pile des questions ouvertes",
+      "guide": "Accorde une place particulière à une question encore ouverte. Quel titre simple lui donnerais-tu pour la retrouver ? Tu peux refermer ce dossier imaginaire là-dessus."
+    },
+    {
+      "id": "C63-ELAN",
+      "family": "ELAN",
+      "practiceId": "ELAN-V02",
+      "title": "Un classement à moi",
+      "guide": "Imagine classer les choses par envie, par lieu ou par énergie nécessaire. Essaie un de ces points de vue sur deux éléments. Que te fait-il voir de nouveau ?"
+    },
+    {
+      "id": "C63-REPOS",
+      "family": "REPOS",
+      "practiceId": "REPOS-V03",
+      "title": "Une pile pour demain",
+      "guide": "Regroupe en pensée deux sujets auxquels tu pourras revenir plus tard. Donne-leur un emplacement précis. Laisse ta pause se dérouler à côté de cet espace réservé."
+    },
+    {
+      "id": "C63-SAVOURER",
+      "family": "SAVOURER",
+      "practiceId": "SAVOURER-V01",
+      "title": "Le trésor dans le tri",
+      "guide": "Repère, au milieu de ce qui demande ton attention, une chose que tu es heureuse de retrouver. Accorde-lui un moment avant de décider où la ranger."
+    }
+  ],
+  "formats": {
+    "ÉCRITURE": "Inscris un seul sujet sous l’un de ces mots, maintenant, plus tard ou à éclaircir.",
+    "MOUVEMENT": "Place mentalement deux sujets à distance l’un de l’autre d’un petit mouvement de la main.",
+    "OBSERVATION": "Regarde ce qui devient plus lisible lorsque tu sépares deux éléments.",
+    "SILENCE": "Nomme un sujet intérieurement puis laisse un silence avant le suivant."
+  }
+}

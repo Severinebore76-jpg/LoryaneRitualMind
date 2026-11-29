@@ -1,0 +1,719 @@
+{
+  "id": "C02",
+  "title": "Les sollicitations et mon espace",
+  "questions": [
+    {
+      "id": "C02-Q01",
+      "day": 1,
+      "text": "Quand vous pensez à votre journée, quelle impression intérieure apparaît d'abord ?",
+      "options": [
+        {
+          "id": "C02-Q01-A",
+          "label": "J'ai été bousculée par le rythme",
+          "type": "RESSENTI",
+          "orientation": "AGITATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Après un moment où le rythme t’a bousculée,"
+        },
+        {
+          "id": "C02-Q01-B",
+          "label": "J'ai du mal à reprendre mon souffle au sens figuré",
+          "type": "RESSENTI",
+          "orientation": "DIFFICULTÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Quand les demandes te laissent peu de répit,"
+        },
+        {
+          "id": "C02-Q01-C",
+          "label": "Je me sens disponible et calme",
+          "type": "RESSENTI",
+          "orientation": "APAISEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir d’un moment de calme disponible,"
+        },
+        {
+          "id": "C02-Q01-D",
+          "label": "Je garde une envie d'explorer",
+          "type": "RESSENTI",
+          "orientation": "ÉLAN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En revenant à ce qui éveille ta curiosité,"
+        }
+      ]
+    },
+    {
+      "id": "C02-Q02",
+      "day": 1,
+      "text": "Quelle frontière personnelle aimeriez-vous mieux respecter ?",
+      "options": [
+        {
+          "id": "C02-Q02-A",
+          "label": "Éviter les sollicitations continues",
+          "type": "INTENTION",
+          "orientation": "CALME",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CALME",
+          "practiceCue": "une sollicitation que tu voudrais interrompre."
+        },
+        {
+          "id": "C02-Q02-B",
+          "label": "Garder du temps de récupération",
+          "type": "INTENTION",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "un intervalle à garder pour récupérer."
+        },
+        {
+          "id": "C02-Q02-C",
+          "label": "Faire une seule chose à la fois",
+          "type": "INTENTION",
+          "orientation": "CLARTÉ",
+          "source": "RELECTURE_EDITORIALE_CIBLEE",
+          "family": "CLARTÉ",
+          "practiceCue": "une occupation à laquelle te consacrer seule."
+        },
+        {
+          "id": "C02-Q02-D",
+          "label": "M'autoriser à dire non sans culpabiliser",
+          "type": "INTENTION",
+          "orientation": "DOUCEUR",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "DOUCEUR",
+          "practiceCue": "une demande à laquelle tu aimerais pouvoir dire non."
+        }
+      ]
+    },
+    {
+      "id": "C02-Q03",
+      "day": 1,
+      "text": "Quel type de bulle personnelle vous correspond le mieux ?",
+      "options": [
+        {
+          "id": "C02-Q03-A",
+          "label": "Un espace où simplement observer",
+          "type": "PRÉFÉRENCE",
+          "orientation": "OBSERVATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "cherche du regard un détail qui évoque"
+        },
+        {
+          "id": "C02-Q03-B",
+          "label": "Un carnet sans attente de résultat",
+          "type": "PRÉFÉRENCE",
+          "orientation": "ÉCRITURE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "note dans un carnet"
+        },
+        {
+          "id": "C02-Q03-C",
+          "label": "Une marche intérieure en gestes doux",
+          "type": "PRÉFÉRENCE",
+          "orientation": "MOUVEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "esquisse un pas, réel ou imaginé, qui représente"
+        },
+        {
+          "id": "C02-Q03-D",
+          "label": "Quelques instructions apaisantes",
+          "type": "PRÉFÉRENCE",
+          "orientation": "AUDIO GUIDÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "laisse venir une image de"
+        }
+      ]
+    },
+    {
+      "id": "C02-Q04",
+      "day": 2,
+      "text": "Après les échanges de la journée, quel ressenti vous accompagne ?",
+      "options": [
+        {
+          "id": "C02-Q04-A",
+          "label": "Je reste intérieurement agitée",
+          "type": "RESSENTI",
+          "orientation": "AGITATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En repensant à un moment d’agitation,"
+        },
+        {
+          "id": "C02-Q04-B",
+          "label": "Je me sens vidée",
+          "type": "RESSENTI",
+          "orientation": "FATIGUE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En repensant au moment où ton entrain est retombé,"
+        },
+        {
+          "id": "C02-Q04-C",
+          "label": "J'apprécie les bons moments vécus",
+          "type": "RESSENTI",
+          "orientation": "SATISFACTION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir d’un instant qui t’a plu,"
+        },
+        {
+          "id": "C02-Q04-D",
+          "label": "J'ai besoin de retrouver mon centre",
+          "type": "BESOIN",
+          "orientation": "ANCRAGE",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "ANCRAGE",
+          "practiceCue": "En revenant au moment où tu as perdu le fil,"
+        }
+      ]
+    },
+    {
+      "id": "C02-Q05",
+      "day": 2,
+      "text": "Face à plusieurs demandes simultanées, que souhaitez-vous privilégier ?",
+      "options": [
+        {
+          "id": "C02-Q05-A",
+          "label": "Retrouver un rythme moins rapide",
+          "type": "INTENTION",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "choisis à quel moment ralentir le rythme."
+        },
+        {
+          "id": "C02-Q05-B",
+          "label": "Identifier la demande essentielle",
+          "type": "INTENTION",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "isole la demande qui mérite vraiment ton attention."
+        },
+        {
+          "id": "C02-Q05-C",
+          "label": "Protéger mon énergie disponible",
+          "type": "INTENTION",
+          "orientation": "ELAN",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "ELAN",
+          "practiceCue": "repère l’endroit où tu pourrais économiser ton énergie."
+        },
+        {
+          "id": "C02-Q05-D",
+          "label": "Faire le premier pas sur une tâche",
+          "type": "INTENTION",
+          "orientation": "PETIT_PAS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "PETIT_PAS",
+          "practiceCue": "imagine comment amorcer la tâche en un geste."
+        }
+      ]
+    },
+    {
+      "id": "C02-Q06",
+      "day": 2,
+      "text": "Qu'est-ce qui vous ferait sentir un peu plus libre aujourd'hui ?",
+      "options": [
+        {
+          "id": "C02-Q06-A",
+          "label": "Pouvoir souffler sans me justifier",
+          "type": "BESOIN",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "Laisse une pause commencer sans préparer d’explication."
+        },
+        {
+          "id": "C02-Q06-B",
+          "label": "Me concentrer sur une seule intention",
+          "type": "BESOIN",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "Garde une seule intention en tête."
+        },
+        {
+          "id": "C02-Q06-C",
+          "label": "Choisir une action qui m'appartient",
+          "type": "BESOIN",
+          "orientation": "PETIT_PAS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "PETIT_PAS",
+          "practiceCue": "Essaie un geste que tu as choisi toi-même."
+        },
+        {
+          "id": "C02-Q06-D",
+          "label": "Garder du temps pour une joie simple",
+          "type": "BESOIN",
+          "orientation": "SAVOURER",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "SAVOURER",
+          "practiceCue": "Fais une place à un plaisir ordinaire."
+        }
+      ]
+    },
+    {
+      "id": "C02-Q07",
+      "day": 3,
+      "text": "Comment réagit votre attention lorsque tout s'accélère aujourd'hui ?",
+      "options": [
+        {
+          "id": "C02-Q07-A",
+          "label": "Elle s'agite et saute d'une chose à l'autre",
+          "type": "RESSENTI",
+          "orientation": "DISPERSION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Entre deux pensées qui se suivent de près,"
+        },
+        {
+          "id": "C02-Q07-B",
+          "label": "Elle faiblit et réclame une pause",
+          "type": "RESSENTI",
+          "orientation": "FATIGUE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En prenant un temps de repos entre deux gestes,"
+        },
+        {
+          "id": "C02-Q07-C",
+          "label": "Elle revient facilement au présent",
+          "type": "RESSENTI",
+          "orientation": "APAISEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Depuis l’endroit où tu te sens déjà présente,"
+        },
+        {
+          "id": "C02-Q07-D",
+          "label": "Elle se mobilise avec enthousiasme",
+          "type": "RESSENTI",
+          "orientation": "ÉLAN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Avant de te lancer,"
+        }
+      ]
+    },
+    {
+      "id": "C02-Q08",
+      "day": 3,
+      "text": "Quel soutien pourrait réduire votre sensation de surcharge ?",
+      "options": [
+        {
+          "id": "C02-Q08-A",
+          "label": "Une invitation à être moins exigeante avec moi",
+          "type": "BESOIN",
+          "orientation": "DOUCEUR",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "DOUCEUR",
+          "practiceCue": "des mots que tu dirais à une amie dans cette situation."
+        },
+        {
+          "id": "C02-Q08-B",
+          "label": "Un exercice de présence ici et maintenant",
+          "type": "BESOIN",
+          "orientation": "ANCRAGE",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "ANCRAGE",
+          "practiceCue": "le point d’appui le plus facile à retrouver ici."
+        },
+        {
+          "id": "C02-Q08-C",
+          "label": "Une manière de trier mes idées",
+          "type": "BESOIN",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "ce que tu veux garder au premier plan."
+        },
+        {
+          "id": "C02-Q08-D",
+          "label": "Un pas concret plutôt qu'un grand plan",
+          "type": "BESOIN",
+          "orientation": "PETIT_PAS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "PETIT_PAS",
+          "practiceCue": "la prochaine étape à ta portée."
+        }
+      ]
+    },
+    {
+      "id": "C02-Q09",
+      "day": 3,
+      "text": "Pour vous recentrer après une journée remplie, quel support choisiriez-vous ?",
+      "options": [
+        {
+          "id": "C02-Q09-A",
+          "label": "Un temps de silence sans écran",
+          "type": "PRÉFÉRENCE",
+          "orientation": "SILENCE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "nomme en silence, l’écran écarté,",
+          "practiceFormat": "SILENCE"
+        },
+        {
+          "id": "C02-Q09-B",
+          "label": "Trois lignes pour déposer la journée",
+          "type": "PRÉFÉRENCE",
+          "orientation": "ÉCRITURE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "décris en trois lignes",
+          "practiceFormat": "ÉCRITURE"
+        },
+        {
+          "id": "C02-Q09-C",
+          "label": "Un étirement lent",
+          "type": "PRÉFÉRENCE",
+          "orientation": "MOUVEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "évoque, par un étirement léger ou imaginé,",
+          "practiceFormat": "MOUVEMENT"
+        },
+        {
+          "id": "C02-Q09-D",
+          "label": "Une courte méditation parlée",
+          "type": "PRÉFÉRENCE",
+          "orientation": "AUDIO GUIDÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "raconte-toi à voix intérieure",
+          "practiceFormat": "AUDIO GUIDÉ"
+        }
+      ]
+    },
+    {
+      "id": "C02-Q10",
+      "day": 4,
+      "text": "Dans vos moments libres aujourd'hui, quel besoin apparaît naturellement ?",
+      "options": [
+        {
+          "id": "C02-Q10-A",
+          "label": "Réduire le bruit intérieur",
+          "type": "BESOIN",
+          "orientation": "CALME",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CALME",
+          "practiceCue": "Pour laisser retomber le bruit intérieur,"
+        },
+        {
+          "id": "C02-Q10-B",
+          "label": "Faire une véritable coupure",
+          "type": "BESOIN",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "Pour marquer une coupure avec ce que tu faisais,"
+        },
+        {
+          "id": "C02-Q10-C",
+          "label": "Apprécier une chose simple",
+          "type": "BESOIN",
+          "orientation": "SAVOURER",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "SAVOURER",
+          "practiceCue": "Pour revenir à un plaisir simple,"
+        },
+        {
+          "id": "C02-Q10-D",
+          "label": "Revenir à une sensation stable",
+          "type": "BESOIN",
+          "orientation": "ANCRAGE",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "ANCRAGE",
+          "practiceCue": "Pour retrouver une sensation familière,"
+        }
+      ]
+    },
+    {
+      "id": "C02-Q11",
+      "day": 4,
+      "text": "Si votre programme restait très chargé, que choisiriez-vous ?",
+      "options": [
+        {
+          "id": "C02-Q11-A",
+          "label": "Une pause loin des messages",
+          "type": "INTENTION",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "mets les messages en attente."
+        },
+        {
+          "id": "C02-Q11-B",
+          "label": "Me parler avec davantage de compréhension",
+          "type": "INTENTION",
+          "orientation": "DOUCEUR",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "DOUCEUR",
+          "practiceCue": "adresse-toi une phrase compréhensive."
+        },
+        {
+          "id": "C02-Q11-C",
+          "label": "Noter une seule priorité",
+          "type": "INTENTION",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "retiens une seule priorité."
+        },
+        {
+          "id": "C02-Q11-D",
+          "label": "Commencer par une action de deux minutes",
+          "type": "INTENTION",
+          "orientation": "PETIT_PAS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "PETIT_PAS",
+          "practiceCue": "limite le premier essai à un geste tout simple."
+        }
+      ]
+    },
+    {
+      "id": "C02-Q12",
+      "day": 4,
+      "text": "Quelle durée de rituel vous semblerait réaliste même dans une semaine chargée ?",
+      "options": [
+        {
+          "id": "C02-Q12-A",
+          "label": "3 minutes faciles à trouver",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 3 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Fais un seul essai et retiens le premier détail remarqué."
+        },
+        {
+          "id": "C02-Q12-B",
+          "label": "5 minutes à préserver",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 5 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Essaie le geste, marque une pause et retrouve le détail qui t’est resté."
+        },
+        {
+          "id": "C02-Q12-C",
+          "label": "8 minutes pour déconnecter",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 8 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Reprends le geste en changeant un détail. Observe la différence entre les deux essais."
+        },
+        {
+          "id": "C02-Q12-D",
+          "label": "12 minutes pour approfondir",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 12 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Explore deux façons de faire. Reviens à celle qui te convient et prends le temps de la refaire."
+        }
+      ]
+    },
+    {
+      "id": "C02-Q13",
+      "day": 5,
+      "text": "Quelle trace de ces cinq jours ressentez-vous maintenant ?",
+      "options": [
+        {
+          "id": "C02-Q13-A",
+          "label": "Une tension encore présente",
+          "type": "RESSENTI",
+          "orientation": "AGITATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Quand l’agitation recommence à se faire sentir,"
+        },
+        {
+          "id": "C02-Q13-B",
+          "label": "Une fatigue à respecter",
+          "type": "RESSENTI",
+          "orientation": "FATIGUE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Juste avant de te remettre en route,"
+        },
+        {
+          "id": "C02-Q13-C",
+          "label": "Une satisfaction à accueillir",
+          "type": "RESSENTI",
+          "orientation": "SATISFACTION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Pendant que l’impression agréable est encore là,"
+        },
+        {
+          "id": "C02-Q13-D",
+          "label": "L'envie d'avancer en petites étapes",
+          "type": "INTENTION",
+          "orientation": "PETIT_PAS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "PETIT_PAS",
+          "practiceCue": "Au moment de passer à l’action,"
+        }
+      ]
+    },
+    {
+      "id": "C02-Q14",
+      "day": 5,
+      "text": "Que souhaitez-vous protéger en priorité après ce parcours ?",
+      "options": [
+        {
+          "id": "C02-Q14-A",
+          "label": "Mon calme intérieur",
+          "type": "INTENTION",
+          "orientation": "CALME",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CALME",
+          "practiceCue": "retrouve un endroit à l’écart du bruit."
+        },
+        {
+          "id": "C02-Q14-B",
+          "label": "Ma douceur envers moi-même",
+          "type": "INTENTION",
+          "orientation": "DOUCEUR",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "DOUCEUR",
+          "practiceCue": "reprends avec des mots plus doux la phrase que tu t’adresses."
+        },
+        {
+          "id": "C02-Q14-C",
+          "label": "Ma capacité à discerner l'important",
+          "type": "INTENTION",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "choisis ce qui mérite de rester de ce moment."
+        },
+        {
+          "id": "C02-Q14-D",
+          "label": "Mon espace personnel dans le présent",
+          "type": "INTENTION",
+          "orientation": "ANCRAGE",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "ANCRAGE",
+          "practiceCue": "porte ton attention sur un appui que tu sens ici."
+        }
+      ]
+    },
+    {
+      "id": "C02-Q15",
+      "day": 5,
+      "text": "Quelle direction doit prendre votre rituel personnalisé ?",
+      "options": [
+        {
+          "id": "C02-Q15-A",
+          "label": "Laisser la tension s'apaiser",
+          "type": "INTENTION",
+          "orientation": "CALME",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CALME",
+          "practiceCue": "Laisse retomber la tension avant de repartir."
+        },
+        {
+          "id": "C02-Q15-B",
+          "label": "Protéger mon besoin de repos",
+          "type": "INTENTION",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "Préserve un intervalle pour récupérer."
+        },
+        {
+          "id": "C02-Q15-C",
+          "label": "Faire un pas choisi par moi",
+          "type": "INTENTION",
+          "orientation": "PETIT_PAS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "PETIT_PAS",
+          "practiceCue": "Donne le premier mouvement à une action de ton choix."
+        },
+        {
+          "id": "C02-Q15-D",
+          "label": "Me reconnecter à l'instant présent",
+          "type": "INTENTION",
+          "orientation": "ANCRAGE",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "ANCRAGE",
+          "practiceCue": "Reprends contact avec un détail de l’endroit où tu es."
+        }
+      ]
+    }
+  ],
+  "rituals": [
+    {
+      "id": "C02-CALME",
+      "family": "CALME",
+      "practiceId": "CALME-V02",
+      "title": "Une sonnerie de moins",
+      "guide": "Imagine que le téléphone vibre. Avant de lui tendre la main, écoute un son déjà présent dans la pièce. Laisse-le aller jusqu’au bout."
+    },
+    {
+      "id": "C02-REPOS",
+      "family": "REPOS",
+      "practiceId": "REPOS-V03",
+      "title": "Le temps d’une tasse",
+      "guide": "À la prochaine gorgée, pose la tasse entre deux mouvements. Garde cet intervalle libre. Reprends-la au moment où tu en as de nouveau envie."
+    },
+    {
+      "id": "C02-ANCRAGE",
+      "family": "ANCRAGE",
+      "practiceId": "ANCRAGE-V04",
+      "title": "Le bord de mon espace",
+      "guide": "Du regard, suis le bord de la table ou du siège qui t’accueille. Reviens vers l’espace juste devant toi. Choisis ce que tu veux y laisser à portée de main."
+    },
+    {
+      "id": "C02-DOUCEUR",
+      "family": "DOUCEUR",
+      "practiceId": "DOUCEUR-V05",
+      "title": "Une réponse qui peut mûrir",
+      "guide": "Pense à une demande restée en suspens. Essaie à voix basse « Je prends le temps d’y penser ». Ajuste la phrase jusqu’à t’entendre parler comme d’habitude."
+    },
+    {
+      "id": "C02-CLARTÉ",
+      "family": "CLARTÉ",
+      "practiceId": "CLARTÉ-V01",
+      "title": "Une seule demande",
+      "guide": "Laisse revenir deux choses qui réclament ton attention. Laquelle a vraiment besoin d’une réponse de ta part ? Donne à l’autre un moment où tu pourras la retrouver."
+    },
+    {
+      "id": "C02-SAVOURER",
+      "family": "SAVOURER",
+      "practiceId": "SAVOURER-V02",
+      "title": "Ce qui méritait mon attention",
+      "guide": "Retrouve le détail qu’une interruption t’a fait quitter des yeux. Reviens vers lui comme on reprend une conversation. Qu’y découvres-tu au deuxième regard ?"
+    },
+    {
+      "id": "C02-ELAN",
+      "family": "ELAN",
+      "practiceId": "ELAN-V03",
+      "title": "Une place pour mon envie",
+      "guide": "Imagine quelques minutes entre deux sollicitations. Qu’aurais-tu envie d’y glisser ? Commence à goûter cette idée en choisissant sa toute première couleur, note ou image."
+    },
+    {
+      "id": "C02-PETIT_PAS",
+      "family": "PETIT_PAS",
+      "practiceId": "PETIT_PAS-V04",
+      "title": "Une petite porte fermée",
+      "guide": "Choisis une seule interruption que tu peux écarter maintenant. Éloigne sa source, même de quelques centimètres. Profite de la place ainsi dégagée pour reprendre ton fil."
+    }
+  ],
+  "formats": {
+    "ÉCRITURE": "Note une sollicitation qui peut attendre et l’heure à laquelle tu aimerais la retrouver.",
+    "MOUVEMENT": "Déplace doucement ta main d’un objet qui t’appelle vers une surface libre.",
+    "OBSERVATION": "Regarde le bord de ton champ de vision et choisis ce que tu veux garder au centre.",
+    "SILENCE": "Entre deux bruits, écoute le fond sonore qui t’appartient encore."
+  }
+}

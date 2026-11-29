@@ -17,6 +17,8 @@ import {
   isDailyReminderEnabled,
   setDailyReminderEnabled,
 } from "../services/dailyReminder";
+import { currentOwner, eraseJourney } from "../services/personalized/storage";
+import { syncCycleReminder } from "../services/personalized/reminder";
 import type { AuthenticatedUser } from "../types/auth";
 
 type Props = NativeStackScreenProps<ProfileStackParamList, "ProfilMain">;
@@ -197,6 +199,13 @@ export default function ProfileScreen({ navigation }: Props) {
           <ThemedText style={styles.cardTitle}>Informations légales</ThemedText>
           <SecondaryButton label="Mentions légales & RGPD" onPress={() => navigation.navigate("Legal")} />
           <SecondaryButton label="Politique de confidentialité" onPress={() => navigation.navigate("Confidentiality")} />
+          <SecondaryButton label="Effacer mes données de rituels personnalisés" onPress={() => {
+            Alert.alert("Effacer mes cycles et mes rituels sur cet appareil ?", undefined, [
+              {text:"Annuler",style:"cancel"}, {text:"Effacer",style:"destructive",onPress:async()=>{
+                try { await eraseJourney(await currentOwner()); await syncCycleReminder(); Alert.alert("Données locales effacées."); }
+                catch { Alert.alert("Impossible de terminer la suppression. Réessaie depuis ton profil."); }
+              }}]);
+          }}/>
           <SecondaryButton label="Données personnelles" onPress={() => navigation.navigate("DataPolicy")} />
           <SecondaryButton label="Conditions d’utilisation (CGU)" onPress={() => navigation.navigate("CGU")} />
           <SecondaryButton label="Conditions de vente (CGV)" onPress={() => navigation.navigate("CGV")} />

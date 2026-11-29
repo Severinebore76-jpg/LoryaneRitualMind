@@ -1,0 +1,719 @@
+{
+  "id": "C64",
+  "title": "Respecter ses limites du jour",
+  "questions": [
+    {
+      "id": "C64-Q01",
+      "day": 1,
+      "text": "En pensant aux limites de mes ressources aujourd'hui aujourd'hui, quelle impression vous vient en premier ?",
+      "options": [
+        {
+          "id": "C64-Q01-A",
+          "label": "Une sensation d'espace quand je pense aux limites de mes ressources aujourd'hui",
+          "type": "RESSENTI",
+          "orientation": "SATISFACTION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En retrouvant un moment où tu avais de la place pour toi,"
+        },
+        {
+          "id": "C64-Q01-B",
+          "label": "De l'hésitation face à la pression de dépasser mes capacités",
+          "type": "RESSENTI",
+          "orientation": "HÉSITATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir d’un instant où tu hésitais,"
+        },
+        {
+          "id": "C64-Q01-C",
+          "label": "Un intérêt tranquille pour un choix compatible avec mon énergie",
+          "type": "RESSENTI",
+          "orientation": "APAISEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En revenant à ce qui t’a intéressée,"
+        },
+        {
+          "id": "C64-Q01-D",
+          "label": "Aucune impression très nette aujourd'hui",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir de ce que tu peux observer ici,"
+        }
+      ]
+    },
+    {
+      "id": "C64-Q02",
+      "day": 1,
+      "text": "De quoi auriez-vous envie pour aborder plus sereinement les limites de mes ressources aujourd'hui ?",
+      "options": [
+        {
+          "id": "C64-Q02-A",
+          "label": "M'accorder de ne rien ajouter à mes obligations liées aux limites de mes ressources aujourd'hui",
+          "type": "BESOIN",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "une obligation qui peut attendre."
+        },
+        {
+          "id": "C64-Q02-B",
+          "label": "Distinguer une seule priorité dans les limites de mes ressources aujourd'hui",
+          "type": "BESOIN",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "la seule priorité à laquelle tu tiens."
+        },
+        {
+          "id": "C64-Q02-C",
+          "label": "Choisir une seule petite étape à propos des limites de mes ressources aujourd'hui",
+          "type": "BESOIN",
+          "orientation": "PETIT_PAS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "PETIT_PAS",
+          "practiceCue": "la prochaine petite étape à ta portée."
+        },
+        {
+          "id": "C64-Q02-D",
+          "label": "Retrouver un repère concret autour des limites de mes ressources aujourd'hui",
+          "type": "BESOIN",
+          "orientation": "ANCRAGE",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "ANCRAGE",
+          "practiceCue": "un repère concret, tout près de toi."
+        }
+      ]
+    },
+    {
+      "id": "C64-Q03",
+      "day": 1,
+      "text": "Quelle forme de pause vous conviendrait pour explorer les limites de mes ressources aujourd'hui ?",
+      "options": [
+        {
+          "id": "C64-Q03-A",
+          "label": "Rester en silence un instant en pensant aux limites de mes ressources aujourd'hui",
+          "type": "PRÉFÉRENCE",
+          "orientation": "SILENCE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "nomme intérieurement"
+        },
+        {
+          "id": "C64-Q03-B",
+          "label": "Écrire quelques mots sur les limites de mes ressources aujourd'hui",
+          "type": "PRÉFÉRENCE",
+          "orientation": "ÉCRITURE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "trace sur le papier quelques mots qui évoquent"
+        },
+        {
+          "id": "C64-Q03-C",
+          "label": "Faire un mouvement doux autour du geste « adapter une attente à mon état déclaré », si cela me convient",
+          "type": "PRÉFÉRENCE",
+          "orientation": "MOUVEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "esquisse un mouvement, réel ou imaginé, qui représente"
+        },
+        {
+          "id": "C64-Q03-D",
+          "label": "Observer un détail lié à un choix compatible avec mon énergie, sans consigne physique",
+          "type": "PRÉFÉRENCE",
+          "orientation": "OBSERVATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "cherche du regard un détail qui évoque"
+        }
+      ]
+    },
+    {
+      "id": "C64-Q04",
+      "day": 2,
+      "text": "À quel moment de la journée remarquez-vous le plus la pression de dépasser mes capacités ?",
+      "options": [
+        {
+          "id": "C64-Q04-A",
+          "label": "Au début de ma journée",
+          "type": "CONTEXTE",
+          "orientation": "DÉBUT DE JOURNÉE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En revenant au début de ta journée,"
+        },
+        {
+          "id": "C64-Q04-B",
+          "label": "Lorsque je remarque la pression de dépasser mes capacités",
+          "type": "CONTEXTE",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "En repensant au moment où la difficulté se manifeste,"
+        },
+        {
+          "id": "C64-Q04-C",
+          "label": "Lors d'un changement d'activité",
+          "type": "CONTEXTE",
+          "orientation": "TRANSITION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Au passage entre deux activités,"
+        },
+        {
+          "id": "C64-Q04-D",
+          "label": "À aucun moment précis que je puisse nommer",
+          "type": "CONTEXTE",
+          "orientation": "ABSENCE DE REPÈRE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En partant de ce qui se passe ici,"
+        }
+      ]
+    },
+    {
+      "id": "C64-Q05",
+      "day": 2,
+      "text": "Quel contexte influence le plus votre rapport aux limites de mes ressources aujourd'hui aujourd'hui ?",
+      "options": [
+        {
+          "id": "C64-Q05-A",
+          "label": "Les contraintes du jour laissent peu d'espace aux limites de mes ressources aujourd'hui",
+          "type": "CONTEXTE",
+          "orientation": "CONTRAINTES",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "cherche où desserrer une contrainte."
+        },
+        {
+          "id": "C64-Q05-B",
+          "label": "Je peux trouver un petit moment pour un choix compatible avec mon énergie",
+          "type": "CONTEXTE",
+          "orientation": "MOMENT DISPONIBLE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "délimite un petit moment déjà disponible."
+        },
+        {
+          "id": "C64-Q05-C",
+          "label": "Les échanges avec mon entourage influencent les limites de mes ressources aujourd'hui",
+          "type": "CONTEXTE",
+          "orientation": "RELATIONS",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "reprends un échange qui a influencé ta journée."
+        },
+        {
+          "id": "C64-Q05-D",
+          "label": "Je ne repère pas de circonstance particulière aujourd'hui",
+          "type": "CONTEXTE",
+          "orientation": "ABSENCE DE REPÈRE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "choisis librement une scène ordinaire."
+        }
+      ]
+    },
+    {
+      "id": "C64-Q06",
+      "day": 2,
+      "text": "Face à la pression de dépasser mes capacités, que souhaiteriez-vous vous offrir, sans obligation ?",
+      "options": [
+        {
+          "id": "C64-Q06-A",
+          "label": "Me parler avec davantage de douceur face à la pression de dépasser mes capacités",
+          "type": "INTENTION",
+          "orientation": "DOUCEUR",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "DOUCEUR",
+          "practiceCue": "Essaie des mots plus doux à ton égard."
+        },
+        {
+          "id": "C64-Q06-B",
+          "label": "Donner une direction choisie au geste « adapter une attente à mon état déclaré »",
+          "type": "INTENTION",
+          "orientation": "CLARTÉ",
+          "source": "REGLE_LEXICALE_PROPOSEE",
+          "family": "CLARTÉ",
+          "practiceCue": "Choisis un cap pour la suite du geste."
+        },
+        {
+          "id": "C64-Q06-C",
+          "label": "Prendre le temps d'apprécier un choix compatible avec mon énergie",
+          "type": "INTENTION",
+          "orientation": "SAVOURER",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "SAVOURER",
+          "practiceCue": "Attarde-toi sur un détail qui te plaît."
+        },
+        {
+          "id": "C64-Q06-D",
+          "label": "Choisir une pause tranquille malgré la pression de dépasser mes capacités",
+          "type": "INTENTION",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "Mets une demande en attente le temps d’une pause."
+        }
+      ]
+    },
+    {
+      "id": "C64-Q07",
+      "day": 3,
+      "text": "Quel détail concret avez-vous remarqué en observant les limites de mes ressources aujourd'hui ?",
+      "options": [
+        {
+          "id": "C64-Q07-A",
+          "label": "Un élément agréable lié à un choix compatible avec mon énergie",
+          "type": "RESSENTI",
+          "orientation": "SATISFACTION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En revenant au détail qui t’a plu,"
+        },
+        {
+          "id": "C64-Q07-B",
+          "label": "Une difficulté concrète autour de la pression de dépasser mes capacités",
+          "type": "RESSENTI",
+          "orientation": "DIFFICULTÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À l’endroit précis où tu as rencontré une difficulté,"
+        },
+        {
+          "id": "C64-Q07-C",
+          "label": "Une possibilité simple de adapter une attente à mon état déclaré",
+          "type": "RESSENTI",
+          "orientation": "ÉLAN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir d’une possibilité que tu as entrevue,"
+        },
+        {
+          "id": "C64-Q07-D",
+          "label": "Je n'ai pas repéré de détail particulier",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En découvrant ce qui se présente maintenant,"
+        }
+      ]
+    },
+    {
+      "id": "C64-Q08",
+      "day": 3,
+      "text": "Si vous pouviez ajuster un détail lié à la pression de dépasser mes capacités, que souhaiteriez-vous favoriser ?",
+      "options": [
+        {
+          "id": "C64-Q08-A",
+          "label": "Faire de la place à une idée plus claire à propos de la pression de dépasser mes capacités",
+          "type": "INTENTION",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "l’idée que tu voudrais éclaircir."
+        },
+        {
+          "id": "C64-Q08-B",
+          "label": "Essayer une petite action en lien avec « adapter une attente à mon état déclaré »",
+          "type": "INTENTION",
+          "orientation": "PETIT_PAS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "PETIT_PAS",
+          "practiceCue": "une action minuscule à essayer."
+        },
+        {
+          "id": "C64-Q08-C",
+          "label": "Revenir à un point d'appui face à la pression de dépasser mes capacités",
+          "type": "INTENTION",
+          "orientation": "ANCRAGE",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "ANCRAGE",
+          "practiceCue": "un point d’appui facile à retrouver."
+        },
+        {
+          "id": "C64-Q08-D",
+          "label": "Préserver une vraie pause lorsque je pense à la pression de dépasser mes capacités",
+          "type": "INTENTION",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "un temps à garder libre."
+        }
+      ]
+    },
+    {
+      "id": "C64-Q09",
+      "day": 3,
+      "text": "Pour mettre à l’essai le geste « adapter une attente à mon état déclaré », quelle façon de pratiquer choisiriez-vous ?",
+      "options": [
+        {
+          "id": "C64-Q09-A",
+          "label": "Rester en silence un instant en pensant aux limites de mes ressources aujourd'hui",
+          "type": "PRÉFÉRENCE",
+          "orientation": "SILENCE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "nomme en silence",
+          "practiceFormat": "SILENCE"
+        },
+        {
+          "id": "C64-Q09-B",
+          "label": "Écrire quelques mots sur les limites de mes ressources aujourd'hui",
+          "type": "PRÉFÉRENCE",
+          "orientation": "ÉCRITURE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "décris en quelques mots sur une feuille",
+          "practiceFormat": "ÉCRITURE"
+        },
+        {
+          "id": "C64-Q09-C",
+          "label": "Faire un mouvement doux autour du geste « adapter une attente à mon état déclaré », si cela me convient",
+          "type": "PRÉFÉRENCE",
+          "orientation": "MOUVEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "évoque par un geste très simple, même imaginé,",
+          "practiceFormat": "MOUVEMENT"
+        },
+        {
+          "id": "C64-Q09-D",
+          "label": "Observer un détail lié à un choix compatible avec mon énergie, sans consigne physique",
+          "type": "PRÉFÉRENCE",
+          "orientation": "OBSERVATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "cherche dans ce qui t’entoure un signe qui évoque",
+          "practiceFormat": "OBSERVATION"
+        }
+      ]
+    },
+    {
+      "id": "C64-Q10",
+      "day": 4,
+      "text": "Depuis le début de ce cycle, quel constat faites-vous sur les limites de mes ressources aujourd'hui, même sans changement ?",
+      "options": [
+        {
+          "id": "C64-Q10-A",
+          "label": "J'ai remarqué une nuance nouvelle autour des limites de mes ressources aujourd'hui",
+          "type": "RESSENTI",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "Pour explorer la nuance que tu as aperçue,"
+        },
+        {
+          "id": "C64-Q10-B",
+          "label": "Mon rapport à la pression de dépasser mes capacités me paraît semblable",
+          "type": "RESSENTI",
+          "orientation": "HÉSITATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Pour revoir un détail qui te semble familier,"
+        },
+        {
+          "id": "C64-Q10-C",
+          "label": "J'ai surtout prêté attention à un choix compatible avec mon énergie",
+          "type": "RESSENTI",
+          "orientation": "ÉLAN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Pour revenir à ce qui a retenu ton attention,"
+        },
+        {
+          "id": "C64-Q10-D",
+          "label": "Je ne distingue aucun changement particulier",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Pour découvrir ce que cet instant peut t’apporter,"
+        }
+      ]
+    },
+    {
+      "id": "C64-Q11",
+      "day": 4,
+      "text": "Quel cadre rendrait le geste « adapter une attente à mon état déclaré » plus facile à envisager librement ?",
+      "options": [
+        {
+          "id": "C64-Q11-A",
+          "label": "Un lieu familier me permettrait de adapter une attente à mon état déclaré",
+          "type": "PRÉFÉRENCE",
+          "orientation": "CADRE FAMILIER",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "choisis un repère dans un lieu familier."
+        },
+        {
+          "id": "C64-Q11-B",
+          "label": "Un moment seul me conviendrait pour explorer les limites de mes ressources aujourd'hui",
+          "type": "PRÉFÉRENCE",
+          "orientation": "SOLITUDE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "garde ce moment pour toi seule."
+        },
+        {
+          "id": "C64-Q11-C",
+          "label": "Une activité partagée pourrait accompagner un choix compatible avec mon énergie",
+          "type": "PRÉFÉRENCE",
+          "orientation": "PARTAGE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "imagine comment partager ce geste avec quelqu’un."
+        },
+        {
+          "id": "C64-Q11-D",
+          "label": "Je ne sais pas encore quel cadre choisir pour les limites de mes ressources aujourd'hui",
+          "type": "PRÉFÉRENCE",
+          "orientation": "INDÉCISE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "essaie depuis l’endroit où tu te trouves."
+        }
+      ]
+    },
+    {
+      "id": "C64-Q12",
+      "day": 4,
+      "text": "Quelle durée vous conviendrait pour une parenthèse autour des limites de mes ressources aujourd'hui ?",
+      "options": [
+        {
+          "id": "C64-Q12-A",
+          "label": "3 minutes pour un moment choisi autour des limites de mes ressources aujourd'hui",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 3 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Fais un seul essai et retiens le premier détail remarqué."
+        },
+        {
+          "id": "C64-Q12-B",
+          "label": "5 minutes pour un moment choisi autour des limites de mes ressources aujourd'hui",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 5 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Essaie le geste, marque une pause et retrouve le détail qui t’est resté."
+        },
+        {
+          "id": "C64-Q12-C",
+          "label": "8 minutes pour un moment choisi autour des limites de mes ressources aujourd'hui",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 8 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Reprends le geste en changeant un détail. Observe la différence entre les deux essais."
+        },
+        {
+          "id": "C64-Q12-D",
+          "label": "12 minutes pour un moment choisi autour des limites de mes ressources aujourd'hui",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 12 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Explore deux façons de faire. Reviens à celle qui te convient et prends le temps de la refaire."
+        }
+      ]
+    },
+    {
+      "id": "C64-Q13",
+      "day": 5,
+      "text": "À l'issue de ces cinq jours, comment décririez-vous votre rapport aux limites de mes ressources aujourd'hui ?",
+      "options": [
+        {
+          "id": "C64-Q13-A",
+          "label": "J'observe plus facilement quelques détails des limites de mes ressources aujourd'hui",
+          "type": "RESSENTI",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "À partir d’un détail que tu repères plus facilement,"
+        },
+        {
+          "id": "C64-Q13-B",
+          "label": "Je garde une hésitation concernant la pression de dépasser mes capacités",
+          "type": "RESSENTI",
+          "orientation": "HÉSITATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En laissant ouverte la question qui te fait hésiter,"
+        },
+        {
+          "id": "C64-Q13-C",
+          "label": "J'ai envie de préserver un choix compatible avec mon énergie",
+          "type": "RESSENTI",
+          "orientation": "ÉLAN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En retrouvant ce que tu voudrais préserver,"
+        },
+        {
+          "id": "C64-Q13-D",
+          "label": "Je ne souhaite pas tirer de conclusion pour l'instant",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Avant de quitter cet instant tel qu’il est,"
+        }
+      ]
+    },
+    {
+      "id": "C64-Q14",
+      "day": 5,
+      "text": "Pour prolonger votre réflexion sur les limites de mes ressources aujourd'hui, quel besoin souhaitez-vous faire passer en premier ?",
+      "options": [
+        {
+          "id": "C64-Q14-A",
+          "label": "Choisir une seule petite étape à propos des limites de mes ressources aujourd'hui",
+          "type": "BESOIN",
+          "orientation": "PETIT_PAS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "PETIT_PAS",
+          "practiceCue": "essaie seulement la première étape."
+        },
+        {
+          "id": "C64-Q14-B",
+          "label": "Retrouver un repère concret autour des limites de mes ressources aujourd'hui",
+          "type": "BESOIN",
+          "orientation": "ANCRAGE",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "ANCRAGE",
+          "practiceCue": "reviens à un élément familier autour de toi."
+        },
+        {
+          "id": "C64-Q14-C",
+          "label": "M'accorder de ne rien ajouter à mes obligations liées aux limites de mes ressources aujourd'hui",
+          "type": "BESOIN",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "mets de côté une chose que tu allais ajouter."
+        },
+        {
+          "id": "C64-Q14-D",
+          "label": "Distinguer une seule priorité dans les limites de mes ressources aujourd'hui",
+          "type": "BESOIN",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "retiens une chose à laquelle consacrer ton attention."
+        }
+      ]
+    },
+    {
+      "id": "C64-Q15",
+      "day": 5,
+      "text": "Quelle intention librement choisie voudriez-vous retenir à propos des limites de mes ressources aujourd'hui ?",
+      "options": [
+        {
+          "id": "C64-Q15-A",
+          "label": "J’aimerais choisir une seule petite étape à propos des limites de mes ressources aujourd'hui",
+          "type": "INTENTION",
+          "orientation": "PETIT_PAS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "PETIT_PAS",
+          "practiceCue": "Imagine le moment précis où tu reprendras ce geste."
+        },
+        {
+          "id": "C64-Q15-B",
+          "label": "J’aimerais retrouver un repère concret autour des limites de mes ressources aujourd'hui",
+          "type": "INTENTION",
+          "orientation": "ANCRAGE",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "ANCRAGE",
+          "practiceCue": "Repère où tu pourras retrouver cet appui."
+        },
+        {
+          "id": "C64-Q15-C",
+          "label": "J’aimerais m'accorder de ne rien ajouter à mes obligations liées aux limites de mes ressources aujourd'hui",
+          "type": "INTENTION",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "Repère ce qui peut encore attendre à la fin de la pause."
+        },
+        {
+          "id": "C64-Q15-D",
+          "label": "J’aimerais distinguer une seule priorité dans les limites de mes ressources aujourd'hui",
+          "type": "INTENTION",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "Donne un nom à ce qui passe en premier."
+        }
+      ]
+    }
+  ],
+  "rituals": [
+    {
+      "id": "C64-DOUCEUR",
+      "family": "DOUCEUR",
+      "practiceId": "DOUCEUR-V04",
+      "title": "Aujourd’hui, jusque-là",
+      "guide": "Pense à un moment récent où tu aurais aimé t’arrêter un peu plus tôt. Retrouve ce seuil avec douceur. Comment aimerais-tu te donner le signal aujourd’hui ?"
+    },
+    {
+      "id": "C64-REPOS",
+      "family": "REPOS",
+      "practiceId": "REPOS-V05",
+      "title": "Le repos au bon moment",
+      "guide": "Revois une activité de ta journée et choisis-y l’endroit où un arrêt te ferait du bien. Imagine y poser ce que tu portes et prendre tout ton temps."
+    },
+    {
+      "id": "C64-CALME",
+      "family": "CALME",
+      "practiceId": "CALME-V01",
+      "title": "Les secondes avant le oui",
+      "guide": "Face à une demande, écoute d’abord les secondes qui précèdent ta réponse. Essaie d’y placer la question « Est-ce que j’en ai la place aujourd’hui ? »."
+    },
+    {
+      "id": "C64-CONFIANCE",
+      "family": "CONFIANCE",
+      "practiceId": "CONFIANCE-V02",
+      "title": "S’entendre dire assez",
+      "guide": "Prononce tout bas une phrase qui signifie pour toi « assez pour aujourd’hui ». Ajuste son ton pour qu’elle soit à la fois douce et claire à tes oreilles."
+    },
+    {
+      "id": "C64-ANCRAGE",
+      "family": "ANCRAGE",
+      "practiceId": "ANCRAGE-V03",
+      "title": "Sentir où je m’arrête",
+      "guide": "Fais glisser la main sur une petite distance confortable, ou imagine son trajet. Choisis toi-même le point d’arrêt. Observe ce que cela fait de fixer cette limite."
+    },
+    {
+      "id": "C64-SAVOURER",
+      "family": "SAVOURER",
+      "practiceId": "SAVOURER-V04",
+      "title": "Ce qui reste disponible",
+      "guide": "Rappelle-toi une occasion où tu as respecté ta limite. Quel plaisir a été possible un peu plus tard grâce à ce choix ? Reviens à cet instant préservé."
+    },
+    {
+      "id": "C64-CLARTÉ",
+      "family": "CLARTÉ",
+      "practiceId": "CLARTÉ-V05",
+      "title": "Ma limite concrète",
+      "guide": "Remplace mentalement un vague « je verrai » par une mesure compréhensible pour toi, une heure, une tâche ou un trajet. Laquelle décrit le mieux ta limite du jour ?"
+    },
+    {
+      "id": "C64-PETIT_PAS",
+      "family": "PETIT_PAS",
+      "practiceId": "PETIT_PAS-V03",
+      "title": "Une limite dans le prochain geste",
+      "guide": "Choisis une seule chose à réduire aujourd’hui. Décide comment tu sauras, concrètement, que tu en as fait assez. Représente-toi ce point d’arrivée."
+    }
+  ],
+  "formats": {
+    "ÉCRITURE": "Écris les mots dont tu aurais besoin pour indiquer ta limite du jour.",
+    "MOUVEMENT": "Choisis l’amplitude d’un mouvement et arrête-le au point que tu as décidé.",
+    "OBSERVATION": "Figure-toi le signe qui te fera reconnaître le moment de t’arrêter.",
+    "SILENCE": "Écoute ta réponse à une demande en te laissant quelques secondes pour la choisir."
+  }
+}

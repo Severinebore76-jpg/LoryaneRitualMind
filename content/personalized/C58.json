@@ -1,0 +1,712 @@
+{
+  "id": "C58",
+  "title": "Une présence plus attentive à ses gestes",
+  "questions": [
+    {
+      "id": "C58-Q01",
+      "day": 1,
+      "text": "Quand vous pensez à vos gestes quotidiens, comment décririez-vous cet instant ?",
+      "options": [
+        {
+          "id": "C58-Q01-A",
+          "label": "Une sensation d'espace quand je pense à mes gestes quotidiens",
+          "type": "RESSENTI",
+          "orientation": "SATISFACTION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En retrouvant un moment où tu avais de la place pour toi,"
+        },
+        {
+          "id": "C58-Q01-B",
+          "label": "De l'hésitation face aux actions réalisées en pilote automatique",
+          "type": "RESSENTI",
+          "orientation": "HÉSITATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir d’un instant où tu hésitais,"
+        },
+        {
+          "id": "C58-Q01-C",
+          "label": "Un intérêt tranquille pour une sensation dans une activité simple",
+          "type": "RESSENTI",
+          "orientation": "APAISEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En revenant à ce qui t’a intéressée,"
+        },
+        {
+          "id": "C58-Q01-D",
+          "label": "Aucune impression très nette aujourd'hui",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir de ce que tu peux observer ici,"
+        }
+      ]
+    },
+    {
+      "id": "C58-Q02",
+      "day": 1,
+      "text": "Quel besoin choisissez-vous d'écouter aujourd'hui à propos de vos gestes quotidiens ?",
+      "options": [
+        {
+          "id": "C58-Q02-A",
+          "label": "Revenir à un point d'appui face aux actions réalisées en pilote automatique",
+          "type": "BESOIN",
+          "orientation": "ANCRAGE",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "ANCRAGE",
+          "practiceCue": "un point d’appui facile à retrouver."
+        },
+        {
+          "id": "C58-Q02-B",
+          "label": "Préserver une vraie pause lorsque je pense aux actions réalisées en pilote automatique",
+          "type": "BESOIN",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "un temps à garder libre."
+        },
+        {
+          "id": "C58-Q02-C",
+          "label": "Faire de la place à une idée plus claire à propos des actions réalisées en pilote automatique",
+          "type": "BESOIN",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "l’idée que tu voudrais éclaircir."
+        },
+        {
+          "id": "C58-Q02-D",
+          "label": "Essayer une petite action en lien avec « ralentir un geste ordinaire »",
+          "type": "BESOIN",
+          "orientation": "PETIT_PAS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "PETIT_PAS",
+          "practiceCue": "une action minuscule à essayer."
+        }
+      ]
+    },
+    {
+      "id": "C58-Q03",
+      "day": 1,
+      "text": "Quel format vous donnerait envie d'approcher vos gestes quotidiens sans contrainte ?",
+      "options": [
+        {
+          "id": "C58-Q03-A",
+          "label": "Rester en silence un instant en pensant à mes gestes quotidiens",
+          "type": "PRÉFÉRENCE",
+          "orientation": "SILENCE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "nomme intérieurement"
+        },
+        {
+          "id": "C58-Q03-B",
+          "label": "Écrire quelques mots sur mes gestes quotidiens",
+          "type": "PRÉFÉRENCE",
+          "orientation": "ÉCRITURE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "trace sur le papier quelques mots qui évoquent"
+        },
+        {
+          "id": "C58-Q03-C",
+          "label": "Faire un mouvement doux autour du geste « ralentir un geste ordinaire », si cela me convient",
+          "type": "PRÉFÉRENCE",
+          "orientation": "MOUVEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "esquisse un mouvement, réel ou imaginé, qui représente"
+        },
+        {
+          "id": "C58-Q03-D",
+          "label": "Observer un détail lié à une sensation dans une activité simple, sans consigne physique",
+          "type": "PRÉFÉRENCE",
+          "orientation": "OBSERVATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "cherche du regard un détail qui évoque"
+        }
+      ]
+    },
+    {
+      "id": "C58-Q04",
+      "day": 2,
+      "text": "À quel passage de votre quotidien prêtez-vous davantage attention en pensant à vos gestes quotidiens ?",
+      "options": [
+        {
+          "id": "C58-Q04-A",
+          "label": "Au début de ma journée",
+          "type": "CONTEXTE",
+          "orientation": "DÉBUT DE JOURNÉE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En revenant au début de ta journée,"
+        },
+        {
+          "id": "C58-Q04-B",
+          "label": "Lorsque je remarque les actions réalisées en pilote automatique",
+          "type": "CONTEXTE",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "En repensant au moment où la difficulté se manifeste,"
+        },
+        {
+          "id": "C58-Q04-C",
+          "label": "Lors d'un changement d'activité",
+          "type": "CONTEXTE",
+          "orientation": "TRANSITION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Au passage entre deux activités,"
+        },
+        {
+          "id": "C58-Q04-D",
+          "label": "À aucun moment précis que je puisse nommer",
+          "type": "CONTEXTE",
+          "orientation": "ABSENCE DE REPÈRE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En partant de ce qui se passe ici,"
+        }
+      ]
+    },
+    {
+      "id": "C58-Q05",
+      "day": 2,
+      "text": "Dans quelles circonstances remarquez-vous davantage les actions réalisées en pilote automatique ?",
+      "options": [
+        {
+          "id": "C58-Q05-A",
+          "label": "Les contraintes du jour laissent peu d'espace à mes gestes quotidiens",
+          "type": "CONTEXTE",
+          "orientation": "CONTRAINTES",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "cherche où desserrer une contrainte."
+        },
+        {
+          "id": "C58-Q05-B",
+          "label": "Je peux trouver un petit moment pour une sensation dans une activité simple",
+          "type": "CONTEXTE",
+          "orientation": "MOMENT DISPONIBLE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "délimite un petit moment déjà disponible."
+        },
+        {
+          "id": "C58-Q05-C",
+          "label": "Les échanges avec mon entourage influencent mes gestes quotidiens",
+          "type": "CONTEXTE",
+          "orientation": "RELATIONS",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "reprends un échange qui a influencé ta journée."
+        },
+        {
+          "id": "C58-Q05-D",
+          "label": "Je ne repère pas de circonstance particulière aujourd'hui",
+          "type": "CONTEXTE",
+          "orientation": "ABSENCE DE REPÈRE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "choisis librement une scène ordinaire."
+        }
+      ]
+    },
+    {
+      "id": "C58-Q06",
+      "day": 2,
+      "text": "Pour traverser plus librement les actions réalisées en pilote automatique, quel besoin exprimez-vous ?",
+      "options": [
+        {
+          "id": "C58-Q06-A",
+          "label": "Me donner un moment sans sollicitations autour de mes gestes quotidiens",
+          "type": "BESOIN",
+          "orientation": "CALME",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CALME",
+          "practiceCue": "Laisse une sollicitation attendre."
+        },
+        {
+          "id": "C58-Q06-B",
+          "label": "Accueillir mes limites avec bienveillance autour de mes gestes quotidiens",
+          "type": "BESOIN",
+          "orientation": "DOUCEUR",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "DOUCEUR",
+          "practiceCue": "Allège la partie qui te coûte trop aujourd’hui."
+        },
+        {
+          "id": "C58-Q06-C",
+          "label": "Explorer librement une envie en lien avec une sensation dans une activité simple",
+          "type": "BESOIN",
+          "orientation": "ANCRAGE",
+          "source": "REGLE_LEXICALE_PROPOSEE",
+          "family": "ANCRAGE",
+          "practiceCue": "Suis un instant ce qui attise ta curiosité."
+        },
+        {
+          "id": "C58-Q06-D",
+          "label": "Prolonger doucement le plaisir de une sensation dans une activité simple",
+          "type": "BESOIN",
+          "orientation": "SAVOURER",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "SAVOURER",
+          "practiceCue": "Laisse se prolonger la partie la plus agréable."
+        }
+      ]
+    },
+    {
+      "id": "C58-Q07",
+      "day": 3,
+      "text": "Que constatez-vous lorsque vous prenez un instant pour considérer une sensation dans une activité simple ?",
+      "options": [
+        {
+          "id": "C58-Q07-A",
+          "label": "Un élément agréable lié à une sensation dans une activité simple",
+          "type": "RESSENTI",
+          "orientation": "SATISFACTION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En revenant au détail qui t’a plu,"
+        },
+        {
+          "id": "C58-Q07-B",
+          "label": "Une difficulté concrète autour des actions réalisées en pilote automatique",
+          "type": "RESSENTI",
+          "orientation": "DIFFICULTÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À l’endroit précis où tu as rencontré une difficulté,"
+        },
+        {
+          "id": "C58-Q07-C",
+          "label": "Une possibilité simple de ralentir un geste ordinaire",
+          "type": "RESSENTI",
+          "orientation": "ÉLAN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir d’une possibilité que tu as entrevue,"
+        },
+        {
+          "id": "C58-Q07-D",
+          "label": "Je n'ai pas repéré de détail particulier",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En découvrant ce qui se présente maintenant,"
+        }
+      ]
+    },
+    {
+      "id": "C58-Q08",
+      "day": 3,
+      "text": "Quel besoin mérite votre attention lorsque vous envisagez le geste « ralentir un geste ordinaire » ?",
+      "options": [
+        {
+          "id": "C58-Q08-A",
+          "label": "M'accorder de ne rien ajouter à mes obligations liées à mes gestes quotidiens",
+          "type": "BESOIN",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "une obligation qui peut attendre."
+        },
+        {
+          "id": "C58-Q08-B",
+          "label": "Distinguer une seule priorité dans mes gestes quotidiens",
+          "type": "BESOIN",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "la seule priorité à laquelle tu tiens."
+        },
+        {
+          "id": "C58-Q08-C",
+          "label": "Choisir une seule petite étape à propos de mes gestes quotidiens",
+          "type": "BESOIN",
+          "orientation": "PETIT_PAS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "PETIT_PAS",
+          "practiceCue": "la prochaine petite étape à ta portée."
+        },
+        {
+          "id": "C58-Q08-D",
+          "label": "Retrouver un repère concret autour de mes gestes quotidiens",
+          "type": "BESOIN",
+          "orientation": "ANCRAGE",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "ANCRAGE",
+          "practiceCue": "un repère concret, tout près de toi."
+        }
+      ]
+    },
+    {
+      "id": "C58-Q09",
+      "day": 3,
+      "text": "Si vous preniez un moment dédié à vos gestes quotidiens, sous quelle forme l'imagineriez-vous ?",
+      "options": [
+        {
+          "id": "C58-Q09-A",
+          "label": "Rester en silence un instant en pensant à mes gestes quotidiens",
+          "type": "PRÉFÉRENCE",
+          "orientation": "SILENCE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "nomme en silence",
+          "practiceFormat": "SILENCE"
+        },
+        {
+          "id": "C58-Q09-B",
+          "label": "Écrire quelques mots sur mes gestes quotidiens",
+          "type": "PRÉFÉRENCE",
+          "orientation": "ÉCRITURE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "décris en quelques mots sur une feuille",
+          "practiceFormat": "ÉCRITURE"
+        },
+        {
+          "id": "C58-Q09-C",
+          "label": "Faire un mouvement doux autour du geste « ralentir un geste ordinaire », si cela me convient",
+          "type": "PRÉFÉRENCE",
+          "orientation": "MOUVEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "évoque par un geste très simple, même imaginé,",
+          "practiceFormat": "MOUVEMENT"
+        },
+        {
+          "id": "C58-Q09-D",
+          "label": "Observer un détail lié à une sensation dans une activité simple, sans consigne physique",
+          "type": "PRÉFÉRENCE",
+          "orientation": "OBSERVATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "cherche dans ce qui t’entoure un signe qui évoque",
+          "practiceFormat": "OBSERVATION"
+        }
+      ]
+    },
+    {
+      "id": "C58-Q10",
+      "day": 4,
+      "text": "Quand vous repensez aux jours précédents autour de vos gestes quotidiens, que constatez-vous ?",
+      "options": [
+        {
+          "id": "C58-Q10-A",
+          "label": "J'ai remarqué une nuance nouvelle autour de mes gestes quotidiens",
+          "type": "RESSENTI",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "Pour explorer la nuance que tu as aperçue,"
+        },
+        {
+          "id": "C58-Q10-B",
+          "label": "Mon rapport aux actions réalisées en pilote automatique me paraît semblable",
+          "type": "RESSENTI",
+          "orientation": "HÉSITATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Pour revoir un détail qui te semble familier,"
+        },
+        {
+          "id": "C58-Q10-C",
+          "label": "J'ai surtout prêté attention à une sensation dans une activité simple",
+          "type": "RESSENTI",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "Pour revenir à ce qui a retenu ton attention,"
+        },
+        {
+          "id": "C58-Q10-D",
+          "label": "Je ne distingue aucun changement particulier",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Pour découvrir ce que cet instant peut t’apporter,"
+        }
+      ]
+    },
+    {
+      "id": "C58-Q11",
+      "day": 4,
+      "text": "Quelles conditions personnelles vous aideraient à explorer vos gestes quotidiens sans pression ?",
+      "options": [
+        {
+          "id": "C58-Q11-A",
+          "label": "Un lieu familier me permettrait de ralentir un geste ordinaire",
+          "type": "PRÉFÉRENCE",
+          "orientation": "CADRE FAMILIER",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "choisis un repère dans un lieu familier."
+        },
+        {
+          "id": "C58-Q11-B",
+          "label": "Un moment seul me conviendrait pour explorer mes gestes quotidiens",
+          "type": "PRÉFÉRENCE",
+          "orientation": "SOLITUDE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "garde ce moment pour toi seule."
+        },
+        {
+          "id": "C58-Q11-C",
+          "label": "Une activité partagée pourrait accompagner une sensation dans une activité simple",
+          "type": "PRÉFÉRENCE",
+          "orientation": "PARTAGE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "imagine comment partager ce geste avec quelqu’un."
+        },
+        {
+          "id": "C58-Q11-D",
+          "label": "Je ne sais pas encore quel cadre choisir pour mes gestes quotidiens",
+          "type": "PRÉFÉRENCE",
+          "orientation": "INDÉCISE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "essaie depuis l’endroit où tu te trouves."
+        }
+      ]
+    },
+    {
+      "id": "C58-Q12",
+      "day": 4,
+      "text": "Pour prendre un moment lié à une sensation dans une activité simple, quelle durée serait confortable ?",
+      "options": [
+        {
+          "id": "C58-Q12-A",
+          "label": "3 minutes pour un moment choisi autour de mes gestes quotidiens",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 3 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Fais un seul essai et retiens le premier détail remarqué."
+        },
+        {
+          "id": "C58-Q12-B",
+          "label": "5 minutes pour un moment choisi autour de mes gestes quotidiens",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 5 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Essaie le geste, marque une pause et retrouve le détail qui t’est resté."
+        },
+        {
+          "id": "C58-Q12-C",
+          "label": "8 minutes pour un moment choisi autour de mes gestes quotidiens",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 8 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Reprends le geste en changeant un détail. Observe la différence entre les deux essais."
+        },
+        {
+          "id": "C58-Q12-D",
+          "label": "12 minutes pour un moment choisi autour de mes gestes quotidiens",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 12 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Explore deux façons de faire. Reviens à celle qui te convient et prends le temps de la refaire."
+        }
+      ]
+    },
+    {
+      "id": "C58-Q13",
+      "day": 5,
+      "text": "Après plusieurs jours d'attention à vos gestes quotidiens, que souhaitez-vous constater simplement ?",
+      "options": [
+        {
+          "id": "C58-Q13-A",
+          "label": "J'observe plus facilement quelques détails de mes gestes quotidiens",
+          "type": "RESSENTI",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "À partir d’un détail que tu repères plus facilement,"
+        },
+        {
+          "id": "C58-Q13-B",
+          "label": "Je garde une hésitation concernant les actions réalisées en pilote automatique",
+          "type": "RESSENTI",
+          "orientation": "HÉSITATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En laissant ouverte la question qui te fait hésiter,"
+        },
+        {
+          "id": "C58-Q13-C",
+          "label": "J'ai envie de préserver une sensation dans une activité simple",
+          "type": "RESSENTI",
+          "orientation": "ÉLAN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En retrouvant ce que tu voudrais préserver,"
+        },
+        {
+          "id": "C58-Q13-D",
+          "label": "Je ne souhaite pas tirer de conclusion pour l'instant",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Avant de quitter cet instant tel qu’il est,"
+        }
+      ]
+    },
+    {
+      "id": "C58-Q14",
+      "day": 5,
+      "text": "Pour accompagner le geste « ralentir un geste ordinaire » dans les prochains jours, que souhaiteriez-vous privilégier ?",
+      "options": [
+        {
+          "id": "C58-Q14-A",
+          "label": "Faire de la place à une idée plus claire à propos des actions réalisées en pilote automatique",
+          "type": "INTENTION",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "garde la formulation la plus claire."
+        },
+        {
+          "id": "C58-Q14-B",
+          "label": "Essayer une petite action en lien avec « ralentir un geste ordinaire »",
+          "type": "INTENTION",
+          "orientation": "PETIT_PAS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "PETIT_PAS",
+          "practiceCue": "tente la première partie du geste."
+        },
+        {
+          "id": "C58-Q14-C",
+          "label": "Revenir à un point d'appui face aux actions réalisées en pilote automatique",
+          "type": "INTENTION",
+          "orientation": "ANCRAGE",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "ANCRAGE",
+          "practiceCue": "reviens un instant à ton point d’appui."
+        },
+        {
+          "id": "C58-Q14-D",
+          "label": "Préserver une vraie pause lorsque je pense aux actions réalisées en pilote automatique",
+          "type": "INTENTION",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "garde un intervalle avant de reprendre."
+        }
+      ]
+    },
+    {
+      "id": "C58-Q15",
+      "day": 5,
+      "text": "Sans vous fixer de devoir, quelle intention aimeriez-vous associer à une sensation dans une activité simple ?",
+      "options": [
+        {
+          "id": "C58-Q15-A",
+          "label": "J’aimerais faire de la place à une idée plus claire à propos des actions réalisées en pilote automatique",
+          "type": "INTENTION",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "Retiens les mots qui éclairent le mieux ta pensée."
+        },
+        {
+          "id": "C58-Q15-B",
+          "label": "J’aimerais essayer une petite action en lien avec « ralentir un geste ordinaire »",
+          "type": "INTENTION",
+          "orientation": "PETIT_PAS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "PETIT_PAS",
+          "practiceCue": "Choisis où tu pourrais renouveler ce premier essai."
+        },
+        {
+          "id": "C58-Q15-C",
+          "label": "J’aimerais revenir à un point d'appui face aux actions réalisées en pilote automatique",
+          "type": "INTENTION",
+          "orientation": "ANCRAGE",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "ANCRAGE",
+          "practiceCue": "Retrouve ce repère une dernière fois."
+        },
+        {
+          "id": "C58-Q15-D",
+          "label": "J’aimerais préserver une vraie pause lorsque je pense aux actions réalisées en pilote automatique",
+          "type": "INTENTION",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "Laisse le reste de cette pause disponible."
+        }
+      ]
+    }
+  ],
+  "rituals": [
+    {
+      "id": "C58-ANCRAGE",
+      "family": "ANCRAGE",
+      "practiceId": "ANCRAGE-V03",
+      "title": "Le début du mouvement",
+      "guide": "Choisis un geste simple et repère l’instant où il commence réellement. Suis son trajet jusqu’à l’appui final. Quelle partie avais-tu rarement pris le temps de sentir ?"
+    },
+    {
+      "id": "C58-CALME",
+      "family": "CALME",
+      "practiceId": "CALME-V04",
+      "title": "L’objet posé avec soin",
+      "guide": "Prends ou imagine un objet léger. Accompagne-le jusqu’à une surface stable et écoute le son du contact. Laisse un peu de silence après ce geste."
+    },
+    {
+      "id": "C58-CLARTÉ",
+      "family": "CLARTÉ",
+      "practiceId": "CLARTÉ-V05",
+      "title": "Le geste dans le geste",
+      "guide": "Décompose une action ordinaire en trois mouvements. Lequel demande vraiment ton attention ? Reprends-le mentalement en ralentissant seulement ce passage."
+    },
+    {
+      "id": "C58-REPOS",
+      "family": "REPOS",
+      "practiceId": "REPOS-V01",
+      "title": "La main qui attend",
+      "guide": "Observe ta main pendant qu’elle ne fait rien de particulier. Regarde sa forme naturelle, l’écart entre les doigts. Laisse cette immobilité durer jusqu’au prochain geste choisi."
+    },
+    {
+      "id": "C58-DOUCEUR",
+      "family": "DOUCEUR",
+      "practiceId": "DOUCEUR-V02",
+      "title": "Une façon plus douce",
+      "guide": "Prends un geste que tu exécutes parfois avec trop de force. Essaie-le en imagination avec juste la pression nécessaire. Quel détail rend cette version plus agréable ?"
+    },
+    {
+      "id": "C58-SAVOURER",
+      "family": "SAVOURER",
+      "practiceId": "SAVOURER-V03",
+      "title": "La beauté d’un geste connu",
+      "guide": "Pense aux mains de quelqu’un accomplissant un geste familier. Quel mouvement te plaît dans sa façon de faire ? Revois-le à ton rythme jusque dans sa finition."
+    },
+    {
+      "id": "C58-PETIT_PAS",
+      "family": "PETIT_PAS",
+      "practiceId": "PETIT_PAS-V02",
+      "title": "Un geste à retrouver demain",
+      "guide": "Choisis une action qui revient chaque jour. Désigne un seul instant où lui prêter une attention nouvelle. Essaie dès maintenant de le situer dans le mouvement entier."
+    }
+  ],
+  "formats": {
+    "ÉCRITURE": "Décris un geste en commençant par son tout premier mouvement.",
+    "MOUVEMENT": "Rejoue lentement le passage exact où ta main change de direction.",
+    "OBSERVATION": "Observe le point de rencontre entre ta main et une surface familière.",
+    "SILENCE": "Écoute le son de la fin d’un geste, puis le silence qui lui succède."
+  }
+}

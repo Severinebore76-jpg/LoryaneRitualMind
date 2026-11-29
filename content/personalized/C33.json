@@ -1,0 +1,705 @@
+{
+  "id": "C33",
+  "title": "Se reconnecter aux sensations ordinaires",
+  "questions": [
+    {
+      "id": "C33-Q01",
+      "day": 1,
+      "text": "Que remarquez-vous aujourd'hui lorsque vous considérez les sensations de mon quotidien ?",
+      "options": [
+        {
+          "id": "C33-Q01-A",
+          "label": "Une sensation d'espace quand je pense aux sensations de mon quotidien",
+          "type": "RESSENTI",
+          "orientation": "SATISFACTION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En retrouvant un moment où tu avais de la place pour toi,"
+        },
+        {
+          "id": "C33-Q01-B",
+          "label": "De l'hésitation face à la distraction pendant les gestes simples",
+          "type": "RESSENTI",
+          "orientation": "HÉSITATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir d’un instant où tu hésitais,"
+        },
+        {
+          "id": "C33-Q01-C",
+          "label": "Un intérêt tranquille pour une texture ou un appui confortable",
+          "type": "RESSENTI",
+          "orientation": "APAISEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En revenant à ce qui t’a intéressée,"
+        },
+        {
+          "id": "C33-Q01-D",
+          "label": "Aucune impression très nette aujourd'hui",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir de ce que tu peux observer ici,"
+        }
+      ]
+    },
+    {
+      "id": "C33-Q02",
+      "day": 1,
+      "text": "Qu'aimeriez-vous vous accorder pour explorer les sensations de mon quotidien à votre rythme ?",
+      "options": [
+        {
+          "id": "C33-Q02-A",
+          "label": "Explorer librement une envie en lien avec une texture ou un appui confortable",
+          "type": "INTENTION",
+          "orientation": "ANCRAGE",
+          "source": "REGLE_LEXICALE_PROPOSEE",
+          "family": "ANCRAGE",
+          "practiceCue": "une envie que tu aimerais explorer."
+        },
+        {
+          "id": "C33-Q02-B",
+          "label": "Prolonger doucement le plaisir de une texture ou un appui confortable",
+          "type": "INTENTION",
+          "orientation": "SAVOURER",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "SAVOURER",
+          "practiceCue": "une sensation agréable à faire durer."
+        },
+        {
+          "id": "C33-Q02-C",
+          "label": "Me donner un moment sans sollicitations autour des sensations de mon quotidien",
+          "type": "INTENTION",
+          "orientation": "ANCRAGE",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "ANCRAGE",
+          "practiceCue": "un moment à l’écart des sollicitations."
+        },
+        {
+          "id": "C33-Q02-D",
+          "label": "Accueillir mes limites avec bienveillance autour des sensations de mon quotidien",
+          "type": "INTENTION",
+          "orientation": "DOUCEUR",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "DOUCEUR",
+          "practiceCue": "une limite à respecter aujourd’hui."
+        }
+      ]
+    },
+    {
+      "id": "C33-Q03",
+      "day": 1,
+      "text": "Si vous aviez un instant pour envisager le geste « observer un geste habituel », quelle pratique choisiriez-vous ?",
+      "options": [
+        {
+          "id": "C33-Q03-A",
+          "label": "Rester en silence un instant en pensant aux sensations de mon quotidien",
+          "type": "PRÉFÉRENCE",
+          "orientation": "SILENCE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "nomme intérieurement"
+        },
+        {
+          "id": "C33-Q03-B",
+          "label": "Écrire quelques mots sur les sensations de mon quotidien",
+          "type": "PRÉFÉRENCE",
+          "orientation": "ÉCRITURE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "trace sur le papier quelques mots qui évoquent"
+        },
+        {
+          "id": "C33-Q03-C",
+          "label": "Faire un mouvement doux autour du geste « observer un geste habituel », si cela me convient",
+          "type": "PRÉFÉRENCE",
+          "orientation": "MOUVEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "esquisse un mouvement, réel ou imaginé, qui représente"
+        },
+        {
+          "id": "C33-Q03-D",
+          "label": "Observer un détail lié à une texture ou un appui confortable, sans consigne physique",
+          "type": "PRÉFÉRENCE",
+          "orientation": "OBSERVATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "cherche du regard un détail qui évoque"
+        }
+      ]
+    },
+    {
+      "id": "C33-Q04",
+      "day": 2,
+      "text": "À quel moment remarquez-vous plus particulièrement la distraction pendant les gestes simples ?",
+      "options": [
+        {
+          "id": "C33-Q04-A",
+          "label": "Au début de ma journée",
+          "type": "CONTEXTE",
+          "orientation": "DÉBUT DE JOURNÉE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En revenant au début de ta journée,"
+        },
+        {
+          "id": "C33-Q04-B",
+          "label": "Lorsque je remarque la distraction pendant les gestes simples",
+          "type": "CONTEXTE",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "En repensant au moment où la difficulté se manifeste,"
+        },
+        {
+          "id": "C33-Q04-C",
+          "label": "Lors d'un changement d'activité",
+          "type": "CONTEXTE",
+          "orientation": "TRANSITION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Au passage entre deux activités,"
+        },
+        {
+          "id": "C33-Q04-D",
+          "label": "À aucun moment précis que je puisse nommer",
+          "type": "CONTEXTE",
+          "orientation": "ABSENCE DE REPÈRE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En partant de ce qui se passe ici,"
+        }
+      ]
+    },
+    {
+      "id": "C33-Q05",
+      "day": 2,
+      "text": "Autour des sensations de mon quotidien, quel élément de votre journée mérite d'être pris en compte ?",
+      "options": [
+        {
+          "id": "C33-Q05-A",
+          "label": "Les contraintes du jour laissent peu d'espace aux sensations de mon quotidien",
+          "type": "CONTEXTE",
+          "orientation": "CONTRAINTES",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "cherche où desserrer une contrainte."
+        },
+        {
+          "id": "C33-Q05-B",
+          "label": "Je peux trouver un petit moment pour une texture ou un appui confortable",
+          "type": "CONTEXTE",
+          "orientation": "MOMENT DISPONIBLE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "délimite un petit moment déjà disponible."
+        },
+        {
+          "id": "C33-Q05-C",
+          "label": "Les échanges avec mon entourage influencent les sensations de mon quotidien",
+          "type": "CONTEXTE",
+          "orientation": "RELATIONS",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "reprends un échange qui a influencé ta journée."
+        },
+        {
+          "id": "C33-Q05-D",
+          "label": "Je ne repère pas de circonstance particulière aujourd'hui",
+          "type": "CONTEXTE",
+          "orientation": "ABSENCE DE REPÈRE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "choisis librement une scène ordinaire."
+        }
+      ]
+    },
+    {
+      "id": "C33-Q06",
+      "day": 2,
+      "text": "Qu'aimeriez-vous préserver face à la distraction pendant les gestes simples ?",
+      "options": [
+        {
+          "id": "C33-Q06-A",
+          "label": "Choisir une seule petite étape à propos des sensations de mon quotidien",
+          "type": "INTENTION",
+          "orientation": "ANCRAGE",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "ANCRAGE",
+          "practiceCue": "Réduis la suite à un premier geste."
+        },
+        {
+          "id": "C33-Q06-B",
+          "label": "Retrouver un repère concret autour des sensations de mon quotidien",
+          "type": "INTENTION",
+          "orientation": "ANCRAGE",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "ANCRAGE",
+          "practiceCue": "Prends un détail du lieu comme point de repère."
+        },
+        {
+          "id": "C33-Q06-C",
+          "label": "M'accorder de ne rien ajouter à mes obligations liées aux sensations de mon quotidien",
+          "type": "INTENTION",
+          "orientation": "ANCRAGE",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "ANCRAGE",
+          "practiceCue": "Laisse une obligation hors de ce moment."
+        },
+        {
+          "id": "C33-Q06-D",
+          "label": "Distinguer une seule priorité dans les sensations de mon quotidien",
+          "type": "INTENTION",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "Choisis une priorité parmi deux possibilités."
+        }
+      ]
+    },
+    {
+      "id": "C33-Q07",
+      "day": 3,
+      "text": "En regardant les sensations de mon quotidien avec un peu de recul, qu'est-ce qui ressort aujourd'hui ?",
+      "options": [
+        {
+          "id": "C33-Q07-A",
+          "label": "Un élément agréable lié à une texture ou un appui confortable",
+          "type": "RESSENTI",
+          "orientation": "SATISFACTION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En revenant au détail qui t’a plu,"
+        },
+        {
+          "id": "C33-Q07-B",
+          "label": "Une difficulté concrète autour de la distraction pendant les gestes simples",
+          "type": "RESSENTI",
+          "orientation": "DIFFICULTÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À l’endroit précis où tu as rencontré une difficulté,"
+        },
+        {
+          "id": "C33-Q07-C",
+          "label": "Une possibilité simple de observer un geste habituel",
+          "type": "RESSENTI",
+          "orientation": "ÉLAN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir d’une possibilité que tu as entrevue,"
+        },
+        {
+          "id": "C33-Q07-D",
+          "label": "Je n'ai pas repéré de détail particulier",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En découvrant ce qui se présente maintenant,"
+        }
+      ]
+    },
+    {
+      "id": "C33-Q08",
+      "day": 3,
+      "text": "Pour faire une place à une texture ou un appui confortable, qu'aimeriez-vous choisir maintenant ?",
+      "options": [
+        {
+          "id": "C33-Q08-A",
+          "label": "Prendre le temps d'apprécier une texture ou un appui confortable",
+          "type": "INTENTION",
+          "orientation": "SAVOURER",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "SAVOURER",
+          "practiceCue": "un détail agréable qui mérite ton attention."
+        },
+        {
+          "id": "C33-Q08-B",
+          "label": "Choisir une pause tranquille malgré la distraction pendant les gestes simples",
+          "type": "INTENTION",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "une pause dont tu as envie."
+        },
+        {
+          "id": "C33-Q08-C",
+          "label": "Me parler avec davantage de douceur face à la distraction pendant les gestes simples",
+          "type": "INTENTION",
+          "orientation": "DOUCEUR",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "DOUCEUR",
+          "practiceCue": "une phrase que tu aimerais entendre aujourd’hui."
+        },
+        {
+          "id": "C33-Q08-D",
+          "label": "Donner une direction choisie au geste « observer un geste habituel »",
+          "type": "INTENTION",
+          "orientation": "CLARTÉ",
+          "source": "REGLE_LEXICALE_PROPOSEE",
+          "family": "CLARTÉ",
+          "practiceCue": "la direction que tu veux donner à ce geste."
+        }
+      ]
+    },
+    {
+      "id": "C33-Q09",
+      "day": 3,
+      "text": "Quel mode d'exploration vous semble le plus agréable autour de une texture ou un appui confortable ?",
+      "options": [
+        {
+          "id": "C33-Q09-A",
+          "label": "Rester en silence un instant en pensant aux sensations de mon quotidien",
+          "type": "PRÉFÉRENCE",
+          "orientation": "SILENCE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "nomme en silence",
+          "practiceFormat": "SILENCE"
+        },
+        {
+          "id": "C33-Q09-B",
+          "label": "Écrire quelques mots sur les sensations de mon quotidien",
+          "type": "PRÉFÉRENCE",
+          "orientation": "ÉCRITURE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "décris en quelques mots sur une feuille",
+          "practiceFormat": "ÉCRITURE"
+        },
+        {
+          "id": "C33-Q09-C",
+          "label": "Faire un mouvement doux autour du geste « observer un geste habituel », si cela me convient",
+          "type": "PRÉFÉRENCE",
+          "orientation": "MOUVEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "évoque par un geste très simple, même imaginé,",
+          "practiceFormat": "MOUVEMENT"
+        },
+        {
+          "id": "C33-Q09-D",
+          "label": "Observer un détail lié à une texture ou un appui confortable, sans consigne physique",
+          "type": "PRÉFÉRENCE",
+          "orientation": "OBSERVATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "cherche dans ce qui t’entoure un signe qui évoque",
+          "practiceFormat": "OBSERVATION"
+        }
+      ]
+    },
+    {
+      "id": "C33-Q10",
+      "day": 4,
+      "text": "Quel regard portez-vous aujourd'hui sur la distraction pendant les gestes simples, sans chercher à mesurer un progrès ?",
+      "options": [
+        {
+          "id": "C33-Q10-A",
+          "label": "J'ai remarqué une nuance nouvelle autour des sensations de mon quotidien",
+          "type": "RESSENTI",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "Pour explorer la nuance que tu as aperçue,"
+        },
+        {
+          "id": "C33-Q10-B",
+          "label": "Mon rapport à la distraction pendant les gestes simples me paraît semblable",
+          "type": "RESSENTI",
+          "orientation": "HÉSITATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Pour revoir un détail qui te semble familier,"
+        },
+        {
+          "id": "C33-Q10-C",
+          "label": "J'ai surtout prêté attention à une texture ou un appui confortable",
+          "type": "RESSENTI",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "Pour revenir à ce qui a retenu ton attention,"
+        },
+        {
+          "id": "C33-Q10-D",
+          "label": "Je ne distingue aucun changement particulier",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Pour découvrir ce que cet instant peut t’apporter,"
+        }
+      ]
+    },
+    {
+      "id": "C33-Q11",
+      "day": 4,
+      "text": "Quel environnement vous conviendrait pour vous accorder une texture ou un appui confortable ?",
+      "options": [
+        {
+          "id": "C33-Q11-A",
+          "label": "Un lieu familier me permettrait de observer un geste habituel",
+          "type": "PRÉFÉRENCE",
+          "orientation": "OBSERVATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "choisis un repère dans un lieu familier."
+        },
+        {
+          "id": "C33-Q11-B",
+          "label": "Un moment seul me conviendrait pour explorer les sensations de mon quotidien",
+          "type": "PRÉFÉRENCE",
+          "orientation": "SOLITUDE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "garde ce moment pour toi seule."
+        },
+        {
+          "id": "C33-Q11-C",
+          "label": "Une activité partagée pourrait accompagner une texture ou un appui confortable",
+          "type": "PRÉFÉRENCE",
+          "orientation": "PARTAGE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "imagine comment partager ce geste avec quelqu’un."
+        },
+        {
+          "id": "C33-Q11-D",
+          "label": "Je ne sais pas encore quel cadre choisir pour les sensations de mon quotidien",
+          "type": "PRÉFÉRENCE",
+          "orientation": "INDÉCISE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "essaie depuis l’endroit où tu te trouves."
+        }
+      ]
+    },
+    {
+      "id": "C33-Q12",
+      "day": 4,
+      "text": "Quel temps pourriez-vous choisir librement pour envisager le geste « observer un geste habituel » ?",
+      "options": [
+        {
+          "id": "C33-Q12-A",
+          "label": "3 minutes pour un moment choisi autour des sensations de mon quotidien",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 3 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Fais un seul essai et retiens le premier détail remarqué."
+        },
+        {
+          "id": "C33-Q12-B",
+          "label": "5 minutes pour un moment choisi autour des sensations de mon quotidien",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 5 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Essaie le geste, marque une pause et retrouve le détail qui t’est resté."
+        },
+        {
+          "id": "C33-Q12-C",
+          "label": "8 minutes pour un moment choisi autour des sensations de mon quotidien",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 8 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Reprends le geste en changeant un détail. Observe la différence entre les deux essais."
+        },
+        {
+          "id": "C33-Q12-D",
+          "label": "12 minutes pour un moment choisi autour des sensations de mon quotidien",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 12 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Explore deux façons de faire. Reviens à celle qui te convient et prends le temps de la refaire."
+        }
+      ]
+    },
+    {
+      "id": "C33-Q13",
+      "day": 5,
+      "text": "Quel regard avez-vous aujourd'hui sur les sensations de mon quotidien, sans vous imposer un résultat ?",
+      "options": [
+        {
+          "id": "C33-Q13-A",
+          "label": "J'observe plus facilement quelques détails des sensations de mon quotidien",
+          "type": "RESSENTI",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "À partir d’un détail que tu repères plus facilement,"
+        },
+        {
+          "id": "C33-Q13-B",
+          "label": "Je garde une hésitation concernant la distraction pendant les gestes simples",
+          "type": "RESSENTI",
+          "orientation": "HÉSITATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En laissant ouverte la question qui te fait hésiter,"
+        },
+        {
+          "id": "C33-Q13-C",
+          "label": "J'ai envie de préserver une texture ou un appui confortable",
+          "type": "RESSENTI",
+          "orientation": "ÉLAN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En retrouvant ce que tu voudrais préserver,"
+        },
+        {
+          "id": "C33-Q13-D",
+          "label": "Je ne souhaite pas tirer de conclusion pour l'instant",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Avant de quitter cet instant tel qu’il est,"
+        }
+      ]
+    },
+    {
+      "id": "C33-Q14",
+      "day": 5,
+      "text": "Que voudriez-vous vous accorder après ces cinq jours consacrés aux sensations de mon quotidien ?",
+      "options": [
+        {
+          "id": "C33-Q14-A",
+          "label": "Me donner un moment sans sollicitations autour des sensations de mon quotidien",
+          "type": "INTENTION",
+          "orientation": "ANCRAGE",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "ANCRAGE",
+          "practiceCue": "éloigne ce qui risque de t’interrompre."
+        },
+        {
+          "id": "C33-Q14-B",
+          "label": "Accueillir mes limites avec bienveillance autour des sensations de mon quotidien",
+          "type": "INTENTION",
+          "orientation": "DOUCEUR",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "DOUCEUR",
+          "practiceCue": "choisis l’endroit où tu souhaites t’arrêter."
+        },
+        {
+          "id": "C33-Q14-C",
+          "label": "Explorer librement une envie en lien avec une texture ou un appui confortable",
+          "type": "INTENTION",
+          "orientation": "ANCRAGE",
+          "source": "REGLE_LEXICALE_PROPOSEE",
+          "family": "ANCRAGE",
+          "practiceCue": "garde la piste qui te donne envie de poursuivre."
+        },
+        {
+          "id": "C33-Q14-D",
+          "label": "Prolonger doucement le plaisir de une texture ou un appui confortable",
+          "type": "INTENTION",
+          "orientation": "SAVOURER",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "SAVOURER",
+          "practiceCue": "attarde-toi sur ce que tu goûtes encore."
+        }
+      ]
+    },
+    {
+      "id": "C33-Q15",
+      "day": 5,
+      "text": "Pour la suite, quelle orientation personnelle vous attire autour des sensations de mon quotidien ?",
+      "options": [
+        {
+          "id": "C33-Q15-A",
+          "label": "J’aimerais m’autoriser à me donner un moment sans sollicitations autour des sensations de mon quotidien",
+          "type": "INTENTION",
+          "orientation": "ANCRAGE",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "ANCRAGE",
+          "practiceCue": "Accorde un dernier instant à ce que tu fais pour toi."
+        },
+        {
+          "id": "C33-Q15-B",
+          "label": "J’aimerais accueillir mes limites avec bienveillance autour des sensations de mon quotidien",
+          "type": "INTENTION",
+          "orientation": "DOUCEUR",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "DOUCEUR",
+          "practiceCue": "Garde en mémoire le signe qui t’a indiqué ta limite."
+        },
+        {
+          "id": "C33-Q15-C",
+          "label": "J’aimerais explorer librement une envie en lien avec une texture ou un appui confortable",
+          "type": "INTENTION",
+          "orientation": "ANCRAGE",
+          "source": "REGLE_LEXICALE_PROPOSEE",
+          "family": "ANCRAGE",
+          "practiceCue": "Choisis ce que tu aimerais découvrir la prochaine fois."
+        },
+        {
+          "id": "C33-Q15-D",
+          "label": "J’aimerais prolonger doucement le plaisir de une texture ou un appui confortable",
+          "type": "INTENTION",
+          "orientation": "SAVOURER",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "SAVOURER",
+          "practiceCue": "Retrouve le détail qui prolonge ce plaisir."
+        }
+      ]
+    }
+  ],
+  "rituals": [
+    {
+      "id": "C33-ANCRAGE",
+      "family": "ANCRAGE",
+      "practiceId": "ANCRAGE-V03",
+      "title": "L’endroit où ça touche",
+      "guide": "Cherche un point de contact discret, le tissu sur ton poignet ou le pied sur le sol. Observe exactement où commence et finit cette sensation."
+    },
+    {
+      "id": "C33-CALME",
+      "family": "CALME",
+      "practiceId": "CALME-V04",
+      "title": "Une sensation, puis l’autre",
+      "guide": "Choisis deux sensations ordinaires, par exemple un contact et un bruit. Porte ton attention d’abord sur l’un, puis sur l’autre. Reste là où elle se pose le mieux."
+    },
+    {
+      "id": "C33-CLARTÉ",
+      "family": "CLARTÉ",
+      "practiceId": "CLARTÉ-V05",
+      "title": "Trouver le mot juste",
+      "guide": "Prends une sensation très simple. Est-elle fraîche, lisse, légère, diffuse ? Cherche le mot qui correspond le mieux et vérifie-le en revenant à la sensation."
+    },
+    {
+      "id": "C33-REPOS",
+      "family": "REPOS",
+      "practiceId": "REPOS-V01",
+      "title": "Se laisser porter",
+      "guide": "Perçois la surface qui soutient une partie de ton corps. Reste un moment disponible à ce contact. Remarque si quelque chose s’ajuste tout seul."
+    },
+    {
+      "id": "C33-DOUCEUR",
+      "family": "DOUCEUR",
+      "practiceId": "DOUCEUR-V02",
+      "title": "Choisir le contact agréable",
+      "guide": "Parmi les sensations disponibles, laquelle accueillerais-tu volontiers un peu plus longtemps ? Rapproche doucement ton attention de ce seul endroit."
+    },
+    {
+      "id": "C33-SAVOURER",
+      "family": "SAVOURER",
+      "practiceId": "SAVOURER-V03",
+      "title": "Le goût du familier",
+      "guide": "Rappelle-toi une sensation que tu aimes retrouver, draps frais, pain tiède ou soleil sur la peau. Retrouve le détail qui la rend si reconnaissable pour toi."
+    }
+  ],
+  "formats": {
+    "ÉCRITURE": "Choisis trois mots précis pour décrire un contact familier.",
+    "MOUVEMENT": "Explore un bord ou une texture par un léger mouvement de la main.",
+    "OBSERVATION": "Regarde l’endroit où deux matières différentes se rejoignent.",
+    "SILENCE": "Écoute un bruit tout proche et observe la sensation qui accompagne cette écoute."
+  }
+}

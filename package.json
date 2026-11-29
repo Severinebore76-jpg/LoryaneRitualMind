@@ -12,9 +12,12 @@
     "deadcode": "knip --reporter compact",
     "contentcheck": "node scripts/verifyContent.mjs",
     "test": "npm --prefix backend test",
-    "verify": "npm run typecheck && npm run lint && npm run deadcode && npm run contentcheck && npm run android-offercheck && npm run subscriptioncheck && npm test",
+    "verify": "npm run typecheck && npm run lint && npm run deadcode && npm run contentcheck && npm run android-offercheck && npm run subscriptioncheck && npm test && npm run rituels -- verifier && npm run rituels:test",
     "subscriptioncheck": "node --test scripts/subscriptions.test.cjs",
-    "android-offercheck": "node scripts/verifyAndroidSubscriptionOffers.cjs"
+    "android-offercheck": "node scripts/verifyAndroidSubscriptionOffers.cjs",
+    "rituels": "node scripts/personalizedContent.mjs",
+    "rituels:atelier": "node scripts/buildPersonalizedPreview.mjs atelier-rituels.html",
+    "rituels:test": "node --test scripts/personalized*.test.mjs"
   },
   "dependencies": {
     "@react-native-async-storage/async-storage": "2.2.0",

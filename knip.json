@@ -10,7 +10,9 @@
   "ignoreFiles": [
     "plugins/withAndroidPlayManifest.js",
     "hooks/use-color-scheme.web.ts",
-    "metro.config.js"
+    "metro.config.js",
+    "scripts/ritual-preview/interface.js",
+    "services/personalized/journey.d.mts"
   ],
   "ignoreDependencies": [
     "expo-updates",

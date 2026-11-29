@@ -1,0 +1,719 @@
+{
+  "id": "C34",
+  "title": "Faire moins mais mieux",
+  "questions": [
+    {
+      "id": "C34-Q01",
+      "day": 1,
+      "text": "Quand vous pensez aux tâches que je choisis, comment décririez-vous cet instant ?",
+      "options": [
+        {
+          "id": "C34-Q01-A",
+          "label": "Une sensation d'espace quand je pense aux tâches que je choisis",
+          "type": "RESSENTI",
+          "orientation": "SATISFACTION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En retrouvant un moment où tu avais de la place pour toi,"
+        },
+        {
+          "id": "C34-Q01-B",
+          "label": "De l'hésitation face à l'envie de multiplier les objectifs",
+          "type": "RESSENTI",
+          "orientation": "HÉSITATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir d’un instant où tu hésitais,"
+        },
+        {
+          "id": "C34-Q01-C",
+          "label": "Un intérêt tranquille pour une seule action menée avec soin",
+          "type": "RESSENTI",
+          "orientation": "APAISEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En revenant à ce qui t’a intéressée,"
+        },
+        {
+          "id": "C34-Q01-D",
+          "label": "Aucune impression très nette aujourd'hui",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir de ce que tu peux observer ici,"
+        }
+      ]
+    },
+    {
+      "id": "C34-Q02",
+      "day": 1,
+      "text": "Quel besoin choisissez-vous d'écouter aujourd'hui à propos des tâches que je choisis ?",
+      "options": [
+        {
+          "id": "C34-Q02-A",
+          "label": "Revenir à un point d'appui face à l'envie de multiplier les objectifs",
+          "type": "BESOIN",
+          "orientation": "ANCRAGE",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "ANCRAGE",
+          "practiceCue": "un point d’appui facile à retrouver."
+        },
+        {
+          "id": "C34-Q02-B",
+          "label": "Préserver une vraie pause lorsque je pense à l'envie de multiplier les objectifs",
+          "type": "BESOIN",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "un temps à garder libre."
+        },
+        {
+          "id": "C34-Q02-C",
+          "label": "Faire de la place à une idée plus claire à propos de l'envie de multiplier les objectifs",
+          "type": "BESOIN",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "l’idée que tu voudrais éclaircir."
+        },
+        {
+          "id": "C34-Q02-D",
+          "label": "Essayer une petite action en lien avec « retirer un objectif secondaire »",
+          "type": "BESOIN",
+          "orientation": "PETIT_PAS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "PETIT_PAS",
+          "practiceCue": "une action minuscule à essayer."
+        }
+      ]
+    },
+    {
+      "id": "C34-Q03",
+      "day": 1,
+      "text": "Quel format vous donnerait envie d'approcher les tâches que je choisis sans contrainte ?",
+      "options": [
+        {
+          "id": "C34-Q03-A",
+          "label": "Rester en silence un instant en pensant aux tâches que je choisis",
+          "type": "PRÉFÉRENCE",
+          "orientation": "SILENCE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "nomme intérieurement"
+        },
+        {
+          "id": "C34-Q03-B",
+          "label": "Écrire quelques mots sur les tâches que je choisis",
+          "type": "PRÉFÉRENCE",
+          "orientation": "ÉCRITURE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "trace sur le papier quelques mots qui évoquent"
+        },
+        {
+          "id": "C34-Q03-C",
+          "label": "Faire un mouvement doux autour du geste « retirer un objectif secondaire », si cela me convient",
+          "type": "PRÉFÉRENCE",
+          "orientation": "MOUVEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "esquisse un mouvement, réel ou imaginé, qui représente"
+        },
+        {
+          "id": "C34-Q03-D",
+          "label": "Observer un détail lié à une seule action menée avec soin, sans consigne physique",
+          "type": "PRÉFÉRENCE",
+          "orientation": "OBSERVATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "cherche du regard un détail qui évoque"
+        }
+      ]
+    },
+    {
+      "id": "C34-Q04",
+      "day": 2,
+      "text": "À quel passage de votre quotidien prêtez-vous davantage attention en pensant aux tâches que je choisis ?",
+      "options": [
+        {
+          "id": "C34-Q04-A",
+          "label": "Au début de ma journée",
+          "type": "CONTEXTE",
+          "orientation": "DÉBUT DE JOURNÉE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En revenant au début de ta journée,"
+        },
+        {
+          "id": "C34-Q04-B",
+          "label": "Lorsque je remarque l'envie de multiplier les objectifs",
+          "type": "CONTEXTE",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "En repensant au moment où la difficulté se manifeste,"
+        },
+        {
+          "id": "C34-Q04-C",
+          "label": "Lors d'un changement d'activité",
+          "type": "CONTEXTE",
+          "orientation": "TRANSITION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Au passage entre deux activités,"
+        },
+        {
+          "id": "C34-Q04-D",
+          "label": "À aucun moment précis que je puisse nommer",
+          "type": "CONTEXTE",
+          "orientation": "ABSENCE DE REPÈRE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En partant de ce qui se passe ici,"
+        }
+      ]
+    },
+    {
+      "id": "C34-Q05",
+      "day": 2,
+      "text": "Dans quelles circonstances remarquez-vous davantage l'envie de multiplier les objectifs ?",
+      "options": [
+        {
+          "id": "C34-Q05-A",
+          "label": "Les contraintes du jour laissent peu d'espace aux tâches que je choisis",
+          "type": "CONTEXTE",
+          "orientation": "CONTRAINTES",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "cherche où desserrer une contrainte."
+        },
+        {
+          "id": "C34-Q05-B",
+          "label": "Je peux trouver un petit moment pour une seule action menée avec soin",
+          "type": "CONTEXTE",
+          "orientation": "MOMENT DISPONIBLE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "délimite un petit moment déjà disponible."
+        },
+        {
+          "id": "C34-Q05-C",
+          "label": "Les échanges avec mon entourage influencent les tâches que je choisis",
+          "type": "CONTEXTE",
+          "orientation": "RELATIONS",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "reprends un échange qui a influencé ta journée."
+        },
+        {
+          "id": "C34-Q05-D",
+          "label": "Je ne repère pas de circonstance particulière aujourd'hui",
+          "type": "CONTEXTE",
+          "orientation": "ABSENCE DE REPÈRE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "choisis librement une scène ordinaire."
+        }
+      ]
+    },
+    {
+      "id": "C34-Q06",
+      "day": 2,
+      "text": "Pour traverser plus librement l'envie de multiplier les objectifs, quel besoin exprimez-vous ?",
+      "options": [
+        {
+          "id": "C34-Q06-A",
+          "label": "Me donner un moment sans sollicitations autour des tâches que je choisis",
+          "type": "BESOIN",
+          "orientation": "CALME",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CALME",
+          "practiceCue": "Laisse une sollicitation attendre."
+        },
+        {
+          "id": "C34-Q06-B",
+          "label": "Accueillir mes limites avec bienveillance autour des tâches que je choisis",
+          "type": "BESOIN",
+          "orientation": "DOUCEUR",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "DOUCEUR",
+          "practiceCue": "Allège la partie qui te coûte trop aujourd’hui."
+        },
+        {
+          "id": "C34-Q06-C",
+          "label": "Explorer librement une envie en lien avec une seule action menée avec soin",
+          "type": "BESOIN",
+          "orientation": "PETIT_PAS",
+          "source": "REGLE_LEXICALE_PROPOSEE",
+          "family": "PETIT_PAS",
+          "practiceCue": "Suis un instant ce qui attise ta curiosité."
+        },
+        {
+          "id": "C34-Q06-D",
+          "label": "Prolonger doucement le plaisir de une seule action menée avec soin",
+          "type": "BESOIN",
+          "orientation": "SAVOURER",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "SAVOURER",
+          "practiceCue": "Laisse se prolonger la partie la plus agréable."
+        }
+      ]
+    },
+    {
+      "id": "C34-Q07",
+      "day": 3,
+      "text": "Que constatez-vous lorsque vous prenez un instant pour considérer une seule action menée avec soin ?",
+      "options": [
+        {
+          "id": "C34-Q07-A",
+          "label": "Un élément agréable lié à une seule action menée avec soin",
+          "type": "RESSENTI",
+          "orientation": "SATISFACTION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En revenant au détail qui t’a plu,"
+        },
+        {
+          "id": "C34-Q07-B",
+          "label": "Une difficulté concrète autour de l'envie de multiplier les objectifs",
+          "type": "RESSENTI",
+          "orientation": "ÉLAN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À l’endroit précis où tu as rencontré une difficulté,"
+        },
+        {
+          "id": "C34-Q07-C",
+          "label": "Une possibilité simple de retirer un objectif secondaire",
+          "type": "RESSENTI",
+          "orientation": "ÉLAN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir d’une possibilité que tu as entrevue,"
+        },
+        {
+          "id": "C34-Q07-D",
+          "label": "Je n'ai pas repéré de détail particulier",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En découvrant ce qui se présente maintenant,"
+        }
+      ]
+    },
+    {
+      "id": "C34-Q08",
+      "day": 3,
+      "text": "Quel besoin mérite votre attention lorsque vous envisagez le geste « retirer un objectif secondaire » ?",
+      "options": [
+        {
+          "id": "C34-Q08-A",
+          "label": "M'accorder de ne rien ajouter à mes obligations liées aux tâches que je choisis",
+          "type": "BESOIN",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "une obligation qui peut attendre."
+        },
+        {
+          "id": "C34-Q08-B",
+          "label": "Distinguer une seule priorité dans les tâches que je choisis",
+          "type": "BESOIN",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "la seule priorité à laquelle tu tiens."
+        },
+        {
+          "id": "C34-Q08-C",
+          "label": "Choisir une seule petite étape à propos des tâches que je choisis",
+          "type": "BESOIN",
+          "orientation": "PETIT_PAS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "PETIT_PAS",
+          "practiceCue": "la prochaine petite étape à ta portée."
+        },
+        {
+          "id": "C34-Q08-D",
+          "label": "Retrouver un repère concret autour des tâches que je choisis",
+          "type": "BESOIN",
+          "orientation": "ANCRAGE",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "ANCRAGE",
+          "practiceCue": "un repère concret, tout près de toi."
+        }
+      ]
+    },
+    {
+      "id": "C34-Q09",
+      "day": 3,
+      "text": "Si vous preniez un moment dédié aux tâches que je choisis, sous quelle forme l'imagineriez-vous ?",
+      "options": [
+        {
+          "id": "C34-Q09-A",
+          "label": "Rester en silence un instant en pensant aux tâches que je choisis",
+          "type": "PRÉFÉRENCE",
+          "orientation": "SILENCE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "nomme en silence",
+          "practiceFormat": "SILENCE"
+        },
+        {
+          "id": "C34-Q09-B",
+          "label": "Écrire quelques mots sur les tâches que je choisis",
+          "type": "PRÉFÉRENCE",
+          "orientation": "ÉCRITURE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "décris en quelques mots sur une feuille",
+          "practiceFormat": "ÉCRITURE"
+        },
+        {
+          "id": "C34-Q09-C",
+          "label": "Faire un mouvement doux autour du geste « retirer un objectif secondaire », si cela me convient",
+          "type": "PRÉFÉRENCE",
+          "orientation": "MOUVEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "évoque par un geste très simple, même imaginé,",
+          "practiceFormat": "MOUVEMENT"
+        },
+        {
+          "id": "C34-Q09-D",
+          "label": "Observer un détail lié à une seule action menée avec soin, sans consigne physique",
+          "type": "PRÉFÉRENCE",
+          "orientation": "OBSERVATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "cherche dans ce qui t’entoure un signe qui évoque",
+          "practiceFormat": "OBSERVATION"
+        }
+      ]
+    },
+    {
+      "id": "C34-Q10",
+      "day": 4,
+      "text": "Quand vous repensez aux jours précédents autour des tâches que je choisis, que constatez-vous ?",
+      "options": [
+        {
+          "id": "C34-Q10-A",
+          "label": "J'ai remarqué une nuance nouvelle autour des tâches que je choisis",
+          "type": "RESSENTI",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "Pour explorer la nuance que tu as aperçue,"
+        },
+        {
+          "id": "C34-Q10-B",
+          "label": "Mon rapport à l'envie de multiplier les objectifs me paraît semblable",
+          "type": "RESSENTI",
+          "orientation": "HÉSITATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Pour revoir un détail qui te semble familier,"
+        },
+        {
+          "id": "C34-Q10-C",
+          "label": "J'ai surtout prêté attention à une seule action menée avec soin",
+          "type": "RESSENTI",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "Pour revenir à ce qui a retenu ton attention,"
+        },
+        {
+          "id": "C34-Q10-D",
+          "label": "Je ne distingue aucun changement particulier",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Pour découvrir ce que cet instant peut t’apporter,"
+        }
+      ]
+    },
+    {
+      "id": "C34-Q11",
+      "day": 4,
+      "text": "Quelles conditions personnelles vous aideraient à explorer les tâches que je choisis sans pression ?",
+      "options": [
+        {
+          "id": "C34-Q11-A",
+          "label": "Un lieu familier me permettrait de retirer un objectif secondaire",
+          "type": "PRÉFÉRENCE",
+          "orientation": "CADRE FAMILIER",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "choisis un repère dans un lieu familier."
+        },
+        {
+          "id": "C34-Q11-B",
+          "label": "Un moment seul me conviendrait pour explorer les tâches que je choisis",
+          "type": "PRÉFÉRENCE",
+          "orientation": "SOLITUDE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "garde ce moment pour toi seule."
+        },
+        {
+          "id": "C34-Q11-C",
+          "label": "Une activité partagée pourrait accompagner une seule action menée avec soin",
+          "type": "PRÉFÉRENCE",
+          "orientation": "SOLITUDE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "imagine comment partager ce geste avec quelqu’un."
+        },
+        {
+          "id": "C34-Q11-D",
+          "label": "Je ne sais pas encore quel cadre choisir pour les tâches que je choisis",
+          "type": "PRÉFÉRENCE",
+          "orientation": "INDÉCISE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "essaie depuis l’endroit où tu te trouves."
+        }
+      ]
+    },
+    {
+      "id": "C34-Q12",
+      "day": 4,
+      "text": "Pour prendre un moment lié à une seule action menée avec soin, quelle durée serait confortable ?",
+      "options": [
+        {
+          "id": "C34-Q12-A",
+          "label": "3 minutes pour un moment choisi autour des tâches que je choisis",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 3 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Fais un seul essai et retiens le premier détail remarqué."
+        },
+        {
+          "id": "C34-Q12-B",
+          "label": "5 minutes pour un moment choisi autour des tâches que je choisis",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 5 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Essaie le geste, marque une pause et retrouve le détail qui t’est resté."
+        },
+        {
+          "id": "C34-Q12-C",
+          "label": "8 minutes pour un moment choisi autour des tâches que je choisis",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 8 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Reprends le geste en changeant un détail. Observe la différence entre les deux essais."
+        },
+        {
+          "id": "C34-Q12-D",
+          "label": "12 minutes pour un moment choisi autour des tâches que je choisis",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 12 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Explore deux façons de faire. Reviens à celle qui te convient et prends le temps de la refaire."
+        }
+      ]
+    },
+    {
+      "id": "C34-Q13",
+      "day": 5,
+      "text": "Après plusieurs jours d'attention aux tâches que je choisis, que souhaitez-vous constater simplement ?",
+      "options": [
+        {
+          "id": "C34-Q13-A",
+          "label": "J'observe plus facilement quelques détails des tâches que je choisis",
+          "type": "RESSENTI",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "À partir d’un détail que tu repères plus facilement,"
+        },
+        {
+          "id": "C34-Q13-B",
+          "label": "Je garde une hésitation concernant l'envie de multiplier les objectifs",
+          "type": "RESSENTI",
+          "orientation": "HÉSITATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En laissant ouverte la question qui te fait hésiter,"
+        },
+        {
+          "id": "C34-Q13-C",
+          "label": "J'ai envie de préserver une seule action menée avec soin",
+          "type": "RESSENTI",
+          "orientation": "ÉLAN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En retrouvant ce que tu voudrais préserver,"
+        },
+        {
+          "id": "C34-Q13-D",
+          "label": "Je ne souhaite pas tirer de conclusion pour l'instant",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Avant de quitter cet instant tel qu’il est,"
+        }
+      ]
+    },
+    {
+      "id": "C34-Q14",
+      "day": 5,
+      "text": "Pour accompagner le geste « retirer un objectif secondaire » dans les prochains jours, que souhaiteriez-vous privilégier ?",
+      "options": [
+        {
+          "id": "C34-Q14-A",
+          "label": "Faire de la place à une idée plus claire à propos de l'envie de multiplier les objectifs",
+          "type": "INTENTION",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "garde la formulation la plus claire."
+        },
+        {
+          "id": "C34-Q14-B",
+          "label": "Essayer une petite action en lien avec « retirer un objectif secondaire »",
+          "type": "INTENTION",
+          "orientation": "PETIT_PAS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "PETIT_PAS",
+          "practiceCue": "tente la première partie du geste."
+        },
+        {
+          "id": "C34-Q14-C",
+          "label": "Revenir à un point d'appui face à l'envie de multiplier les objectifs",
+          "type": "INTENTION",
+          "orientation": "ANCRAGE",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "ANCRAGE",
+          "practiceCue": "reviens un instant à ton point d’appui."
+        },
+        {
+          "id": "C34-Q14-D",
+          "label": "Préserver une vraie pause lorsque je pense à l'envie de multiplier les objectifs",
+          "type": "INTENTION",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "garde un intervalle avant de reprendre."
+        }
+      ]
+    },
+    {
+      "id": "C34-Q15",
+      "day": 5,
+      "text": "Sans vous fixer de devoir, quelle intention aimeriez-vous associer à une seule action menée avec soin ?",
+      "options": [
+        {
+          "id": "C34-Q15-A",
+          "label": "J’aimerais faire de la place à une idée plus claire à propos de l'envie de multiplier les objectifs",
+          "type": "INTENTION",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "Retiens les mots qui éclairent le mieux ta pensée."
+        },
+        {
+          "id": "C34-Q15-B",
+          "label": "J’aimerais essayer une petite action en lien avec « retirer un objectif secondaire »",
+          "type": "INTENTION",
+          "orientation": "PETIT_PAS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "PETIT_PAS",
+          "practiceCue": "Choisis où tu pourrais renouveler ce premier essai."
+        },
+        {
+          "id": "C34-Q15-C",
+          "label": "J’aimerais revenir à un point d'appui face à l'envie de multiplier les objectifs",
+          "type": "INTENTION",
+          "orientation": "ANCRAGE",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "ANCRAGE",
+          "practiceCue": "Retrouve ce repère une dernière fois."
+        },
+        {
+          "id": "C34-Q15-D",
+          "label": "J’aimerais préserver une vraie pause lorsque je pense à l'envie de multiplier les objectifs",
+          "type": "INTENTION",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "Laisse le reste de cette pause disponible."
+        }
+      ]
+    }
+  ],
+  "rituals": [
+    {
+      "id": "C34-CLARTÉ",
+      "family": "CLARTÉ",
+      "practiceId": "CLARTÉ-V04",
+      "title": "Garder le bon geste",
+      "guide": "Choisis une activité que tu aimerais simplifier. Imagine devoir en transmettre seulement l’essentiel à quelqu’un. Quel geste prendrais-tu le temps de lui montrer ?"
+    },
+    {
+      "id": "C34-ANCRAGE",
+      "family": "ANCRAGE",
+      "practiceId": "ANCRAGE-V05",
+      "title": "L’outil juste",
+      "guide": "Regarde les outils ou objets que tu utiliserais pour une petite tâche. Choisis-en un seul. Soupèse-le mentalement et imagine ce qu’il te permet déjà de faire."
+    },
+    {
+      "id": "C34-PETIT_PAS",
+      "family": "PETIT_PAS",
+      "practiceId": "PETIT_PAS-V01",
+      "title": "Retirer une étape",
+      "guide": "Pense à une habitude que tu répètes par automatisme. Repère une étape dispensable. Essaie mentalement l’enchaînement raccourci et observe s’il remplit encore son rôle."
+    },
+    {
+      "id": "C34-CALME",
+      "family": "CALME",
+      "practiceId": "CALME-V02",
+      "title": "Une chose au centre",
+      "guide": "Délimite du regard un petit espace devant toi. Imagine y placer une seule occupation. Accorde-lui quelques instants de présence entière."
+    },
+    {
+      "id": "C34-CONFIANCE",
+      "family": "CONFIANCE",
+      "practiceId": "CONFIANCE-V03",
+      "title": "Mon critère de qualité",
+      "guide": "Repense à un travail simple dont tu étais satisfaite. Qu’est-ce qui en faisait la qualité à tes yeux ? Retrouve ce critère dans une décision d’aujourd’hui."
+    },
+    {
+      "id": "C34-DOUCEUR",
+      "family": "DOUCEUR",
+      "practiceId": "DOUCEUR-V04",
+      "title": "La version suffisante",
+      "guide": "Imagine raconter une journée plus légère à quelqu’un qui te connaît bien. Quels gestes auraient suffi à la rendre satisfaisante pour toi ? Choisis celui qui te touche le plus."
+    },
+    {
+      "id": "C34-REPOS",
+      "family": "REPOS",
+      "practiceId": "REPOS-V04",
+      "title": "Une fin plus tôt",
+      "guide": "Figure-toi une tâche terminée un peu plus tôt grâce à un choix simple. Que feraient tes mains juste après ? Prends maintenant le temps d’esquisser ce geste de repos."
+    },
+    {
+      "id": "C34-SAVOURER",
+      "family": "SAVOURER",
+      "practiceId": "SAVOURER-V02",
+      "title": "Apprécier le geste bien fait",
+      "guide": "Revois un geste modeste dont le résultat te plaît. Parcours le détail qui le rend réussi. Offre-lui l’attention que tu aurais donnée à quelque chose de plus spectaculaire."
+    }
+  ],
+  "formats": {
+    "ÉCRITURE": "Écris ce qui suffit pour que ta prochaine petite tâche remplisse son rôle.",
+    "MOUVEMENT": "Mime un geste utile en supprimant le mouvement superflu qui le précède parfois.",
+    "OBSERVATION": "Repère une chose simple dont la qualité tient à un détail bien choisi.",
+    "SILENCE": "Porte ton attention sur un seul son plutôt que sur tout le fond sonore."
+  }
+}

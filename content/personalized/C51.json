@@ -1,0 +1,719 @@
+{
+  "id": "C51",
+  "title": "Oser remettre à demain",
+  "questions": [
+    {
+      "id": "C51-Q01",
+      "day": 1,
+      "text": "Quelle impression accompagne aujourd'hui votre relation aux tâches reportables ?",
+      "options": [
+        {
+          "id": "C51-Q01-A",
+          "label": "Une sensation d'espace quand je pense aux tâches reportables",
+          "type": "RESSENTI",
+          "orientation": "SATISFACTION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En retrouvant un moment où tu avais de la place pour toi,"
+        },
+        {
+          "id": "C51-Q01-B",
+          "label": "De l'hésitation face à l'impression qu'il faut tout finir",
+          "type": "RESSENTI",
+          "orientation": "HÉSITATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir d’un instant où tu hésitais,"
+        },
+        {
+          "id": "C51-Q01-C",
+          "label": "Un intérêt tranquille pour une soirée libérée d'une tâche facultative",
+          "type": "RESSENTI",
+          "orientation": "APAISEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En revenant à ce qui t’a intéressée,"
+        },
+        {
+          "id": "C51-Q01-D",
+          "label": "Aucune impression très nette aujourd'hui",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir de ce que tu peux observer ici,"
+        }
+      ]
+    },
+    {
+      "id": "C51-Q02",
+      "day": 1,
+      "text": "Pour prendre soin de votre relation aux tâches reportables, qu'aimeriez-vous privilégier ?",
+      "options": [
+        {
+          "id": "C51-Q02-A",
+          "label": "Me parler avec davantage de douceur face à l'impression qu'il faut tout finir",
+          "type": "INTENTION",
+          "orientation": "DOUCEUR",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "DOUCEUR",
+          "practiceCue": "une phrase que tu aimerais entendre aujourd’hui."
+        },
+        {
+          "id": "C51-Q02-B",
+          "label": "Donner une direction choisie au geste « reporter une chose sans culpabilité »",
+          "type": "INTENTION",
+          "orientation": "CLARTÉ",
+          "source": "REGLE_LEXICALE_PROPOSEE",
+          "family": "CLARTÉ",
+          "practiceCue": "la direction que tu veux donner à ce geste."
+        },
+        {
+          "id": "C51-Q02-C",
+          "label": "Prendre le temps d'apprécier une soirée libérée d'une tâche facultative",
+          "type": "INTENTION",
+          "orientation": "SAVOURER",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "SAVOURER",
+          "practiceCue": "un détail agréable qui mérite ton attention."
+        },
+        {
+          "id": "C51-Q02-D",
+          "label": "Choisir une pause tranquille malgré l'impression qu'il faut tout finir",
+          "type": "INTENTION",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "une pause dont tu as envie."
+        }
+      ]
+    },
+    {
+      "id": "C51-Q03",
+      "day": 1,
+      "text": "Comment aimeriez-vous vivre une courte expérience autour des tâches reportables ?",
+      "options": [
+        {
+          "id": "C51-Q03-A",
+          "label": "Rester en silence un instant en pensant aux tâches reportables",
+          "type": "PRÉFÉRENCE",
+          "orientation": "SILENCE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "nomme intérieurement"
+        },
+        {
+          "id": "C51-Q03-B",
+          "label": "Écrire quelques mots sur les tâches reportables",
+          "type": "PRÉFÉRENCE",
+          "orientation": "ÉCRITURE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "trace sur le papier quelques mots qui évoquent"
+        },
+        {
+          "id": "C51-Q03-C",
+          "label": "Faire un mouvement doux autour du geste « reporter une chose sans culpabilité », si cela me convient",
+          "type": "PRÉFÉRENCE",
+          "orientation": "MOUVEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "esquisse un mouvement, réel ou imaginé, qui représente"
+        },
+        {
+          "id": "C51-Q03-D",
+          "label": "Observer un détail lié à une soirée libérée d'une tâche facultative, sans consigne physique",
+          "type": "PRÉFÉRENCE",
+          "orientation": "OBSERVATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "cherche du regard un détail qui évoque"
+        }
+      ]
+    },
+    {
+      "id": "C51-Q04",
+      "day": 2,
+      "text": "À quel moment identifiez-vous le plus clairement la place des tâches reportables ?",
+      "options": [
+        {
+          "id": "C51-Q04-A",
+          "label": "Au début de ma journée",
+          "type": "CONTEXTE",
+          "orientation": "DÉBUT DE JOURNÉE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En revenant au début de ta journée,"
+        },
+        {
+          "id": "C51-Q04-B",
+          "label": "Lorsque je remarque l'impression qu'il faut tout finir",
+          "type": "CONTEXTE",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "En repensant au moment où la difficulté se manifeste,"
+        },
+        {
+          "id": "C51-Q04-C",
+          "label": "Lors d'un changement d'activité",
+          "type": "CONTEXTE",
+          "orientation": "TRANSITION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Au passage entre deux activités,"
+        },
+        {
+          "id": "C51-Q04-D",
+          "label": "À aucun moment précis que je puisse nommer",
+          "type": "CONTEXTE",
+          "orientation": "ABSENCE DE REPÈRE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En partant de ce qui se passe ici,"
+        }
+      ]
+    },
+    {
+      "id": "C51-Q05",
+      "day": 2,
+      "text": "Quel détail de votre environnement compte le plus lorsque vous pensez aux tâches reportables ?",
+      "options": [
+        {
+          "id": "C51-Q05-A",
+          "label": "Les contraintes du jour laissent peu d'espace aux tâches reportables",
+          "type": "CONTEXTE",
+          "orientation": "CONTRAINTES",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "cherche où desserrer une contrainte."
+        },
+        {
+          "id": "C51-Q05-B",
+          "label": "Je peux trouver un petit moment pour une soirée libérée d'une tâche facultative",
+          "type": "CONTEXTE",
+          "orientation": "MOMENT DISPONIBLE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "délimite un petit moment déjà disponible."
+        },
+        {
+          "id": "C51-Q05-C",
+          "label": "Les échanges avec mon entourage influencent les tâches reportables",
+          "type": "CONTEXTE",
+          "orientation": "RELATIONS",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "reprends un échange qui a influencé ta journée."
+        },
+        {
+          "id": "C51-Q05-D",
+          "label": "Je ne repère pas de circonstance particulière aujourd'hui",
+          "type": "CONTEXTE",
+          "orientation": "ABSENCE DE REPÈRE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "choisis librement une scène ordinaire."
+        }
+      ]
+    },
+    {
+      "id": "C51-Q06",
+      "day": 2,
+      "text": "Quel soutien souhaiteriez-vous choisir pour vous-même autour de l'impression qu'il faut tout finir ?",
+      "options": [
+        {
+          "id": "C51-Q06-A",
+          "label": "Faire de la place à une idée plus claire à propos de l'impression qu'il faut tout finir",
+          "type": "BESOIN",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "Sépare deux idées qui se chevauchent."
+        },
+        {
+          "id": "C51-Q06-B",
+          "label": "Essayer une petite action en lien avec « reporter une chose sans culpabilité »",
+          "type": "BESOIN",
+          "orientation": "PETIT_PAS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "PETIT_PAS",
+          "practiceCue": "Essaie le début du geste envisagé."
+        },
+        {
+          "id": "C51-Q06-C",
+          "label": "Revenir à un point d'appui face à l'impression qu'il faut tout finir",
+          "type": "BESOIN",
+          "orientation": "ANCRAGE",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "ANCRAGE",
+          "practiceCue": "Rappelle-toi ce qui te sert d’appui ici."
+        },
+        {
+          "id": "C51-Q06-D",
+          "label": "Préserver une vraie pause lorsque je pense à l'impression qu'il faut tout finir",
+          "type": "BESOIN",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "Interromps ce que tu préparais pour la suite."
+        }
+      ]
+    },
+    {
+      "id": "C51-Q07",
+      "day": 3,
+      "text": "À propos des tâches reportables, quel élément vous paraît le plus juste à décrire aujourd'hui ?",
+      "options": [
+        {
+          "id": "C51-Q07-A",
+          "label": "Un élément agréable lié à une soirée libérée d'une tâche facultative",
+          "type": "RESSENTI",
+          "orientation": "SATISFACTION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En revenant au détail qui t’a plu,"
+        },
+        {
+          "id": "C51-Q07-B",
+          "label": "Une difficulté concrète autour de l'impression qu'il faut tout finir",
+          "type": "RESSENTI",
+          "orientation": "DIFFICULTÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À l’endroit précis où tu as rencontré une difficulté,"
+        },
+        {
+          "id": "C51-Q07-C",
+          "label": "Une possibilité simple de reporter une chose sans culpabilité",
+          "type": "RESSENTI",
+          "orientation": "ÉLAN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir d’une possibilité que tu as entrevue,"
+        },
+        {
+          "id": "C51-Q07-D",
+          "label": "Je n'ai pas repéré de détail particulier",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En découvrant ce qui se présente maintenant,"
+        }
+      ]
+    },
+    {
+      "id": "C51-Q08",
+      "day": 3,
+      "text": "Qu'auriez-vous envie de privilégier pour aborder les tâches reportables avec davantage de liberté ?",
+      "options": [
+        {
+          "id": "C51-Q08-A",
+          "label": "Explorer librement une envie en lien avec une soirée libérée d'une tâche facultative",
+          "type": "INTENTION",
+          "orientation": "ELAN",
+          "source": "REGLE_LEXICALE_PROPOSEE",
+          "family": "ELAN",
+          "practiceCue": "une envie que tu aimerais explorer."
+        },
+        {
+          "id": "C51-Q08-B",
+          "label": "Prolonger doucement le plaisir de une soirée libérée d'une tâche facultative",
+          "type": "INTENTION",
+          "orientation": "SAVOURER",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "SAVOURER",
+          "practiceCue": "une sensation agréable à faire durer."
+        },
+        {
+          "id": "C51-Q08-C",
+          "label": "Me donner un moment sans sollicitations autour des tâches reportables",
+          "type": "INTENTION",
+          "orientation": "CALME",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CALME",
+          "practiceCue": "un moment à l’écart des sollicitations."
+        },
+        {
+          "id": "C51-Q08-D",
+          "label": "Accueillir mes limites avec bienveillance autour des tâches reportables",
+          "type": "INTENTION",
+          "orientation": "DOUCEUR",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "DOUCEUR",
+          "practiceCue": "une limite à respecter aujourd’hui."
+        }
+      ]
+    },
+    {
+      "id": "C51-Q09",
+      "day": 3,
+      "text": "Comment préféreriez-vous exprimer votre attention aux tâches reportables ?",
+      "options": [
+        {
+          "id": "C51-Q09-A",
+          "label": "Rester en silence un instant en pensant aux tâches reportables",
+          "type": "PRÉFÉRENCE",
+          "orientation": "SILENCE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "nomme en silence",
+          "practiceFormat": "SILENCE"
+        },
+        {
+          "id": "C51-Q09-B",
+          "label": "Écrire quelques mots sur les tâches reportables",
+          "type": "PRÉFÉRENCE",
+          "orientation": "ÉCRITURE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "décris en quelques mots sur une feuille",
+          "practiceFormat": "ÉCRITURE"
+        },
+        {
+          "id": "C51-Q09-C",
+          "label": "Faire un mouvement doux autour du geste « reporter une chose sans culpabilité », si cela me convient",
+          "type": "PRÉFÉRENCE",
+          "orientation": "MOUVEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "évoque par un geste très simple, même imaginé,",
+          "practiceFormat": "MOUVEMENT"
+        },
+        {
+          "id": "C51-Q09-D",
+          "label": "Observer un détail lié à une soirée libérée d'une tâche facultative, sans consigne physique",
+          "type": "PRÉFÉRENCE",
+          "orientation": "OBSERVATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "cherche dans ce qui t’entoure un signe qui évoque",
+          "practiceFormat": "OBSERVATION"
+        }
+      ]
+    },
+    {
+      "id": "C51-Q10",
+      "day": 4,
+      "text": "À propos des tâches reportables, quelle observation vous semble fidèle à votre expérience actuelle ?",
+      "options": [
+        {
+          "id": "C51-Q10-A",
+          "label": "J'ai remarqué une nuance nouvelle autour des tâches reportables",
+          "type": "RESSENTI",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "Pour explorer la nuance que tu as aperçue,"
+        },
+        {
+          "id": "C51-Q10-B",
+          "label": "Mon rapport à l'impression qu'il faut tout finir me paraît semblable",
+          "type": "RESSENTI",
+          "orientation": "HÉSITATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Pour revoir un détail qui te semble familier,"
+        },
+        {
+          "id": "C51-Q10-C",
+          "label": "J'ai surtout prêté attention à une soirée libérée d'une tâche facultative",
+          "type": "RESSENTI",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "Pour revenir à ce qui a retenu ton attention,"
+        },
+        {
+          "id": "C51-Q10-D",
+          "label": "Je ne distingue aucun changement particulier",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Pour découvrir ce que cet instant peut t’apporter,"
+        }
+      ]
+    },
+    {
+      "id": "C51-Q11",
+      "day": 4,
+      "text": "Quel détail pratique voudriez-vous respecter si vous essayiez ce geste : « reporter une chose sans culpabilité » ?",
+      "options": [
+        {
+          "id": "C51-Q11-A",
+          "label": "Un lieu familier me permettrait de reporter une chose sans culpabilité",
+          "type": "PRÉFÉRENCE",
+          "orientation": "CADRE FAMILIER",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "choisis un repère dans un lieu familier."
+        },
+        {
+          "id": "C51-Q11-B",
+          "label": "Un moment seul me conviendrait pour explorer les tâches reportables",
+          "type": "PRÉFÉRENCE",
+          "orientation": "SOLITUDE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "garde ce moment pour toi seule."
+        },
+        {
+          "id": "C51-Q11-C",
+          "label": "Une activité partagée pourrait accompagner une soirée libérée d'une tâche facultative",
+          "type": "PRÉFÉRENCE",
+          "orientation": "PARTAGE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "imagine comment partager ce geste avec quelqu’un."
+        },
+        {
+          "id": "C51-Q11-D",
+          "label": "Je ne sais pas encore quel cadre choisir pour les tâches reportables",
+          "type": "PRÉFÉRENCE",
+          "orientation": "INDÉCISE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "essaie depuis l’endroit où tu te trouves."
+        }
+      ]
+    },
+    {
+      "id": "C51-Q12",
+      "day": 4,
+      "text": "Sans obligation de performance, combien de minutes consacreriez-vous aux tâches reportables ?",
+      "options": [
+        {
+          "id": "C51-Q12-A",
+          "label": "3 minutes pour un moment choisi autour des tâches reportables",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 3 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Fais un seul essai et retiens le premier détail remarqué."
+        },
+        {
+          "id": "C51-Q12-B",
+          "label": "5 minutes pour un moment choisi autour des tâches reportables",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 5 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Essaie le geste, marque une pause et retrouve le détail qui t’est resté."
+        },
+        {
+          "id": "C51-Q12-C",
+          "label": "8 minutes pour un moment choisi autour des tâches reportables",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 8 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Reprends le geste en changeant un détail. Observe la différence entre les deux essais."
+        },
+        {
+          "id": "C51-Q12-D",
+          "label": "12 minutes pour un moment choisi autour des tâches reportables",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 12 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Explore deux façons de faire. Reviens à celle qui te convient et prends le temps de la refaire."
+        }
+      ]
+    },
+    {
+      "id": "C51-Q13",
+      "day": 5,
+      "text": "Que retenez-vous de votre observation des tâches reportables au cinquième jour ?",
+      "options": [
+        {
+          "id": "C51-Q13-A",
+          "label": "J'observe plus facilement quelques détails des tâches reportables",
+          "type": "RESSENTI",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "À partir d’un détail que tu repères plus facilement,"
+        },
+        {
+          "id": "C51-Q13-B",
+          "label": "Je garde une hésitation concernant l'impression qu'il faut tout finir",
+          "type": "RESSENTI",
+          "orientation": "HÉSITATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En laissant ouverte la question qui te fait hésiter,"
+        },
+        {
+          "id": "C51-Q13-C",
+          "label": "J'ai envie de préserver une soirée libérée d'une tâche facultative",
+          "type": "RESSENTI",
+          "orientation": "ÉLAN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En retrouvant ce que tu voudrais préserver,"
+        },
+        {
+          "id": "C51-Q13-D",
+          "label": "Je ne souhaite pas tirer de conclusion pour l'instant",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Avant de quitter cet instant tel qu’il est,"
+        }
+      ]
+    },
+    {
+      "id": "C51-Q14",
+      "day": 5,
+      "text": "Quel besoin souhaitez-vous garder présent lorsque vous penserez aux tâches reportables ?",
+      "options": [
+        {
+          "id": "C51-Q14-A",
+          "label": "Prendre le temps d'apprécier une soirée libérée d'une tâche facultative",
+          "type": "BESOIN",
+          "orientation": "SAVOURER",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "SAVOURER",
+          "practiceCue": "retrouve la partie la plus agréable de la scène."
+        },
+        {
+          "id": "C51-Q14-B",
+          "label": "Choisir une pause tranquille malgré l'impression qu'il faut tout finir",
+          "type": "BESOIN",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "délimite un moment tranquille."
+        },
+        {
+          "id": "C51-Q14-C",
+          "label": "Me parler avec davantage de douceur face à l'impression qu'il faut tout finir",
+          "type": "BESOIN",
+          "orientation": "DOUCEUR",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "DOUCEUR",
+          "practiceCue": "reformule une exigence avec tes propres mots."
+        },
+        {
+          "id": "C51-Q14-D",
+          "label": "Donner une direction choisie au geste « reporter une chose sans culpabilité »",
+          "type": "BESOIN",
+          "orientation": "REPOS",
+          "source": "REGLE_LEXICALE_PROPOSEE",
+          "family": "REPOS",
+          "practiceCue": "précise ce que tu aimerais privilégier."
+        }
+      ]
+    },
+    {
+      "id": "C51-Q15",
+      "day": 5,
+      "text": "Quel petit engagement envers vous-même voudriez-vous envisager autour des tâches reportables ?",
+      "options": [
+        {
+          "id": "C51-Q15-A",
+          "label": "J’aimerais prendre le temps d'apprécier une soirée libérée d'une tâche facultative",
+          "type": "INTENTION",
+          "orientation": "SAVOURER",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "SAVOURER",
+          "practiceCue": "Garde le souvenir précis de ce plaisir."
+        },
+        {
+          "id": "C51-Q15-B",
+          "label": "J’aimerais choisir une pause tranquille malgré l'impression qu'il faut tout finir",
+          "type": "INTENTION",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "Décide à quel moment tu aimerais retrouver ce calme."
+        },
+        {
+          "id": "C51-Q15-C",
+          "label": "J’aimerais m’autoriser à me parler avec davantage de douceur face à l'impression qu'il faut tout finir",
+          "type": "INTENTION",
+          "orientation": "DOUCEUR",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "DOUCEUR",
+          "practiceCue": "Reprends la phrase qui t’a paru la plus juste."
+        },
+        {
+          "id": "C51-Q15-D",
+          "label": "J’aimerais donner une direction choisie au geste « reporter une chose sans culpabilité »",
+          "type": "INTENTION",
+          "orientation": "CLARTÉ",
+          "source": "REGLE_LEXICALE_PROPOSEE",
+          "family": "CLARTÉ",
+          "practiceCue": "Garde en tête le signe qui t’indiquera cette direction."
+        }
+      ]
+    }
+  ],
+  "rituals": [
+    {
+      "id": "C51-REPOS",
+      "family": "REPOS",
+      "practiceId": "REPOS-V01",
+      "title": "Fermer pour aujourd’hui",
+      "guide": "Pense à une tâche qui peut réellement attendre demain. Imagine en poser les outils pour ce soir. Vois où tu les retrouveras, puis laisse tes mains se libérer."
+    },
+    {
+      "id": "C51-CALME",
+      "family": "CALME",
+      "practiceId": "CALME-V02",
+      "title": "La liste hors de vue",
+      "guide": "Mets mentalement une tâche sur une feuille et replie-la. Observe la petite surface qu’elle occupe une fois pliée. Reviens à ce qui se passe autour de toi."
+    },
+    {
+      "id": "C51-DOUCEUR",
+      "family": "DOUCEUR",
+      "practiceId": "DOUCEUR-V03",
+      "title": "Demain a sa place",
+      "guide": "Repère une chose que tu voudrais finir surtout pour pouvoir te dire que tout est fait. Quel ton prendrait ta voix si tu choisissais de la reprendre demain ?"
+    },
+    {
+      "id": "C51-ANCRAGE",
+      "family": "ANCRAGE",
+      "practiceId": "ANCRAGE-V04",
+      "title": "Poser un marque-page",
+      "guide": "Choisis un repère concret pour retrouver une tâche reportée, la page, le coin d’une feuille, un objet. Situe-le assez bien pour pouvoir t’en éloigner."
+    },
+    {
+      "id": "C51-CLARTÉ",
+      "family": "CLARTÉ",
+      "practiceId": "CLARTÉ-V05",
+      "title": "Le vrai dernier délai",
+      "guide": "Interroge une seule tâche en attente. Que se passerait-il concrètement si elle attendait demain ? Laisse cette réponse t’aider à décider de sa place."
+    },
+    {
+      "id": "C51-SAVOURER",
+      "family": "SAVOURER",
+      "practiceId": "SAVOURER-V01",
+      "title": "Ce que libère le report",
+      "guide": "Pense à un plaisir aujourd’hui rendu possible par une tâche décalée. Regarde les détails de ce moment disponible. Lequel te donne le plus envie d’y entrer ?"
+    },
+    {
+      "id": "C51-ELAN",
+      "family": "ELAN",
+      "practiceId": "ELAN-V05",
+      "title": "La reprise qui m’attire",
+      "guide": "Représente-toi demain devant le travail reporté. Quel début rendrait la reprise plus agréable ? Prépare en imagination cette petite invitation à revenir."
+    },
+    {
+      "id": "C51-PETIT_PAS",
+      "family": "PETIT_PAS",
+      "practiceId": "PETIT_PAS-V05",
+      "title": "Trois mots pour reprendre",
+      "guide": "Choisis trois mots qui te diront demain par où recommencer. Répète-les ou note-les à l’endroit approprié. Accorde-toi ensuite la sensation d’avoir passé le relais."
+    }
+  ],
+  "formats": {
+    "ÉCRITURE": "Laisse à demain un mot assez précis pour savoir par où reprendre.",
+    "MOUVEMENT": "Fais le geste de marquer une page avant de poser le travail.",
+    "OBSERVATION": "Regarde le point exact où tu pourrais t’arrêter et retrouver le fil plus tard.",
+    "SILENCE": "Laisse venir le son qui signifierait pour toi « j’ai terminé pour aujourd’hui »."
+  }
+}

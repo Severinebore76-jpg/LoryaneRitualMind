@@ -1,0 +1,726 @@
+{
+  "id": "C19",
+  "title": "Cultiver la constance souple",
+  "questions": [
+    {
+      "id": "C19-Q01",
+      "day": 1,
+      "text": "Quelle impression accompagne aujourd'hui votre relation à vos habitudes choisies ?",
+      "options": [
+        {
+          "id": "C19-Q01-A",
+          "label": "Une sensation d'espace quand je pense à mes habitudes choisies",
+          "type": "RESSENTI",
+          "orientation": "SATISFACTION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En retrouvant un moment où tu avais de la place pour toi,"
+        },
+        {
+          "id": "C19-Q01-B",
+          "label": "De l'hésitation face à l'envie de tout réussir à chaque fois",
+          "type": "RESSENTI",
+          "orientation": "HÉSITATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir d’un instant où tu hésitais,"
+        },
+        {
+          "id": "C19-Q01-C",
+          "label": "Un intérêt tranquille pour un geste répété sans rigidité",
+          "type": "RESSENTI",
+          "orientation": "APAISEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En revenant à ce qui t’a intéressée,"
+        },
+        {
+          "id": "C19-Q01-D",
+          "label": "Aucune impression très nette aujourd'hui",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir de ce que tu peux observer ici,"
+        }
+      ]
+    },
+    {
+      "id": "C19-Q02",
+      "day": 1,
+      "text": "Pour prendre soin de votre relation à vos habitudes choisies, qu'aimeriez-vous privilégier ?",
+      "options": [
+        {
+          "id": "C19-Q02-A",
+          "label": "Me parler avec davantage de douceur face à l'envie de tout réussir à chaque fois",
+          "type": "INTENTION",
+          "orientation": "DOUCEUR",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "DOUCEUR",
+          "practiceCue": "une phrase que tu aimerais entendre aujourd’hui."
+        },
+        {
+          "id": "C19-Q02-B",
+          "label": "Donner une direction choisie au geste « reprendre une habitude avec souplesse »",
+          "type": "INTENTION",
+          "orientation": "CLARTÉ",
+          "source": "REGLE_LEXICALE_PROPOSEE",
+          "family": "CLARTÉ",
+          "practiceCue": "la direction que tu veux donner à ce geste."
+        },
+        {
+          "id": "C19-Q02-C",
+          "label": "Prendre le temps d'apprécier un geste répété sans rigidité",
+          "type": "INTENTION",
+          "orientation": "SAVOURER",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "SAVOURER",
+          "practiceCue": "un détail agréable qui mérite ton attention."
+        },
+        {
+          "id": "C19-Q02-D",
+          "label": "Choisir une pause tranquille malgré l'envie de tout réussir à chaque fois",
+          "type": "INTENTION",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "une pause dont tu as envie."
+        }
+      ]
+    },
+    {
+      "id": "C19-Q03",
+      "day": 1,
+      "text": "Comment aimeriez-vous vivre une courte expérience autour de vos habitudes choisies ?",
+      "options": [
+        {
+          "id": "C19-Q03-A",
+          "label": "Rester en silence un instant en pensant à mes habitudes choisies",
+          "type": "PRÉFÉRENCE",
+          "orientation": "SILENCE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "nomme intérieurement"
+        },
+        {
+          "id": "C19-Q03-B",
+          "label": "Écrire quelques mots sur mes habitudes choisies",
+          "type": "PRÉFÉRENCE",
+          "orientation": "ÉCRITURE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "trace sur le papier quelques mots qui évoquent"
+        },
+        {
+          "id": "C19-Q03-C",
+          "label": "Faire un mouvement doux autour du geste « reprendre une habitude avec souplesse », si cela me convient",
+          "type": "PRÉFÉRENCE",
+          "orientation": "MOUVEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "esquisse un mouvement, réel ou imaginé, qui représente"
+        },
+        {
+          "id": "C19-Q03-D",
+          "label": "Observer un détail lié à un geste répété sans rigidité, sans consigne physique",
+          "type": "PRÉFÉRENCE",
+          "orientation": "OBSERVATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "cherche du regard un détail qui évoque"
+        }
+      ]
+    },
+    {
+      "id": "C19-Q04",
+      "day": 2,
+      "text": "À quel moment identifiez-vous le plus clairement la place de vos habitudes choisies ?",
+      "options": [
+        {
+          "id": "C19-Q04-A",
+          "label": "Au début de ma journée",
+          "type": "CONTEXTE",
+          "orientation": "DÉBUT DE JOURNÉE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En revenant au début de ta journée,"
+        },
+        {
+          "id": "C19-Q04-B",
+          "label": "Lorsque je remarque l'envie de tout réussir à chaque fois",
+          "type": "CONTEXTE",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "En repensant au moment où la difficulté se manifeste,"
+        },
+        {
+          "id": "C19-Q04-C",
+          "label": "Lors d'un changement d'activité",
+          "type": "CONTEXTE",
+          "orientation": "TRANSITION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Au passage entre deux activités,"
+        },
+        {
+          "id": "C19-Q04-D",
+          "label": "À aucun moment précis que je puisse nommer",
+          "type": "CONTEXTE",
+          "orientation": "ABSENCE DE REPÈRE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En partant de ce qui se passe ici,"
+        }
+      ]
+    },
+    {
+      "id": "C19-Q05",
+      "day": 2,
+      "text": "Quel détail de votre environnement compte le plus lorsque vous pensez à vos habitudes choisies ?",
+      "options": [
+        {
+          "id": "C19-Q05-A",
+          "label": "Les contraintes du jour laissent peu d'espace à mes habitudes choisies",
+          "type": "CONTEXTE",
+          "orientation": "CONTRAINTES",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "cherche où desserrer une contrainte."
+        },
+        {
+          "id": "C19-Q05-B",
+          "label": "Je peux trouver un petit moment pour un geste répété sans rigidité",
+          "type": "CONTEXTE",
+          "orientation": "MOMENT DISPONIBLE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "délimite un petit moment déjà disponible."
+        },
+        {
+          "id": "C19-Q05-C",
+          "label": "Les échanges avec mon entourage influencent mes habitudes choisies",
+          "type": "CONTEXTE",
+          "orientation": "RELATIONS",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "reprends un échange qui a influencé ta journée."
+        },
+        {
+          "id": "C19-Q05-D",
+          "label": "Je ne repère pas de circonstance particulière aujourd'hui",
+          "type": "CONTEXTE",
+          "orientation": "ABSENCE DE REPÈRE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "choisis librement une scène ordinaire."
+        }
+      ]
+    },
+    {
+      "id": "C19-Q06",
+      "day": 2,
+      "text": "Quel soutien souhaiteriez-vous choisir pour vous-même autour de l'envie de tout réussir à chaque fois ?",
+      "options": [
+        {
+          "id": "C19-Q06-A",
+          "label": "Faire de la place à une idée plus claire à propos de l'envie de tout réussir à chaque fois",
+          "type": "BESOIN",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "Sépare deux idées qui se chevauchent."
+        },
+        {
+          "id": "C19-Q06-B",
+          "label": "Essayer une petite action en lien avec « reprendre une habitude avec souplesse »",
+          "type": "BESOIN",
+          "orientation": "PETIT_PAS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "PETIT_PAS",
+          "practiceCue": "Essaie le début du geste envisagé."
+        },
+        {
+          "id": "C19-Q06-C",
+          "label": "Revenir à un point d'appui face à l'envie de tout réussir à chaque fois",
+          "type": "BESOIN",
+          "orientation": "ANCRAGE",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "ANCRAGE",
+          "practiceCue": "Rappelle-toi ce qui te sert d’appui ici."
+        },
+        {
+          "id": "C19-Q06-D",
+          "label": "Préserver une vraie pause lorsque je pense à l'envie de tout réussir à chaque fois",
+          "type": "BESOIN",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "Interromps ce que tu préparais pour la suite."
+        }
+      ]
+    },
+    {
+      "id": "C19-Q07",
+      "day": 3,
+      "text": "À propos de vos habitudes choisies, quel élément vous paraît le plus juste à décrire aujourd'hui ?",
+      "options": [
+        {
+          "id": "C19-Q07-A",
+          "label": "Un élément agréable lié à un geste répété sans rigidité",
+          "type": "RESSENTI",
+          "orientation": "SATISFACTION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En revenant au détail qui t’a plu,"
+        },
+        {
+          "id": "C19-Q07-B",
+          "label": "Une difficulté concrète autour de l'envie de tout réussir à chaque fois",
+          "type": "RESSENTI",
+          "orientation": "ÉLAN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À l’endroit précis où tu as rencontré une difficulté,"
+        },
+        {
+          "id": "C19-Q07-C",
+          "label": "Une possibilité simple de reprendre une habitude avec souplesse",
+          "type": "RESSENTI",
+          "orientation": "ÉLAN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir d’une possibilité que tu as entrevue,"
+        },
+        {
+          "id": "C19-Q07-D",
+          "label": "Je n'ai pas repéré de détail particulier",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En découvrant ce qui se présente maintenant,"
+        }
+      ]
+    },
+    {
+      "id": "C19-Q08",
+      "day": 3,
+      "text": "Qu'auriez-vous envie de privilégier pour aborder vos habitudes choisies avec davantage de liberté ?",
+      "options": [
+        {
+          "id": "C19-Q08-A",
+          "label": "Explorer librement une envie en lien avec un geste répété sans rigidité",
+          "type": "INTENTION",
+          "orientation": "ELAN",
+          "source": "REGLE_LEXICALE_PROPOSEE",
+          "family": "ELAN",
+          "practiceCue": "une envie que tu aimerais explorer."
+        },
+        {
+          "id": "C19-Q08-B",
+          "label": "Prolonger doucement le plaisir de un geste répété sans rigidité",
+          "type": "INTENTION",
+          "orientation": "SAVOURER",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "SAVOURER",
+          "practiceCue": "une sensation agréable à faire durer."
+        },
+        {
+          "id": "C19-Q08-C",
+          "label": "Me donner un moment sans sollicitations autour de mes habitudes choisies",
+          "type": "INTENTION",
+          "orientation": "CALME",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CALME",
+          "practiceCue": "un moment à l’écart des sollicitations."
+        },
+        {
+          "id": "C19-Q08-D",
+          "label": "Accueillir mes limites avec bienveillance autour de mes habitudes choisies",
+          "type": "INTENTION",
+          "orientation": "DOUCEUR",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "DOUCEUR",
+          "practiceCue": "une limite à respecter aujourd’hui."
+        }
+      ]
+    },
+    {
+      "id": "C19-Q09",
+      "day": 3,
+      "text": "Comment préféreriez-vous exprimer votre attention à vos habitudes choisies ?",
+      "options": [
+        {
+          "id": "C19-Q09-A",
+          "label": "Rester en silence un instant en pensant à mes habitudes choisies",
+          "type": "PRÉFÉRENCE",
+          "orientation": "SILENCE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "nomme en silence",
+          "practiceFormat": "SILENCE"
+        },
+        {
+          "id": "C19-Q09-B",
+          "label": "Écrire quelques mots sur mes habitudes choisies",
+          "type": "PRÉFÉRENCE",
+          "orientation": "ÉCRITURE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "décris en quelques mots sur une feuille",
+          "practiceFormat": "ÉCRITURE"
+        },
+        {
+          "id": "C19-Q09-C",
+          "label": "Faire un mouvement doux autour du geste « reprendre une habitude avec souplesse », si cela me convient",
+          "type": "PRÉFÉRENCE",
+          "orientation": "MOUVEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "évoque par un geste très simple, même imaginé,",
+          "practiceFormat": "MOUVEMENT"
+        },
+        {
+          "id": "C19-Q09-D",
+          "label": "Observer un détail lié à un geste répété sans rigidité, sans consigne physique",
+          "type": "PRÉFÉRENCE",
+          "orientation": "OBSERVATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "cherche dans ce qui t’entoure un signe qui évoque",
+          "practiceFormat": "OBSERVATION"
+        }
+      ]
+    },
+    {
+      "id": "C19-Q10",
+      "day": 4,
+      "text": "À propos de vos habitudes choisies, quelle observation vous semble fidèle à votre expérience actuelle ?",
+      "options": [
+        {
+          "id": "C19-Q10-A",
+          "label": "J'ai remarqué une nuance nouvelle autour de mes habitudes choisies",
+          "type": "RESSENTI",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "Pour explorer la nuance que tu as aperçue,"
+        },
+        {
+          "id": "C19-Q10-B",
+          "label": "Mon rapport à l'envie de tout réussir à chaque fois me paraît semblable",
+          "type": "RESSENTI",
+          "orientation": "HÉSITATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Pour revoir un détail qui te semble familier,"
+        },
+        {
+          "id": "C19-Q10-C",
+          "label": "J'ai surtout prêté attention à un geste répété sans rigidité",
+          "type": "RESSENTI",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "Pour revenir à ce qui a retenu ton attention,"
+        },
+        {
+          "id": "C19-Q10-D",
+          "label": "Je ne distingue aucun changement particulier",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Pour découvrir ce que cet instant peut t’apporter,"
+        }
+      ]
+    },
+    {
+      "id": "C19-Q11",
+      "day": 4,
+      "text": "Quel détail pratique voudriez-vous respecter si vous essayiez ce geste : « reprendre une habitude avec souplesse » ?",
+      "options": [
+        {
+          "id": "C19-Q11-A",
+          "label": "Un lieu familier me permettrait de reprendre une habitude avec souplesse",
+          "type": "PRÉFÉRENCE",
+          "orientation": "CADRE FAMILIER",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "choisis un repère dans un lieu familier."
+        },
+        {
+          "id": "C19-Q11-B",
+          "label": "Un moment seul me conviendrait pour explorer mes habitudes choisies",
+          "type": "PRÉFÉRENCE",
+          "orientation": "SOLITUDE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "garde ce moment pour toi seule."
+        },
+        {
+          "id": "C19-Q11-C",
+          "label": "Une activité partagée pourrait accompagner un geste répété sans rigidité",
+          "type": "PRÉFÉRENCE",
+          "orientation": "PARTAGE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "imagine comment partager ce geste avec quelqu’un."
+        },
+        {
+          "id": "C19-Q11-D",
+          "label": "Je ne sais pas encore quel cadre choisir pour mes habitudes choisies",
+          "type": "PRÉFÉRENCE",
+          "orientation": "INDÉCISE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "essaie depuis l’endroit où tu te trouves."
+        }
+      ]
+    },
+    {
+      "id": "C19-Q12",
+      "day": 4,
+      "text": "Sans obligation de performance, combien de minutes consacreriez-vous à vos habitudes choisies ?",
+      "options": [
+        {
+          "id": "C19-Q12-A",
+          "label": "3 minutes pour un moment choisi autour de mes habitudes choisies",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 3 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Fais un seul essai et retiens le premier détail remarqué."
+        },
+        {
+          "id": "C19-Q12-B",
+          "label": "5 minutes pour un moment choisi autour de mes habitudes choisies",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 5 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Essaie le geste, marque une pause et retrouve le détail qui t’est resté."
+        },
+        {
+          "id": "C19-Q12-C",
+          "label": "8 minutes pour un moment choisi autour de mes habitudes choisies",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 8 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Reprends le geste en changeant un détail. Observe la différence entre les deux essais."
+        },
+        {
+          "id": "C19-Q12-D",
+          "label": "12 minutes pour un moment choisi autour de mes habitudes choisies",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 12 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Explore deux façons de faire. Reviens à celle qui te convient et prends le temps de la refaire."
+        }
+      ]
+    },
+    {
+      "id": "C19-Q13",
+      "day": 5,
+      "text": "Que retenez-vous de votre observation de vos habitudes choisies au cinquième jour ?",
+      "options": [
+        {
+          "id": "C19-Q13-A",
+          "label": "J'observe plus facilement quelques détails de mes habitudes choisies",
+          "type": "RESSENTI",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "À partir d’un détail que tu repères plus facilement,"
+        },
+        {
+          "id": "C19-Q13-B",
+          "label": "Je garde une hésitation concernant l'envie de tout réussir à chaque fois",
+          "type": "RESSENTI",
+          "orientation": "HÉSITATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En laissant ouverte la question qui te fait hésiter,"
+        },
+        {
+          "id": "C19-Q13-C",
+          "label": "J'ai envie de préserver un geste répété sans rigidité",
+          "type": "RESSENTI",
+          "orientation": "ÉLAN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En retrouvant ce que tu voudrais préserver,"
+        },
+        {
+          "id": "C19-Q13-D",
+          "label": "Je ne souhaite pas tirer de conclusion pour l'instant",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Avant de quitter cet instant tel qu’il est,"
+        }
+      ]
+    },
+    {
+      "id": "C19-Q14",
+      "day": 5,
+      "text": "Quel besoin souhaitez-vous garder présent lorsque vous penserez à vos habitudes choisies ?",
+      "options": [
+        {
+          "id": "C19-Q14-A",
+          "label": "Prendre le temps d'apprécier un geste répété sans rigidité",
+          "type": "BESOIN",
+          "orientation": "SAVOURER",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "SAVOURER",
+          "practiceCue": "retrouve la partie la plus agréable de la scène."
+        },
+        {
+          "id": "C19-Q14-B",
+          "label": "Choisir une pause tranquille malgré l'envie de tout réussir à chaque fois",
+          "type": "BESOIN",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "délimite un moment tranquille."
+        },
+        {
+          "id": "C19-Q14-C",
+          "label": "Me parler avec davantage de douceur face à l'envie de tout réussir à chaque fois",
+          "type": "BESOIN",
+          "orientation": "DOUCEUR",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "DOUCEUR",
+          "practiceCue": "reformule une exigence avec tes propres mots."
+        },
+        {
+          "id": "C19-Q14-D",
+          "label": "Reprendre une habitude par un petit pas accessible",
+          "type": "BESOIN",
+          "orientation": "PETIT_PAS",
+          "source": "RELECTURE_EDITORIALE_CIBLEE",
+          "family": "PETIT_PAS",
+          "practiceCue": "reprends ton habitude par son geste le plus accessible."
+        }
+      ]
+    },
+    {
+      "id": "C19-Q15",
+      "day": 5,
+      "text": "Quel petit engagement envers vous-même voudriez-vous envisager autour de vos habitudes choisies ?",
+      "options": [
+        {
+          "id": "C19-Q15-A",
+          "label": "J’aimerais prendre le temps d'apprécier un geste répété sans rigidité",
+          "type": "INTENTION",
+          "orientation": "SAVOURER",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "SAVOURER",
+          "practiceCue": "Garde le souvenir précis de ce plaisir."
+        },
+        {
+          "id": "C19-Q15-B",
+          "label": "J’aimerais choisir une pause tranquille malgré l'envie de tout réussir à chaque fois",
+          "type": "INTENTION",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "Décide à quel moment tu aimerais retrouver ce calme."
+        },
+        {
+          "id": "C19-Q15-C",
+          "label": "J’aimerais m’autoriser à me parler avec davantage de douceur face à l'envie de tout réussir à chaque fois",
+          "type": "INTENTION",
+          "orientation": "DOUCEUR",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "DOUCEUR",
+          "practiceCue": "Reprends la phrase qui t’a paru la plus juste."
+        },
+        {
+          "id": "C19-Q15-D",
+          "label": "J’aimerais donner une direction choisie au geste « reprendre une habitude avec souplesse »",
+          "type": "INTENTION",
+          "orientation": "CLARTÉ",
+          "source": "REGLE_LEXICALE_PROPOSEE",
+          "family": "CLARTÉ",
+          "practiceCue": "Garde en tête le signe qui t’indiquera cette direction."
+        }
+      ]
+    }
+  ],
+  "rituals": [
+    {
+      "id": "C19-PETIT_PAS",
+      "family": "PETIT_PAS",
+      "practiceId": "PETIT_PAS-V04",
+      "title": "Le geste des jours courts",
+      "guide": "Pense à une habitude que tu veux entretenir. Cherche la plus petite version qui en garde l’esprit. Essaie-la une fois pour voir si tu la reconnais encore."
+    },
+    {
+      "id": "C19-ELAN",
+      "family": "ELAN",
+      "practiceId": "ELAN-V05",
+      "title": "Une autre façon de revenir",
+      "guide": "Reprends en imagination une habitude familière depuis un autre lieu ou à une autre heure. Quelle petite variation te donnerait envie de la retrouver demain ?"
+    },
+    {
+      "id": "C19-CONFIANCE",
+      "family": "CONFIANCE",
+      "practiceId": "CONFIANCE-V01",
+      "title": "La fois où je suis revenue",
+      "guide": "Rappelle-toi une pratique que tu as reprise après une interruption. Qu’est-ce qui a rendu ce retour possible ? Garde ce détail comme invitation pour une prochaine fois."
+    },
+    {
+      "id": "C19-CLARTÉ",
+      "family": "CLARTÉ",
+      "practiceId": "CLARTÉ-V02",
+      "title": "Le cœur de l’habitude",
+      "guide": "Décompose un rituel quotidien en quelques gestes. Lequel compte vraiment pour toi ? Imagine une journée où tu gardes celui-là et où le reste peut varier."
+    },
+    {
+      "id": "C19-DOUCEUR",
+      "family": "DOUCEUR",
+      "practiceId": "DOUCEUR-V03",
+      "title": "Un rendez-vous manqué",
+      "guide": "Retrouve une habitude interrompue sans faire le compte des jours perdus. Imagine simplement le prochain rendez-vous avec elle. Par quoi aurais-tu plaisir à reprendre ?"
+    },
+    {
+      "id": "C19-REPOS",
+      "family": "REPOS",
+      "practiceId": "REPOS-V04",
+      "title": "La pause entre les reprises",
+      "guide": "Figure-toi une cadence de musique avec ses silences. À quel endroit de ton habitude placerais-tu un silence aujourd’hui ? Écoute mentalement la phrase musicale qui continue après lui."
+    },
+    {
+      "id": "C19-ANCRAGE",
+      "family": "ANCRAGE",
+      "practiceId": "ANCRAGE-V01",
+      "title": "Un repère pour revenir",
+      "guide": "Choisis un objet qui accompagne ton habitude. Retrouve un indice de sa présence, son emplacement ou sa texture. Fais de ce contact une invitation à recommencer."
+    },
+    {
+      "id": "C19-CALME",
+      "family": "CALME",
+      "practiceId": "CALME-V04",
+      "title": "Un rythme que je reconnais",
+      "guide": "Tapote doucement une petite cadence à ta manière. Laisse passer un silence, puis retrouve-la. Remarque à quel moment elle te redevient familière."
+    },
+    {
+      "id": "C19-SAVOURER",
+      "family": "SAVOURER",
+      "practiceId": "SAVOURER-V02",
+      "title": "Ce que j’aime retrouver",
+      "guide": "Repense à ton habitude au moment où elle t’est la plus agréable. Retrouve le détail qui te donne envie d’y revenir et prends le temps de le savourer seul."
+    }
+  ],
+  "formats": {
+    "ÉCRITURE": "Note deux versions d’une habitude, celle des jours disponibles et celle des jours serrés.",
+    "MOUVEMENT": "Reprends un même geste après une pause et sens comment il retrouve sa cadence.",
+    "OBSERVATION": "Cherche le signe concret qui te rappelle habituellement de commencer.",
+    "SILENCE": "Imagine le silence entre deux reprises comme un temps de la musique."
+  }
+}

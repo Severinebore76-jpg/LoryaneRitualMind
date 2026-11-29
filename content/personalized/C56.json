@@ -1,0 +1,719 @@
+{
+  "id": "C56",
+  "title": "Retrouver une sensation de choix",
+  "questions": [
+    {
+      "id": "C56-Q01",
+      "day": 1,
+      "text": "En pensant à vos choix personnels aujourd'hui, quelle impression vous vient en premier ?",
+      "options": [
+        {
+          "id": "C56-Q01-A",
+          "label": "Une sensation d'espace quand je pense à mes choix personnels",
+          "type": "RESSENTI",
+          "orientation": "SATISFACTION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En retrouvant un moment où tu avais de la place pour toi,"
+        },
+        {
+          "id": "C56-Q01-B",
+          "label": "De l'hésitation face aux habitudes prises par automatisme",
+          "type": "RESSENTI",
+          "orientation": "HÉSITATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir d’un instant où tu hésitais,"
+        },
+        {
+          "id": "C56-Q01-C",
+          "label": "Un intérêt tranquille pour une option que je peux réellement choisir",
+          "type": "RESSENTI",
+          "orientation": "APAISEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En revenant à ce qui t’a intéressée,"
+        },
+        {
+          "id": "C56-Q01-D",
+          "label": "Aucune impression très nette aujourd'hui",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir de ce que tu peux observer ici,"
+        }
+      ]
+    },
+    {
+      "id": "C56-Q02",
+      "day": 1,
+      "text": "De quoi auriez-vous envie pour aborder plus sereinement vos choix personnels ?",
+      "options": [
+        {
+          "id": "C56-Q02-A",
+          "label": "M'accorder de ne rien ajouter à mes obligations liées à mes choix personnels",
+          "type": "INTENTION",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "une obligation qui peut attendre."
+        },
+        {
+          "id": "C56-Q02-B",
+          "label": "Distinguer une seule priorité dans mes choix personnels",
+          "type": "INTENTION",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "la seule priorité à laquelle tu tiens."
+        },
+        {
+          "id": "C56-Q02-C",
+          "label": "Choisir une seule petite étape à propos de mes choix personnels",
+          "type": "INTENTION",
+          "orientation": "PETIT_PAS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "PETIT_PAS",
+          "practiceCue": "la prochaine petite étape à ta portée."
+        },
+        {
+          "id": "C56-Q02-D",
+          "label": "Retrouver un repère concret autour de mes choix personnels",
+          "type": "INTENTION",
+          "orientation": "ANCRAGE",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "ANCRAGE",
+          "practiceCue": "un repère concret, tout près de toi."
+        }
+      ]
+    },
+    {
+      "id": "C56-Q03",
+      "day": 1,
+      "text": "Quelle forme de pause vous conviendrait pour explorer vos choix personnels ?",
+      "options": [
+        {
+          "id": "C56-Q03-A",
+          "label": "Rester en silence un instant en pensant à mes choix personnels",
+          "type": "PRÉFÉRENCE",
+          "orientation": "SILENCE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "nomme intérieurement"
+        },
+        {
+          "id": "C56-Q03-B",
+          "label": "Écrire quelques mots sur mes choix personnels",
+          "type": "PRÉFÉRENCE",
+          "orientation": "ÉCRITURE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "trace sur le papier quelques mots qui évoquent"
+        },
+        {
+          "id": "C56-Q03-C",
+          "label": "Faire un mouvement doux autour du geste « repérer une marge de liberté », si cela me convient",
+          "type": "PRÉFÉRENCE",
+          "orientation": "MOUVEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "esquisse un mouvement, réel ou imaginé, qui représente"
+        },
+        {
+          "id": "C56-Q03-D",
+          "label": "Observer un détail lié à une option que je peux réellement choisir, sans consigne physique",
+          "type": "PRÉFÉRENCE",
+          "orientation": "OBSERVATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "cherche du regard un détail qui évoque"
+        }
+      ]
+    },
+    {
+      "id": "C56-Q04",
+      "day": 2,
+      "text": "À quel moment de la journée remarquez-vous le plus les habitudes prises par automatisme ?",
+      "options": [
+        {
+          "id": "C56-Q04-A",
+          "label": "Au début de ma journée",
+          "type": "CONTEXTE",
+          "orientation": "DÉBUT DE JOURNÉE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En revenant au début de ta journée,"
+        },
+        {
+          "id": "C56-Q04-B",
+          "label": "Lorsque je remarque les habitudes prises par automatisme",
+          "type": "CONTEXTE",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "En repensant au moment où la difficulté se manifeste,"
+        },
+        {
+          "id": "C56-Q04-C",
+          "label": "Lors d'un changement d'activité",
+          "type": "CONTEXTE",
+          "orientation": "TRANSITION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Au passage entre deux activités,"
+        },
+        {
+          "id": "C56-Q04-D",
+          "label": "À aucun moment précis que je puisse nommer",
+          "type": "CONTEXTE",
+          "orientation": "ABSENCE DE REPÈRE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En partant de ce qui se passe ici,"
+        }
+      ]
+    },
+    {
+      "id": "C56-Q05",
+      "day": 2,
+      "text": "Quel contexte influence le plus votre rapport à vos choix personnels aujourd'hui ?",
+      "options": [
+        {
+          "id": "C56-Q05-A",
+          "label": "Les contraintes du jour laissent peu d'espace à mes choix personnels",
+          "type": "CONTEXTE",
+          "orientation": "CONTRAINTES",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "cherche où desserrer une contrainte."
+        },
+        {
+          "id": "C56-Q05-B",
+          "label": "Je peux trouver un petit moment pour une option que je peux réellement choisir",
+          "type": "CONTEXTE",
+          "orientation": "MOMENT DISPONIBLE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "délimite un petit moment déjà disponible."
+        },
+        {
+          "id": "C56-Q05-C",
+          "label": "Les échanges avec mon entourage influencent mes choix personnels",
+          "type": "CONTEXTE",
+          "orientation": "RELATIONS",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "reprends un échange qui a influencé ta journée."
+        },
+        {
+          "id": "C56-Q05-D",
+          "label": "Je ne repère pas de circonstance particulière aujourd'hui",
+          "type": "CONTEXTE",
+          "orientation": "ABSENCE DE REPÈRE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "choisis librement une scène ordinaire."
+        }
+      ]
+    },
+    {
+      "id": "C56-Q06",
+      "day": 2,
+      "text": "Face aux habitudes prises par automatisme, que souhaiteriez-vous vous offrir, sans obligation ?",
+      "options": [
+        {
+          "id": "C56-Q06-A",
+          "label": "Me parler avec davantage de douceur face aux habitudes prises par automatisme",
+          "type": "INTENTION",
+          "orientation": "DOUCEUR",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "DOUCEUR",
+          "practiceCue": "Essaie des mots plus doux à ton égard."
+        },
+        {
+          "id": "C56-Q06-B",
+          "label": "Donner une direction choisie au geste « repérer une marge de liberté »",
+          "type": "INTENTION",
+          "orientation": "ANCRAGE",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "ANCRAGE",
+          "practiceCue": "Choisis un cap pour la suite du geste."
+        },
+        {
+          "id": "C56-Q06-C",
+          "label": "Prendre le temps d'apprécier une option que je peux réellement choisir",
+          "type": "INTENTION",
+          "orientation": "SAVOURER",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "SAVOURER",
+          "practiceCue": "Attarde-toi sur un détail qui te plaît."
+        },
+        {
+          "id": "C56-Q06-D",
+          "label": "Choisir une pause tranquille malgré les habitudes prises par automatisme",
+          "type": "INTENTION",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "Mets une demande en attente le temps d’une pause."
+        }
+      ]
+    },
+    {
+      "id": "C56-Q07",
+      "day": 3,
+      "text": "Quel détail concret avez-vous remarqué en observant vos choix personnels ?",
+      "options": [
+        {
+          "id": "C56-Q07-A",
+          "label": "Un élément agréable lié à une option que je peux réellement choisir",
+          "type": "RESSENTI",
+          "orientation": "SATISFACTION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En revenant au détail qui t’a plu,"
+        },
+        {
+          "id": "C56-Q07-B",
+          "label": "Une difficulté concrète autour des habitudes prises par automatisme",
+          "type": "RESSENTI",
+          "orientation": "DIFFICULTÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À l’endroit précis où tu as rencontré une difficulté,"
+        },
+        {
+          "id": "C56-Q07-C",
+          "label": "Une possibilité simple de repérer une marge de liberté",
+          "type": "RESSENTI",
+          "orientation": "ÉLAN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir d’une possibilité que tu as entrevue,"
+        },
+        {
+          "id": "C56-Q07-D",
+          "label": "Je n'ai pas repéré de détail particulier",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En découvrant ce qui se présente maintenant,"
+        }
+      ]
+    },
+    {
+      "id": "C56-Q08",
+      "day": 3,
+      "text": "Si vous pouviez ajuster un détail lié aux habitudes prises par automatisme, que souhaiteriez-vous favoriser ?",
+      "options": [
+        {
+          "id": "C56-Q08-A",
+          "label": "Faire de la place à une idée plus claire à propos des habitudes prises par automatisme",
+          "type": "INTENTION",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "l’idée que tu voudrais éclaircir."
+        },
+        {
+          "id": "C56-Q08-B",
+          "label": "Essayer une petite action en lien avec « repérer une marge de liberté »",
+          "type": "INTENTION",
+          "orientation": "ANCRAGE",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "ANCRAGE",
+          "practiceCue": "une action minuscule à essayer."
+        },
+        {
+          "id": "C56-Q08-C",
+          "label": "Revenir à un point d'appui face aux habitudes prises par automatisme",
+          "type": "INTENTION",
+          "orientation": "ANCRAGE",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "ANCRAGE",
+          "practiceCue": "un point d’appui facile à retrouver."
+        },
+        {
+          "id": "C56-Q08-D",
+          "label": "Préserver une vraie pause lorsque je pense aux habitudes prises par automatisme",
+          "type": "INTENTION",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "un temps à garder libre."
+        }
+      ]
+    },
+    {
+      "id": "C56-Q09",
+      "day": 3,
+      "text": "Pour mettre à l’essai le geste « repérer une marge de liberté », quelle façon de pratiquer choisiriez-vous ?",
+      "options": [
+        {
+          "id": "C56-Q09-A",
+          "label": "Rester en silence un instant en pensant à mes choix personnels",
+          "type": "PRÉFÉRENCE",
+          "orientation": "SILENCE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "nomme en silence",
+          "practiceFormat": "SILENCE"
+        },
+        {
+          "id": "C56-Q09-B",
+          "label": "Écrire quelques mots sur mes choix personnels",
+          "type": "PRÉFÉRENCE",
+          "orientation": "ÉCRITURE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "décris en quelques mots sur une feuille",
+          "practiceFormat": "ÉCRITURE"
+        },
+        {
+          "id": "C56-Q09-C",
+          "label": "Faire un mouvement doux autour du geste « repérer une marge de liberté », si cela me convient",
+          "type": "PRÉFÉRENCE",
+          "orientation": "MOUVEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "évoque par un geste très simple, même imaginé,",
+          "practiceFormat": "MOUVEMENT"
+        },
+        {
+          "id": "C56-Q09-D",
+          "label": "Observer un détail lié à une option que je peux réellement choisir, sans consigne physique",
+          "type": "PRÉFÉRENCE",
+          "orientation": "OBSERVATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "cherche dans ce qui t’entoure un signe qui évoque",
+          "practiceFormat": "OBSERVATION"
+        }
+      ]
+    },
+    {
+      "id": "C56-Q10",
+      "day": 4,
+      "text": "Depuis le début de ce cycle, quel constat faites-vous sur vos choix personnels, même sans changement ?",
+      "options": [
+        {
+          "id": "C56-Q10-A",
+          "label": "J'ai remarqué une nuance nouvelle autour de mes choix personnels",
+          "type": "RESSENTI",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "Pour explorer la nuance que tu as aperçue,"
+        },
+        {
+          "id": "C56-Q10-B",
+          "label": "Mon rapport aux habitudes prises par automatisme me paraît semblable",
+          "type": "RESSENTI",
+          "orientation": "HÉSITATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Pour revoir un détail qui te semble familier,"
+        },
+        {
+          "id": "C56-Q10-C",
+          "label": "J'ai surtout prêté attention à une option que je peux réellement choisir",
+          "type": "RESSENTI",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "Pour revenir à ce qui a retenu ton attention,"
+        },
+        {
+          "id": "C56-Q10-D",
+          "label": "Je ne distingue aucun changement particulier",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Pour découvrir ce que cet instant peut t’apporter,"
+        }
+      ]
+    },
+    {
+      "id": "C56-Q11",
+      "day": 4,
+      "text": "Quel cadre rendrait le geste « repérer une marge de liberté » plus facile à envisager librement ?",
+      "options": [
+        {
+          "id": "C56-Q11-A",
+          "label": "Un lieu familier me permettrait de repérer une marge de liberté",
+          "type": "PRÉFÉRENCE",
+          "orientation": "CADRE FAMILIER",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "choisis un repère dans un lieu familier."
+        },
+        {
+          "id": "C56-Q11-B",
+          "label": "Un moment seul me conviendrait pour explorer mes choix personnels",
+          "type": "PRÉFÉRENCE",
+          "orientation": "SOLITUDE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "garde ce moment pour toi seule."
+        },
+        {
+          "id": "C56-Q11-C",
+          "label": "Une activité partagée pourrait accompagner une option que je peux réellement choisir",
+          "type": "PRÉFÉRENCE",
+          "orientation": "PARTAGE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "imagine comment partager ce geste avec quelqu’un."
+        },
+        {
+          "id": "C56-Q11-D",
+          "label": "Je ne sais pas encore quel cadre choisir pour mes choix personnels",
+          "type": "PRÉFÉRENCE",
+          "orientation": "INDÉCISE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "essaie depuis l’endroit où tu te trouves."
+        }
+      ]
+    },
+    {
+      "id": "C56-Q12",
+      "day": 4,
+      "text": "Quelle durée vous conviendrait pour une parenthèse autour de vos choix personnels ?",
+      "options": [
+        {
+          "id": "C56-Q12-A",
+          "label": "3 minutes pour un moment choisi autour de mes choix personnels",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 3 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Fais un seul essai et retiens le premier détail remarqué."
+        },
+        {
+          "id": "C56-Q12-B",
+          "label": "5 minutes pour un moment choisi autour de mes choix personnels",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 5 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Essaie le geste, marque une pause et retrouve le détail qui t’est resté."
+        },
+        {
+          "id": "C56-Q12-C",
+          "label": "8 minutes pour un moment choisi autour de mes choix personnels",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 8 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Reprends le geste en changeant un détail. Observe la différence entre les deux essais."
+        },
+        {
+          "id": "C56-Q12-D",
+          "label": "12 minutes pour un moment choisi autour de mes choix personnels",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 12 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Explore deux façons de faire. Reviens à celle qui te convient et prends le temps de la refaire."
+        }
+      ]
+    },
+    {
+      "id": "C56-Q13",
+      "day": 5,
+      "text": "À l'issue de ces cinq jours, comment décririez-vous votre rapport à vos choix personnels ?",
+      "options": [
+        {
+          "id": "C56-Q13-A",
+          "label": "J'observe plus facilement quelques détails de mes choix personnels",
+          "type": "RESSENTI",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "À partir d’un détail que tu repères plus facilement,"
+        },
+        {
+          "id": "C56-Q13-B",
+          "label": "Je garde une hésitation concernant les habitudes prises par automatisme",
+          "type": "RESSENTI",
+          "orientation": "HÉSITATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En laissant ouverte la question qui te fait hésiter,"
+        },
+        {
+          "id": "C56-Q13-C",
+          "label": "J'ai envie de préserver une option que je peux réellement choisir",
+          "type": "RESSENTI",
+          "orientation": "ÉLAN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En retrouvant ce que tu voudrais préserver,"
+        },
+        {
+          "id": "C56-Q13-D",
+          "label": "Je ne souhaite pas tirer de conclusion pour l'instant",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Avant de quitter cet instant tel qu’il est,"
+        }
+      ]
+    },
+    {
+      "id": "C56-Q14",
+      "day": 5,
+      "text": "Pour prolonger votre réflexion sur vos choix personnels, quel besoin souhaitez-vous faire passer en premier ?",
+      "options": [
+        {
+          "id": "C56-Q14-A",
+          "label": "Choisir une seule petite étape à propos de mes choix personnels",
+          "type": "BESOIN",
+          "orientation": "PETIT_PAS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "PETIT_PAS",
+          "practiceCue": "essaie seulement la première étape."
+        },
+        {
+          "id": "C56-Q14-B",
+          "label": "Retrouver un repère concret autour de mes choix personnels",
+          "type": "BESOIN",
+          "orientation": "ANCRAGE",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "ANCRAGE",
+          "practiceCue": "reviens à un élément familier autour de toi."
+        },
+        {
+          "id": "C56-Q14-C",
+          "label": "M'accorder de ne rien ajouter à mes obligations liées à mes choix personnels",
+          "type": "BESOIN",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "mets de côté une chose que tu allais ajouter."
+        },
+        {
+          "id": "C56-Q14-D",
+          "label": "Distinguer une seule priorité dans mes choix personnels",
+          "type": "BESOIN",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "retiens une chose à laquelle consacrer ton attention."
+        }
+      ]
+    },
+    {
+      "id": "C56-Q15",
+      "day": 5,
+      "text": "Quelle intention librement choisie voudriez-vous retenir à propos de vos choix personnels ?",
+      "options": [
+        {
+          "id": "C56-Q15-A",
+          "label": "J’aimerais choisir une seule petite étape à propos de mes choix personnels",
+          "type": "INTENTION",
+          "orientation": "PETIT_PAS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "PETIT_PAS",
+          "practiceCue": "Imagine le moment précis où tu reprendras ce geste."
+        },
+        {
+          "id": "C56-Q15-B",
+          "label": "J’aimerais retrouver un repère concret autour de mes choix personnels",
+          "type": "INTENTION",
+          "orientation": "ANCRAGE",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "ANCRAGE",
+          "practiceCue": "Repère où tu pourras retrouver cet appui."
+        },
+        {
+          "id": "C56-Q15-C",
+          "label": "J’aimerais m'accorder de ne rien ajouter à mes obligations liées à mes choix personnels",
+          "type": "INTENTION",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "Repère ce qui peut encore attendre à la fin de la pause."
+        },
+        {
+          "id": "C56-Q15-D",
+          "label": "J’aimerais distinguer une seule priorité dans mes choix personnels",
+          "type": "INTENTION",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "Donne un nom à ce qui passe en premier."
+        }
+      ]
+    }
+  ],
+  "rituals": [
+    {
+      "id": "C56-CONFIANCE",
+      "family": "CONFIANCE",
+      "practiceId": "CONFIANCE-V01",
+      "title": "Mon oui choisi",
+      "guide": "Retrouve dans ta journée un oui que tu as donné librement. Écoute comment il sonnait. Quelle différence reconnais-tu avec un oui donné par habitude ?"
+    },
+    {
+      "id": "C56-DOUCEUR",
+      "family": "DOUCEUR",
+      "practiceId": "DOUCEUR-V02",
+      "title": "Une préférence qui compte",
+      "guide": "Pense à une toute petite préférence que tu fais souvent passer après les autres. Donne-lui un nom et un moment où elle pourrait compter aujourd’hui."
+    },
+    {
+      "id": "C56-PETIT_PAS",
+      "family": "PETIT_PAS",
+      "practiceId": "PETIT_PAS-V03",
+      "title": "Choisir le prochain détail",
+      "guide": "Parmi les petites choses à ta portée, choisis-en une dont tu peux décider maintenant. Change sa place, son ordre ou son heure. Observe ce qui t’appartient dans ce geste."
+    },
+    {
+      "id": "C56-CLARTÉ",
+      "family": "CLARTÉ",
+      "practiceId": "CLARTÉ-V04",
+      "title": "Ce qui reste ouvert",
+      "guide": "Face à une contrainte réelle, décris ce qui est fixé. Cherche ensuite le détail que tu peux encore choisir. Comment aimerais-tu t’en servir ?"
+    },
+    {
+      "id": "C56-ELAN",
+      "family": "ELAN",
+      "practiceId": "ELAN-V05",
+      "title": "Deux versions d’une même heure",
+      "guide": "Imagine vivre ta prochaine heure de deux façons légèrement différentes. Ajoute à chacune un détail concret. Laquelle te donne davantage envie d’y entrer ?"
+    },
+    {
+      "id": "C56-ANCRAGE",
+      "family": "ANCRAGE",
+      "practiceId": "ANCRAGE-V01",
+      "title": "À gauche ou à droite",
+      "guide": "Choisis deux directions du regard et prends le temps d’explorer chacune. Décide où tu veux revenir. Sens le mouvement par lequel tu fais ce petit choix réel."
+    },
+    {
+      "id": "C56-REPOS",
+      "family": "REPOS",
+      "practiceId": "REPOS-V01",
+      "title": "Garder un espace libre",
+      "guide": "Repère un moment encore libre dans ton programme. Imagine-le disponible jusqu’à ce que tu saches ce que tu veux en faire. Comment souhaites-tu y arriver ?"
+    },
+    {
+      "id": "C56-SAVOURER",
+      "family": "SAVOURER",
+      "practiceId": "SAVOURER-V04",
+      "title": "Le plaisir de ma préférence",
+      "guide": "Retrouve un plaisir dont tu as personnellement choisi la forme, un goût, une musique ou une promenade. Goûte à nouveau le petit détail que toi seule aurais retenu."
+    }
+  ],
+  "formats": {
+    "ÉCRITURE": "Écris « Je peux encore choisir… » et nomme un détail qui dépend réellement de toi.",
+    "MOUVEMENT": "Oriente d’un geste un objet ou ton regard dans la direction que tu préfères.",
+    "OBSERVATION": "Repère deux détails également accessibles et décide où porter ton attention.",
+    "SILENCE": "Choisis toi-même la fin de cet intervalle silencieux."
+  }
+}

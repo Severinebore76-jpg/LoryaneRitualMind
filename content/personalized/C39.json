@@ -1,0 +1,719 @@
+{
+  "id": "C39",
+  "title": "Retrouver l'envie de bouger doucement",
+  "questions": [
+    {
+      "id": "C39-Q01",
+      "day": 1,
+      "text": "Quelle impression accompagne aujourd'hui votre relation à vos envies de mouvement doux ?",
+      "options": [
+        {
+          "id": "C39-Q01-A",
+          "label": "Une sensation d'espace quand je pense à mes envies de mouvement doux",
+          "type": "RESSENTI",
+          "orientation": "SATISFACTION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En retrouvant un moment où tu avais de la place pour toi,"
+        },
+        {
+          "id": "C39-Q01-B",
+          "label": "De l'hésitation face à la pression d'en faire beaucoup",
+          "type": "RESSENTI",
+          "orientation": "HÉSITATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir d’un instant où tu hésitais,"
+        },
+        {
+          "id": "C39-Q01-C",
+          "label": "Un intérêt tranquille pour un geste confortable et libre",
+          "type": "RESSENTI",
+          "orientation": "APAISEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En revenant à ce qui t’a intéressée,"
+        },
+        {
+          "id": "C39-Q01-D",
+          "label": "Aucune impression très nette aujourd'hui",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir de ce que tu peux observer ici,"
+        }
+      ]
+    },
+    {
+      "id": "C39-Q02",
+      "day": 1,
+      "text": "Pour prendre soin de votre relation à vos envies de mouvement doux, qu'aimeriez-vous privilégier ?",
+      "options": [
+        {
+          "id": "C39-Q02-A",
+          "label": "Prendre le temps d'apprécier un geste confortable et libre",
+          "type": "INTENTION",
+          "orientation": "SAVOURER",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "SAVOURER",
+          "practiceCue": "un détail agréable qui mérite ton attention."
+        },
+        {
+          "id": "C39-Q02-B",
+          "label": "Choisir une pause tranquille malgré la pression d'en faire beaucoup",
+          "type": "INTENTION",
+          "orientation": "SAVOURER",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "SAVOURER",
+          "practiceCue": "une pause dont tu as envie."
+        },
+        {
+          "id": "C39-Q02-C",
+          "label": "Me parler avec davantage de douceur face à la pression d'en faire beaucoup",
+          "type": "INTENTION",
+          "orientation": "DOUCEUR",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "DOUCEUR",
+          "practiceCue": "une phrase que tu aimerais entendre aujourd’hui."
+        },
+        {
+          "id": "C39-Q02-D",
+          "label": "Donner une direction choisie au geste « choisir de bouger ou de rester immobile »",
+          "type": "INTENTION",
+          "orientation": "CLARTÉ",
+          "source": "REGLE_LEXICALE_PROPOSEE",
+          "family": "CLARTÉ",
+          "practiceCue": "la direction que tu veux donner à ce geste."
+        }
+      ]
+    },
+    {
+      "id": "C39-Q03",
+      "day": 1,
+      "text": "Comment aimeriez-vous vivre une courte expérience autour de vos envies de mouvement doux ?",
+      "options": [
+        {
+          "id": "C39-Q03-A",
+          "label": "Rester en silence un instant en pensant à mes envies de mouvement doux",
+          "type": "PRÉFÉRENCE",
+          "orientation": "MOUVEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "nomme intérieurement"
+        },
+        {
+          "id": "C39-Q03-B",
+          "label": "Écrire quelques mots sur mes envies de mouvement doux",
+          "type": "PRÉFÉRENCE",
+          "orientation": "ÉCRITURE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "trace sur le papier quelques mots qui évoquent"
+        },
+        {
+          "id": "C39-Q03-C",
+          "label": "Faire un mouvement doux autour du geste « choisir de bouger ou de rester immobile », si cela me convient",
+          "type": "PRÉFÉRENCE",
+          "orientation": "MOUVEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "esquisse un mouvement, réel ou imaginé, qui représente"
+        },
+        {
+          "id": "C39-Q03-D",
+          "label": "Observer un détail lié à un geste confortable et libre, sans consigne physique",
+          "type": "PRÉFÉRENCE",
+          "orientation": "OBSERVATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "cherche du regard un détail qui évoque"
+        }
+      ]
+    },
+    {
+      "id": "C39-Q04",
+      "day": 2,
+      "text": "À quel moment identifiez-vous le plus clairement la place de vos envies de mouvement doux ?",
+      "options": [
+        {
+          "id": "C39-Q04-A",
+          "label": "Au début de ma journée",
+          "type": "CONTEXTE",
+          "orientation": "DÉBUT DE JOURNÉE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En revenant au début de ta journée,"
+        },
+        {
+          "id": "C39-Q04-B",
+          "label": "Lorsque je remarque la pression d'en faire beaucoup",
+          "type": "CONTEXTE",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "En repensant au moment où la difficulté se manifeste,"
+        },
+        {
+          "id": "C39-Q04-C",
+          "label": "Lors d'un changement d'activité",
+          "type": "CONTEXTE",
+          "orientation": "TRANSITION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Au passage entre deux activités,"
+        },
+        {
+          "id": "C39-Q04-D",
+          "label": "À aucun moment précis que je puisse nommer",
+          "type": "CONTEXTE",
+          "orientation": "ABSENCE DE REPÈRE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En partant de ce qui se passe ici,"
+        }
+      ]
+    },
+    {
+      "id": "C39-Q05",
+      "day": 2,
+      "text": "Quel détail de votre environnement compte le plus lorsque vous pensez à vos envies de mouvement doux ?",
+      "options": [
+        {
+          "id": "C39-Q05-A",
+          "label": "Les contraintes du jour laissent peu d'espace à mes envies de mouvement doux",
+          "type": "CONTEXTE",
+          "orientation": "CONTRAINTES",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "cherche où desserrer une contrainte."
+        },
+        {
+          "id": "C39-Q05-B",
+          "label": "Je peux trouver un petit moment pour un geste confortable et libre",
+          "type": "CONTEXTE",
+          "orientation": "MOMENT DISPONIBLE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "délimite un petit moment déjà disponible."
+        },
+        {
+          "id": "C39-Q05-C",
+          "label": "Les échanges avec mon entourage influencent mes envies de mouvement doux",
+          "type": "CONTEXTE",
+          "orientation": "RELATIONS",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "reprends un échange qui a influencé ta journée."
+        },
+        {
+          "id": "C39-Q05-D",
+          "label": "Je ne repère pas de circonstance particulière aujourd'hui",
+          "type": "CONTEXTE",
+          "orientation": "ABSENCE DE REPÈRE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "choisis librement une scène ordinaire."
+        }
+      ]
+    },
+    {
+      "id": "C39-Q06",
+      "day": 2,
+      "text": "Quel soutien souhaiteriez-vous choisir pour vous-même autour de la pression d'en faire beaucoup ?",
+      "options": [
+        {
+          "id": "C39-Q06-A",
+          "label": "Revenir à un point d'appui face à la pression d'en faire beaucoup",
+          "type": "BESOIN",
+          "orientation": "ANCRAGE",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "ANCRAGE",
+          "practiceCue": "Rappelle-toi ce qui te sert d’appui ici."
+        },
+        {
+          "id": "C39-Q06-B",
+          "label": "Préserver une vraie pause lorsque je pense à la pression d'en faire beaucoup",
+          "type": "BESOIN",
+          "orientation": "SAVOURER",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "SAVOURER",
+          "practiceCue": "Interromps ce que tu préparais pour la suite."
+        },
+        {
+          "id": "C39-Q06-C",
+          "label": "Faire de la place à une idée plus claire à propos de la pression d'en faire beaucoup",
+          "type": "BESOIN",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "Sépare deux idées qui se chevauchent."
+        },
+        {
+          "id": "C39-Q06-D",
+          "label": "Essayer une petite action en lien avec « choisir de bouger ou de rester immobile »",
+          "type": "BESOIN",
+          "orientation": "PETIT_PAS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "PETIT_PAS",
+          "practiceCue": "Essaie le début du geste envisagé."
+        }
+      ]
+    },
+    {
+      "id": "C39-Q07",
+      "day": 3,
+      "text": "À propos de vos envies de mouvement doux, quel élément vous paraît le plus juste à décrire aujourd'hui ?",
+      "options": [
+        {
+          "id": "C39-Q07-A",
+          "label": "Un élément agréable lié à un geste confortable et libre",
+          "type": "RESSENTI",
+          "orientation": "SATISFACTION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En revenant au détail qui t’a plu,"
+        },
+        {
+          "id": "C39-Q07-B",
+          "label": "Une difficulté concrète autour de la pression d'en faire beaucoup",
+          "type": "RESSENTI",
+          "orientation": "DIFFICULTÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À l’endroit précis où tu as rencontré une difficulté,"
+        },
+        {
+          "id": "C39-Q07-C",
+          "label": "Une possibilité simple de choisir de bouger ou de rester immobile",
+          "type": "RESSENTI",
+          "orientation": "ÉLAN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir d’une possibilité que tu as entrevue,"
+        },
+        {
+          "id": "C39-Q07-D",
+          "label": "Je n'ai pas repéré de détail particulier",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En découvrant ce qui se présente maintenant,"
+        }
+      ]
+    },
+    {
+      "id": "C39-Q08",
+      "day": 3,
+      "text": "Qu'auriez-vous envie de privilégier pour aborder vos envies de mouvement doux avec davantage de liberté ?",
+      "options": [
+        {
+          "id": "C39-Q08-A",
+          "label": "Me donner un moment sans sollicitations autour de mes envies de mouvement doux",
+          "type": "INTENTION",
+          "orientation": "CALME",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CALME",
+          "practiceCue": "un moment à l’écart des sollicitations."
+        },
+        {
+          "id": "C39-Q08-B",
+          "label": "Accueillir mes limites avec bienveillance autour de mes envies de mouvement doux",
+          "type": "INTENTION",
+          "orientation": "DOUCEUR",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "DOUCEUR",
+          "practiceCue": "une limite à respecter aujourd’hui."
+        },
+        {
+          "id": "C39-Q08-C",
+          "label": "Explorer librement une envie en lien avec un geste confortable et libre",
+          "type": "INTENTION",
+          "orientation": "ELAN",
+          "source": "REGLE_LEXICALE_PROPOSEE",
+          "family": "ELAN",
+          "practiceCue": "une envie que tu aimerais explorer."
+        },
+        {
+          "id": "C39-Q08-D",
+          "label": "Prolonger doucement le plaisir de un geste confortable et libre",
+          "type": "INTENTION",
+          "orientation": "SAVOURER",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "SAVOURER",
+          "practiceCue": "une sensation agréable à faire durer."
+        }
+      ]
+    },
+    {
+      "id": "C39-Q09",
+      "day": 3,
+      "text": "Comment préféreriez-vous exprimer votre attention à vos envies de mouvement doux ?",
+      "options": [
+        {
+          "id": "C39-Q09-A",
+          "label": "Rester en silence un instant en pensant à mes envies de mouvement doux",
+          "type": "PRÉFÉRENCE",
+          "orientation": "MOUVEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "nomme en silence",
+          "practiceFormat": "SILENCE"
+        },
+        {
+          "id": "C39-Q09-B",
+          "label": "Écrire quelques mots sur mes envies de mouvement doux",
+          "type": "PRÉFÉRENCE",
+          "orientation": "ÉCRITURE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "décris en quelques mots sur une feuille",
+          "practiceFormat": "ÉCRITURE"
+        },
+        {
+          "id": "C39-Q09-C",
+          "label": "Faire un mouvement doux autour du geste « choisir de bouger ou de rester immobile », si cela me convient",
+          "type": "PRÉFÉRENCE",
+          "orientation": "MOUVEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "évoque par un geste très simple, même imaginé,",
+          "practiceFormat": "MOUVEMENT"
+        },
+        {
+          "id": "C39-Q09-D",
+          "label": "Observer un détail lié à un geste confortable et libre, sans consigne physique",
+          "type": "PRÉFÉRENCE",
+          "orientation": "OBSERVATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "cherche dans ce qui t’entoure un signe qui évoque",
+          "practiceFormat": "OBSERVATION"
+        }
+      ]
+    },
+    {
+      "id": "C39-Q10",
+      "day": 4,
+      "text": "À propos de vos envies de mouvement doux, quelle observation vous semble fidèle à votre expérience actuelle ?",
+      "options": [
+        {
+          "id": "C39-Q10-A",
+          "label": "J'ai remarqué une nuance nouvelle autour de mes envies de mouvement doux",
+          "type": "RESSENTI",
+          "orientation": "ÉLAN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Pour explorer la nuance que tu as aperçue,"
+        },
+        {
+          "id": "C39-Q10-B",
+          "label": "Mon rapport à la pression d'en faire beaucoup me paraît semblable",
+          "type": "RESSENTI",
+          "orientation": "HÉSITATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Pour revoir un détail qui te semble familier,"
+        },
+        {
+          "id": "C39-Q10-C",
+          "label": "J'ai surtout prêté attention à un geste confortable et libre",
+          "type": "RESSENTI",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "Pour revenir à ce qui a retenu ton attention,"
+        },
+        {
+          "id": "C39-Q10-D",
+          "label": "Je ne distingue aucun changement particulier",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Pour découvrir ce que cet instant peut t’apporter,"
+        }
+      ]
+    },
+    {
+      "id": "C39-Q11",
+      "day": 4,
+      "text": "Quel détail pratique voudriez-vous respecter si vous essayiez ce geste : « choisir de bouger ou de rester immobile » ?",
+      "options": [
+        {
+          "id": "C39-Q11-A",
+          "label": "Un lieu familier me permettrait de choisir de bouger ou de rester immobile",
+          "type": "PRÉFÉRENCE",
+          "orientation": "MOUVEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "choisis un repère dans un lieu familier."
+        },
+        {
+          "id": "C39-Q11-B",
+          "label": "Un moment seul me conviendrait pour explorer mes envies de mouvement doux",
+          "type": "PRÉFÉRENCE",
+          "orientation": "MOUVEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "garde ce moment pour toi seule."
+        },
+        {
+          "id": "C39-Q11-C",
+          "label": "Une activité partagée pourrait accompagner un geste confortable et libre",
+          "type": "PRÉFÉRENCE",
+          "orientation": "PARTAGE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "imagine comment partager ce geste avec quelqu’un."
+        },
+        {
+          "id": "C39-Q11-D",
+          "label": "Je ne sais pas encore quel cadre choisir pour mes envies de mouvement doux",
+          "type": "PRÉFÉRENCE",
+          "orientation": "MOUVEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "essaie depuis l’endroit où tu te trouves."
+        }
+      ]
+    },
+    {
+      "id": "C39-Q12",
+      "day": 4,
+      "text": "Sans obligation de performance, combien de minutes consacreriez-vous à vos envies de mouvement doux ?",
+      "options": [
+        {
+          "id": "C39-Q12-A",
+          "label": "3 minutes pour un moment choisi autour de mes envies de mouvement doux",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 3 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Fais un seul essai et retiens le premier détail remarqué."
+        },
+        {
+          "id": "C39-Q12-B",
+          "label": "5 minutes pour un moment choisi autour de mes envies de mouvement doux",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 5 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Essaie le geste, marque une pause et retrouve le détail qui t’est resté."
+        },
+        {
+          "id": "C39-Q12-C",
+          "label": "8 minutes pour un moment choisi autour de mes envies de mouvement doux",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 8 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Reprends le geste en changeant un détail. Observe la différence entre les deux essais."
+        },
+        {
+          "id": "C39-Q12-D",
+          "label": "12 minutes pour un moment choisi autour de mes envies de mouvement doux",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 12 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Explore deux façons de faire. Reviens à celle qui te convient et prends le temps de la refaire."
+        }
+      ]
+    },
+    {
+      "id": "C39-Q13",
+      "day": 5,
+      "text": "Que retenez-vous de votre observation de vos envies de mouvement doux au cinquième jour ?",
+      "options": [
+        {
+          "id": "C39-Q13-A",
+          "label": "J'observe plus facilement quelques détails de mes envies de mouvement doux",
+          "type": "RESSENTI",
+          "orientation": "ÉLAN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir d’un détail que tu repères plus facilement,"
+        },
+        {
+          "id": "C39-Q13-B",
+          "label": "Je garde une hésitation concernant la pression d'en faire beaucoup",
+          "type": "RESSENTI",
+          "orientation": "HÉSITATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En laissant ouverte la question qui te fait hésiter,"
+        },
+        {
+          "id": "C39-Q13-C",
+          "label": "J'ai envie de préserver un geste confortable et libre",
+          "type": "RESSENTI",
+          "orientation": "ÉLAN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En retrouvant ce que tu voudrais préserver,"
+        },
+        {
+          "id": "C39-Q13-D",
+          "label": "Je ne souhaite pas tirer de conclusion pour l'instant",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Avant de quitter cet instant tel qu’il est,"
+        }
+      ]
+    },
+    {
+      "id": "C39-Q14",
+      "day": 5,
+      "text": "Quel besoin souhaitez-vous garder présent lorsque vous penserez à vos envies de mouvement doux ?",
+      "options": [
+        {
+          "id": "C39-Q14-A",
+          "label": "Me parler avec davantage de douceur face à la pression d'en faire beaucoup",
+          "type": "BESOIN",
+          "orientation": "DOUCEUR",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "DOUCEUR",
+          "practiceCue": "reformule une exigence avec tes propres mots."
+        },
+        {
+          "id": "C39-Q14-B",
+          "label": "Respecter mon rythme, avec ou sans mouvement",
+          "type": "BESOIN",
+          "orientation": "DOUCEUR",
+          "source": "RELECTURE_EDITORIALE_CIBLEE",
+          "family": "DOUCEUR",
+          "practiceCue": "essaie le rythme qui te convient, en mouvement ou en pensée."
+        },
+        {
+          "id": "C39-Q14-C",
+          "label": "Prendre le temps d'apprécier un geste confortable et libre",
+          "type": "BESOIN",
+          "orientation": "SAVOURER",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "SAVOURER",
+          "practiceCue": "retrouve la partie la plus agréable de la scène."
+        },
+        {
+          "id": "C39-Q14-D",
+          "label": "Choisir une pause tranquille malgré la pression d'en faire beaucoup",
+          "type": "BESOIN",
+          "orientation": "SAVOURER",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "SAVOURER",
+          "practiceCue": "délimite un moment tranquille."
+        }
+      ]
+    },
+    {
+      "id": "C39-Q15",
+      "day": 5,
+      "text": "Quel petit engagement envers vous-même voudriez-vous envisager autour de vos envies de mouvement doux ?",
+      "options": [
+        {
+          "id": "C39-Q15-A",
+          "label": "J’aimerais m’autoriser à me parler avec davantage de douceur face à la pression d'en faire beaucoup",
+          "type": "INTENTION",
+          "orientation": "DOUCEUR",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "DOUCEUR",
+          "practiceCue": "Reprends la phrase qui t’a paru la plus juste."
+        },
+        {
+          "id": "C39-Q15-B",
+          "label": "J’aimerais donner une direction choisie au geste « choisir de bouger ou de rester immobile »",
+          "type": "INTENTION",
+          "orientation": "CLARTÉ",
+          "source": "REGLE_LEXICALE_PROPOSEE",
+          "family": "CLARTÉ",
+          "practiceCue": "Garde en tête le signe qui t’indiquera cette direction."
+        },
+        {
+          "id": "C39-Q15-C",
+          "label": "J’aimerais prendre le temps d'apprécier un geste confortable et libre",
+          "type": "INTENTION",
+          "orientation": "SAVOURER",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "SAVOURER",
+          "practiceCue": "Garde le souvenir précis de ce plaisir."
+        },
+        {
+          "id": "C39-Q15-D",
+          "label": "J’aimerais choisir une pause tranquille malgré la pression d'en faire beaucoup",
+          "type": "INTENTION",
+          "orientation": "SAVOURER",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "SAVOURER",
+          "practiceCue": "Décide à quel moment tu aimerais retrouver ce calme."
+        }
+      ]
+    }
+  ],
+  "rituals": [
+    {
+      "id": "C39-ELAN",
+      "family": "ELAN",
+      "practiceId": "ELAN-V04",
+      "title": "Le geste qui appelle le suivant",
+      "guide": "Laisse une main dessiner un mouvement libre ou imagine-la le faire. Quel mouvement viendrait naturellement après ? Suis cette petite envie tant qu’elle est agréable."
+    },
+    {
+      "id": "C39-PETIT_PAS",
+      "family": "PETIT_PAS",
+      "practiceId": "PETIT_PAS-V05",
+      "title": "Quelques centimètres",
+      "guide": "Choisis un mouvement suffisamment petit pour commencer à ton aise, un doigt qui s’étire ou un pied qui change d’appui. Décide ensuite si tu souhaites le prolonger."
+    },
+    {
+      "id": "C39-CONFIANCE",
+      "family": "CONFIANCE",
+      "practiceId": "CONFIANCE-V01",
+      "title": "Mon amplitude à moi",
+      "guide": "Reprends un geste familier dans l’amplitude qui te plaît aujourd’hui, réelle ou imaginée. Arrête-le à l’endroit que tu as toi-même choisi."
+    },
+    {
+      "id": "C39-SAVOURER",
+      "family": "SAVOURER",
+      "practiceId": "SAVOURER-V02",
+      "title": "Retrouver le balancement",
+      "guide": "Évoque une musique qui te donne envie de bouger. Suis son balancement comme il te convient, même d’un regard. Retrouve le passage qui te plaît le plus."
+    },
+    {
+      "id": "C39-CLARTÉ",
+      "family": "CLARTÉ",
+      "practiceId": "CLARTÉ-V03",
+      "title": "Quelle envie de mouvement ?",
+      "guide": "Imagine successivement t’étirer, marcher ou rester assise en mouvant les mains. Laquelle de ces images t’attire aujourd’hui ? Explore-en le tout début."
+    },
+    {
+      "id": "C39-DOUCEUR",
+      "family": "DOUCEUR",
+      "practiceId": "DOUCEUR-V04",
+      "title": "Le mouvement permis",
+      "guide": "Imagine offrir à ton corps un mouvement qu’il peut accepter, réduire ou laisser passer. Choisis sa forme la plus confortable et accorde-lui ce temps d’essai."
+    },
+    {
+      "id": "C39-ANCRAGE",
+      "family": "ANCRAGE",
+      "practiceId": "ANCRAGE-V01",
+      "title": "Le trajet du poignet",
+      "guide": "Observe ou imagine un petit cercle dessiné par ton poignet. Suis précisément le trajet jusqu’au retour au point de départ. Dans quel sens paraît-il le plus fluide ?"
+    },
+    {
+      "id": "C39-CALME",
+      "family": "CALME",
+      "practiceId": "CALME-V04",
+      "title": "Un balancement lent",
+      "guide": "Imagine une branche qui se balance doucement. Suis sa course du regard intérieur. Si tu en as envie, laisse une main accompagner l’un de ses allers-retours."
+    }
+  ],
+  "formats": {
+    "ÉCRITURE": "Décris le mouvement que tu aurais plaisir à retrouver aujourd’hui.",
+    "MOUVEMENT": "Laisse un doigt ou une main suivre la courbe d’un mouvement qui t’attire.",
+    "OBSERVATION": "Observe un mouvement souple dans la pièce ou au-dehors.",
+    "SILENCE": "Retrouve le rythme d’une musique qui te donne envie de bouger."
+  }
+}

@@ -70,7 +70,7 @@ export default function DataPolicyScreen() {
           5. Localisation & conservation
         </ThemedText>
         <ThemedText style={styles.text}>
-          Les données locales (historique, favoris, préférences) sont stockées
+          Les données locales (historique, favoris, préférences, réponses et rituels personnalisés) sont stockées
           uniquement sur ton appareil. Le compte Loryane reste facultatif pour acheter,
           restaurer et utiliser Loryane+.
           {"\n"}{"\n"}

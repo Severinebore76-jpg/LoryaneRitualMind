@@ -1,0 +1,726 @@
+{
+  "id": "C43",
+  "title": "Équilibrer échanges et solitude",
+  "questions": [
+    {
+      "id": "C43-Q01",
+      "day": 1,
+      "text": "Quelle impression accompagne aujourd'hui votre relation à vos moments avec les autres et seule ?",
+      "options": [
+        {
+          "id": "C43-Q01-A",
+          "label": "Une sensation d'espace quand je pense à mes moments avec les autres et seule",
+          "type": "RESSENTI",
+          "orientation": "SATISFACTION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En retrouvant un moment où tu avais de la place pour toi,"
+        },
+        {
+          "id": "C43-Q01-B",
+          "label": "De l'hésitation face aux sollicitations relationnelles",
+          "type": "RESSENTI",
+          "orientation": "HÉSITATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir d’un instant où tu hésitais,"
+        },
+        {
+          "id": "C43-Q01-C",
+          "label": "Un intérêt tranquille pour une rencontre ou une pause choisie",
+          "type": "RESSENTI",
+          "orientation": "APAISEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En revenant à ce qui t’a intéressée,"
+        },
+        {
+          "id": "C43-Q01-D",
+          "label": "Aucune impression très nette aujourd'hui",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir de ce que tu peux observer ici,"
+        }
+      ]
+    },
+    {
+      "id": "C43-Q02",
+      "day": 1,
+      "text": "Pour prendre soin de votre relation à vos moments avec les autres et seule, qu'aimeriez-vous privilégier ?",
+      "options": [
+        {
+          "id": "C43-Q02-A",
+          "label": "Me parler avec davantage de douceur face aux sollicitations relationnelles",
+          "type": "INTENTION",
+          "orientation": "DOUCEUR",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "DOUCEUR",
+          "practiceCue": "une phrase que tu aimerais entendre aujourd’hui."
+        },
+        {
+          "id": "C43-Q02-B",
+          "label": "Donner une direction choisie au geste « ajuster le temps partagé »",
+          "type": "INTENTION",
+          "orientation": "CLARTÉ",
+          "source": "REGLE_LEXICALE_PROPOSEE",
+          "family": "CLARTÉ",
+          "practiceCue": "la direction que tu veux donner à ce geste."
+        },
+        {
+          "id": "C43-Q02-C",
+          "label": "Prendre le temps d'apprécier une rencontre ou une pause choisie",
+          "type": "INTENTION",
+          "orientation": "SAVOURER",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "SAVOURER",
+          "practiceCue": "un détail agréable qui mérite ton attention."
+        },
+        {
+          "id": "C43-Q02-D",
+          "label": "Choisir une pause tranquille malgré les sollicitations relationnelles",
+          "type": "INTENTION",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "une pause dont tu as envie."
+        }
+      ]
+    },
+    {
+      "id": "C43-Q03",
+      "day": 1,
+      "text": "Comment aimeriez-vous vivre une courte expérience autour de vos moments avec les autres et seule ?",
+      "options": [
+        {
+          "id": "C43-Q03-A",
+          "label": "Rester en silence un instant en pensant à mes moments avec les autres et seule",
+          "type": "PRÉFÉRENCE",
+          "orientation": "SILENCE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "nomme intérieurement"
+        },
+        {
+          "id": "C43-Q03-B",
+          "label": "Écrire quelques mots sur mes moments avec les autres et seule",
+          "type": "PRÉFÉRENCE",
+          "orientation": "ÉCRITURE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "trace sur le papier quelques mots qui évoquent"
+        },
+        {
+          "id": "C43-Q03-C",
+          "label": "Faire un mouvement doux autour du geste « ajuster le temps partagé », si cela me convient",
+          "type": "PRÉFÉRENCE",
+          "orientation": "MOUVEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "esquisse un mouvement, réel ou imaginé, qui représente"
+        },
+        {
+          "id": "C43-Q03-D",
+          "label": "Observer un détail lié à une rencontre ou une pause choisie, sans consigne physique",
+          "type": "PRÉFÉRENCE",
+          "orientation": "OBSERVATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "cherche du regard un détail qui évoque"
+        }
+      ]
+    },
+    {
+      "id": "C43-Q04",
+      "day": 2,
+      "text": "À quel moment identifiez-vous le plus clairement la place de vos moments avec les autres et seule ?",
+      "options": [
+        {
+          "id": "C43-Q04-A",
+          "label": "Au début de ma journée",
+          "type": "CONTEXTE",
+          "orientation": "DÉBUT DE JOURNÉE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En revenant au début de ta journée,"
+        },
+        {
+          "id": "C43-Q04-B",
+          "label": "Lorsque je remarque les sollicitations relationnelles",
+          "type": "CONTEXTE",
+          "orientation": "SOLLICITATIONS",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En repensant au moment où la difficulté se manifeste,"
+        },
+        {
+          "id": "C43-Q04-C",
+          "label": "Lors d'un changement d'activité",
+          "type": "CONTEXTE",
+          "orientation": "TRANSITION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Au passage entre deux activités,"
+        },
+        {
+          "id": "C43-Q04-D",
+          "label": "À aucun moment précis que je puisse nommer",
+          "type": "CONTEXTE",
+          "orientation": "ABSENCE DE REPÈRE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En partant de ce qui se passe ici,"
+        }
+      ]
+    },
+    {
+      "id": "C43-Q05",
+      "day": 2,
+      "text": "Quel détail de votre environnement compte le plus lorsque vous pensez à vos moments avec les autres et seule ?",
+      "options": [
+        {
+          "id": "C43-Q05-A",
+          "label": "Les contraintes du jour laissent peu d'espace à mes moments avec les autres et seule",
+          "type": "CONTEXTE",
+          "orientation": "CONTRAINTES",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "cherche où desserrer une contrainte."
+        },
+        {
+          "id": "C43-Q05-B",
+          "label": "Je peux trouver un petit moment pour une rencontre ou une pause choisie",
+          "type": "CONTEXTE",
+          "orientation": "MOMENT DISPONIBLE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "délimite un petit moment déjà disponible."
+        },
+        {
+          "id": "C43-Q05-C",
+          "label": "Les échanges avec mon entourage influencent mes moments avec les autres et seule",
+          "type": "CONTEXTE",
+          "orientation": "RELATIONS",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "reprends un échange qui a influencé ta journée."
+        },
+        {
+          "id": "C43-Q05-D",
+          "label": "Je ne repère pas de circonstance particulière aujourd'hui",
+          "type": "CONTEXTE",
+          "orientation": "ABSENCE DE REPÈRE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "choisis librement une scène ordinaire."
+        }
+      ]
+    },
+    {
+      "id": "C43-Q06",
+      "day": 2,
+      "text": "Quel soutien souhaiteriez-vous choisir pour vous-même autour des sollicitations relationnelles ?",
+      "options": [
+        {
+          "id": "C43-Q06-A",
+          "label": "Faire de la place à une idée plus claire à propos des sollicitations relationnelles",
+          "type": "BESOIN",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "Sépare deux idées qui se chevauchent."
+        },
+        {
+          "id": "C43-Q06-B",
+          "label": "Essayer une petite action en lien avec « ajuster le temps partagé »",
+          "type": "BESOIN",
+          "orientation": "PETIT_PAS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "PETIT_PAS",
+          "practiceCue": "Essaie le début du geste envisagé."
+        },
+        {
+          "id": "C43-Q06-C",
+          "label": "Revenir à un point d'appui face aux sollicitations relationnelles",
+          "type": "BESOIN",
+          "orientation": "ANCRAGE",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "ANCRAGE",
+          "practiceCue": "Rappelle-toi ce qui te sert d’appui ici."
+        },
+        {
+          "id": "C43-Q06-D",
+          "label": "Préserver une vraie pause lorsque je pense aux sollicitations relationnelles",
+          "type": "BESOIN",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "Interromps ce que tu préparais pour la suite."
+        }
+      ]
+    },
+    {
+      "id": "C43-Q07",
+      "day": 3,
+      "text": "À propos de vos moments avec les autres et seule, quel élément vous paraît le plus juste à décrire aujourd'hui ?",
+      "options": [
+        {
+          "id": "C43-Q07-A",
+          "label": "Un élément agréable lié à une rencontre ou une pause choisie",
+          "type": "RESSENTI",
+          "orientation": "SATISFACTION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En revenant au détail qui t’a plu,"
+        },
+        {
+          "id": "C43-Q07-B",
+          "label": "Une difficulté concrète autour des sollicitations relationnelles",
+          "type": "RESSENTI",
+          "orientation": "DIFFICULTÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À l’endroit précis où tu as rencontré une difficulté,"
+        },
+        {
+          "id": "C43-Q07-C",
+          "label": "Une possibilité simple de ajuster le temps partagé",
+          "type": "RESSENTI",
+          "orientation": "ÉLAN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir d’une possibilité que tu as entrevue,"
+        },
+        {
+          "id": "C43-Q07-D",
+          "label": "Je n'ai pas repéré de détail particulier",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En découvrant ce qui se présente maintenant,"
+        }
+      ]
+    },
+    {
+      "id": "C43-Q08",
+      "day": 3,
+      "text": "Qu'auriez-vous envie de privilégier pour aborder vos moments avec les autres et seule avec davantage de liberté ?",
+      "options": [
+        {
+          "id": "C43-Q08-A",
+          "label": "Explorer librement une envie en lien avec une rencontre ou une pause choisie",
+          "type": "INTENTION",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "une envie que tu aimerais explorer."
+        },
+        {
+          "id": "C43-Q08-B",
+          "label": "Prolonger doucement le plaisir de une rencontre ou une pause choisie",
+          "type": "INTENTION",
+          "orientation": "SAVOURER",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "SAVOURER",
+          "practiceCue": "une sensation agréable à faire durer."
+        },
+        {
+          "id": "C43-Q08-C",
+          "label": "Me donner un moment sans sollicitations autour de mes moments avec les autres et seule",
+          "type": "INTENTION",
+          "orientation": "CALME",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CALME",
+          "practiceCue": "un moment à l’écart des sollicitations."
+        },
+        {
+          "id": "C43-Q08-D",
+          "label": "Accueillir mes limites avec bienveillance autour de mes moments avec les autres et seule",
+          "type": "INTENTION",
+          "orientation": "DOUCEUR",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "DOUCEUR",
+          "practiceCue": "une limite à respecter aujourd’hui."
+        }
+      ]
+    },
+    {
+      "id": "C43-Q09",
+      "day": 3,
+      "text": "Comment préféreriez-vous exprimer votre attention à vos moments avec les autres et seule ?",
+      "options": [
+        {
+          "id": "C43-Q09-A",
+          "label": "Rester en silence un instant en pensant à mes moments avec les autres et seule",
+          "type": "PRÉFÉRENCE",
+          "orientation": "SILENCE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "nomme en silence",
+          "practiceFormat": "SILENCE"
+        },
+        {
+          "id": "C43-Q09-B",
+          "label": "Écrire quelques mots sur mes moments avec les autres et seule",
+          "type": "PRÉFÉRENCE",
+          "orientation": "ÉCRITURE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "décris en quelques mots sur une feuille",
+          "practiceFormat": "ÉCRITURE"
+        },
+        {
+          "id": "C43-Q09-C",
+          "label": "Faire un mouvement doux autour du geste « ajuster le temps partagé », si cela me convient",
+          "type": "PRÉFÉRENCE",
+          "orientation": "MOUVEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "évoque par un geste très simple, même imaginé,",
+          "practiceFormat": "MOUVEMENT"
+        },
+        {
+          "id": "C43-Q09-D",
+          "label": "Observer un détail lié à une rencontre ou une pause choisie, sans consigne physique",
+          "type": "PRÉFÉRENCE",
+          "orientation": "OBSERVATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "cherche dans ce qui t’entoure un signe qui évoque",
+          "practiceFormat": "OBSERVATION"
+        }
+      ]
+    },
+    {
+      "id": "C43-Q10",
+      "day": 4,
+      "text": "À propos de vos moments avec les autres et seule, quelle observation vous semble fidèle à votre expérience actuelle ?",
+      "options": [
+        {
+          "id": "C43-Q10-A",
+          "label": "J'ai remarqué une nuance nouvelle autour de mes moments avec les autres et seule",
+          "type": "RESSENTI",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "Pour explorer la nuance que tu as aperçue,"
+        },
+        {
+          "id": "C43-Q10-B",
+          "label": "Mon rapport aux sollicitations relationnelles me paraît semblable",
+          "type": "RESSENTI",
+          "orientation": "HÉSITATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Pour revoir un détail qui te semble familier,"
+        },
+        {
+          "id": "C43-Q10-C",
+          "label": "J'ai surtout prêté attention à une rencontre ou une pause choisie",
+          "type": "RESSENTI",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "Pour revenir à ce qui a retenu ton attention,"
+        },
+        {
+          "id": "C43-Q10-D",
+          "label": "Je ne distingue aucun changement particulier",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Pour découvrir ce que cet instant peut t’apporter,"
+        }
+      ]
+    },
+    {
+      "id": "C43-Q11",
+      "day": 4,
+      "text": "Quel détail pratique voudriez-vous respecter si vous essayiez ce geste : « ajuster le temps partagé » ?",
+      "options": [
+        {
+          "id": "C43-Q11-A",
+          "label": "Un lieu familier me permettrait de ajuster le temps partagé",
+          "type": "PRÉFÉRENCE",
+          "orientation": "CADRE FAMILIER",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "choisis un repère dans un lieu familier."
+        },
+        {
+          "id": "C43-Q11-B",
+          "label": "Un moment seul me conviendrait pour explorer mes moments avec les autres et seule",
+          "type": "PRÉFÉRENCE",
+          "orientation": "SOLITUDE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "garde ce moment pour toi seule."
+        },
+        {
+          "id": "C43-Q11-C",
+          "label": "Une activité partagée pourrait accompagner une rencontre ou une pause choisie",
+          "type": "PRÉFÉRENCE",
+          "orientation": "PARTAGE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "imagine comment partager ce geste avec quelqu’un."
+        },
+        {
+          "id": "C43-Q11-D",
+          "label": "Je ne sais pas encore quel cadre choisir pour mes moments avec les autres et seule",
+          "type": "PRÉFÉRENCE",
+          "orientation": "SOLITUDE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "essaie depuis l’endroit où tu te trouves."
+        }
+      ]
+    },
+    {
+      "id": "C43-Q12",
+      "day": 4,
+      "text": "Sans obligation de performance, combien de minutes consacreriez-vous à vos moments avec les autres et seule ?",
+      "options": [
+        {
+          "id": "C43-Q12-A",
+          "label": "3 minutes pour un moment choisi autour de mes moments avec les autres et seule",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 3 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Fais un seul essai et retiens le premier détail remarqué."
+        },
+        {
+          "id": "C43-Q12-B",
+          "label": "5 minutes pour un moment choisi autour de mes moments avec les autres et seule",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 5 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Essaie le geste, marque une pause et retrouve le détail qui t’est resté."
+        },
+        {
+          "id": "C43-Q12-C",
+          "label": "8 minutes pour un moment choisi autour de mes moments avec les autres et seule",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 8 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Reprends le geste en changeant un détail. Observe la différence entre les deux essais."
+        },
+        {
+          "id": "C43-Q12-D",
+          "label": "12 minutes pour un moment choisi autour de mes moments avec les autres et seule",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 12 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Explore deux façons de faire. Reviens à celle qui te convient et prends le temps de la refaire."
+        }
+      ]
+    },
+    {
+      "id": "C43-Q13",
+      "day": 5,
+      "text": "Que retenez-vous de votre observation de vos moments avec les autres et seule au cinquième jour ?",
+      "options": [
+        {
+          "id": "C43-Q13-A",
+          "label": "J'observe plus facilement quelques détails de mes moments avec les autres et seule",
+          "type": "RESSENTI",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "À partir d’un détail que tu repères plus facilement,"
+        },
+        {
+          "id": "C43-Q13-B",
+          "label": "Je garde une hésitation concernant les sollicitations relationnelles",
+          "type": "RESSENTI",
+          "orientation": "HÉSITATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En laissant ouverte la question qui te fait hésiter,"
+        },
+        {
+          "id": "C43-Q13-C",
+          "label": "J'ai envie de préserver une rencontre ou une pause choisie",
+          "type": "RESSENTI",
+          "orientation": "ÉLAN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En retrouvant ce que tu voudrais préserver,"
+        },
+        {
+          "id": "C43-Q13-D",
+          "label": "Je ne souhaite pas tirer de conclusion pour l'instant",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Avant de quitter cet instant tel qu’il est,"
+        }
+      ]
+    },
+    {
+      "id": "C43-Q14",
+      "day": 5,
+      "text": "Quel besoin souhaitez-vous garder présent lorsque vous penserez à vos moments avec les autres et seule ?",
+      "options": [
+        {
+          "id": "C43-Q14-A",
+          "label": "Prendre le temps d'apprécier une rencontre ou une pause choisie",
+          "type": "BESOIN",
+          "orientation": "SAVOURER",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "SAVOURER",
+          "practiceCue": "retrouve la partie la plus agréable de la scène."
+        },
+        {
+          "id": "C43-Q14-B",
+          "label": "Choisir une pause tranquille malgré les sollicitations relationnelles",
+          "type": "BESOIN",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "délimite un moment tranquille."
+        },
+        {
+          "id": "C43-Q14-C",
+          "label": "Me parler avec davantage de douceur face aux sollicitations relationnelles",
+          "type": "BESOIN",
+          "orientation": "DOUCEUR",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "DOUCEUR",
+          "practiceCue": "reformule une exigence avec tes propres mots."
+        },
+        {
+          "id": "C43-Q14-D",
+          "label": "Donner une direction choisie au geste « ajuster le temps partagé »",
+          "type": "BESOIN",
+          "orientation": "REPOS",
+          "source": "REGLE_LEXICALE_PROPOSEE",
+          "family": "REPOS",
+          "practiceCue": "précise ce que tu aimerais privilégier."
+        }
+      ]
+    },
+    {
+      "id": "C43-Q15",
+      "day": 5,
+      "text": "Quel petit engagement envers vous-même voudriez-vous envisager autour de vos moments avec les autres et seule ?",
+      "options": [
+        {
+          "id": "C43-Q15-A",
+          "label": "J’aimerais prendre le temps d'apprécier une rencontre ou une pause choisie",
+          "type": "INTENTION",
+          "orientation": "SAVOURER",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "SAVOURER",
+          "practiceCue": "Garde le souvenir précis de ce plaisir."
+        },
+        {
+          "id": "C43-Q15-B",
+          "label": "J’aimerais choisir une pause tranquille malgré les sollicitations relationnelles",
+          "type": "INTENTION",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "Décide à quel moment tu aimerais retrouver ce calme."
+        },
+        {
+          "id": "C43-Q15-C",
+          "label": "J’aimerais m’autoriser à me parler avec davantage de douceur face aux sollicitations relationnelles",
+          "type": "INTENTION",
+          "orientation": "DOUCEUR",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "DOUCEUR",
+          "practiceCue": "Reprends la phrase qui t’a paru la plus juste."
+        },
+        {
+          "id": "C43-Q15-D",
+          "label": "J’aimerais donner une direction choisie au geste « ajuster le temps partagé »",
+          "type": "INTENTION",
+          "orientation": "CLARTÉ",
+          "source": "REGLE_LEXICALE_PROPOSEE",
+          "family": "CLARTÉ",
+          "practiceCue": "Garde en tête le signe qui t’indiquera cette direction."
+        }
+      ]
+    }
+  ],
+  "rituals": [
+    {
+      "id": "C43-LIEN",
+      "family": "LIEN",
+      "practiceId": "LIEN-V03",
+      "title": "La distance qui fait du bien",
+      "guide": "Imagine un moment seule, puis un moment avec une personne appréciée. À quel instant voudrais-tu passer de l’un à l’autre ? Garde ce seuil comme repère."
+    },
+    {
+      "id": "C43-DOUCEUR",
+      "family": "DOUCEUR",
+      "practiceId": "DOUCEUR-V04",
+      "title": "Se retrouver après l’échange",
+      "guide": "Reviens à un échange récent qui t’a beaucoup mobilisée. Accorde à la personne que tu étais juste après un vrai moment d’accueil. De quoi avait-elle envie ?"
+    },
+    {
+      "id": "C43-CALME",
+      "family": "CALME",
+      "practiceId": "CALME-V05",
+      "title": "La voix, puis le silence",
+      "guide": "Évoque une voix avec laquelle tu aimes converser. Laisse-la se taire un moment dans ton souvenir. Écoute l’espace qui apparaît entre sa présence et la tienne."
+    },
+    {
+      "id": "C43-CONFIANCE",
+      "family": "CONFIANCE",
+      "practiceId": "CONFIANCE-V01",
+      "title": "Choisir ma disponibilité",
+      "guide": "Essaie à voix basse deux phrases, l’une pour inviter quelqu’un, l’autre pour garder du temps seule. Laquelle correspond vraiment à ton envie de maintenant ?"
+    },
+    {
+      "id": "C43-ANCRAGE",
+      "family": "ANCRAGE",
+      "practiceId": "ANCRAGE-V02",
+      "title": "Mon espace après une visite",
+      "guide": "Représente-toi une pièce après le départ de quelqu’un. Retrouve un objet, un siège, une lumière familière. Réinstalle-toi en pensée dans cet espace redevenu tien."
+    },
+    {
+      "id": "C43-SAVOURER",
+      "family": "SAVOURER",
+      "practiceId": "SAVOURER-V03",
+      "title": "La qualité d’une présence",
+      "guide": "Retrouve un instant partagé où tu te sentais aussi libre qu’en étant seule. Quel détail de la présence de l’autre rendait cela possible ?"
+    },
+    {
+      "id": "C43-CLARTÉ",
+      "family": "CLARTÉ",
+      "practiceId": "CLARTÉ-V04",
+      "title": "De quoi ai-je envie après ?",
+      "guide": "Pense à ton prochain échange. Imagine ce que tu aimerais retrouver juste après, le calme, un autre contact ou une activité à toi. Quelle place lui réserver ?"
+    },
+    {
+      "id": "C43-PETIT_PAS",
+      "family": "PETIT_PAS",
+      "practiceId": "PETIT_PAS-V02",
+      "title": "Prévoir un petit retour à soi",
+      "guide": "Choisis un geste pour marquer la fin d’un échange, marcher un peu ou te servir un verre. Imagine-le comme un temps de retour à ton propre rythme."
+    },
+    {
+      "id": "C43-REPOS",
+      "family": "REPOS",
+      "practiceId": "REPOS-V03",
+      "title": "Le banc pour une personne",
+      "guide": "Imagine un banc où tu peux rester seule aussi longtemps que tu le souhaites. Regarde le paysage depuis cette place. Qui aurais-tu envie d’y retrouver plus tard ?"
+    }
+  ],
+  "formats": {
+    "ÉCRITURE": "Écris l’invitation dont tu aurais envie et le moment de solitude que tu veux garder.",
+    "MOUVEMENT": "Tourne-toi d’abord vers un lieu de rencontre imaginé, puis vers ton espace à toi.",
+    "OBSERVATION": "Regarde deux places côte à côte et choisis la distance qui te plaît.",
+    "SILENCE": "Évoque une voix aimée, puis la qualité de silence que tu voudrais retrouver après."
+  }
+}

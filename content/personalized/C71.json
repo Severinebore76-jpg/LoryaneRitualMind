@@ -1,0 +1,726 @@
+{
+  "id": "C71",
+  "title": "Écouter ce qui compte dans ses relations",
+  "questions": [
+    {
+      "id": "C71-Q01",
+      "day": 1,
+      "text": "Quelle impression accompagne aujourd'hui votre relation aux liens que je souhaite entretenir ?",
+      "options": [
+        {
+          "id": "C71-Q01-A",
+          "label": "Une sensation d'espace quand je pense aux liens que je souhaite entretenir",
+          "type": "RESSENTI",
+          "orientation": "SATISFACTION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En retrouvant un moment où tu avais de la place pour toi,"
+        },
+        {
+          "id": "C71-Q01-B",
+          "label": "De l'hésitation face à la dispersion entre plusieurs relations",
+          "type": "RESSENTI",
+          "orientation": "DISPERSION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir d’un instant où tu hésitais,"
+        },
+        {
+          "id": "C71-Q01-C",
+          "label": "Un intérêt tranquille pour un échange qui a du sens pour moi",
+          "type": "RESSENTI",
+          "orientation": "APAISEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En revenant à ce qui t’a intéressée,"
+        },
+        {
+          "id": "C71-Q01-D",
+          "label": "Aucune impression très nette aujourd'hui",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir de ce que tu peux observer ici,"
+        }
+      ]
+    },
+    {
+      "id": "C71-Q02",
+      "day": 1,
+      "text": "Pour prendre soin de votre relation aux liens que je souhaite entretenir, qu'aimeriez-vous privilégier ?",
+      "options": [
+        {
+          "id": "C71-Q02-A",
+          "label": "Prendre le temps d'apprécier un échange qui a du sens pour moi",
+          "type": "INTENTION",
+          "orientation": "SAVOURER",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "SAVOURER",
+          "practiceCue": "un détail agréable qui mérite ton attention."
+        },
+        {
+          "id": "C71-Q02-B",
+          "label": "Choisir une pause tranquille malgré la dispersion entre plusieurs relations",
+          "type": "INTENTION",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "une pause dont tu as envie."
+        },
+        {
+          "id": "C71-Q02-C",
+          "label": "Me parler avec davantage de douceur face à la dispersion entre plusieurs relations",
+          "type": "INTENTION",
+          "orientation": "DOUCEUR",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "DOUCEUR",
+          "practiceCue": "une phrase que tu aimerais entendre aujourd’hui."
+        },
+        {
+          "id": "C71-Q02-D",
+          "label": "Donner une direction choisie au geste « choisir un geste d'attention libre »",
+          "type": "INTENTION",
+          "orientation": "CLARTÉ",
+          "source": "REGLE_LEXICALE_PROPOSEE",
+          "family": "CLARTÉ",
+          "practiceCue": "la direction que tu veux donner à ce geste."
+        }
+      ]
+    },
+    {
+      "id": "C71-Q03",
+      "day": 1,
+      "text": "Comment aimeriez-vous vivre une courte expérience autour des liens que je souhaite entretenir ?",
+      "options": [
+        {
+          "id": "C71-Q03-A",
+          "label": "Rester en silence un instant en pensant aux liens que je souhaite entretenir",
+          "type": "PRÉFÉRENCE",
+          "orientation": "SILENCE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "nomme intérieurement"
+        },
+        {
+          "id": "C71-Q03-B",
+          "label": "Écrire quelques mots sur les liens que je souhaite entretenir",
+          "type": "PRÉFÉRENCE",
+          "orientation": "ÉCRITURE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "trace sur le papier quelques mots qui évoquent"
+        },
+        {
+          "id": "C71-Q03-C",
+          "label": "Faire un mouvement doux autour du geste « choisir un geste d'attention libre », si cela me convient",
+          "type": "PRÉFÉRENCE",
+          "orientation": "MOUVEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "esquisse un mouvement, réel ou imaginé, qui représente"
+        },
+        {
+          "id": "C71-Q03-D",
+          "label": "Observer un détail lié à un échange qui a du sens pour moi, sans consigne physique",
+          "type": "PRÉFÉRENCE",
+          "orientation": "OBSERVATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "cherche du regard un détail qui évoque"
+        }
+      ]
+    },
+    {
+      "id": "C71-Q04",
+      "day": 2,
+      "text": "À quel moment identifiez-vous le plus clairement la place des liens que je souhaite entretenir ?",
+      "options": [
+        {
+          "id": "C71-Q04-A",
+          "label": "Au début de ma journée",
+          "type": "CONTEXTE",
+          "orientation": "DÉBUT DE JOURNÉE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En revenant au début de ta journée,"
+        },
+        {
+          "id": "C71-Q04-B",
+          "label": "Lorsque je remarque la dispersion entre plusieurs relations",
+          "type": "CONTEXTE",
+          "orientation": "RELATIONS",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En repensant au moment où la difficulté se manifeste,"
+        },
+        {
+          "id": "C71-Q04-C",
+          "label": "Lors d'un changement d'activité",
+          "type": "CONTEXTE",
+          "orientation": "TRANSITION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Au passage entre deux activités,"
+        },
+        {
+          "id": "C71-Q04-D",
+          "label": "À aucun moment précis que je puisse nommer",
+          "type": "CONTEXTE",
+          "orientation": "ABSENCE DE REPÈRE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En partant de ce qui se passe ici,"
+        }
+      ]
+    },
+    {
+      "id": "C71-Q05",
+      "day": 2,
+      "text": "Quel détail de votre environnement compte le plus lorsque vous pensez aux liens que je souhaite entretenir ?",
+      "options": [
+        {
+          "id": "C71-Q05-A",
+          "label": "Les contraintes du jour laissent peu d'espace aux liens que je souhaite entretenir",
+          "type": "CONTEXTE",
+          "orientation": "CONTRAINTES",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "cherche où desserrer une contrainte."
+        },
+        {
+          "id": "C71-Q05-B",
+          "label": "Je peux trouver un petit moment pour un échange qui a du sens pour moi",
+          "type": "CONTEXTE",
+          "orientation": "MOMENT DISPONIBLE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "délimite un petit moment déjà disponible."
+        },
+        {
+          "id": "C71-Q05-C",
+          "label": "Les échanges avec mon entourage influencent les liens que je souhaite entretenir",
+          "type": "CONTEXTE",
+          "orientation": "RELATIONS",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "reprends un échange qui a influencé ta journée."
+        },
+        {
+          "id": "C71-Q05-D",
+          "label": "Je ne repère pas de circonstance particulière aujourd'hui",
+          "type": "CONTEXTE",
+          "orientation": "ABSENCE DE REPÈRE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "choisis librement une scène ordinaire."
+        }
+      ]
+    },
+    {
+      "id": "C71-Q06",
+      "day": 2,
+      "text": "Quel soutien souhaiteriez-vous choisir pour vous-même autour de la dispersion entre plusieurs relations ?",
+      "options": [
+        {
+          "id": "C71-Q06-A",
+          "label": "Revenir à un point d'appui face à la dispersion entre plusieurs relations",
+          "type": "BESOIN",
+          "orientation": "ANCRAGE",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "ANCRAGE",
+          "practiceCue": "Rappelle-toi ce qui te sert d’appui ici."
+        },
+        {
+          "id": "C71-Q06-B",
+          "label": "Préserver une vraie pause lorsque je pense à la dispersion entre plusieurs relations",
+          "type": "BESOIN",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "Interromps ce que tu préparais pour la suite."
+        },
+        {
+          "id": "C71-Q06-C",
+          "label": "Faire de la place à une idée plus claire à propos de la dispersion entre plusieurs relations",
+          "type": "BESOIN",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "Sépare deux idées qui se chevauchent."
+        },
+        {
+          "id": "C71-Q06-D",
+          "label": "Essayer une petite action en lien avec « choisir un geste d'attention libre »",
+          "type": "BESOIN",
+          "orientation": "PETIT_PAS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "PETIT_PAS",
+          "practiceCue": "Essaie le début du geste envisagé."
+        }
+      ]
+    },
+    {
+      "id": "C71-Q07",
+      "day": 3,
+      "text": "À propos des liens que je souhaite entretenir, quel élément vous paraît le plus juste à décrire aujourd'hui ?",
+      "options": [
+        {
+          "id": "C71-Q07-A",
+          "label": "Un élément agréable lié à un échange qui a du sens pour moi",
+          "type": "RESSENTI",
+          "orientation": "SATISFACTION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En revenant au détail qui t’a plu,"
+        },
+        {
+          "id": "C71-Q07-B",
+          "label": "Une difficulté concrète autour de la dispersion entre plusieurs relations",
+          "type": "RESSENTI",
+          "orientation": "DISPERSION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À l’endroit précis où tu as rencontré une difficulté,"
+        },
+        {
+          "id": "C71-Q07-C",
+          "label": "Une possibilité simple de choisir un geste d'attention libre",
+          "type": "RESSENTI",
+          "orientation": "ÉLAN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir d’une possibilité que tu as entrevue,"
+        },
+        {
+          "id": "C71-Q07-D",
+          "label": "Je n'ai pas repéré de détail particulier",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En découvrant ce qui se présente maintenant,"
+        }
+      ]
+    },
+    {
+      "id": "C71-Q08",
+      "day": 3,
+      "text": "Qu'auriez-vous envie de privilégier pour aborder les liens que je souhaite entretenir avec davantage de liberté ?",
+      "options": [
+        {
+          "id": "C71-Q08-A",
+          "label": "Me donner un moment sans sollicitations autour des liens que je souhaite entretenir",
+          "type": "INTENTION",
+          "orientation": "CALME",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CALME",
+          "practiceCue": "un moment à l’écart des sollicitations."
+        },
+        {
+          "id": "C71-Q08-B",
+          "label": "Accueillir mes limites avec bienveillance autour des liens que je souhaite entretenir",
+          "type": "INTENTION",
+          "orientation": "DOUCEUR",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "DOUCEUR",
+          "practiceCue": "une limite à respecter aujourd’hui."
+        },
+        {
+          "id": "C71-Q08-C",
+          "label": "Explorer librement une envie en lien avec un échange qui a du sens pour moi",
+          "type": "INTENTION",
+          "orientation": "LIEN",
+          "source": "REGLE_LEXICALE_PROPOSEE",
+          "family": "LIEN",
+          "practiceCue": "une envie que tu aimerais explorer."
+        },
+        {
+          "id": "C71-Q08-D",
+          "label": "Prolonger doucement le plaisir de un échange qui a du sens pour moi",
+          "type": "INTENTION",
+          "orientation": "SAVOURER",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "SAVOURER",
+          "practiceCue": "une sensation agréable à faire durer."
+        }
+      ]
+    },
+    {
+      "id": "C71-Q09",
+      "day": 3,
+      "text": "Comment préféreriez-vous exprimer votre attention aux liens que je souhaite entretenir ?",
+      "options": [
+        {
+          "id": "C71-Q09-A",
+          "label": "Rester en silence un instant en pensant aux liens que je souhaite entretenir",
+          "type": "PRÉFÉRENCE",
+          "orientation": "SILENCE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "nomme en silence",
+          "practiceFormat": "SILENCE"
+        },
+        {
+          "id": "C71-Q09-B",
+          "label": "Écrire quelques mots sur les liens que je souhaite entretenir",
+          "type": "PRÉFÉRENCE",
+          "orientation": "ÉCRITURE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "décris en quelques mots sur une feuille",
+          "practiceFormat": "ÉCRITURE"
+        },
+        {
+          "id": "C71-Q09-C",
+          "label": "Faire un mouvement doux autour du geste « choisir un geste d'attention libre », si cela me convient",
+          "type": "PRÉFÉRENCE",
+          "orientation": "MOUVEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "évoque par un geste très simple, même imaginé,",
+          "practiceFormat": "MOUVEMENT"
+        },
+        {
+          "id": "C71-Q09-D",
+          "label": "Observer un détail lié à un échange qui a du sens pour moi, sans consigne physique",
+          "type": "PRÉFÉRENCE",
+          "orientation": "OBSERVATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "cherche dans ce qui t’entoure un signe qui évoque",
+          "practiceFormat": "OBSERVATION"
+        }
+      ]
+    },
+    {
+      "id": "C71-Q10",
+      "day": 4,
+      "text": "À propos des liens que je souhaite entretenir, quelle observation vous semble fidèle à votre expérience actuelle ?",
+      "options": [
+        {
+          "id": "C71-Q10-A",
+          "label": "J'ai remarqué une nuance nouvelle autour des liens que je souhaite entretenir",
+          "type": "RESSENTI",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "Pour explorer la nuance que tu as aperçue,"
+        },
+        {
+          "id": "C71-Q10-B",
+          "label": "Mon rapport à la dispersion entre plusieurs relations me paraît semblable",
+          "type": "RESSENTI",
+          "orientation": "DISPERSION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Pour revoir un détail qui te semble familier,"
+        },
+        {
+          "id": "C71-Q10-C",
+          "label": "J'ai surtout prêté attention à un échange qui a du sens pour moi",
+          "type": "RESSENTI",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "Pour revenir à ce qui a retenu ton attention,"
+        },
+        {
+          "id": "C71-Q10-D",
+          "label": "Je ne distingue aucun changement particulier",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Pour découvrir ce que cet instant peut t’apporter,"
+        }
+      ]
+    },
+    {
+      "id": "C71-Q11",
+      "day": 4,
+      "text": "Quel détail pratique voudriez-vous respecter si vous essayiez ce geste : « choisir un geste d'attention libre » ?",
+      "options": [
+        {
+          "id": "C71-Q11-A",
+          "label": "Un lieu familier me permettrait de choisir un geste d'attention libre",
+          "type": "PRÉFÉRENCE",
+          "orientation": "CADRE FAMILIER",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "choisis un repère dans un lieu familier."
+        },
+        {
+          "id": "C71-Q11-B",
+          "label": "Un moment seul me conviendrait pour explorer les liens que je souhaite entretenir",
+          "type": "PRÉFÉRENCE",
+          "orientation": "SOLITUDE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "garde ce moment pour toi seule."
+        },
+        {
+          "id": "C71-Q11-C",
+          "label": "Une activité partagée pourrait accompagner un échange qui a du sens pour moi",
+          "type": "PRÉFÉRENCE",
+          "orientation": "PARTAGE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "imagine comment partager ce geste avec quelqu’un."
+        },
+        {
+          "id": "C71-Q11-D",
+          "label": "Je ne sais pas encore quel cadre choisir pour les liens que je souhaite entretenir",
+          "type": "PRÉFÉRENCE",
+          "orientation": "INDÉCISE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "essaie depuis l’endroit où tu te trouves."
+        }
+      ]
+    },
+    {
+      "id": "C71-Q12",
+      "day": 4,
+      "text": "Sans obligation de performance, combien de minutes consacreriez-vous aux liens que je souhaite entretenir ?",
+      "options": [
+        {
+          "id": "C71-Q12-A",
+          "label": "3 minutes pour un moment choisi autour des liens que je souhaite entretenir",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 3 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Fais un seul essai et retiens le premier détail remarqué."
+        },
+        {
+          "id": "C71-Q12-B",
+          "label": "5 minutes pour un moment choisi autour des liens que je souhaite entretenir",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 5 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Essaie le geste, marque une pause et retrouve le détail qui t’est resté."
+        },
+        {
+          "id": "C71-Q12-C",
+          "label": "8 minutes pour un moment choisi autour des liens que je souhaite entretenir",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 8 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Reprends le geste en changeant un détail. Observe la différence entre les deux essais."
+        },
+        {
+          "id": "C71-Q12-D",
+          "label": "12 minutes pour un moment choisi autour des liens que je souhaite entretenir",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 12 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Explore deux façons de faire. Reviens à celle qui te convient et prends le temps de la refaire."
+        }
+      ]
+    },
+    {
+      "id": "C71-Q13",
+      "day": 5,
+      "text": "Que retenez-vous de votre observation des liens que je souhaite entretenir au cinquième jour ?",
+      "options": [
+        {
+          "id": "C71-Q13-A",
+          "label": "J'observe plus facilement quelques détails des liens que je souhaite entretenir",
+          "type": "RESSENTI",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "À partir d’un détail que tu repères plus facilement,"
+        },
+        {
+          "id": "C71-Q13-B",
+          "label": "Je garde une hésitation concernant la dispersion entre plusieurs relations",
+          "type": "RESSENTI",
+          "orientation": "DISPERSION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En laissant ouverte la question qui te fait hésiter,"
+        },
+        {
+          "id": "C71-Q13-C",
+          "label": "J'ai envie de préserver un échange qui a du sens pour moi",
+          "type": "RESSENTI",
+          "orientation": "ÉLAN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En retrouvant ce que tu voudrais préserver,"
+        },
+        {
+          "id": "C71-Q13-D",
+          "label": "Je ne souhaite pas tirer de conclusion pour l'instant",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Avant de quitter cet instant tel qu’il est,"
+        }
+      ]
+    },
+    {
+      "id": "C71-Q14",
+      "day": 5,
+      "text": "Quel besoin souhaitez-vous garder présent lorsque vous penserez aux liens que je souhaite entretenir ?",
+      "options": [
+        {
+          "id": "C71-Q14-A",
+          "label": "Me parler avec davantage de douceur face à la dispersion entre plusieurs relations",
+          "type": "BESOIN",
+          "orientation": "DOUCEUR",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "DOUCEUR",
+          "practiceCue": "reformule une exigence avec tes propres mots."
+        },
+        {
+          "id": "C71-Q14-B",
+          "label": "Offrir librement un geste d'attention à une personne",
+          "type": "BESOIN",
+          "orientation": "LIEN",
+          "source": "RELECTURE_EDITORIALE_CIBLEE",
+          "family": "LIEN",
+          "practiceCue": "imagine une attention que tu aimerais offrir à quelqu’un."
+        },
+        {
+          "id": "C71-Q14-C",
+          "label": "Prendre le temps d'apprécier un échange qui a du sens pour moi",
+          "type": "BESOIN",
+          "orientation": "SAVOURER",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "SAVOURER",
+          "practiceCue": "retrouve la partie la plus agréable de la scène."
+        },
+        {
+          "id": "C71-Q14-D",
+          "label": "Choisir une pause tranquille malgré la dispersion entre plusieurs relations",
+          "type": "BESOIN",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "délimite un moment tranquille."
+        }
+      ]
+    },
+    {
+      "id": "C71-Q15",
+      "day": 5,
+      "text": "Quel petit engagement envers vous-même voudriez-vous envisager autour des liens que je souhaite entretenir ?",
+      "options": [
+        {
+          "id": "C71-Q15-A",
+          "label": "J’aimerais m’autoriser à me parler avec davantage de douceur face à la dispersion entre plusieurs relations",
+          "type": "INTENTION",
+          "orientation": "DOUCEUR",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "DOUCEUR",
+          "practiceCue": "Reprends la phrase qui t’a paru la plus juste."
+        },
+        {
+          "id": "C71-Q15-B",
+          "label": "J’aimerais donner une direction choisie au geste « choisir un geste d'attention libre »",
+          "type": "INTENTION",
+          "orientation": "CLARTÉ",
+          "source": "REGLE_LEXICALE_PROPOSEE",
+          "family": "CLARTÉ",
+          "practiceCue": "Garde en tête le signe qui t’indiquera cette direction."
+        },
+        {
+          "id": "C71-Q15-C",
+          "label": "J’aimerais prendre le temps d'apprécier un échange qui a du sens pour moi",
+          "type": "INTENTION",
+          "orientation": "SAVOURER",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "SAVOURER",
+          "practiceCue": "Garde le souvenir précis de ce plaisir."
+        },
+        {
+          "id": "C71-Q15-D",
+          "label": "J’aimerais choisir une pause tranquille malgré la dispersion entre plusieurs relations",
+          "type": "INTENTION",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "Décide à quel moment tu aimerais retrouver ce calme."
+        }
+      ]
+    }
+  ],
+  "rituals": [
+    {
+      "id": "C71-LIEN",
+      "family": "LIEN",
+      "practiceId": "LIEN-V01",
+      "title": "Le mot que j’ai entendu",
+      "guide": "Repense à un échange qui compte pour toi. Retrouve un mot précis de l’autre personne. Que voudrais-tu lui demander pour mieux comprendre ce qu’elle y mettait ?"
+    },
+    {
+      "id": "C71-DOUCEUR",
+      "family": "DOUCEUR",
+      "practiceId": "DOUCEUR-V02",
+      "title": "Une écoute pour moi aussi",
+      "guide": "Dans le souvenir d’une conversation, accorde-toi à ton tour la qualité d’écoute que tu as donnée. Quelle phrase avais-tu besoin de finir intérieurement ?"
+    },
+    {
+      "id": "C71-CALME",
+      "family": "CALME",
+      "practiceId": "CALME-V03",
+      "title": "L’intervalle avant ma réponse",
+      "guide": "Imagine l’autre personne achever sa phrase. Laisse un petit silence avant la tienne. Quel détail de ce qu’elle vient de dire entends-tu mieux ainsi ?"
+    },
+    {
+      "id": "C71-CONFIANCE",
+      "family": "CONFIANCE",
+      "practiceId": "CONFIANCE-V04",
+      "title": "Dire ce qui m’importe",
+      "guide": "Choisis une valeur qui compte dans une relation précise. Décris un geste quotidien qui l’incarne pour toi. Essaie de l’exprimer avec un exemple que l’autre reconnaîtrait."
+    },
+    {
+      "id": "C71-ANCRAGE",
+      "family": "ANCRAGE",
+      "practiceId": "ANCRAGE-V05",
+      "title": "Le détail d’une présence",
+      "guide": "Rappelle-toi la voix ou la posture d’une personne chère. Retrouve un détail familier sans chercher à l’interpréter. Laisse simplement cette présence revenir en mémoire."
+    },
+    {
+      "id": "C71-SAVOURER",
+      "family": "SAVOURER",
+      "practiceId": "SAVOURER-V01",
+      "title": "Le geste qui m’a touchée",
+      "guide": "Reviens à une attention reçue de quelqu’un. À quel moment as-tu compris qu’elle t’était vraiment destinée ? Reste un instant dans cette seconde particulière."
+    },
+    {
+      "id": "C71-CLARTÉ",
+      "family": "CLARTÉ",
+      "practiceId": "CLARTÉ-V02",
+      "title": "Ce que je cherche dans le lien",
+      "guide": "Pense à deux moments relationnels qui t’ont nourrie. Quelle qualité leur est commune ? Choisis le mot le plus proche de ton expérience réelle."
+    },
+    {
+      "id": "C71-PETIT_PAS",
+      "family": "PETIT_PAS",
+      "practiceId": "PETIT_PAS-V05",
+      "title": "Une question sincère",
+      "guide": "Prépare une question que tu aimerais vraiment poser à quelqu’un de proche. Imagine ensuite te taire assez longtemps pour entendre sa réponse jusqu’au bout."
+    },
+    {
+      "id": "C71-REPOS",
+      "family": "REPOS",
+      "practiceId": "REPOS-V01",
+      "title": "Après avoir écouté",
+      "guide": "Quand tu as beaucoup écouté quelqu’un, imagine refermer doucement la conversation pour aujourd’hui. Où aimerais-tu retrouver ton calme avant le prochain échange ?"
+    }
+  ],
+  "formats": {
+    "ÉCRITURE": "Écris une question que tu serais sincèrement curieuse de poser à une personne proche.",
+    "MOUVEMENT": "Oriente légèrement ton corps vers une présence imaginée, puis retrouve ta propre place.",
+    "OBSERVATION": "Revois le détail concret d’un geste d’attention reçu.",
+    "SILENCE": "Laisse terminer une voix familière dans ton souvenir avant de préparer ta réponse."
+  }
+}

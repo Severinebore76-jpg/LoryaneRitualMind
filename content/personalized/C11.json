@@ -1,0 +1,726 @@
+{
+  "id": "C11",
+  "title": "Accueillir l'imprévu",
+  "questions": [
+    {
+      "id": "C11-Q01",
+      "day": 1,
+      "text": "Quelle impression accompagne aujourd'hui votre relation aux imprévus ordinaires ?",
+      "options": [
+        {
+          "id": "C11-Q01-A",
+          "label": "Une sensation d'espace quand je pense aux imprévus ordinaires",
+          "type": "RESSENTI",
+          "orientation": "SATISFACTION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En retrouvant un moment où tu avais de la place pour toi,"
+        },
+        {
+          "id": "C11-Q01-B",
+          "label": "De l'hésitation face aux changements de programme",
+          "type": "RESSENTI",
+          "orientation": "HÉSITATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir d’un instant où tu hésitais,"
+        },
+        {
+          "id": "C11-Q01-C",
+          "label": "Un intérêt tranquille pour une possibilité inattendue",
+          "type": "RESSENTI",
+          "orientation": "APAISEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En revenant à ce qui t’a intéressée,"
+        },
+        {
+          "id": "C11-Q01-D",
+          "label": "Aucune impression très nette aujourd'hui",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir de ce que tu peux observer ici,"
+        }
+      ]
+    },
+    {
+      "id": "C11-Q02",
+      "day": 1,
+      "text": "Pour prendre soin de votre relation aux imprévus ordinaires, qu'aimeriez-vous privilégier ?",
+      "options": [
+        {
+          "id": "C11-Q02-A",
+          "label": "Me parler avec davantage de douceur face aux changements de programme",
+          "type": "INTENTION",
+          "orientation": "DOUCEUR",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "DOUCEUR",
+          "practiceCue": "une phrase que tu aimerais entendre aujourd’hui."
+        },
+        {
+          "id": "C11-Q02-B",
+          "label": "Donner une direction choisie au geste « choisir ma réponse au changement »",
+          "type": "INTENTION",
+          "orientation": "CONFIANCE",
+          "source": "REGLE_LEXICALE_PROPOSEE",
+          "family": "CONFIANCE",
+          "practiceCue": "la direction que tu veux donner à ce geste."
+        },
+        {
+          "id": "C11-Q02-C",
+          "label": "Prendre le temps d'apprécier une possibilité inattendue",
+          "type": "INTENTION",
+          "orientation": "SAVOURER",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "SAVOURER",
+          "practiceCue": "un détail agréable qui mérite ton attention."
+        },
+        {
+          "id": "C11-Q02-D",
+          "label": "Choisir une pause tranquille malgré les changements de programme",
+          "type": "INTENTION",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "une pause dont tu as envie."
+        }
+      ]
+    },
+    {
+      "id": "C11-Q03",
+      "day": 1,
+      "text": "Comment aimeriez-vous vivre une courte expérience autour des imprévus ordinaires ?",
+      "options": [
+        {
+          "id": "C11-Q03-A",
+          "label": "Rester en silence un instant en pensant aux imprévus ordinaires",
+          "type": "PRÉFÉRENCE",
+          "orientation": "SILENCE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "nomme intérieurement"
+        },
+        {
+          "id": "C11-Q03-B",
+          "label": "Écrire quelques mots sur les imprévus ordinaires",
+          "type": "PRÉFÉRENCE",
+          "orientation": "ÉCRITURE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "trace sur le papier quelques mots qui évoquent"
+        },
+        {
+          "id": "C11-Q03-C",
+          "label": "Faire un mouvement doux autour du geste « choisir ma réponse au changement », si cela me convient",
+          "type": "PRÉFÉRENCE",
+          "orientation": "MOUVEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "esquisse un mouvement, réel ou imaginé, qui représente"
+        },
+        {
+          "id": "C11-Q03-D",
+          "label": "Observer un détail lié à une possibilité inattendue, sans consigne physique",
+          "type": "PRÉFÉRENCE",
+          "orientation": "OBSERVATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "cherche du regard un détail qui évoque"
+        }
+      ]
+    },
+    {
+      "id": "C11-Q04",
+      "day": 2,
+      "text": "À quel moment identifiez-vous le plus clairement la place des imprévus ordinaires ?",
+      "options": [
+        {
+          "id": "C11-Q04-A",
+          "label": "Au début de ma journée",
+          "type": "CONTEXTE",
+          "orientation": "DÉBUT DE JOURNÉE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En revenant au début de ta journée,"
+        },
+        {
+          "id": "C11-Q04-B",
+          "label": "Lorsque je remarque les changements de programme",
+          "type": "CONTEXTE",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "En repensant au moment où la difficulté se manifeste,"
+        },
+        {
+          "id": "C11-Q04-C",
+          "label": "Lors d'un changement d'activité",
+          "type": "CONTEXTE",
+          "orientation": "TRANSITION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Au passage entre deux activités,"
+        },
+        {
+          "id": "C11-Q04-D",
+          "label": "À aucun moment précis que je puisse nommer",
+          "type": "CONTEXTE",
+          "orientation": "ABSENCE DE REPÈRE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En partant de ce qui se passe ici,"
+        }
+      ]
+    },
+    {
+      "id": "C11-Q05",
+      "day": 2,
+      "text": "Quel détail de votre environnement compte le plus lorsque vous pensez aux imprévus ordinaires ?",
+      "options": [
+        {
+          "id": "C11-Q05-A",
+          "label": "Les contraintes du jour laissent peu d'espace aux imprévus ordinaires",
+          "type": "CONTEXTE",
+          "orientation": "CONTRAINTES",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "cherche où desserrer une contrainte."
+        },
+        {
+          "id": "C11-Q05-B",
+          "label": "Je peux trouver un petit moment pour une possibilité inattendue",
+          "type": "CONTEXTE",
+          "orientation": "MOMENT DISPONIBLE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "délimite un petit moment déjà disponible."
+        },
+        {
+          "id": "C11-Q05-C",
+          "label": "Les échanges avec mon entourage influencent les imprévus ordinaires",
+          "type": "CONTEXTE",
+          "orientation": "RELATIONS",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "reprends un échange qui a influencé ta journée."
+        },
+        {
+          "id": "C11-Q05-D",
+          "label": "Je ne repère pas de circonstance particulière aujourd'hui",
+          "type": "CONTEXTE",
+          "orientation": "ABSENCE DE REPÈRE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "choisis librement une scène ordinaire."
+        }
+      ]
+    },
+    {
+      "id": "C11-Q06",
+      "day": 2,
+      "text": "Quel soutien souhaiteriez-vous choisir pour vous-même autour des changements de programme ?",
+      "options": [
+        {
+          "id": "C11-Q06-A",
+          "label": "Faire de la place à une idée plus claire à propos des changements de programme",
+          "type": "BESOIN",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "Sépare deux idées qui se chevauchent."
+        },
+        {
+          "id": "C11-Q06-B",
+          "label": "Essayer une petite action en lien avec « choisir ma réponse au changement »",
+          "type": "BESOIN",
+          "orientation": "PETIT_PAS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "PETIT_PAS",
+          "practiceCue": "Essaie le début du geste envisagé."
+        },
+        {
+          "id": "C11-Q06-C",
+          "label": "Revenir à un point d'appui face aux changements de programme",
+          "type": "BESOIN",
+          "orientation": "ANCRAGE",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "ANCRAGE",
+          "practiceCue": "Rappelle-toi ce qui te sert d’appui ici."
+        },
+        {
+          "id": "C11-Q06-D",
+          "label": "Préserver une vraie pause lorsque je pense aux changements de programme",
+          "type": "BESOIN",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "Interromps ce que tu préparais pour la suite."
+        }
+      ]
+    },
+    {
+      "id": "C11-Q07",
+      "day": 3,
+      "text": "À propos des imprévus ordinaires, quel élément vous paraît le plus juste à décrire aujourd'hui ?",
+      "options": [
+        {
+          "id": "C11-Q07-A",
+          "label": "Un élément agréable lié à une possibilité inattendue",
+          "type": "RESSENTI",
+          "orientation": "SATISFACTION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En revenant au détail qui t’a plu,"
+        },
+        {
+          "id": "C11-Q07-B",
+          "label": "Une difficulté concrète autour des changements de programme",
+          "type": "RESSENTI",
+          "orientation": "DIFFICULTÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À l’endroit précis où tu as rencontré une difficulté,"
+        },
+        {
+          "id": "C11-Q07-C",
+          "label": "Une possibilité simple de choisir ma réponse au changement",
+          "type": "RESSENTI",
+          "orientation": "ÉLAN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir d’une possibilité que tu as entrevue,"
+        },
+        {
+          "id": "C11-Q07-D",
+          "label": "Je n'ai pas repéré de détail particulier",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En découvrant ce qui se présente maintenant,"
+        }
+      ]
+    },
+    {
+      "id": "C11-Q08",
+      "day": 3,
+      "text": "Qu'auriez-vous envie de privilégier pour aborder les imprévus ordinaires avec davantage de liberté ?",
+      "options": [
+        {
+          "id": "C11-Q08-A",
+          "label": "Explorer librement une envie en lien avec une possibilité inattendue",
+          "type": "INTENTION",
+          "orientation": "ELAN",
+          "source": "REGLE_LEXICALE_PROPOSEE",
+          "family": "ELAN",
+          "practiceCue": "une envie que tu aimerais explorer."
+        },
+        {
+          "id": "C11-Q08-B",
+          "label": "Prolonger doucement le plaisir de une possibilité inattendue",
+          "type": "INTENTION",
+          "orientation": "SAVOURER",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "SAVOURER",
+          "practiceCue": "une sensation agréable à faire durer."
+        },
+        {
+          "id": "C11-Q08-C",
+          "label": "Me donner un moment sans sollicitations autour des imprévus ordinaires",
+          "type": "INTENTION",
+          "orientation": "CALME",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CALME",
+          "practiceCue": "un moment à l’écart des sollicitations."
+        },
+        {
+          "id": "C11-Q08-D",
+          "label": "Accueillir mes limites avec bienveillance autour des imprévus ordinaires",
+          "type": "INTENTION",
+          "orientation": "DOUCEUR",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "DOUCEUR",
+          "practiceCue": "une limite à respecter aujourd’hui."
+        }
+      ]
+    },
+    {
+      "id": "C11-Q09",
+      "day": 3,
+      "text": "Comment préféreriez-vous exprimer votre attention aux imprévus ordinaires ?",
+      "options": [
+        {
+          "id": "C11-Q09-A",
+          "label": "Rester en silence un instant en pensant aux imprévus ordinaires",
+          "type": "PRÉFÉRENCE",
+          "orientation": "SILENCE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "nomme en silence",
+          "practiceFormat": "SILENCE"
+        },
+        {
+          "id": "C11-Q09-B",
+          "label": "Écrire quelques mots sur les imprévus ordinaires",
+          "type": "PRÉFÉRENCE",
+          "orientation": "ÉCRITURE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "décris en quelques mots sur une feuille",
+          "practiceFormat": "ÉCRITURE"
+        },
+        {
+          "id": "C11-Q09-C",
+          "label": "Faire un mouvement doux autour du geste « choisir ma réponse au changement », si cela me convient",
+          "type": "PRÉFÉRENCE",
+          "orientation": "MOUVEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "évoque par un geste très simple, même imaginé,",
+          "practiceFormat": "MOUVEMENT"
+        },
+        {
+          "id": "C11-Q09-D",
+          "label": "Observer un détail lié à une possibilité inattendue, sans consigne physique",
+          "type": "PRÉFÉRENCE",
+          "orientation": "OBSERVATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "cherche dans ce qui t’entoure un signe qui évoque",
+          "practiceFormat": "OBSERVATION"
+        }
+      ]
+    },
+    {
+      "id": "C11-Q10",
+      "day": 4,
+      "text": "À propos des imprévus ordinaires, quelle observation vous semble fidèle à votre expérience actuelle ?",
+      "options": [
+        {
+          "id": "C11-Q10-A",
+          "label": "J'ai remarqué une nuance nouvelle autour des imprévus ordinaires",
+          "type": "RESSENTI",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "Pour explorer la nuance que tu as aperçue,"
+        },
+        {
+          "id": "C11-Q10-B",
+          "label": "Mon rapport aux changements de programme me paraît semblable",
+          "type": "RESSENTI",
+          "orientation": "HÉSITATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Pour revoir un détail qui te semble familier,"
+        },
+        {
+          "id": "C11-Q10-C",
+          "label": "J'ai surtout prêté attention à une possibilité inattendue",
+          "type": "RESSENTI",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "Pour revenir à ce qui a retenu ton attention,"
+        },
+        {
+          "id": "C11-Q10-D",
+          "label": "Je ne distingue aucun changement particulier",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Pour découvrir ce que cet instant peut t’apporter,"
+        }
+      ]
+    },
+    {
+      "id": "C11-Q11",
+      "day": 4,
+      "text": "Quel détail pratique voudriez-vous respecter si vous essayiez ce geste : « choisir ma réponse au changement » ?",
+      "options": [
+        {
+          "id": "C11-Q11-A",
+          "label": "Un lieu familier me permettrait de choisir ma réponse au changement",
+          "type": "PRÉFÉRENCE",
+          "orientation": "CADRE FAMILIER",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "choisis un repère dans un lieu familier."
+        },
+        {
+          "id": "C11-Q11-B",
+          "label": "Un moment seul me conviendrait pour explorer les imprévus ordinaires",
+          "type": "PRÉFÉRENCE",
+          "orientation": "SOLITUDE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "garde ce moment pour toi seule."
+        },
+        {
+          "id": "C11-Q11-C",
+          "label": "Une activité partagée pourrait accompagner une possibilité inattendue",
+          "type": "PRÉFÉRENCE",
+          "orientation": "PARTAGE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "imagine comment partager ce geste avec quelqu’un."
+        },
+        {
+          "id": "C11-Q11-D",
+          "label": "Je ne sais pas encore quel cadre choisir pour les imprévus ordinaires",
+          "type": "PRÉFÉRENCE",
+          "orientation": "INDÉCISE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "essaie depuis l’endroit où tu te trouves."
+        }
+      ]
+    },
+    {
+      "id": "C11-Q12",
+      "day": 4,
+      "text": "Sans obligation de performance, combien de minutes consacreriez-vous aux imprévus ordinaires ?",
+      "options": [
+        {
+          "id": "C11-Q12-A",
+          "label": "3 minutes pour un moment choisi autour des imprévus ordinaires",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 3 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Fais un seul essai et retiens le premier détail remarqué."
+        },
+        {
+          "id": "C11-Q12-B",
+          "label": "5 minutes pour un moment choisi autour des imprévus ordinaires",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 5 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Essaie le geste, marque une pause et retrouve le détail qui t’est resté."
+        },
+        {
+          "id": "C11-Q12-C",
+          "label": "8 minutes pour un moment choisi autour des imprévus ordinaires",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 8 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Reprends le geste en changeant un détail. Observe la différence entre les deux essais."
+        },
+        {
+          "id": "C11-Q12-D",
+          "label": "12 minutes pour un moment choisi autour des imprévus ordinaires",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 12 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Explore deux façons de faire. Reviens à celle qui te convient et prends le temps de la refaire."
+        }
+      ]
+    },
+    {
+      "id": "C11-Q13",
+      "day": 5,
+      "text": "Que retenez-vous de votre observation des imprévus ordinaires au cinquième jour ?",
+      "options": [
+        {
+          "id": "C11-Q13-A",
+          "label": "J'observe plus facilement quelques détails des imprévus ordinaires",
+          "type": "RESSENTI",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "À partir d’un détail que tu repères plus facilement,"
+        },
+        {
+          "id": "C11-Q13-B",
+          "label": "Je garde une hésitation concernant les changements de programme",
+          "type": "RESSENTI",
+          "orientation": "HÉSITATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En laissant ouverte la question qui te fait hésiter,"
+        },
+        {
+          "id": "C11-Q13-C",
+          "label": "J'ai envie de préserver une possibilité inattendue",
+          "type": "RESSENTI",
+          "orientation": "ÉLAN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En retrouvant ce que tu voudrais préserver,"
+        },
+        {
+          "id": "C11-Q13-D",
+          "label": "Je ne souhaite pas tirer de conclusion pour l'instant",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Avant de quitter cet instant tel qu’il est,"
+        }
+      ]
+    },
+    {
+      "id": "C11-Q14",
+      "day": 5,
+      "text": "Quel besoin souhaitez-vous garder présent lorsque vous penserez aux imprévus ordinaires ?",
+      "options": [
+        {
+          "id": "C11-Q14-A",
+          "label": "Prendre le temps d'apprécier une possibilité inattendue",
+          "type": "BESOIN",
+          "orientation": "SAVOURER",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "SAVOURER",
+          "practiceCue": "retrouve la partie la plus agréable de la scène."
+        },
+        {
+          "id": "C11-Q14-B",
+          "label": "Choisir une pause tranquille malgré les changements de programme",
+          "type": "BESOIN",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "délimite un moment tranquille."
+        },
+        {
+          "id": "C11-Q14-C",
+          "label": "Me parler avec davantage de douceur face aux changements de programme",
+          "type": "BESOIN",
+          "orientation": "DOUCEUR",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "DOUCEUR",
+          "practiceCue": "reformule une exigence avec tes propres mots."
+        },
+        {
+          "id": "C11-Q14-D",
+          "label": "Me faire confiance pour choisir ma réponse face aux imprévus",
+          "type": "BESOIN",
+          "orientation": "CONFIANCE",
+          "source": "RELECTURE_EDITORIALE_CIBLEE",
+          "family": "CONFIANCE",
+          "practiceCue": "choisis la réponse qui te ressemble face à l’imprévu."
+        }
+      ]
+    },
+    {
+      "id": "C11-Q15",
+      "day": 5,
+      "text": "Quel petit engagement envers vous-même voudriez-vous envisager autour des imprévus ordinaires ?",
+      "options": [
+        {
+          "id": "C11-Q15-A",
+          "label": "J’aimerais prendre le temps d'apprécier une possibilité inattendue",
+          "type": "INTENTION",
+          "orientation": "SAVOURER",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "SAVOURER",
+          "practiceCue": "Garde le souvenir précis de ce plaisir."
+        },
+        {
+          "id": "C11-Q15-B",
+          "label": "J’aimerais choisir une pause tranquille malgré les changements de programme",
+          "type": "INTENTION",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "Décide à quel moment tu aimerais retrouver ce calme."
+        },
+        {
+          "id": "C11-Q15-C",
+          "label": "J’aimerais m’autoriser à me parler avec davantage de douceur face aux changements de programme",
+          "type": "INTENTION",
+          "orientation": "DOUCEUR",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "DOUCEUR",
+          "practiceCue": "Reprends la phrase qui t’a paru la plus juste."
+        },
+        {
+          "id": "C11-Q15-D",
+          "label": "J’aimerais donner une direction choisie au geste « choisir ma réponse au changement »",
+          "type": "INTENTION",
+          "orientation": "CONFIANCE",
+          "source": "REGLE_LEXICALE_PROPOSEE",
+          "family": "CONFIANCE",
+          "practiceCue": "Garde en tête le signe qui t’indiquera cette direction."
+        }
+      ]
+    }
+  ],
+  "rituals": [
+    {
+      "id": "C11-DOUCEUR",
+      "family": "DOUCEUR",
+      "practiceId": "DOUCEUR-V01",
+      "title": "La journée redessinée",
+      "guide": "Rappelle-toi un détail récent qui a fait dévier ton programme. Revois le moment où tu l’as découvert. Quels mots aurais-tu aimé entendre juste à cet instant ?"
+    },
+    {
+      "id": "C11-REPOS",
+      "family": "REPOS",
+      "practiceId": "REPOS-V02",
+      "title": "Le temps que ça se pose",
+      "guide": "Lorsqu’un changement te revient à l’esprit, accorde-lui un instant entier. Pose les avant-bras, laisse la nouvelle prendre sa place. La réponse pourra venir après cette halte."
+    },
+    {
+      "id": "C11-CALME",
+      "family": "CALME",
+      "practiceId": "CALME-V03",
+      "title": "Le premier instant",
+      "guide": "Imagine une porte qui s’ouvre alors que tu attendais autre chose. Avant de penser à la suite, regarde mentalement ce qui se trouve vraiment de l’autre côté."
+    },
+    {
+      "id": "C11-CONFIANCE",
+      "family": "CONFIANCE",
+      "practiceId": "CONFIANCE-V04",
+      "title": "Ce que j’ai su ajuster",
+      "guide": "Retrouve un imprévu que tu as traversé. Repère le geste précis par lequel tu t’es adaptée. Que pourrais-tu emprunter à ce geste aujourd’hui ?"
+    },
+    {
+      "id": "C11-ANCRAGE",
+      "family": "ANCRAGE",
+      "practiceId": "ANCRAGE-V05",
+      "title": "Un repère toujours là",
+      "guide": "Quand un plan change, cherche autour de toi un élément familier. Note sa place, sa forme, sa distance. Reviens un instant à ce qui est encore à portée."
+    },
+    {
+      "id": "C11-SAVOURER",
+      "family": "SAVOURER",
+      "practiceId": "SAVOURER-V01",
+      "title": "La bonne surprise discrète",
+      "guide": "Souviens-toi d’un détour qui t’a offert quelque chose d’agréable. Retrouve le moment exact de la surprise. Laisse-lui autant de place qu’au changement qui l’a précédée."
+    },
+    {
+      "id": "C11-CLARTÉ",
+      "family": "CLARTÉ",
+      "practiceId": "CLARTÉ-V02",
+      "title": "Ce qui change vraiment",
+      "guide": "Nomme une chose que l’imprévu modifie, puis une autre qu’il laisse possible. Entre les deux, retrouve la décision qui t’appartient encore."
+    },
+    {
+      "id": "C11-ELAN",
+      "family": "ELAN",
+      "practiceId": "ELAN-V05",
+      "title": "La piste de côté",
+      "guide": "Dessine du doigt un chemin qui bifurque. Sur la branche inattendue, imagine une possibilité que tu n’avais pas envisagée. Où as-tu envie de regarder d’abord ?"
+    },
+    {
+      "id": "C11-PETIT_PAS",
+      "family": "PETIT_PAS",
+      "practiceId": "PETIT_PAS-V05",
+      "title": "Un seul ajustement",
+      "guide": "Envisage un contretemps ordinaire. Modifie un seul geste de ton plan initial. Prends le temps de voir si cet ajustement suffit pour la prochaine étape."
+    }
+  ],
+  "formats": {
+    "ÉCRITURE": "Complète « Le plan a changé, et je peux encore… » avec une possibilité réelle.",
+    "MOUVEMENT": "Trace une ligne avec un détour puis reviens dans la direction que tu avais choisie.",
+    "OBSERVATION": "Choisis un détail familier qui est toujours présent après un changement.",
+    "SILENCE": "Après un son inattendu, retrouve le fond sonore que tu écoutais auparavant."
+  }
+}

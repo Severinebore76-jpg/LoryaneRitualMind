@@ -1,0 +1,776 @@
+{
+  "id": "C16",
+  "title": "Revenir à l'essentiel",
+  "questions": [
+    {
+      "id": "C16-Q01",
+      "day": 1,
+      "text": "En pensant aux choses essentielles de ma journée aujourd'hui, quelle impression vous vient en premier ?",
+      "options": [
+        {
+          "id": "C16-Q01-A",
+          "label": "Une sensation d'espace quand je pense aux choses essentielles de ma journée",
+          "type": "RESSENTI",
+          "orientation": "SATISFACTION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En retrouvant un moment où tu avais de la place pour toi,"
+        },
+        {
+          "id": "C16-Q01-B",
+          "label": "De l'hésitation face à la multiplication des petites tâches",
+          "type": "RESSENTI",
+          "orientation": "HÉSITATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir d’un instant où tu hésitais,"
+        },
+        {
+          "id": "C16-Q01-C",
+          "label": "Un intérêt tranquille pour une priorité qui mérite mon attention",
+          "type": "RESSENTI",
+          "orientation": "APAISEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En revenant à ce qui t’a intéressée,"
+        },
+        {
+          "id": "C16-Q01-D",
+          "label": "Aucune impression très nette aujourd'hui",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir de ce que tu peux observer ici,"
+        }
+      ]
+    },
+    {
+      "id": "C16-Q02",
+      "day": 1,
+      "text": "De quoi auriez-vous envie pour aborder plus sereinement les choses essentielles de ma journée ?",
+      "options": [
+        {
+          "id": "C16-Q02-A",
+          "label": "M'accorder de ne rien ajouter à mes obligations liées aux choses essentielles de ma journée",
+          "type": "INTENTION",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "une obligation qui peut attendre.",
+          "reviewedFamily": "REPOS"
+        },
+        {
+          "id": "C16-Q02-B",
+          "label": "Distinguer une seule priorité dans les choses essentielles de ma journée",
+          "type": "INTENTION",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "la seule priorité à laquelle tu tiens."
+        },
+        {
+          "id": "C16-Q02-C",
+          "label": "Choisir une seule petite étape à propos des choses essentielles de ma journée",
+          "type": "INTENTION",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "la prochaine petite étape à ta portée.",
+          "reviewedFamily": "PETIT_PAS"
+        },
+        {
+          "id": "C16-Q02-D",
+          "label": "Retrouver un repère concret autour des choses essentielles de ma journée",
+          "type": "INTENTION",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "un repère concret, tout près de toi.",
+          "reviewedFamily": "ANCRAGE"
+        }
+      ]
+    },
+    {
+      "id": "C16-Q03",
+      "day": 1,
+      "text": "Quelle forme de pause vous conviendrait pour explorer les choses essentielles de ma journée ?",
+      "options": [
+        {
+          "id": "C16-Q03-A",
+          "label": "Rester en silence un instant en pensant aux choses essentielles de ma journée",
+          "type": "PRÉFÉRENCE",
+          "orientation": "SILENCE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "nomme intérieurement"
+        },
+        {
+          "id": "C16-Q03-B",
+          "label": "Écrire quelques mots sur les choses essentielles de ma journée",
+          "type": "PRÉFÉRENCE",
+          "orientation": "ÉCRITURE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "trace sur le papier quelques mots qui évoquent"
+        },
+        {
+          "id": "C16-Q03-C",
+          "label": "Faire un mouvement doux autour du geste « alléger un choix secondaire », si cela me convient",
+          "type": "PRÉFÉRENCE",
+          "orientation": "MOUVEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "esquisse un mouvement, réel ou imaginé, qui représente"
+        },
+        {
+          "id": "C16-Q03-D",
+          "label": "Observer un détail lié à une priorité qui mérite mon attention, sans consigne physique",
+          "type": "PRÉFÉRENCE",
+          "orientation": "OBSERVATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "cherche du regard un détail qui évoque"
+        }
+      ]
+    },
+    {
+      "id": "C16-Q04",
+      "day": 2,
+      "text": "À quel moment de la journée remarquez-vous le plus la multiplication des petites tâches ?",
+      "options": [
+        {
+          "id": "C16-Q04-A",
+          "label": "Au début de ma journée",
+          "type": "CONTEXTE",
+          "orientation": "DÉBUT DE JOURNÉE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En revenant au début de ta journée,"
+        },
+        {
+          "id": "C16-Q04-B",
+          "label": "Lorsque je remarque la multiplication des petites tâches",
+          "type": "CONTEXTE",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "En repensant au moment où la difficulté se manifeste,"
+        },
+        {
+          "id": "C16-Q04-C",
+          "label": "Lors d'un changement d'activité",
+          "type": "CONTEXTE",
+          "orientation": "TRANSITION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Au passage entre deux activités,"
+        },
+        {
+          "id": "C16-Q04-D",
+          "label": "À aucun moment précis que je puisse nommer",
+          "type": "CONTEXTE",
+          "orientation": "ABSENCE DE REPÈRE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En partant de ce qui se passe ici,"
+        }
+      ]
+    },
+    {
+      "id": "C16-Q05",
+      "day": 2,
+      "text": "Quel contexte influence le plus votre rapport aux choses essentielles de ma journée aujourd'hui ?",
+      "options": [
+        {
+          "id": "C16-Q05-A",
+          "label": "Les contraintes du jour laissent peu d'espace aux choses essentielles de ma journée",
+          "type": "CONTEXTE",
+          "orientation": "CONTRAINTES",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "cherche où desserrer une contrainte."
+        },
+        {
+          "id": "C16-Q05-B",
+          "label": "Je peux trouver un petit moment pour une priorité qui mérite mon attention",
+          "type": "CONTEXTE",
+          "orientation": "MOMENT DISPONIBLE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "délimite un petit moment déjà disponible."
+        },
+        {
+          "id": "C16-Q05-C",
+          "label": "Les échanges avec mon entourage influencent les choses essentielles de ma journée",
+          "type": "CONTEXTE",
+          "orientation": "RELATIONS",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "reprends un échange qui a influencé ta journée."
+        },
+        {
+          "id": "C16-Q05-D",
+          "label": "Je ne repère pas de circonstance particulière aujourd'hui",
+          "type": "CONTEXTE",
+          "orientation": "ABSENCE DE REPÈRE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "choisis librement une scène ordinaire."
+        }
+      ]
+    },
+    {
+      "id": "C16-Q06",
+      "day": 2,
+      "text": "Face à la multiplication des petites tâches, que souhaiteriez-vous vous offrir, sans obligation ?",
+      "options": [
+        {
+          "id": "C16-Q06-A",
+          "label": "Me parler avec davantage de douceur face à la multiplication des petites tâches",
+          "type": "INTENTION",
+          "orientation": "DOUCEUR",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "DOUCEUR",
+          "practiceCue": "Essaie des mots plus doux à ton égard."
+        },
+        {
+          "id": "C16-Q06-B",
+          "label": "Donner une direction choisie au geste « alléger un choix secondaire »",
+          "type": "INTENTION",
+          "orientation": "CLARTÉ",
+          "source": "REGLE_LEXICALE_PROPOSEE",
+          "family": "CLARTÉ",
+          "practiceCue": "Choisis un cap pour la suite du geste."
+        },
+        {
+          "id": "C16-Q06-C",
+          "label": "Prendre le temps d'apprécier une priorité qui mérite mon attention",
+          "type": "INTENTION",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "Attarde-toi sur un détail qui te plaît."
+        },
+        {
+          "id": "C16-Q06-D",
+          "label": "Choisir une pause tranquille malgré la multiplication des petites tâches",
+          "type": "INTENTION",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "Mets une demande en attente le temps d’une pause."
+        }
+      ]
+    },
+    {
+      "id": "C16-Q07",
+      "day": 3,
+      "text": "Quel détail concret avez-vous remarqué en observant les choses essentielles de ma journée ?",
+      "options": [
+        {
+          "id": "C16-Q07-A",
+          "label": "Un élément agréable lié à une priorité qui mérite mon attention",
+          "type": "RESSENTI",
+          "orientation": "SATISFACTION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En revenant au détail qui t’a plu,"
+        },
+        {
+          "id": "C16-Q07-B",
+          "label": "Une difficulté concrète autour de la multiplication des petites tâches",
+          "type": "RESSENTI",
+          "orientation": "DIFFICULTÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À l’endroit précis où tu as rencontré une difficulté,"
+        },
+        {
+          "id": "C16-Q07-C",
+          "label": "Une possibilité simple de alléger un choix secondaire",
+          "type": "RESSENTI",
+          "orientation": "ÉLAN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "À partir d’une possibilité que tu as entrevue,"
+        },
+        {
+          "id": "C16-Q07-D",
+          "label": "Je n'ai pas repéré de détail particulier",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En découvrant ce qui se présente maintenant,"
+        }
+      ]
+    },
+    {
+      "id": "C16-Q08",
+      "day": 3,
+      "text": "Si vous pouviez ajuster un détail lié à la multiplication des petites tâches, que souhaiteriez-vous favoriser ?",
+      "options": [
+        {
+          "id": "C16-Q08-A",
+          "label": "Faire de la place à une idée plus claire à propos de la multiplication des petites tâches",
+          "type": "INTENTION",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "l’idée que tu voudrais éclaircir."
+        },
+        {
+          "id": "C16-Q08-B",
+          "label": "Essayer une petite action en lien avec « alléger un choix secondaire »",
+          "type": "INTENTION",
+          "orientation": "PETIT_PAS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "PETIT_PAS",
+          "practiceCue": "une action minuscule à essayer."
+        },
+        {
+          "id": "C16-Q08-C",
+          "label": "Revenir à un point d'appui face à la multiplication des petites tâches",
+          "type": "INTENTION",
+          "orientation": "ANCRAGE",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "ANCRAGE",
+          "practiceCue": "un point d’appui facile à retrouver."
+        },
+        {
+          "id": "C16-Q08-D",
+          "label": "Préserver une vraie pause lorsque je pense à la multiplication des petites tâches",
+          "type": "INTENTION",
+          "orientation": "REPOS",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "REPOS",
+          "practiceCue": "un temps à garder libre."
+        }
+      ]
+    },
+    {
+      "id": "C16-Q09",
+      "day": 3,
+      "text": "Pour mettre à l’essai le geste « alléger un choix secondaire », quelle façon de pratiquer choisiriez-vous ?",
+      "options": [
+        {
+          "id": "C16-Q09-A",
+          "label": "Rester en silence un instant en pensant aux choses essentielles de ma journée",
+          "type": "PRÉFÉRENCE",
+          "orientation": "SILENCE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "nomme en silence",
+          "practiceFormat": "SILENCE"
+        },
+        {
+          "id": "C16-Q09-B",
+          "label": "Écrire quelques mots sur les choses essentielles de ma journée",
+          "type": "PRÉFÉRENCE",
+          "orientation": "ÉCRITURE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "décris en quelques mots sur une feuille",
+          "practiceFormat": "ÉCRITURE"
+        },
+        {
+          "id": "C16-Q09-C",
+          "label": "Faire un mouvement doux autour du geste « alléger un choix secondaire », si cela me convient",
+          "type": "PRÉFÉRENCE",
+          "orientation": "MOUVEMENT",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "évoque par un geste très simple, même imaginé,",
+          "practiceFormat": "MOUVEMENT"
+        },
+        {
+          "id": "C16-Q09-D",
+          "label": "Observer un détail lié à une priorité qui mérite mon attention, sans consigne physique",
+          "type": "PRÉFÉRENCE",
+          "orientation": "OBSERVATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "cherche dans ce qui t’entoure un signe qui évoque",
+          "practiceFormat": "OBSERVATION"
+        }
+      ]
+    },
+    {
+      "id": "C16-Q10",
+      "day": 4,
+      "text": "Depuis le début de ce cycle, quel constat faites-vous sur les choses essentielles de ma journée, même sans changement ?",
+      "options": [
+        {
+          "id": "C16-Q10-A",
+          "label": "J'ai remarqué une nuance nouvelle autour des choses essentielles de ma journée",
+          "type": "RESSENTI",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "Pour explorer la nuance que tu as aperçue,"
+        },
+        {
+          "id": "C16-Q10-B",
+          "label": "Mon rapport à la multiplication des petites tâches me paraît semblable",
+          "type": "RESSENTI",
+          "orientation": "HÉSITATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Pour revoir un détail qui te semble familier,"
+        },
+        {
+          "id": "C16-Q10-C",
+          "label": "J'ai surtout prêté attention à une priorité qui mérite mon attention",
+          "type": "RESSENTI",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "Pour revenir à ce qui a retenu ton attention,"
+        },
+        {
+          "id": "C16-Q10-D",
+          "label": "Je ne distingue aucun changement particulier",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Pour découvrir ce que cet instant peut t’apporter,"
+        }
+      ]
+    },
+    {
+      "id": "C16-Q11",
+      "day": 4,
+      "text": "Quel cadre rendrait le geste « alléger un choix secondaire » plus facile à envisager librement ?",
+      "options": [
+        {
+          "id": "C16-Q11-A",
+          "label": "Un lieu familier me permettrait de alléger un choix secondaire",
+          "type": "PRÉFÉRENCE",
+          "orientation": "CADRE FAMILIER",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "choisis un repère dans un lieu familier."
+        },
+        {
+          "id": "C16-Q11-B",
+          "label": "Un moment seul me conviendrait pour explorer les choses essentielles de ma journée",
+          "type": "PRÉFÉRENCE",
+          "orientation": "SOLITUDE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "garde ce moment pour toi seule."
+        },
+        {
+          "id": "C16-Q11-C",
+          "label": "Une activité partagée pourrait accompagner une priorité qui mérite mon attention",
+          "type": "PRÉFÉRENCE",
+          "orientation": "PARTAGE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "imagine comment partager ce geste avec quelqu’un."
+        },
+        {
+          "id": "C16-Q11-D",
+          "label": "Je ne sais pas encore quel cadre choisir pour les choses essentielles de ma journée",
+          "type": "PRÉFÉRENCE",
+          "orientation": "INDÉCISE",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "essaie depuis l’endroit où tu te trouves."
+        }
+      ]
+    },
+    {
+      "id": "C16-Q12",
+      "day": 4,
+      "text": "Quelle durée vous conviendrait pour une parenthèse autour des choses essentielles de ma journée ?",
+      "options": [
+        {
+          "id": "C16-Q12-A",
+          "label": "3 minutes pour un moment choisi autour des choses essentielles de ma journée",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 3 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Fais un seul essai et retiens le premier détail remarqué."
+        },
+        {
+          "id": "C16-Q12-B",
+          "label": "5 minutes pour un moment choisi autour des choses essentielles de ma journée",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 5 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Essaie le geste, marque une pause et retrouve le détail qui t’est resté."
+        },
+        {
+          "id": "C16-Q12-C",
+          "label": "8 minutes pour un moment choisi autour des choses essentielles de ma journée",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 8 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Reprends le geste en changeant un détail. Observe la différence entre les deux essais."
+        },
+        {
+          "id": "C16-Q12-D",
+          "label": "12 minutes pour un moment choisi autour des choses essentielles de ma journée",
+          "type": "PRÉFÉRENCE",
+          "orientation": "DURÉE 12 MIN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Explore deux façons de faire. Reviens à celle qui te convient et prends le temps de la refaire."
+        }
+      ]
+    },
+    {
+      "id": "C16-Q13",
+      "day": 5,
+      "text": "À l'issue de ces cinq jours, comment décririez-vous votre rapport aux choses essentielles de ma journée ?",
+      "options": [
+        {
+          "id": "C16-Q13-A",
+          "label": "J'observe plus facilement quelques détails des choses essentielles de ma journée",
+          "type": "RESSENTI",
+          "orientation": "NON_SPÉCIFIÉ",
+          "source": "INFORMATION_DESCRIPTIVE_NON_DECISIONNELLE",
+          "family": null,
+          "practiceCue": "À partir d’un détail que tu repères plus facilement,"
+        },
+        {
+          "id": "C16-Q13-B",
+          "label": "Je garde une hésitation concernant la multiplication des petites tâches",
+          "type": "RESSENTI",
+          "orientation": "HÉSITATION",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En laissant ouverte la question qui te fait hésiter,"
+        },
+        {
+          "id": "C16-Q13-C",
+          "label": "J'ai envie de préserver une priorité qui mérite mon attention",
+          "type": "RESSENTI",
+          "orientation": "ÉLAN",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "En retrouvant ce que tu voudrais préserver,"
+        },
+        {
+          "id": "C16-Q13-D",
+          "label": "Je ne souhaite pas tirer de conclusion pour l'instant",
+          "type": "RESSENTI",
+          "orientation": "NON PRÉCISÉ",
+          "source": "SOURCE_DESCRIPTIVE",
+          "family": null,
+          "practiceCue": "Avant de quitter cet instant tel qu’il est,"
+        }
+      ]
+    },
+    {
+      "id": "C16-Q14",
+      "day": 5,
+      "text": "Pour prolonger votre réflexion sur les choses essentielles de ma journée, quel besoin souhaitez-vous faire passer en premier ?",
+      "options": [
+        {
+          "id": "C16-Q14-A",
+          "label": "Choisir une seule petite étape à propos des choses essentielles de ma journée",
+          "type": "BESOIN",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "essaie seulement la première étape.",
+          "reviewedFamily": "PETIT_PAS"
+        },
+        {
+          "id": "C16-Q14-B",
+          "label": "Retrouver un repère concret autour des choses essentielles de ma journée",
+          "type": "BESOIN",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "reviens à un élément familier autour de toi.",
+          "reviewedFamily": "ANCRAGE"
+        },
+        {
+          "id": "C16-Q14-C",
+          "label": "M'accorder de ne rien ajouter à mes obligations liées aux choses essentielles de ma journée",
+          "type": "BESOIN",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "mets de côté une chose que tu allais ajouter.",
+          "reviewedFamily": "REPOS"
+        },
+        {
+          "id": "C16-Q14-D",
+          "label": "Distinguer une seule priorité dans les choses essentielles de ma journée",
+          "type": "BESOIN",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "retiens une chose à laquelle consacrer ton attention."
+        }
+      ]
+    },
+    {
+      "id": "C16-Q15",
+      "day": 5,
+      "text": "Quelle intention librement choisie voudriez-vous retenir à propos des choses essentielles de ma journée ?",
+      "options": [
+        {
+          "id": "C16-Q15-A",
+          "label": "J’aimerais choisir une seule petite étape à propos des choses essentielles de ma journée",
+          "type": "INTENTION",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "Imagine le moment précis où tu reprendras ce geste.",
+          "reviewedFamily": "PETIT_PAS"
+        },
+        {
+          "id": "C16-Q15-B",
+          "label": "J’aimerais retrouver un repère concret autour des choses essentielles de ma journée",
+          "type": "INTENTION",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "Repère où tu pourras retrouver cet appui.",
+          "reviewedFamily": "ANCRAGE"
+        },
+        {
+          "id": "C16-Q15-C",
+          "label": "J’aimerais m'accorder de ne rien ajouter à mes obligations liées aux choses essentielles de ma journée",
+          "type": "INTENTION",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "Repère ce qui peut encore attendre à la fin de la pause.",
+          "reviewedFamily": "REPOS"
+        },
+        {
+          "id": "C16-Q15-D",
+          "label": "J’aimerais distinguer une seule priorité dans les choses essentielles de ma journée",
+          "type": "INTENTION",
+          "orientation": "CLARTÉ",
+          "source": "SOURCE_PREVALIDATION",
+          "family": "CLARTÉ",
+          "practiceCue": "Donne un nom à ce qui passe en premier."
+        }
+      ]
+    }
+  ],
+  "rituals": [
+    {
+      "id": "C16-CLARTÉ",
+      "family": "CLARTÉ",
+      "practiceId": "CLARTÉ-V01",
+      "title": "Le mot qui reste",
+      "guide": "Raconte-toi en une phrase ce qui compte aujourd’hui. Retire les mots accessoires un à un. Garde ceux qui te donneraient encore une direction demain matin.",
+      "situations": {
+        "C16-Q05-A": {
+          "title": "La tâche que je peux alléger",
+          "opening": "Choisis une occupation ordinaire qui prend de la place aujourd’hui. Retrouve les étapes que tu fais presque automatiquement.",
+          "actions": {
+            "ÉCRITURE": "Décris la tâche en quelques verbes. Barre celui dont tu pourrais te passer aujourd’hui tout en gardant ce qui te semble essentiel.",
+            "SILENCE": "Déroule la tâche mentalement une première fois. Reprends-la en sautant un détail. Qu’est-ce qui reste suffisamment bien fait à tes yeux ?",
+            "MOUVEMENT": "Mime la suite de gestes, même avec un seul doigt, ou imagine-la. Essaie de raccourcir une étape et observe ce que cette version préserve.",
+            "OBSERVATION": "Observe ce qui sert à cette tâche. Quel détail soignes-tu surtout par habitude ? Lequel a vraiment de l’importance pour toi aujourd’hui ?"
+          },
+          "longer": "Pense à une occasion précise où cette version allégée suffirait. Repère ce qui te permettra de le reconnaître sur le moment.",
+          "closing": "Donne-toi un point d’arrêt concret. Quand tu l’atteindras, tu sauras que tu peux passer à autre chose."
+        },
+        "C16-Q05-B": {
+          "title": "Un tête-à-tête avec l’essentiel",
+          "opening": "Un petit moment s’ouvre dans ta journée. Imagine-le déjà commencé. Qu’aimerais-tu avoir devant toi pendant ce temps ?",
+          "actions": {
+            "ÉCRITURE": "Écris le nom de ce que tu voudrais retrouver pendant ce moment. Dessous, ajoute un détail très concret qui donnerait à cette parenthèse la couleur que tu cherches.",
+            "SILENCE": "Laisse se dessiner la scène, du premier instant jusqu’au dernier. Auquel aimerais-tu t’attarder un peu plus ?",
+            "MOUVEMENT": "Fais le geste qui ouvrirait ce moment, ou esquisse-le en pensée. Reste un instant à l’endroit où ce geste t’a menée.",
+            "OBSERVATION": "Regarde autour de toi et repère un élément qui pourrait déjà appartenir à cette parenthèse. Attarde-toi sur son aspect ou sa place."
+          },
+          "longer": "Imagine que le créneau soit plus court que prévu. Quel détail voudrais-tu absolument y garder ?",
+          "closing": "Retrouve ce détail une dernière fois. Il pourra te servir de point de départ quand le moment se présentera."
+        },
+        "C16-Q05-C": {
+          "title": "Ma part dans ce que nous prévoyons",
+          "opening": "Reviens à un projet ou à une habitude dont tu as parlé avec quelqu’un. Retrouve le passage de l’échange qui a compté pour toi.",
+          "actions": {
+            "ÉCRITURE": "Écris côte à côte ce qui a été proposé et ce que tu aimerais personnellement y retrouver. Souligne un point que tu voudrais garder dans la suite.",
+            "SILENCE": "Reviens en pensée au moment de l’échange où tu as senti ton propre avis se former. Quels mots auraient su lui faire une place ?",
+            "MOUVEMENT": "Dessine deux petits cercles, du doigt ou en pensée, l’un pour le projet partagé, l’autre pour ton envie. Où se rejoignent-ils ?",
+            "OBSERVATION": "Choisis un détail de cette scène, un lieu évoqué, une heure, un objet. Qu’est-ce que ce détail t’apprend sur ce qui t’importe dans ce projet ?"
+          },
+          "longer": "Imagine reprendre cet échange en commençant par la chose à laquelle tu tiens. Cherche la façon la plus naturelle de la dire.",
+          "closing": "Formule ce que tu souhaites garder dans ce projet partagé, assez simplement pour pouvoir le redire avec tes propres mots."
+        }
+      }
+    },
+    {
+      "id": "C16-ANCRAGE",
+      "family": "ANCRAGE",
+      "practiceId": "ANCRAGE-V02",
+      "title": "Un objet essentiel",
+      "guide": "Imagine partir pour quelques heures en emportant une seule chose familière. Sens son poids dans ta main. Qu’est-ce qui rend cet objet précieux à tes yeux ?"
+    },
+    {
+      "id": "C16-PETIT_PAS",
+      "family": "PETIT_PAS",
+      "practiceId": "PETIT_PAS-V03",
+      "title": "Ce que je peux commencer ici",
+      "guide": "Prends ce qui compte le plus pour toi aujourd’hui. Cherche le premier geste réalisable depuis l’endroit où tu es. Donne-lui toute ton attention pendant un instant."
+    },
+    {
+      "id": "C16-CALME",
+      "family": "CALME",
+      "practiceId": "CALME-V04",
+      "title": "La pièce dégagée",
+      "guide": "Imagine une étagère chargée, puis un seul espace libre entre deux objets. Laisse ton regard intérieur s’y reposer. Quelle place aimerais-tu dégager dans ta journée ?"
+    },
+    {
+      "id": "C16-CONFIANCE",
+      "family": "CONFIANCE",
+      "practiceId": "CONFIANCE-V05",
+      "title": "Ce que je garderais",
+      "guide": "Pense à un choix que tu referais même si personne n’en entendait parler. Retrouve la sensation précise qui te permet de le reconnaître comme tien."
+    },
+    {
+      "id": "C16-DOUCEUR",
+      "family": "DOUCEUR",
+      "practiceId": "DOUCEUR-V01",
+      "title": "L’essentiel d’un jour ordinaire",
+      "guide": "Repense à une journée où tu as fait peu et où quelque chose a tout de même compté. Retrouve cette chose et donne-lui sa juste place dans ton souvenir."
+    },
+    {
+      "id": "C16-REPOS",
+      "family": "REPOS",
+      "practiceId": "REPOS-V01",
+      "title": "Au creux du programme",
+      "guide": "Laisse défiler les occupations prévues. Arrête-toi au premier endroit où un repos serait bienvenu. Imagine ce creux avec autant de précision que les rendez-vous qui l’entourent."
+    }
+  ],
+  "formats": {
+    "ÉCRITURE": "Réduis ta priorité à quelques mots que tu aurais envie de garder en évidence.",
+    "MOUVEMENT": "Rassemble les doigts puis ouvre la main autour d’un seul objet imaginaire.",
+    "OBSERVATION": "Observe ce qui, dans un petit espace, est vraiment utile à l’instant présent.",
+    "SILENCE": "Redis intérieurement un mot essentiel puis laisse les autres pensées passer."
+  },
+  "exampleAnswers": {
+    "C16-Q01": "C16-Q01-A",
+    "C16-Q02": "C16-Q02-B",
+    "C16-Q03": "C16-Q03-B",
+    "C16-Q04": "C16-Q04-A",
+    "C16-Q05": "C16-Q05-A",
+    "C16-Q06": "C16-Q06-D",
+    "C16-Q07": "C16-Q07-C",
+    "C16-Q08": "C16-Q08-A",
+    "C16-Q09": "C16-Q09-B",
+    "C16-Q10": "C16-Q10-D",
+    "C16-Q11": "C16-Q11-A",
+    "C16-Q12": "C16-Q12-C",
+    "C16-Q13": "C16-Q13-B",
+    "C16-Q14": "C16-Q14-D",
+    "C16-Q15": "C16-Q15-D"
+  }
+}

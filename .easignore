@@ -44,3 +44,6 @@ yarn-error.*
 /navigation/* 2.tsx
 /screens/* 2.tsx
 /assets/symbols/* 2.png
+
+/atelier-rituels.html
+/content/personalized/brouillons/

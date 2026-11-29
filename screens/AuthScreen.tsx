@@ -154,7 +154,7 @@ export default function AuthScreen({ navigation, route }: Props) {
               await deleteProfile();
               await Promise.allSettled([
                 clearAuthSession(),
-                clearUserLocalData(),
+                clearUserLocalData(session?.user._id),
                 session
                   ? resetRevenueCatAfterAccountDeletion(session.user.loryaneId)
                   : Promise.resolve(),

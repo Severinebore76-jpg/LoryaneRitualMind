@@ -1,5 +1,7 @@
 # Loryane Ritual Mind
 
+[Développer, tester et alimenter les rituels personnalisés](docs/RITUELS_PERSONNALISES.md)
+
 Application mobile Expo / React Native et API Node.js. La branche de durcissement
 1.0.8 part exactement du binaire App Store 1.0.7 (build iOS 19, commit `bf00d5e`).
 

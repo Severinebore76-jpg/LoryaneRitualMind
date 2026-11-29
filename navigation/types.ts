@@ -11,6 +11,7 @@ export type SavedRitual = Ritual & {
 
 export type ProfileStackParamList = {
   ProfilMain: undefined;
+  Personalized: undefined;
   Apropos: undefined;
   Legal: undefined;
   Confidentiality: undefined;
