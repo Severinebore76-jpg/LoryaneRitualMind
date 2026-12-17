@@ -1,0 +1,30 @@
+[
+  {
+    "day": 1,
+    "message": "L’aube ne demande pas à la nuit de disparaître. Elle vient simplement lui offrir une nouvelle lumière.",
+    "stone": "Sélénite",
+    "essential_oil": "Citron",
+    "symbol": "✧",
+    "ritual": "La naissance de la lumière · 45 secondes\nAllume ta bougie blanche et prépare la diffusion de ton huile essentielle de citron conformément aux instructions de ton diffuseur.\nObserve la flamme qui vient de naître. Quelques instants auparavant, cette lumière n’existait pas. Il a suffi d’un geste pour qu’elle apparaisse.\nAccueille cette image en silence.\n\nL’éveil des sens · 1 minute\nLaisse les notes fraîches et lumineuses du citron parvenir naturellement jusqu’à toi.\nImagine les premières lueurs du matin traversant un paysage encore enveloppé de brume. Rien ne se précipite. Les contours se révèlent doucement, à mesure que le jour se lève.\nAccorde-toi cette même lenteur.\n\nL’horizon qui se dessine · 1 minute 15\nPrends ta sélénite entre tes mains. Explore sa texture, ses lignes et ses nuances. Oriente-la doucement vers la lumière et observe ses reflets.\nÀ l’image de cette pierre qui révèle différentes nuances selon son orientation, imagine que ton existence peut encore te dévoiler des possibilités insoupçonnées.\nLaisse émerger une envie, une aspiration ou une émotion que tu aimerais retrouver.\n\nL’étincelle intérieure · 1 minute\nDépose ta sélénite devant toi et dessine délicatement le symbole ✧ du bout du doigt dans ta paume.\nAssocie cette étincelle à l’aspiration qui vient de naître.\nReferme doucement ta main, comme pour préserver quelque chose de précieux. Imprègne-toi encore quelques instants de la lumière et de la fragrance du citron, puis éteins ta bougie et arrête la diffusion.",
+    "details_2027": {
+      "title": "L’aube intérieure",
+      "reflection": "Le premier jour de l’année n’exige de toi aucune résolution. Tu n’as rien à promettre, rien à démontrer. Accorde-toi simplement la liberté d’imaginer la suite sans qu’elle soit entièrement dessinée par ton passé.",
+      "duration_minutes": {
+        "min": 4,
+        "max": 4
+      },
+      "stone_description": "La clarté.",
+      "essential_oil_description": "La vivacité de ses notes acidulées.",
+      "symbol_description": "La naissance d’une lumière.",
+      "accessories": [
+        "Une bougie blanche et un diffuseur."
+      ],
+     "banner_id": "2027-01-01",
+"audio": {
+  "track_id": "test_musique"
+},
+      "emotional_anchor": "Je laisse l’inconnu devenir une invitation.",
+      "daily_action": "Accueille une expérience nouvelle, même infime, sans chercher à en prévoir le résultat."
+    }
+  }
+]

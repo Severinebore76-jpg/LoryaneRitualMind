@@ -24,9 +24,34 @@ export type DailyContent = {
   fallback?: boolean;
 };
 
+export type Ritual2027Details = {
+  title: string;
+  reflection: string;
+
+  duration_minutes: {
+    min: number;
+    max: number;
+  };
+
+  stone_description?: string;
+  essential_oil_description?: string;
+  symbol_description?: string;
+
+  accessories: string[];
+  banner_id?: string;
+
+  emotional_anchor: string;
+  daily_action: string;
+
+  audio?: {
+    track_id: string;
+  };
+};
+
 export type Ritual = DailyContent & {
   day: number;
   ritual: string;
+  details_2027?: Ritual2027Details;
 };
 
 export type TodayRitualResponse = {

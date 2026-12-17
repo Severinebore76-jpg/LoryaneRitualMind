@@ -27,8 +27,12 @@ export type ProfileStackParamList = {
 export type RootTabParamList = {
   Accueil: undefined;
   Rituel:
-    | { fromFavorites?: boolean; favorite?: SavedRitual }
-    | undefined;
+  | {
+    fromFavorites?: boolean;
+    favorite?: SavedRitual;
+    mode?: "reading" | "audio" | "anchor";
+  }
+  | undefined;
   "Méditation": undefined;
   Favoris: undefined;
   Historique: undefined;

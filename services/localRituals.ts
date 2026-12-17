@@ -10,7 +10,10 @@ import month9 from "../assets/rituals/09_Septembre_Transformation.json";
 import month10 from "../assets/rituals/10_Octobre_Introspection.json";
 import month11 from "../assets/rituals/11_Novembre_Guerison.json";
 import month12 from "../assets/rituals/12_Decembre_Gratitude.json";
-import { ApiError, type TodayRitualResponse } from "./api";
+
+import january2027 from "../assets/rituals2027/01_Janvier_Renaissance.json";
+
+import { ApiError, type Ritual, type TodayRitualResponse } from "./api";
 
 const months = [
   { key: "01_Janvier_Renaissance", rituals: month1 },
@@ -24,18 +27,46 @@ const months = [
   { key: "09_Septembre_Transformation", rituals: month9 },
   { key: "10_Octobre_Introspection", rituals: month10 },
   { key: "11_Novembre_Guerison", rituals: month11 },
-  { key: "12_Decembre_Gratitude", rituals: month12 }
+  { key: "12_Decembre_Gratitude", rituals: month12 },
 ];
 
-// The same editorial calendar as the API, available without an account or network.
+const months2027: Partial<Record<number, Ritual[]>> = {
+  1: january2027,
+};
+
 export function getRitualForDate(date = new Date()): TodayRitualResponse {
   const parts = new Intl.DateTimeFormat("en-CA", {
-    timeZone: "Europe/Paris", month: "2-digit", day: "2-digit",
+    timeZone: "Europe/Paris",
+    year: "numeric",
+    month: "2-digit",
+    day: "2-digit",
   }).formatToParts(date);
+
+  const year = Number(parts.find((part) => part.type === "year")?.value);
   const month = Number(parts.find((part) => part.type === "month")?.value);
   const day = Number(parts.find((part) => part.type === "day")?.value);
+
   const entry = months[month - 1];
-  const ritual = entry?.rituals.find((item) => item.day === day);
-  if (!ritual) throw new ApiError("Aucun rituel n’est disponible aujourd’hui.", 404);
-  return { success: true, month: entry.key, day, ritual };
+
+  const newRitual =
+    year === 2027
+      ? months2027[month]?.find((item) => item.day === day)
+      : undefined;
+
+  const ritual =
+    newRitual ?? entry?.rituals.find((item) => item.day === day);
+
+  if (!entry || !ritual) {
+    throw new ApiError(
+      "Aucun rituel n’est disponible aujourd’hui.",
+      404
+    );
+  }
+
+  return {
+    success: true,
+    month: entry.key,
+    day,
+    ritual,
+  };
 }

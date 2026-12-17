@@ -31,7 +31,7 @@ export default function HistoryScreen() {
         const sorted = parseHistory(value).sort(
           (a, b) => new Date(b.dateSaved).getTime() - new Date(a.dateSaved).getTime()
         );
-        setHistory(sorted.slice(0, 7));
+        setHistory(sorted);
       });
     }, [])
   );
@@ -40,7 +40,7 @@ export default function HistoryScreen() {
     <ScreenContainer>
       <ThemedView style={[styles.container, { backgroundColor: theme.background }]}>
         <Text style={[styles.title, { color: theme.primary }]}>🕰 Historique</Text>
-        <Text style={styles.subtitle}>Tes 7 derniers rituels</Text>
+        <Text style={styles.subtitle}>Tous tes rituels sauvegardés</Text>
         {history.length === 0 && (
           <Text style={styles.empty}>Aucun rituel sauvegardé pour le moment.</Text>
         )}

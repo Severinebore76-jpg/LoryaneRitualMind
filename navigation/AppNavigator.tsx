@@ -5,7 +5,6 @@ import { ActivityIndicator, StyleSheet, View } from "react-native";
 
 import { getLoryaneTheme } from "../constants/theme";
 import { usePremiumAccess } from "../contexts/PremiumAccessContext";
-import PersonalizedScreen from "../screens/PersonalizedScreen";
 import AboutScreen from "../screens/AboutScreen";
 import AuthScreen from "../screens/AuthScreen";
 import BillingPolicyScreen from "../screens/Billing/BillingPolicyScreen";
@@ -19,6 +18,7 @@ import HistoryScreen from "../screens/HistoryScreen";
 import HomeScreen from "../screens/HomeScreen";
 import LegalScreen from "../screens/Legal/LegalScreen";
 import MeditationScreen from "../screens/MeditationScreen";
+import PersonalizedScreen from "../screens/PersonalizedScreen";
 import PremiumScreen from "../screens/PremiumScreen";
 import ProfileScreen from "../screens/ProfileScreen";
 import RitualScreen from "../screens/RitualScreen";
@@ -36,7 +36,7 @@ function ProfileStack() {
         component={ProfileScreen}
         options={{ headerShown: false }}
       />
-      <Stack.Screen name="Personalized" component={isPremium ? PersonalizedScreen : PremiumScreen} options={{ title: "Mon rituel personnalisé" }}/>
+      <Stack.Screen name="Personalized" component={isPremium ? PersonalizedScreen : PremiumScreen} options={{ title: "Mon rituel personnalisé" }} />
       <Stack.Screen
         name="Apropos"
         component={AboutScreen}
@@ -138,7 +138,7 @@ export default function AppNavigator() {
       />
       <Tab.Screen
         name="Rituel"
-        component={isPremium ? RitualScreen : PremiumScreen}
+        component={RitualScreen}
         options={{
           tabBarIcon: ({ color }) => (
             <Orbit size={24} color={color} strokeWidth={1.2} />

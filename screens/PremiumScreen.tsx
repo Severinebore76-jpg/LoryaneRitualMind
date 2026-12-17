@@ -14,8 +14,8 @@ import SecondaryButton from "../components/ui/buttons/SecondaryButton";
 import { getLoryaneTheme } from "../constants/theme";
 import { usePremiumAccess } from "../contexts/PremiumAccessContext";
 import type { ProfileStackParamList, RootTabParamList } from "../navigation/types";
-import { ApiError, getCurrentProfile } from "../services/api";
 import { getAndroidSubscriptionOffer } from "../services/androidSubscriptionOffer";
+import { ApiError, getCurrentProfile } from "../services/api";
 import {
   clearAuthSession,
   readAuthSession,
@@ -243,7 +243,7 @@ export default function PremiumScreen() {
             <ThemedText style={styles.bullet}>✦ Rituel complet du jour</ThemedText>
             <ThemedText style={styles.bullet}>✦ Méditation guidée de chaque mois</ThemedText>
             <ThemedText style={styles.bullet}>✦ Favoris conservés sur l’appareil</ThemedText>
-            <ThemedText style={styles.bullet}>✦ Historique des 7 derniers rituels</ThemedText>
+            <ThemedText style={styles.bullet}>✦ Historique illimité des rituels</ThemedText>
           </ThemedView>
 
           <ThemedView style={styles.card}>
