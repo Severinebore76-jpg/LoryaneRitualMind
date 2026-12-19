@@ -36,14 +36,63 @@ import {
   type DailyContent,
   type Ritual2027Details,
 } from "../services/api";
-import { getRitualForDate } from "../services/localRituals";
+import {
+  getDiscoveryRitualForDate,
+  getRitualForDate,
+} from "../services/localRituals";
 
 const theme = getLoryaneTheme("light");
 
 const ritualBanners: Partial<Record<string, number>> = {
+  "decouverte-2027-01": require("../assets/images/banners/rituel_decouverte_janvier_2027.jpg"),
   "2027-01-01": require("../assets/images/banners/01_janvier_aube_interieure.jpg"),
+  "2027-01-02": require("../assets/images/banners/02_janvier_lumiere_du_souffle.jpg"),
+  "2027-01-03": require("../assets/images/banners/03_janvier_page_des_possibles.jpg"),
+  "2027-01-04": require("../assets/images/banners/04_janvier_eclosion_silencieuse.jpg"),
+  "2027-01-05": require("../assets/images/banners/05_janvier_or_de_tes_failles.jpg"),
+  "2027-01-06": require("../assets/images/banners/06_janvier_au-dela_des_apparences.jpg"),
+  "2027-01-07": require("../assets/images/banners/07_janvier_silence_avant_elan.jpg"),
+  "2027-01-08": require("../assets/images/banners/08_janvier_lettre_a_la_personne_que_j_etais.jpg"),
+  "2027-01-09": require("../assets/images/banners/09_janvier_chemin_de_la_serenite.jpg"),
+  "2027-01-10": require("../assets/images/banners/10_janvier_pouvoir_du_oui.jpg"),
+  "2027-01-11": require("../assets/images/banners/11_janvier_la_ou_renait-l_espoir.jpg"),
+  "2027-01-12": require("../assets/images/banners/12_janvier_l_art_de_laisser_grandir.jpg"),
+  "2027-01-13": require("../assets/images/banners/13_janvier_le_courant_des_nouveaux_departs.jpg"),
+  "2027-01-14": require("../assets/images/banners/14_janvier_la_juste_mesure_de_tes_victoires.jpg"),
+  "2027-01-15": require("../assets/images/banners/15_janvier_les_fenetres_de_l_ame.jpg"),
+  "2027-01-16": require("../assets/images/banners/16_janvier_la_vie_sous_le_givre.jpg"),
+  "2027-01-17": require("../assets/images/banners/17_janvier_au_rythme_de_tes_saisons.jpg"),
+  "2027-01-18": require("../assets/images/banners/18_janvier_l_espace_entre_les_pensees.jpg"),
+  "2027-01-19": require("../assets/images/banners/19_janvier_l_ancre_du_souffle.jpg"),
+  "2027-01-20": require("../assets/images/banners/20_janvier_la_force_des_gestes_tendres.jpg"),
+  "2027-01-21": require("../assets/images/banners/21_janvier_l_art_de_suspendre_le_temps.jpg"),
+  "2027-01-22": require("../assets/images/banners/22_janvier_retrouver_ses_reperes.jpg"),
+  "2027-01-23": require("../assets/images/banners/23_janvier_la_force_d_un_non.jpg"),
+  "2027-01-24": require("../assets/images/banners/24_janvier_l_etincelle_de_l_envie.jpg"),
+  "2027-01-25": require("../assets/images/banners/25_janvier_le_plaisir_sans_condition.jpg"),
+  "2027-01-26": require("../assets/images/banners/26_janvier_les_pensees_en_veille.jpg"),
+  "2027-01-27": require("../assets/images/banners/27_janvier_le_corps_se_libere.jpg"),
+  "2027-01-28": require("../assets/images/banners/28_janvier_quand_le_monde_devient_trop_intense.jpg"),
+  "2027-01-29": require("../assets/images/banners/29_janvier_une_source_de_vitalite.jpg"),
+  "2027-01-30": require("../assets/images/banners/30_janvier_le_passage_vers_la_nuit.jpg"),
+  "2027-01-31": require("../assets/images/banners/31_janvier_l_ivresse_des_possibles.jpg"),
 };
+function formatRitualDuration(duration: number): string {
+  const totalSeconds = Math.round(duration * 60);
+  const minutes = Math.floor(totalSeconds / 60);
+  const seconds = totalSeconds % 60;
 
+  return [
+    minutes > 0
+      ? `${minutes} minute${minutes > 1 ? "s" : ""}`
+      : "",
+    seconds > 0
+      ? `${seconds} seconde${seconds > 1 ? "s" : ""}`
+      : "",
+  ]
+    .filter(Boolean)
+    .join(" ");
+}
 const dateFormatter = new Intl.DateTimeFormat("fr-FR", {
   timeZone: "Europe/Paris",
   weekday: "long",
@@ -77,11 +126,26 @@ export default function HomeScreen() {
   const [loading, setLoading] = useState(true);
   const [attempt, setAttempt] = useState(0);
   const [bannerWidth, setBannerWidth] = useState(0);
+  const [discoveryBannerWidth, setDiscoveryBannerWidth] = useState(0);
 
   const details = dailyMessage?.details_2027;
   const bannerId = details?.banner_id;
   const banner = bannerId ? ritualBanners[bannerId] : undefined;
   const bannerSize = banner ? Image.resolveAssetSource(banner) : null;
+  const discoveryRitual =
+    isPremium === false
+      ? getDiscoveryRitualForDate(RITUAL_PREVIEW_DATE)
+      : null;
+
+  const discoveryDetails = discoveryRitual?.details_2027;
+
+  const discoveryBanner = discoveryDetails?.banner_id
+    ? ritualBanners[discoveryDetails.banner_id]
+    : undefined;
+
+  const discoveryBannerSize = discoveryBanner
+    ? Image.resolveAssetSource(discoveryBanner)
+    : null;
 
   useEffect(() => {
     if (!isFocused) return;
@@ -185,6 +249,98 @@ export default function HomeScreen() {
         </View>
 
         <Text style={styles.date}>{dayLabel}</Text>
+        {/* RITUEL DÉCOUVERTE OFFERT */}
+
+        {discoveryRitual && discoveryDetails && (
+          <View style={styles.dailyCard}>
+            <View style={styles.dailyHeading}>
+              <View style={styles.dailyIcon}>
+                <Sparkles
+                  color={theme.primary}
+                  size={24}
+                  strokeWidth={1.4}
+                />
+              </View>
+
+              <Text
+                accessibilityRole="header"
+                style={styles.dailyTitle}
+              >
+                Ton rituel découverte offert
+              </Text>
+            </View>
+
+            {discoveryBanner && discoveryBannerSize ? (
+              <View
+                style={styles.bannerWrapper}
+                onLayout={(event) =>
+                  setDiscoveryBannerWidth(event.nativeEvent.layout.width)
+                }
+              >
+                {discoveryBannerWidth > 0 && (
+                  <Image
+                    source={discoveryBanner}
+                    style={{
+                      width: discoveryBannerWidth,
+                      height:
+                        discoveryBannerWidth *
+                        (discoveryBannerSize.height /
+                          discoveryBannerSize.width),
+                    }}
+                    resizeMode="contain"
+                    accessible
+                    accessibilityLabel={discoveryDetails.title}
+                  />
+                )}
+              </View>
+            ) : (
+              <Text style={styles.ritualTitle}>
+                {discoveryDetails.title}
+              </Text>
+            )}
+
+            <Text style={styles.duration}>
+              {discoveryDetails.duration_minutes.max} minutes pour toi
+            </Text>
+
+            <Text style={styles.quote}>
+              « {discoveryRitual.message} »
+            </Text>
+
+            <View style={styles.reflection}>
+              <Text style={styles.reflectionText}>
+                {discoveryDetails.reflection}
+              </Text>
+            </View>
+
+            <RitualElements2027 ritual={discoveryRitual} />
+
+            <Pressable
+              accessibilityRole="button"
+              onPress={() =>
+                nav.navigate("Rituel", {
+                  mode: "discovery",
+                  fromFavorites: false,
+                  favorite: undefined,
+                })
+              }
+              style={({ pressed }) => [
+                styles.dailyButton,
+                pressed && styles.pressed,
+              ]}
+            >
+              <Text style={styles.dailyButtonText}>
+                Commencer mon rituel offert
+              </Text>
+
+              <ChevronRight
+                color={theme.textOnPrimary}
+                size={20}
+                strokeWidth={1.6}
+              />
+            </Pressable>
+          </View>
+        )}
 
         {/* MON RITUEL QUOTIDIEN */}
 
@@ -248,8 +404,8 @@ export default function HomeScreen() {
                   <Text style={styles.duration}>
                     {details.duration_minutes.min ===
                       details.duration_minutes.max
-                      ? `${details.duration_minutes.min} minutes pour toi`
-                      : `${details.duration_minutes.min} à ${details.duration_minutes.max} minutes pour toi`}
+                      ? `${formatRitualDuration(details.duration_minutes.min)} pour toi`
+                      : `${formatRitualDuration(details.duration_minutes.min)} à ${formatRitualDuration(details.duration_minutes.max)} pour toi`}
                   </Text>
                 </>
               )}

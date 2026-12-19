@@ -12,6 +12,7 @@ import month11 from "../assets/rituals/11_Novembre_Guerison.json";
 import month12 from "../assets/rituals/12_Decembre_Gratitude.json";
 
 import january2027 from "../assets/rituals2027/01_Janvier_Renaissance.json";
+import januaryDiscovery2027 from "../assets/rituals2027/Rituel_Decouverte_Janvier_2027.json";
 
 import { ApiError, type Ritual, type TodayRitualResponse } from "./api";
 
@@ -69,4 +70,30 @@ export function getRitualForDate(date = new Date()): TodayRitualResponse {
     day,
     ritual,
   };
+}
+const discoveryRituals: Partial<Record<string, Ritual>> = {
+  "2027-01": {
+    ...januaryDiscovery2027,
+    day: 0,
+  },
+};
+
+export function getDiscoveryRitualForDate(
+  date = new Date()
+): Ritual | null {
+  const parts = new Intl.DateTimeFormat("en-CA", {
+    timeZone: "Europe/Paris",
+    year: "numeric",
+    month: "2-digit",
+  }).formatToParts(date);
+
+  const year = parts.find(
+    (part) => part.type === "year"
+  )?.value;
+
+  const month = parts.find(
+    (part) => part.type === "month"
+  )?.value;
+
+  return discoveryRituals[`${year}-${month}`] ?? null;
 }

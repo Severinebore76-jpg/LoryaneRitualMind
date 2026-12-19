@@ -43,7 +43,10 @@ import {
   type Ritual,
   type TodayRitualResponse,
 } from "../services/api";
-import { getRitualForDate } from "../services/localRituals";
+import {
+  getDiscoveryRitualForDate,
+  getRitualForDate,
+} from "../services/localRituals";
 import { normalizeMonthKey } from "../utils/normalizeMonthKey";
 
 type RitualRoute = RouteProp<RootTabParamList, "Rituel">;
@@ -116,8 +119,18 @@ export default function RitualScreen() {
 
   const { isPremium } = usePremiumAccess();
 
+  const discoveryMode =
+    route.params?.mode === "discovery" &&
+    !route.params?.fromFavorites;
+
+  const discoveryRitual = discoveryMode
+    ? getDiscoveryRitualForDate(RITUAL_PREVIEW_DATE)
+    : null;
+
   const favorite =
-    isPremium === true && route.params?.fromFavorites
+    !discoveryMode &&
+      isPremium === true &&
+      route.params?.fromFavorites
       ? route.params.favorite
       : undefined;
 
@@ -126,7 +139,18 @@ export default function RitualScreen() {
       ? "anchor"
       : "reading";
 
-  const [ritual, setRitual] = useState<Ritual | null>(favorite ?? null);
+  const [dailyRitual, setRitual] = useState<Ritual | null>(
+    favorite ?? null
+  );
+
+  const ritual = discoveryMode
+    ? discoveryRitual
+    : dailyRitual;
+
+  const canAccess = discoveryMode
+    ? discoveryRitual !== null
+    : isPremium === true;
+
   const [loading, setLoading] = useState(!favorite);
   const [error, setError] = useState<string | null>(null);
 
@@ -140,7 +164,7 @@ export default function RitualScreen() {
 
   const immersive =
     isFocused &&
-    isPremium === true &&
+    canAccess &&
     Boolean(ritual?.details_2027);
 
   // MASQUER LA NAVIGATION PENDANT LE RITUEL
@@ -174,7 +198,7 @@ export default function RitualScreen() {
   useEffect(() => {
     setCompleted(false);
 
-    if (!isFocused) return;
+    if (!isFocused || discoveryMode) return;
 
     setError(null);
 
@@ -218,11 +242,20 @@ export default function RitualScreen() {
     return () => {
       active = false;
     };
-  }, [favorite, isPremium, isFocused]);
+  }, [favorite, isPremium, isFocused, discoveryMode]);
 
   // FAVORIS
 
   const addToFavorites = async () => {
+    if (
+      discoveryMode ||
+      RITUAL_PREVIEW_DATE ||
+      isPremium !== true ||
+      !ritual ||
+      !monthFile
+    ) {
+      return;
+    }
     if (
       RITUAL_PREVIEW_DATE ||
       isPremium !== true ||
@@ -306,7 +339,7 @@ export default function RitualScreen() {
     navigation.navigate("Accueil");
   };
 
-  if (loading) {
+  if (loading && !discoveryMode) {
     return (
       <ScreenContainer>
         <View style={styles.centered}>
@@ -319,7 +352,7 @@ export default function RitualScreen() {
     );
   }
 
-  if (error || !ritual) {
+  if ((!discoveryMode && error) || !ritual) {
     return (
       <ScreenContainer>
         <View style={styles.centered}>
@@ -363,11 +396,7 @@ export default function RitualScreen() {
     return (
       <ScreenContainer>
         <ScrollView
-          key={
-            isPremium === true && showClosure
-              ? "closure"
-              : "practice"
-          }
+          key={canAccess && showClosure ? "closure" : "practice"}
           showsVerticalScrollIndicator={false}
           contentContainerStyle={styles.experience}
         >
@@ -389,7 +418,11 @@ export default function RitualScreen() {
             <Pressable
               accessibilityRole="button"
               accessibilityLabel="Ajouter aux favoris"
-              disabled={isPremium !== true || Boolean(RITUAL_PREVIEW_DATE)}
+              disabled={
+                discoveryMode ||
+                isPremium !== true ||
+                Boolean(RITUAL_PREVIEW_DATE)
+              }
               onPress={addToFavorites}
               style={styles.headerButton}
             >
@@ -403,7 +436,7 @@ export default function RitualScreen() {
 
           {/* ACCÈS LORYANE+ */}
 
-          {isPremium !== true ? (
+          {!canAccess ? (
             <View style={styles.premiumGate}>
               <Text style={styles.experienceTitle}>
                 {details.title}
@@ -482,7 +515,7 @@ export default function RitualScreen() {
 
               {isFocused && (
                 <RitualTimer
-                  key={`${monthFile}-${ritual.day}`}
+                  key={`${details.banner_id ?? monthFile}-${ritual.day}`}
                   durationMinutes={
                     details.duration_minutes.max
                   }

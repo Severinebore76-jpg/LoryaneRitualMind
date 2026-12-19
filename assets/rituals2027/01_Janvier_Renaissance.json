@@ -19,12 +19,762 @@
       "accessories": [
         "Une bougie blanche et un diffuseur."
       ],
-     "banner_id": "2027-01-01",
-"audio": {
-  "track_id": "test_musique"
-},
+      "banner_id": "2027-01-01",
+      "audio": {
+        "track_id": "test_musique"
+      },
       "emotional_anchor": "Je laisse l’inconnu devenir une invitation.",
       "daily_action": "Accueille une expérience nouvelle, même infime, sans chercher à en prévoir le résultat."
+    }
+  },
+  {
+    "day": 2,
+    "message": "Chaque souffle te rappelle que la vie se renouvelle en toi, même lorsque tout semble immobile autour de toi.",
+    "stone": "Quartz clair",
+    "essential_oil": "Menthe poivrée",
+    "symbol": "☀",
+    "ritual": "Le premier souffle · 45 secondes\nDépose une goutte d'huile essentielle de menthe poivrée sur un mouchoir et place-le à distance de toi.\nLaisse sa fragrance fraîche parvenir naturellement jusqu'à toi. Accueille cette sensation comme celle de l'air du matin lorsque tu ouvres une fenêtre après une longue nuit.\nObserve ton souffle, sans chercher à modifier son rythme.\n\nLa lumière entre tes mains · 1 minute\nPrends ton quartz clair entre tes doigts et oriente-le vers la lumière. Observe sa transparence, ses reflets et les petites irrégularités qui lui donnent son caractère unique.\nIncline-le lentement et remarque la manière dont la lumière le traverse sans effacer ses imperfections.\nEt si tu pouvais, toi aussi, laisser entrer la lumière sans chercher à dissimuler tes fragilités ?\n\nLe rayonnement intérieur · 1 minute 15\nPlace délicatement ton quartz contre ton cœur.\nImagine une lumière douce naissant au creux de ta poitrine. Au rythme naturel de ton souffle, laisse-la s'étendre progressivement vers tes épaules, tes bras, puis jusqu'au bout de tes doigts.\nLa fraîcheur de la menthe accompagne cet éveil intérieur.\nSavoure cette sensation d'espace, de présence et de liberté.\n\nLe soleil en soi · 1 minute\nReprésente-toi le symbole ☀︎ au centre de cette lumière intérieure. Imagine chacun de ses rayons éclairant une dimension de ton existence à laquelle tu aimerais redonner de la vitalité.\nÉloigne doucement le quartz de ta poitrine et ouvre tes mains devant toi, comme pour laisser cette lumière rayonner au-delà de toi.\nReste quelques instants dans cette sensation, puis écarte le mouchoir parfumé.",
+    "details_2027": {
+      "title": "La lumière du souffle",
+      "reflection": "Le renouveau n'est pas toujours une transformation spectaculaire. Il se manifeste aussi dans ces instants discrets où tu retrouves le plaisir d'être présente, de ressentir et d'habiter pleinement ton existence. Ton souffle est l'un de ces mouvements silencieux qui, sans cesse, te ramènent à la vie.",
+      "duration_minutes": {
+        "min": 4,
+        "max": 4
+      },
+      "stone_description": "la transparence et la clarté intérieure.",
+      "essential_oil_description": "la fraîcheur et l'éveil des sens.",
+      "symbol_description": "la lumière qui rayonne de l'intérieur.",
+      "accessories": [
+        "Un mouchoir."
+      ],
+      "banner_id": "2027-01-02",
+      "emotional_anchor": "Ma lumière ne dépend pas de ce qui m'entoure. Elle prend naissance en moi.",
+      "daily_action": "Identifie une activité qui autrefois te procurait de la joie et que tu as progressivement délaissée. Accorde-lui aujourd'hui quelques instants, simplement pour le plaisir de te sentir pleinement vivante."
+    }
+  },
+  {
+    "day": 3,
+    "message": "Chaque jour t'offre une page encore vierge. Tu n'as pas besoin d'en connaître l'histoire pour commencer à l'écrire.",
+    "stone": "Cristal de roche",
+    "essential_oil": "Bergamote",
+    "symbol": "○",
+    "ritual": "La transparence de l'instant · 45 secondes\nPrends ton verre d'eau entre tes mains. Observe sa transparence, les reflets à sa surface et les légers mouvements de l'eau.\nBois quelques gorgées lentement. Ressens la fraîcheur de l'eau sur tes lèvres, puis dans ta gorge.\nRedécouvre la simplicité de ce geste familier en lui accordant toute ton attention.\n\nLe parfum de l'inattendu · 1 minute\nDépose une goutte d'huile essentielle de bergamote sur ton mouchoir et place-le à distance de toi.\nLaisse ses notes délicatement acidulées parvenir naturellement jusqu'à toi. Remarque cette rencontre subtile entre la vivacité des agrumes et leur douceur.\nImagine que ta journée puisse, elle aussi, t'offrir des nuances que tu n'avais pas anticipées.\n\nL'espace des possibles · 1 minute 15\nPrends ton cristal de roche dans ta main et place devant toi une feuille blanche.\nDessine lentement le symbole ⚪︎ au centre de cette feuille. Contemple l'espace intact à l'intérieur du cercle.\nNe cherche pas immédiatement à le remplir. Laisse ton regard s'y poser, comme si cet espace représentait une journée encore libérée de toute projection.\nDemande-toi simplement quelle émotion tu aimerais inviter aujourd'hui dans ton existence.\n\nLa première empreinte · 1 minute\nInscris au centre du cercle le mot qui vient d'émerger.\nDépose délicatement ton cristal de roche à côté de cette intention. Laisse la fragrance de la bergamote accompagner cet instant.\nObserve ta feuille : un seul mot y figure, et pourtant, tant de possibilités demeurent autour de lui.\nConserve cette image quelques instants, puis éloigne le mouchoir parfumé.",
+    "details_2027": {
+      "title": "La page des possibles",
+      "reflection": "Nous abordons souvent une nouvelle journée avec les préoccupations de la veille et les incertitudes du lendemain. Nous imaginons ce qui pourrait arriver avant même de laisser les événements se présenter. Et si, aujourd'hui, tu choisissais de laisser une part de ton histoire s'écrire librement, sans crainte ni attente ?",
+      "duration_minutes": {
+        "min": 4,
+        "max": 4
+      },
+      "stone_description": "la limpidité et l'ouverture aux possibles.",
+      "essential_oil_description": "la rencontre entre fraîcheur et douceur.",
+      "symbol_description": "l'espace vierge dans lequel tout peut naître.",
+      "accessories": [
+        "Un verre d'eau, un mouchoir, une feuille blanche et un crayon."
+      ],
+      "banner_id": "2027-01-03",
+      "emotional_anchor": "J'accueille ce que la vie me propose sans écrire l'histoire à l'avance.",
+      "daily_action": "Conserve ta feuille à portée de regard. Ce soir, inscris autour du cercle un instant agréable ou inattendu que cette journée t'a offert."
+    }
+  },
+  {
+    "day": 4,
+    "message": "Sous le silence des jours ordinaires grandissent parfois les plus belles métamorphoses.",
+    "stone": "Pierre de lune",
+    "essential_oil": "Lavande",
+    "symbol": "☽",
+    "ritual": "Le refuge du silence · 1 minute\nVerse 2 gouttes d'huile essentielle de lavande vraie dans ton diffuseur.\nInstalle-toi dans une lumière tamisée et laisse les notes florales de la lavande envelopper progressivement cet instant.\nImagine un jardin endormi sous la lumière de la lune. Tout semble immobile, et pourtant, sous la terre, la vie poursuit silencieusement son œuvre.\n\nLes promesses invisibles · 1 minute 30\nPrends ta pierre de lune et fais-la lentement pivoter entre tes doigts. Observe ses nuances et les reflets subtils qui apparaissent selon son orientation.\nPense à trois qualités que tu aimerais voir grandir en toi. Peut-être l'audace, la patience, la liberté ou encore la confiance.\nInscris ces trois mots sur ta feuille, en laissant suffisamment d'espace entre chacun d'eux.\n\nSemer sans précipiter · 1 minute 30\nDessine un croissant de lune au-dessus de tes trois mots, puis dépose ta pierre au centre de la feuille.\nImagine chacun de ces mots comme une graine confiée à la terre.\nBercée par la fragrance de la lavande, visualise leurs racines se développant lentement, sans que rien ne vienne troubler leur croissance.\nRésiste à l'envie d'imaginer immédiatement leur floraison. Savoure simplement la promesse de ce qui commence.\n\nLa confiance dans le devenir · 1 minute\nReprends délicatement ta pierre de lune et replie ta feuille pour préserver tes trois mots.\nGarde-la quelques instants entre tes mains, comme une confidence adressée à ton avenir.\nAccueille une dernière fois la douceur de la lavande, puis arrête la diffusion.\nConfie tes aspirations au temps, sans leur imposer d'échéance.",
+    "details_2027": {
+      "title": "L'éclosion silencieuse",
+      "reflection": "À l'image d'une graine qui germe à l'abri des regards, certaines transformations ont besoin d'obscurité, de patience et de tranquillité avant de se révéler. Ne cherche pas à mesurer chaque jour le chemin parcouru. Ce qui évolue en toi n'a pas besoin de se manifester immédiatement pour exister. Apprends à respecter le temps nécessaire à ta propre éclosion.",
+      "duration_minutes": {
+        "min": 5,
+        "max": 5
+      },
+      "stone_description": "le renouvellement et les cycles de la vie.",
+      "essential_oil_description": "la douceur olfactive et la quiétude.",
+      "symbol_description": "le croissant de lune, promesse d'une lumière grandissante.",
+      "accessories": [
+        "Un diffuseur, une feuille blanche et un crayon."
+      ],
+      "banner_id": "2027-01-04",
+      "emotional_anchor": "Je cultive en silence ce que demain révélera.",
+      "daily_action": "Glisse ta feuille dans un carnet et conserve-la jusqu'à la fin du mois. D'ici là, nourris tes trois qualités par de petits gestes spontanés, sans chercher à mesurer tes progrès."
+    }
+  },
+  {
+    "day": 5,
+    "message": "Ce que tu considères comme une imperfection est peut-être l'endroit même où ta lumière prend une forme singulière.",
+    "stone": "Citrine",
+    "essential_oil": "Orange douce",
+    "symbol": "☀",
+    "ritual": "La chaleur retrouvée · 45 secondes\nInstalle-toi près d'une fenêtre, face à la lumière du jour.\nDépose une goutte d'huile essentielle d'orange douce sur un mouchoir et laisse sa fragrance parvenir naturellement jusqu'à toi.\nFerme les yeux quelques instants et laisse ce parfum fruité évoquer la chaleur d'un rayon de soleil sur ta peau, un souvenir heureux ou la douceur d'une journée d'été.\n\nL'empreinte de ton histoire · 1 minute\nSur ta feuille, trace une ligne irrégulière, comme une fissure.\nLaisse ton crayon avancer librement, sans chercher à corriger ses détours.\nAssocie cette ligne à une expérience de ton existence qui t'a transformée.\nObserve son tracé sans jugement. Il ne représente pas uniquement ce que tu as traversé, mais aussi le chemin que tu as parcouru depuis.\n\nLa beauté révélée · 1 minute 15\nPrends ta citrine et expose-la quelques instants à la lumière du jour.\nObserve ses nuances dorées, puis fais-la lentement glisser le long de la ligne que tu as dessinée.\nImagine que, sur son passage, chaque irrégularité se pare d'un éclat d'or.\nIdentifie une force, une qualité ou une compréhension nouvelle que cette expérience t'a permis de développer.\nInscris-la à proximité de ta ligne, comme une signature de ta transformation.\n\nRayonner sans se dissimuler · 1 minute\nDessine un soleil à l'extrémité de ta ligne et dépose ta citrine en son centre.\nContemple l'ensemble de ton dessin. Ce qui n'était au départ qu'une fissure est désormais devenu un chemin vers la lumière.\nAccueille une dernière fois les notes chaleureuses de l'orange douce, puis éloigne le mouchoir parfumé.\nAccorde-toi quelques instants pour apprécier la personne que ton histoire t'a permis de devenir.",
+    "details_2027": {
+      "title": "L’or de tes failles",
+      "reflection": "Il existe un art japonais, le kintsugi, qui consiste à réparer les objets brisés en sublimant leurs fissures par des lignes dorées. Au lieu de dissimuler les traces du passé, il les intègre à la beauté de l'objet.\nEt si tu portais ce même regard sur toi-même ? Tu n'as pas à effacer les marques de ton histoire pour reconnaître ta valeur. Elles font partie de ce qui rend ton existence unique.",
+      "duration_minutes": {
+        "min": 4,
+        "max": 4
+      },
+      "stone_description": "la lumière et le rayonnement personnel.",
+      "essential_oil_description": "la chaleur et la douceur de vivre.",
+      "symbol_description": "le soleil, une lumière qui révèle sans juger.",
+      "accessories": [
+        "Un mouchoir, une feuille blanche et un crayon."
+      ],
+      "banner_id": "2027-01-05",
+      "emotional_anchor": "Mon histoire ne diminue pas mon éclat. Elle lui donne ses nuances.",
+      "daily_action": "Lorsque tu te surprends à te reprocher une imperfection, essaie de la regarder sous un autre angle, avec la même bienveillance que celle que tu accorderais à une personne qui t'est chère."
+    }
+  },
+  {
+    "day": 6,
+    "message": "Lorsque tu cesses de vouloir être à la hauteur des attentes du monde, tu retrouves la liberté d'être pleinement toi.",
+    "stone": "Améthyste",
+    "essential_oil": "Ylang-ylang",
+    "symbol": "✦",
+    "ritual": "Déposer les rôles · 1 minute\nInstalle-toi confortablement et ferme les yeux.\nPense aux différents rôles que tu occupes dans ton quotidien, aux responsabilités qui t'incombent et aux attentes auxquelles tu t'efforces de répondre.\nImagine que chacun de ces rôles est un vêtement que tu peux retirer momentanément et déposer à côté de toi.\nPendant ces quelques minutes, autorise-toi à exister indépendamment de ce que tu représentes pour les autres.\n\nLa douceur du toucher · 1 minute 30\nDans ton récipient, mélange une goutte d'huile essentielle d'ylang-ylang à 10 ml d'huile végétale, soit deux cuillères à café.\nPrélève une petite quantité de cette préparation et masse délicatement l'intérieur de tes poignets en effectuant de petits mouvements circulaires.\nAccorde toute ton attention à la douceur du toucher, à la chaleur de tes doigts et aux notes florales qui se dévoilent progressivement.\nCe geste n'a d'autre finalité que le plaisir de prendre soin de toi.\n\nLes nuances de ton être · 1 minute 30\nPrends ton améthyste et observe la profondeur de ses nuances violettes. Certaines sont lumineuses, d'autres plus mystérieuses.\nÀ l'image de cette pierre, tu possèdes différentes facettes qui n'ont pas toutes besoin d'être dévoilées.\nInterroge-toi intérieurement : qu'est-ce qui me ressemble profondément, indépendamment du regard des autres ?\nLaisse une réponse émerger, sans chercher à la rendre plus belle ou plus acceptable.\n\nL'éclat de l'authenticité · 1 minute\nDépose ton améthyste devant toi et dessine lentement le symbole ✦ du bout du doigt sur la paume de ta main.\nAssocie chacune de ses quatre pointes à une liberté : celle de ressentir, de choisir, de dire non et d'être toi-même.\nPose ensuite tes mains sur tes cuisses, les paumes ouvertes.\nAccueille une dernière fois la fragrance délicate de l'ylang-ylang et savoure cet instant où tu n'as rien à prouver.",
+    "details_2027": {
+      "title": "Au-delà des apparences",
+      "reflection": "À force de répondre aux attentes, d'assumer tes responsabilités et de vouloir bien faire, il arrive que tu confondes ta valeur avec ce que tu accomplis. Mais derrière les rôles que tu occupes et les responsabilités que tu portes existe une personne qui mérite aussi ton attention.\nAujourd'hui, offre-toi le privilège de n'être attendue nulle part, de ne rien avoir à justifier et de retrouver, pour quelques instants, celle que tu es lorsque personne ne te regarde.",
+      "duration_minutes": {
+        "min": 5,
+        "max": 5
+      },
+      "stone_description": "l'intériorité et le recentrage.",
+      "essential_oil_description": "la volupté et la générosité de ses notes florales.",
+      "symbol_description": "l'éclat de ton authenticité.",
+      "accessories": [
+        "Une huile végétale de ton choix adaptée au massage, un petit récipient et une cuillère à café."
+      ],
+      "banner_id": "2027-01-06",
+      "emotional_anchor": "Ma valeur réside dans ce que je suis, et non dans ce que je démontre.",
+      "daily_action": "Accorde-toi aujourd'hui un plaisir qui n'a besoin d'être ni utile, ni productif, ni justifié auprès de qui que ce soit."
+    }
+  },
+  {
+    "day": 7,
+    "message": "Le silence n'est pas une absence de mouvement. Il est cet espace précieux où tes prochains élans prennent naissance",
+    "stone": "Fluorite",
+    "essential_oil": "Encens",
+    "symbol": "⚕",
+    "ritual": "L'espace entre deux instants · 45 secondes\nVerse une à deux gouttes d'huile essentielle d'encens oliban dans ton diffuseur.\nAssieds-toi confortablement, les pieds en contact avec le sol et les mains posées sur tes cuisses.\nLaisse les notes boisées et résineuses de l'encens accompagner ton passage de l'agitation extérieure vers un espace plus intime.\nÉcoute les sons qui t'entourent sans chercher à les identifier, puis porte progressivement ton attention sur les intervalles de silence qui les séparent.\n\nLe mouvement immobile · 1 minute 30\nPlace ta fluorite au niveau de ton plexus solaire, juste au-dessous du sternum, en la maintenant délicatement d'une main.\nFerme les yeux et observe le mouvement naturel de ta respiration.\nRessens ton corps qui se soulève légèrement à chaque inspiration, puis se relâche à chaque expiration.\nÀ l'image du mouvement des vagues qui se retirent avant de rejoindre le rivage, laisse ton souffle trouver librement son rythme.\nTu n'as rien à provoquer. Tout est déjà en mouvement.\n\nÀ l'écoute de ton élan · 1 minute 45\nImagine que tu te trouves au cœur d'une forêt, à l'instant précis où le vent cesse de souffler.\nLes branches deviennent immobiles, les feuilles suspendent leur bruissement et l'espace semble retenir son souffle.\nDans cette tranquillité, pose-toi intérieurement cette question :\n« Vers quoi aurais-je envie d'avancer si je n'étais guidée que par mes aspirations profondes ? »\nNe sollicite aucune réponse immédiate. Accueille simplement les images, les sensations ou les envies qui se présentent spontanément.\n\nLe retour du mouvement · 1 minute\nOuvre doucement les yeux et dépose ta fluorite dans ta paume.\nDu bout de ton index, dessine dans l'air la ligne verticale du symbole ⚕, puis le mouvement sinueux qui l'entoure.\nAssocie cette ligne à ta direction intérieure et ses courbes à la liberté du chemin que tu emprunteras.\nRedresse-toi lentement, étire délicatement tes bras et accueille une dernière fois la fragrance de l'encens avant d'arrêter la diffusion.\nEmporte avec toi ce sentiment d'un mouvement choisi plutôt que subi.",
+    "details_2027": {
+      "title": "Le silence avant l'élan",
+      "reflection": "Dans un quotidien où chaque instant semble devoir être occupé, le silence peut donner l'impression de perdre du temps. Pourtant, à vouloir constamment avancer, tu risques de ne plus entendre ce qui t'anime véritablement.\nAccorde-toi aujourd'hui un instant de suspension. Non pas pour trouver immédiatement des réponses, mais pour permettre à tes aspirations de se distinguer du bruit de tes obligations.",
+      "duration_minutes": {
+        "min": 5,
+        "max": 5
+      },
+      "stone_description": "le discernement et l'harmonie intérieure.",
+      "essential_oil_description": "la profondeur de ses notes boisées et résineuses.",
+      "symbol_description": "le bâton d'Asclépios, associé ici à l'attention que tu portes à toi-même.",
+      "accessories": [
+        "Un diffuseur."
+      ],
+      "banner_id": "2027-01-07",
+      "emotional_anchor": "Dans le silence, je retrouve la direction qui m'appartient.",
+      "daily_action": "Avant de prendre une décision aujourd'hui, accorde-toi quelques instants de silence. Observe si ton choix répond à une obligation extérieure ou à une aspiration personnelle."
+    }
+  },
+  {
+    "day": 8,
+    "message": "Ne juge pas la personne que tu étais hier avec la conscience que tu as acquise aujourd'hui.",
+    "stone": "Calcite orange",
+    "essential_oil": "Géranium rosat",
+    "symbol": "✺",
+    "ritual": "Retrouver la personne que tu étais · 1 minute\nDépose une goutte d'huile essentielle de géranium rosat sur un mouchoir et place-le à distance de toi.\nLaisse ses notes florales accompagner l'évocation d'un souvenir pour lequel tu éprouves encore un regret.\nChoisis un souvenir que tu peux revisiter avec douceur.\nImagine un instant la personne que tu étais à cette époque, non pas à travers ce que tu sais aujourd'hui, mais à travers ce qu'elle vivait alors.\n\nUne confidence à ton passé · 1 minute 30\nPose ta calcite orange contre ton cœur et adresse intérieurement ces mots à la personne que tu étais :\n« Je ne te demande plus d'avoir su ce que la vie ne t'avait pas encore enseigné. Je reconnais tes doutes, tes hésitations et les difficultés que tu as traversées. Aujourd'hui, je choisis de te regarder avec compréhension plutôt qu'avec reproche. »\nPrends ensuite ta feuille et commence une courte lettre par ces mots :\n« Aujourd'hui, je comprends que tu… »\nLaisse venir quelques phrases sincères. Dis à cette personne ce que tu comprends désormais de ses hésitations, de ses peurs ou de ses décisions.\nOffre-lui les mots de réconfort, de compréhension ou de pardon dont elle aurait eu besoin à cette époque.\n\nLe sceau de la réconciliation · 1 minute 30\nRelis lentement ta lettre, puis dessine le symbole ✺ au bas de celle-ci, comme le sceau d'une réconciliation intime.\nDépose ta calcite orange sur ce symbole.\nImagine que chaque rayon de cette rosace représente une compréhension nouvelle venue éclairer ton passé.\nLaisse ton regard se poser sur les nuances chaleureuses de la pierre et imprègne-toi quelques instants de la fragrance du géranium.\n\nCe que tu choisis de libérer · 1 minute\nRetire ta calcite et déchire lentement ta lettre en plusieurs fragments.\nÀ chaque déchirure, imagine que tu te détaches d'un reproche que tu t'adressais encore.\nCe geste n'efface ni ton histoire ni les enseignements qu'elle t'a apportés. Il symbolise simplement ta décision de ne plus en faire une condamnation permanente.\nOuvre tes mains, dépose les fragments et éloigne le mouchoir parfumé.",
+    "details_2027": {
+      "title": "La lettre à la personne que j'étais",
+      "reflection": "Il est parfois plus facile de pardonner aux autres leurs erreurs que de s'accorder la même indulgence. Tu repenses à certaines décisions en imaginant ce que tu aurais pu faire autrement, avec la compréhension que tu possèdes désormais.\nMais la personne que tu étais ne disposait pas encore de tout ce que la vie t'a appris depuis. Plutôt que de lui reprocher ses choix, offre-lui aujourd'hui la compréhension dont elle aurait peut-être eu besoin à cet instant.",
+      "duration_minutes": {
+        "min": 5,
+        "max": 5
+      },
+      "stone_description": "la réconciliation avec soi-même.",
+      "essential_oil_description": "la tendresse de ses notes florales et rosées.",
+      "symbol_description": "la rosace, représentant une nouvelle compréhension de ton histoire.",
+      "accessories": [
+        "Un mouchoir, une feuille de papier et un crayon."
+      ],
+      "banner_id": "2027-01-08",
+      "emotional_anchor": "Je conserve les enseignements de mon passé, sans en porter éternellement le jugement.",
+      "daily_action": "Si un regret refait surface aujourd'hui, remplace intérieurement les mots « J'aurais dû savoir » par « Depuis, j'ai appris »."
+    }
+  },
+  {
+    "day": 9,
+    "message": "La paix intérieure ne naît pas de l'absence de doutes, mais de la liberté d'avancer sans leur abandonner chacun de tes pas.",
+    "stone": "Quartz rose",
+    "essential_oil": "Eucalyptus",
+    "symbol": "🜃",
+    "ritual": "Le seuil de la tranquillité · 45 secondes\nChoisis un espace dans lequel tu peux effectuer quelques pas librement.\nDépose une goutte d'huile essentielle d'eucalyptus radié sur un mouchoir, si cet usage te convient, et laisse sa fragrance parvenir naturellement jusqu'à toi.\nPrends ton quartz rose dans ta main.\nReste immobile quelques instants. Ressens le poids de ton corps et la présence du sol sous tes pieds.\nImagine que tu te tiens au seuil d'un chemin sur lequel rien ne t'oblige à te presser.\n\nLes pas de la confiance · 1 minute 30\nÉloigne le mouchoir parfumé et commence à marcher lentement, ton quartz rose dans la main.\nPorte ton attention sur chaque mouvement : le talon qui se soulève, le pied qui avance, puis retrouve le contact avec le sol.\nLaisse ta respiration accompagner naturellement tes déplacements.\nÀ chaque inspiration, prononce intérieurement : « J'accueille la paix. »\nÀ chaque expiration : « Je relâche mes doutes. »\nPoursuis cette marche consciente sans chercher à atteindre une destination particulière.\n\nLa stabilité retrouvée · 1 minute 30\nInterromps doucement ta marche et place tes pieds parallèlement, dans une position confortable.\nImagine sous tes pieds le symbole de la terre, un triangle pointant vers le bas et traversé par une ligne horizontale.\nCette ligne représente le sol qui te soutient, tandis que la pointe du triangle évoque ton enracinement.\nPorte ton quartz rose contre ton cœur et prononce intérieurement ces mots :\n« Même lorsque je ne connais pas la suite du chemin, je peux faire confiance au prochain pas. »\nReste quelques instants dans cette sensation de stabilité.\n\nLe pas choisi · 1 minute 15\nPense à une situation de ton quotidien dans laquelle le doute freine actuellement ton élan.\nIdentifie un premier geste, aussi modeste soit-il, qui te permettrait d'avancer sans attendre d'avoir toutes les réponses.\nLorsque ce geste devient suffisamment clair dans ton esprit, effectue un dernier pas, lent et volontaire.\nSerre délicatement ton quartz rose dans ta main pour associer ce mouvement à ta décision.\nTu viens symboliquement de franchir la distance qui sépare l'hésitation de l'action.",
+    "details_2027": {
+      "title": "Le chemin de la sérénité",
+      "reflection": "Le doute nous invite souvent à rester immobiles, dans l'attente de certitudes qui ne viendront peut-être jamais. À force de vouloir anticiper chaque difficulté, nous oublions parfois que le chemin se découvre aussi en le parcourant.\nAujourd'hui, ne cherche pas à résoudre toutes tes incertitudes. Expérimente simplement la possibilité d'avancer en leur présence, sans leur laisser choisir ta direction.",
+      "duration_minutes": {
+        "min": 5,
+        "max": 5
+      },
+      "stone_description": "la bienveillance envers soi-même.",
+      "essential_oil_description": "la fraîcheur de ses notes végétales.",
+      "symbol_description": "la terre, représentant la stabilité et l'ancrage.",
+      "accessories": [
+        "Un mouchoir."
+      ],
+      "banner_id": "2027-01-09",
+      "emotional_anchor": "Je n'ai pas besoin de connaître tout le chemin pour avancer avec sérénité.",
+      "daily_action": "Accomplis le premier geste que tu as identifié durant ton rituel, sans te demander immédiatement ce qu'il produira. Accorde de la valeur au mouvement lui-même, indépendamment de son résultat."
+    }
+  },
+  {
+    "day": 10,
+    "message": "Un simple oui, prononcé avec sincérité, peut ouvrir une porte que tes hésitations maintenaient fermée.",
+    "stone": "Cornaline",
+    "essential_oil": "Citron",
+    "symbol": "✶",
+    "ritual": "Le rendez-vous avec toi-même · 45 secondes\nPlace-toi devant ton miroir, ta cornaline dans la main.\nDépose une goutte d'huile essentielle de citron sur un mouchoir, puis place-le à distance de ton visage.\nLaisse ses notes acidulées éveiller tes sens.\nObserve ton reflet sans chercher à corriger ton apparence. Adresse-toi un sourire sincère, comme tu le ferais en retrouvant une personne qui t'est chère.\n\nLa permission d'oser · 1 minute\nPorte ton regard sur ta cornaline et contemple ses nuances orangées.\nPense à une envie que tu repousses depuis quelque temps : découvrir une activité, exprimer une idée, entreprendre quelque chose de nouveau ou simplement t'accorder un plaisir.\nRetrouve ton regard dans le miroir et prononce doucement ces mots :\n« Je m'autorise à explorer ce qui m'attire, sans attendre de me sentir parfaitement en confiance. »\nObserve ce que cette permission fait naître en toi.\n\nL'étoile des possibles · 1 minute 15\nTiens ta cornaline au creux de ta main et imagine le symbole ✶, dont les six branches représentent six permissions que tu peux t'accorder :\n- Oser.\n- Découvrir.\n- Créer.\n- Ressentir.\n- Choisir.\n- Recommencer.\nParmi ces six permissions, identifie celle qui résonne le plus profondément en toi aujourd'hui.Prononce-la à voix haute, puis imagine comment elle pourrait prendre forme dans ton quotidien.\n\nUn oui qui t'appartient · 1 minute\nRegarde une dernière fois ton reflet et formule une phrase commençant par : « Aujourd'hui, je dis oui à… »\nComplète-la en exprimant l'envie que tu as identifiée pendant ton rituel.\nReferme délicatement ta main sur ta cornaline, puis adresse à ton reflet un léger signe d'approbation.\nAccueille une dernière fois la fraîcheur du citron avant d'éloigner le mouchoir parfumé.",
+    "details_2027": {
+      "title": "Le pouvoir d'un oui",
+      "reflection": "Combien d'envies as-tu laissées de côté en attendant le moment idéal, davantage de confiance ou l'approbation des autres ? À force de repousser certaines possibilités, tu risques de ne plus entendre ce qui suscite véritablement ton enthousiasme.\nDire oui à une envie ne signifie pas renoncer à tes limites ni accepter toutes les sollicitations. C'est reconnaître ce qui t'attire, ce qui éveille ta curiosité et ce qui mérite une place dans ton existence.\nAujourd'hui, donne-toi la permission d'explorer une possibilité que tu n'avais pas encore osé envisager.",
+      "duration_minutes": {
+        "min": 4,
+        "max": 4
+      },
+      "stone_description": "l'audace et l'élan créateur.",
+      "essential_oil_description": "la vivacité de ses notes acidulées.",
+      "symbol_description": "l'étoile à six branches, représentant les directions possibles.",
+      "accessories": [
+        "Un miroir et un mouchoir."
+      ],
+      "banner_id": "2027-01-10",
+      "emotional_anchor": "Chaque oui que je m'accorde ouvre un nouvel horizon.",
+      "daily_action": "Donne une première existence concrète à ton oui en accomplissant un geste en lien avec ton envie : effectuer une recherche, prendre un renseignement, réserver un moment dans ton agenda ou commencer quelque chose que tu repousses depuis longtemps."
+    }
+  },
+  {
+    "day": 11,
+    "message": "Même sous un ciel couvert, la lumière demeure. Il suffit parfois de lui laisser une ouverture pour qu'elle retrouve le chemin de ton cœur.",
+    "stone": "Amazonite",
+    "essential_oil": "Palmarosa",
+    "symbol": "☁",
+    "ritual": "Le ciel au-delà des nuages · 1 minute\nVerse une goutte d'huile essentielle de Palmarosa dans ton diffuseur. \nInstalle-toi confortablement et ferme les yeux.\nImagine un ciel parcouru de nuages. Certains sont épais, d'autres presque transparents. Observe-les se déplacer lentement, sans chercher à les disperser.\nSouviens-toi que, derrière eux, la lumière n'a jamais cessé d'exister.\n\nL'espoir au creux de tes mains · 1 minute\nPrends ton amazonite et enveloppe-la délicatement de tes deux mains.\nImagine qu'elles abritent un bouton de rose encore fermé, préservé du froid et des intempéries.\nPense à un rêve que tu as mis de côté, à un projet que tu as abandonné par manque de confiance, à une rencontre que tu n'espères plus ou à un changement de vie que tu pensais autrefois possible.\nParmi ces aspirations, choisis celle qui éveille encore une émotion en toi.\nAdresse-lui intérieurement ces mots :\n« Je ne connais pas encore le chemin qui pourrait me conduire jusqu'à toi, mais je m'autorise aujourd'hui à croire de nouveau en ta possibilité. »\nGarde quelques instants cette aspiration au creux de tes mains, comme une promesse que tu n'as plus besoin d'enfouir.\n\nL'éclosion du cœur · 1 minute 30\nLaisse les notes délicatement rosées du palmarosa accompagner cet instant.\nRapproche tes mains de ta poitrine, puis écarte lentement tes doigts, à l'image des pétales d'une fleur qui s'ouvrent les uns après les autres.\nÀ chaque mouvement, prononce intérieurement une de ces phrases :\n« Je m'autorise à espérer. »\n« J'accueille la possibilité d'un changement. »\n« Je laisse une place à ce qui pourrait encore naître. »\nLorsque tes mains sont entièrement ouvertes, contemple ton amazonite.\nImagine cette fleur désormais épanouie, dont chaque pétale représente une possibilité que l'avenir pourrait t'offrir.\n\nUne éclaircie à préserver · 1 minute 30\nDépose ton amazonite devant toi, puis dessine lentement dans l'air les contours du symbole ☁, représentant les incertitudes qui traversent ton existence.\nImagine ce nuage s'éloigner progressivement, laissant apparaître une éclaircie.\nDemande-toi : « Quel petit signe pourrait aujourd'hui raviver mon espoir ? »\nIl peut s'agir d'une rencontre, d'une nouvelle idée, d'une occasion à saisir ou d'un encouragement que tu pourrais t'offrir.\nAccueille cette possibilité sans en faire une promesse.\nImprègne-toi une dernière fois de la délicatesse du parfum de palmarosa, puis arrête la diffusion.",
+    "details_2027": {
+      "title": "Là où renaît l'espoir",
+      "reflection": "Lorsque la vie ne répond pas à tes attentes, il peut devenir difficile de nourrir de nouvelles espérances. Tu hésites à croire encore en certaines possibilités, de peur d'éprouver une nouvelle déception.\nPourtant, espérer ne signifie pas être certain que tout se déroulera comme tu le souhaites. C'est accepter que l'avenir puisse encore te surprendre, sans renoncer à ce qui t'est précieux.\nÀ l'image d'une fleur qui s'ouvre sans connaître le temps qu'il fera demain, accorde-toi aujourd'hui la douceur de croire à nouveau.",
+      "duration_minutes": {
+        "min": 5,
+        "max": 5
+      },
+      "stone_description": "l'ouverture du cœur et la confiance en l'avenir.",
+      "essential_oil_description": "la douceur de ses notes florales aux accents de rose.",
+      "symbol_description": "le nuage, représentant le caractère passager des incertitudes.",
+      "accessories": [
+        "Un diffuseur."
+      ],
+      "banner_id": "2027-01-11",
+      "emotional_anchor": "L'incertitude de demain n'enlève rien à la beauté de ce que je peux encore espérer.",
+      "daily_action": "Accorde quelques minutes à une aspiration que tu avais mise de côté. Recherche une nouvelle possibilité de la concrétiser, sans t'imposer d'obligation de résultat."
+    }
+  },
+  {
+    "day": 12,
+    "message": "Ce n'est pas en tirant sur les branches d'un arbre que tu accélères sa croissance. Certaines choses ne peuvent s'épanouir qu'à leur propre rythme.",
+    "stone": "Jade",
+    "essential_oil": "Patchouli",
+    "symbol": "🜂",
+    "ritual": "La naissance de la flamme · 1 minute\nInstalle-toi dans un endroit tranquille.\nVerse une goutte d'huile essentielle de patchouli dans ton diffuseur.\nAllume ta bougie, puis dépose ton jade à proximité, à distance de la chaleur.\nObserve la flamme prendre progressivement sa forme.\nLaisse les notes profondes et boisées du patchouli évoquer l'odeur de la terre, celle qui accueille les graines et leur offre le temps nécessaire pour germer.\n\nLe rythme naturel · 1 minute 30\nPose tes mains sur tes cuisses et laisse ton regard se fixer délicatement sur la flamme.\nÀ chaque inspiration, observe sa lumière.\nÀ chaque expiration, relâche progressivement tes épaules, ta mâchoire et tes mains.\nRemarque que la flamme oscille, s'incline et se redresse sans jamais chercher à résister à chacun de ses mouvements.\nLaisse ton souffle suivre son propre rythme, sans chercher à le contrôler.\nAccorde-toi cette même liberté de mouvement, sans exigence de perfection.\n\nCe qui mûrit en silence · 1 minute 30\nPrends ton jade dans ta main et ressens sa texture et sa température.\nPense à une situation qui sollicite actuellement ta patience : une recherche d'emploi, un projet qui tarde à aboutir, une relation qui évolue lentement ou un changement personnel dont tu attends les premiers résultats.\nPose-toi intérieurement ces deux questions :\n« Que puis-je faire aujourd'hui pour nourrir cette évolution ? »\n« Qu'est-ce qui ne dépend plus de moi et auquel je dois laisser du temps ? »\nImagine que ton jade représente ce que tu peux cultiver, tandis que la flamme symbolise ce qui poursuit son évolution à son propre rythme.\n\nPréserver sans précipiter · 1 minute\nDessine du bout du doigt le symbole du feu, un triangle pointant vers le haut, dans la paume de ta main.\nAssocie sa base à la patience, ses côtés à la persévérance et son sommet à l'accomplissement.\nDépose ton jade devant toi et contemple une dernière fois la flamme en prononçant intérieurement ces mots : « Je continue de nourrir ce qui m'est précieux, sans exiger que tout s'accomplisse aujourd'hui. »\nAccueille encore quelques instants la fragrance du patchouli, puis éteins ta bougie et arrête la diffusion.",
+    "details_2027": {
+      "title": "L'art de laisser grandir",
+      "reflection": "Lorsque quelque chose te tient à cœur, l'attente peut devenir difficile à supporter. Tu aimerais voir aboutir un projet, constater les fruits de tes efforts ou obtenir enfin une réponse que tu attends depuis longtemps.\nPourtant, la patience ne consiste pas à renoncer à agir. Elle consiste à reconnaître que certaines étapes ne peuvent être précipitées, malgré toute l'énergie que tu leur consacres.\nAujourd'hui, apprends à distinguer ce que tu peux nourrir de ce que tu dois laisser mûrir.",
+      "duration_minutes": {
+        "min": 5,
+        "max": 5
+      },
+      "stone_description": "la persévérance et la sagesse.",
+      "essential_oil_description": "la profondeur de ses notes boisées et terreuses.",
+      "symbol_description": "le feu, représentant l'énergie qui nourrit la transformation.",
+      "accessories": [
+        "Une bougie et un diffuseur."
+      ],
+      "banner_id": "2027-01-12",
+      "emotional_anchor": "Je respecte le rythme de ce que je construis, sans confondre l'attente avec l'immobilité.",
+      "daily_action": "Choisis une situation dans laquelle ton impatience te pousse à vouloir accélérer les choses. Accomplis une action utile à son évolution, puis accorde-toi la liberté de ne plus en surveiller le résultat jusqu'à demain."
+    }
+  },
+  {
+    "day": 13,
+    "message": "À l'image de l'eau qui trouve un nouveau passage lorsqu'un obstacle se présente, tu peux choisir une autre direction sans renier le chemin déjà parcouru.",
+    "stone": "Aventurine verte",
+    "essential_oil": "Orange douce",
+    "symbol": "🜄",
+    "ritual": "La chaleur d'un nouveau départ · 1 minute\nPrépare une tisane dont tu apprécies particulièrement le parfum et les saveurs. Si tu aimes les notes épicées, tu peux y ajouter un bâton de cannelle.\nDépose une goutte d'huile essentielle d'orange douce sur un mouchoir et place-le à distance de ton visage.\nPrends ta tasse entre tes mains et ressens sa chaleur. Laisse les arômes de ta tisane se mêler aux notes fruitées de l'orange douce.\nSavoure lentement quelques gorgées, en accordant toute ton attention à cette rencontre de parfums, de saveurs et de sensations.\n\nLe courant de la vie · 1 minute 15\nPorte ton aventurine contre ta poitrine et ferme les yeux.\nImagine une rivière qui descend paisiblement entre les montagnes. Sur son passage, elle rencontre des rochers, des branches et des reliefs qui modifient sa trajectoire.\nPlutôt que de s'épuiser contre ces obstacles, elle les contourne et poursuit son voyage.\nPrononce intérieurement ces mots : « Je peux changer de direction sans renoncer à ma destination. »\nLaisse cette image t'inspirer quelques instants.\n\nChanger le cours des choses · 1 minute 30\nPense à une situation que tu aimerais faire évoluer : une habitude qui ne te convient plus, une relation dans laquelle tu souhaites trouver un nouvel équilibre ou un projet que tu abordes toujours de la même manière sans obtenir les résultats espérés.\nTiens ton aventurine au creux de ta main et interroge-toi : « Que pourrais-je faire différemment si je cessais de reproduire ce que j'ai toujours fait ? »\nImagine une autre manière d'agir, même modeste, que tu pourrais expérimenter dès aujourd'hui.\n\nLa source du renouveau · 1 minute 15\nDessine du bout du doigt le symbole de l'eau, un triangle pointant vers le bas, dans la paume de ta main.\nDépose ton aventurine au centre de cette paume, comme une pierre au fond d'une rivière.\nPrononce doucement ces mots : « Je ne suis pas prisonnier de mes habitudes. Chaque jour m'offre la liberté d'emprunter un nouveau chemin. »\nReprends ta tasse et savoure quelques gorgées de tisane en associant sa chaleur à cette nouvelle intention.\nÉloigne ensuite le mouchoir parfumé et conserve en toi l'image de cette eau qui poursuit librement son voyage.",
+    "details_2027": {
+      "title": "Le courant des nouveaux départs",
+      "reflection": "Nous attendons parfois un événement particulier pour nous autoriser à recommencer : une nouvelle année, un changement professionnel, une rencontre ou la fin d'une période difficile.\nPourtant, un nouveau départ ne nécessite pas toujours de bouleverser toute ton existence. Il peut naître d'une habitude que tu décides de transformer, d'une décision longtemps reportée ou d'une manière différente d'aborder ton quotidien.\nAujourd'hui n'a pas besoin d'être exceptionnel pour devenir le point de départ de quelque chose de nouveau.",
+      "duration_minutes": {
+        "min": 5,
+        "max": 5
+      },
+      "stone_description": "le renouveau et l'ouverture au changement.",
+      "essential_oil_description": "la chaleur de ses notes fruitées.",
+      "symbol_description": "l'eau, représentant la fluidité et la capacité d'adaptation.",
+      "accessories": [
+        "Une tasse de tisane de ton choix, un mouchoir et, selon tes goûts, un bâton de cannelle."
+      ],
+      "banner_id": "2027-01-13",
+      "emotional_anchor": "Mon passé a dessiné mon chemin, mais il ne détermine pas sa prochaine direction.",
+      "daily_action": "Modifie volontairement une habitude aujourd'hui. Emprunte un autre itinéraire, change l'ordre de tes activités ou expérimente une nouvelle manière d'accomplir une tâche familière. Observe ce que cette rupture avec tes automatismes fait naître en toi."
+    }
+  },
+  {
+    "day": 14,
+    "message": "Les grandes transformations se construisent souvent à partir de petites victoires auxquelles tu oublies d'accorder de l'importance.",
+    "stone": "Œil de tigre",
+    "essential_oil": "Amyris",
+    "symbol": "⚖",
+    "ritual": "Des mains qui racontent ton histoire · 1 minute\nMélange une goutte d'huile essentielle d'amyris à 5 ml d'huile végétale de ton choix, soit une cuillère à café.\nPrélève une petite quantité de cette préparation et masse délicatement tes poignets.\nObserve ensuite tes mains. Elles portent la mémoire de tant de gestes accomplis : ceux qui construisent, qui prennent soin, qui apprennent, qui réparent et qui créent.\nAccorde-leur quelques instants de reconnaissance, tandis que les notes boisées de l'amyris se dévoilent doucement.\n\nLes victoires oubliées · 1 minute 30\nPrends ton œil de tigre et observe ses nuances brunes et dorées.\nSur ta feuille, inscris trois petites victoires récentes en t'inspirant de ces trois propositions :\n« Une difficulté que j'ai réussi à surmonter… »\n« Un geste que j'ai accompli malgré mes hésitations… »\n« Une décision que j'ai prise pour mon propre bien-être… »\nNe recherche pas des accomplissements extraordinaires. Un rendez-vous que tu as osé prendre, une limite que tu as posée ou une tâche que tu as enfin terminée méritent également leur place.\n\nLes deux plateaux de la balance · 1 minute 30\nDessine le symbole de la balance sur ta feuille.\nSous le premier plateau, inscris une phrase que tu as tendance à te répéter lorsque tu n'es pas satisfait de toi-même, comme « Je n'en fais pas assez » ou « Je devrais faire mieux ».\nSous le second plateau, reporte les trois petites victoires que tu viens d'identifier.\nDépose ton œil de tigre au centre de la balance.\nPrends conscience du contraste entre les reproches que tu t'adresses et la réalité de tes accomplissements.\nObserve cette balance comme une invitation à porter sur toi un regard plus juste, dans lequel tes réussites occupent autant de place que tes exigences.\nPrononce intérieurement ces mots : « Mes efforts méritent autant d'attention que mes résultats. »\n\nLa reconnaissance que tu te dois · 1 minute\nReprends ton œil de tigre et relis chacune de tes trois victoires.\nAprès chacune d'elles, prononce doucement : « Cela aussi mérite d'être reconnu. »\nRapproche naturellement tes poignets pour retrouver les notes chaleureuses de l'amyris.\nFerme les yeux quelques instants et laisse émerger un sentiment de satisfaction, sans le diminuer par une comparaison ou une nouvelle exigence.\nPour une fois, ne pense pas à ce qu'il te reste à accomplir. Apprécie ce que tu as déjà réalisé.",
+    "details_2027": {
+      "title": "La juste mesure de tes victoires",
+      "reflection": "Il est facile de mesurer le chemin qu'il te reste à parcourir et d'oublier celui que tu as déjà accompli. \nTu remarques ce qui demeure inachevé, les objectifs que tu n'as pas atteints ou les efforts qu'il te reste à fournir.\nPourtant, chaque difficulté surmontée, chaque décision prise et chaque geste accompli malgré les obstacles témoignent de ta capacité à évoluer.\nAujourd'hui, rétablis l'équilibre entre tes exigences et la reconnaissance que tu accordes à tes progrès.",
+      "duration_minutes": {
+        "min": 5,
+        "max": 5
+      },
+      "stone_description": "la détermination et la confiance en ses capacités.",
+      "essential_oil_description": "la chaleur de ses notes boisées et légèrement sucrées, proches du bois de santal.",
+      "symbol_description": "la balance, représentant l'équilibre entre exigence et reconnaissance.",
+      "accessories": [
+        "Une huile végétale de ton choix adaptée au massage, un petit récipient, une cuillère à café, une feuille de papier et un crayon."
+      ],
+      "banner_id": "2027-01-14",
+      "emotional_anchor": "La valeur de mon chemin ne se mesure pas uniquement à sa destination, mais aussi à chacun des pas que j'accomplis.",
+      "daily_action": "Ce soir, avant de terminer ta journée, inscris une quatrième victoire sur ta feuille. Prends quelques instants pour la savourer, sans immédiatement penser à ton prochain objectif."
+    }
+  },
+  {
+    "day": 15,
+    "message": "Même lorsque ton horizon semble étroit, il existe encore des ouvertures par lesquelles la lumière peut entrer.",
+    "stone": "Quartz clair",
+    "essential_oil": "Citronnelle",
+    "symbol": "✧",
+    "ritual": "Une ouverture sur le monde · 45 secondes\nVerse une goutte d'huile essentielle de citronnelle dans ton diffuseur, si ton produit et ton appareil permettent cet usage.\nOuvre ta fenêtre quelques instants et accueille la fraîcheur de l'air extérieur.\nTends doucement tes mains vers la lumière du jour, les paumes ouvertes. Ressens la température de l'air sur ta peau et observe les nuances du ciel, qu'il soit lumineux ou couvert.\nLaisse cette rencontre avec le monde extérieur éveiller tes sens.\n\nLe regard qui s'éveille · 1 minute\nPrends ton quartz clair et oriente-le vers le ciel.\nObserve la manière dont la lumière révèle ses reliefs, ses transparences et ses nuances.\nPorte ensuite ton regard au-delà de ta pierre et recherche trois détails auxquels tu ne prêtes habituellement aucune attention : le mouvement d'une branche, la couleur du ciel, un reflet sur une vitre ou la silhouette d'un oiseau.\nAccorde à chacun quelques instants d'observation, comme si tu le découvrais pour la première fois.\n\nLes éclats du quotidien · 1 minute 15\nReferme délicatement ta main sur ton quartz et ferme les yeux.\nLaisse la fraîcheur citronnée accompagner l'évocation de trois moments simples :\n- Un geste de gentillesse que tu as reçu récemment.\n- Un instant qui t'a fait sourire.\n- Une sensation agréable que tu aimerais retrouver.\nIl peut s'agir d'un échange chaleureux, d'une musique entendue par hasard ou du plaisir de retrouver la chaleur de ton foyer.\nPrononce intérieurement ces mots : « Même au milieu de mes préoccupations, il existe des instants qui méritent toute mon attention. »\n\nUne étincelle à emporter · 1 minute\nOuvre doucement les yeux et dessine le symbole ✧ du bout du doigt sur la vitre ou dans l'air devant toi.\nImagine cette étincelle comme un fragment de lumière que tu choisis d'emporter dans ta journée.\nPorte ton quartz clair contre ta poitrine et prononce intérieurement ces mots :\n« Je laisse une place à la beauté, même lorsqu'elle se manifeste là où je ne l'attends pas. »\nAccueille une dernière fois la fraîcheur de la citronnelle, puis arrête la diffusion.",
+    "details_2027": {
+      "title": "Les fenêtres de l'âme",
+      "reflection": "Les préoccupations du quotidien peuvent progressivement réduire ton champ de vision. Ton attention se concentre sur les difficultés, les responsabilités et les situations qui te semblent sans issue, jusqu'à reléguer au second plan ce qui pourrait encore t'émerveiller.\nS'ouvrir à la lumière ne signifie pas ignorer les zones d'ombre de ton existence. C'est choisir de ne pas leur laisser occuper tout l'espace.\nAujourd'hui, élargis ton regard et redécouvre ce qui, autour de toi, mérite encore ton attention.",
+      "duration_minutes": {
+        "min": 4,
+        "max": 4
+      },
+      "stone_description": "la transparence et l'ouverture du regard.",
+      "essential_oil_description": "la fraîcheur de ses notes végétales et citronnées.",
+      "symbol_description": "l'étincelle, représentant l'émerveillement.",
+      "accessories": [
+        "Un diffuseur"
+      ],
+      "banner_id": "2027-01-15",
+      "emotional_anchor": "La beauté du monde se révèle aussi dans l'attention que je lui accorde.",
+      "daily_action": "Au cours de ta journée, photographie un détail qui attire ton regard par sa beauté, sa simplicité ou son originalité. Conserve cette image comme le témoignage d'un instant d'émerveillement."
+    }
+  },
+  {
+    "day": 16,
+    "message": "Sous le givre de l'hiver, la vie préserve ses forces. Ce qui semble endormi aujourd'hui porte déjà la promesse d'un renouveau.",
+    "stone": "Aventurine verte",
+    "essential_oil": "Bergamote",
+    "symbol": "☀",
+    "ritual": "La chaleur au cœur de l'hiver · 1 minute\nMélange une goutte d'huile essentielle de bergamote à 20 ml d'huile végétale de ton choix, soit quatre cuillères à café. Prélève un peu de cette préparation et masse délicatement le haut de ta poitrine par de lents mouvements circulaires. Prends ton aventurine verte dans ta main libre, puis ferme les yeux. Laisse la fragrance de la bergamote et la chaleur du massage évoquer la douceur d'un rayon de soleil au milieu de l'hiver. Accorde-toi quelques respirations pour apprécier pleinement cet instant où rien d'autre ne sollicite ton attention.\n\nCe que l'hiver préserve · 1 minute 15\nImagine une forêt au cœur du mois de janvier. Les branches sont dénudées, la terre semble immobile, pourtant la vie demeure sous cette apparence de sommeil. À l'image de cette nature en repos, certaines de tes passions ont peut-être simplement été mises en veille. Retrouve le souvenir d'une activité que tu pratiquais autrefois avec plaisir, sans voir le temps passer. Peut-être était-ce peindre, danser, écrire, jouer d'un instrument ou photographier la nature. Attarde-toi sur ce que cette activité t'apportait : la liberté de t'exprimer, le plaisir de créer, l'évasion ou la satisfaction de découvrir quelque chose de nouveau.\n\nLes premiers rayons · 1 minute 30\nImagine maintenant que toutes tes obligations s'effacent le temps d'un quart d'heure. Personne n'attend rien de toi et tu n'as aucune justification à fournir sur la manière dont tu occupes ce temps. Observe ce que cette liberté fait naître en toi. Est-ce une envie spontanée de renouer avec cette activité ou, au contraire, une hésitation à t'accorder ce plaisir ? Si une pensée vient freiner ton élan, comme « Je n'ai pas le temps », « J'ai des choses plus importantes à faire » ou « Cela ne sert à rien », demande-toi si ce moment de plaisir mérite réellement de passer après tout le reste. Accorde-toi intérieurement la permission de faire quelque chose pour la seule joie que cela te procure.\n\nLa promesse du renouveau · 1 minute 15\nOuvre doucement les yeux et trace du bout de l'index le symbole du soleil ☀ à l'endroit où tu as effectué ton massage. Que ce geste représente la place que tu choisis de redonner à tes envies. Comme le soleil de janvier qui gagne chaque jour quelques instants de lumière, il n'est pas nécessaire de bouleverser ton existence pour y faire renaître ce qui te tient à cœur. Quelques minutes peuvent constituer un commencement. Prononce intérieurement ces mots : « Ce qui me procure de la joie n'a pas besoin d'être utile pour avoir de la valeur. » Laisse cette phrase résonner en toi, accompagnée des dernières notes parfumées de la bergamote.",
+    "details_2027": {
+      "title": "La vie sous le givre",
+      "reflection": "Certaines périodes de l'existence nous conduisent à mettre de côté nos envies, nos passions ou nos aspirations. Les responsabilités, les épreuves et les préoccupations quotidiennes prennent parfois tellement de place que nous finissons par oublier ce qui nous animait autrefois. Pourtant, à l'image de la nature en hiver, ce qui sommeille en toi n'a pas nécessairement disparu. Il ne s'agit pas de précipiter son réveil, mais de lui offrir progressivement l'attention et la chaleur dont il a besoin pour retrouver sa place dans ton existence.",
+      "duration_minutes": {
+        "min": 5,
+        "max": 5
+      },
+      "stone_description": "la vitalité et la promesse du renouveau.",
+      "essential_oil_description": "la fraîcheur de ses notes fruitées et délicatement florales.",
+      "symbol_description": "le soleil, représentant la chaleur qui préserve et nourrit la vie.",
+      "accessories": [
+        "Une huile végétale de ton choix adaptée au massage, un petit récipient et une cuillère à café."
+      ],
+      "banner_id": "2027-01-16",
+      "emotional_anchor": "Même au cœur de mes hivers, je porte en moi la promesse de jours nouveaux.",
+      "daily_action": "Consacre aujourd'hui quinze minutes à l'activité que tu as choisie pendant ton rituel. Si tu ne peux pas encore la pratiquer, prépare concrètement sa reprise en réunissant le matériel nécessaire ou en lui réservant un moment dans ton agenda."
+    }
+  },
+  {
+    "day": 17,
+    "message": "La beauté d'une saison ne retire rien à celle qui lui succède. Apprends à accueillir les différentes nuances de ton existence.",
+    "stone": "Agate mousse",
+    "essential_oil": "Lavande",
+    "symbol": "☽",
+    "ritual": "Le paysage de ton âme · 45 secondes\nVerse une goutte d'huile essentielle de lavande dans ton diffuseur et prends ton agate mousse. Explore du regard ses inclusions naturelles, semblables à de petits paysages où se rencontrent différentes nuances de vert. Imagine que cette pierre représente les différentes périodes de ton existence, chacune possédant ses propres couleurs et sa propre singularité. Laisse la douceur florale de la lavande accompagner cette contemplation.\n\nLa beauté de ce qui a été · 1 minute 15\nFerme les yeux et laisse revenir un souvenir particulièrement heureux. Retrouve l'atmosphère de cet instant, les personnes éventuellement présentes, les sons, les sensations et l'émotion qui lui donnent encore aujourd'hui toute sa valeur. Savoure ce souvenir sans chercher à le prolonger ni à imaginer ce que serait ta vie s'il avait duré. Adresse-lui intérieurement ces quelques mots : « Merci d'avoir existé. Je n'ai pas besoin de te revivre pour conserver la joie que tu m'as offerte. » Accorde-toi quelques respirations pour apprécier pleinement la beauté de cet instant passé.\n\nAccueillir sa saison présente · 1 minute\nLaisse doucement ce souvenir s'éloigner et porte ton attention sur ce que tu ressens aujourd'hui. Si ton état intérieur était un paysage, à quoi ressemblerait-il ? Une forêt paisible sous la neige, un ciel traversé de nuages, une terre baignée de lumière ou un horizon encore enveloppé de brume ? Ne cherche pas à modifier ce paysage. Demande-toi simplement : « De quoi ai-je besoin pour traverser cette période de mon existence avec davantage de douceur ? » Accueille la réponse qui se présente, sans considérer ton état actuel comme inférieur à celui que tu viens d'évoquer.\n\nLa sagesse des cycles · 1 minute\nOuvre les yeux et visualise un croissant de lune ☽. La partie éclairée de la lune varie au fil de son cycle, pourtant elle demeure entière. Accueille cette image comme une invitation à ne pas mesurer ta valeur à l'intensité de ta joie, de ton énergie ou de tes accomplissements. Rapproche ton agate mousse de ton cœur et prononce intérieurement ces mots : « Je chéris les saisons que j'ai traversées. Je respecte celle que je vis aujourd'hui et je laisse celles à venir me surprendre. » Savoure une dernière fois la fragrance de la lavande, puis arrête la diffusion.",
+    "details_2027": {
+      "title": "Au rythme de tes saisons",
+      "reflection": "Il arrive que le souvenir d'une période heureuse nous conduise à regarder le présent avec davantage de sévérité. Nous aimerions retrouver une insouciance, une énergie ou des émotions qui appartiennent à un autre chapitre de notre histoire. Pourtant, chaque période de notre existence possède son propre rythme, ses découvertes et ses besoins. Accueillir les saisons de ton âme, c'est savoir apprécier ce qui a été sans demander à ce qui est d'en être le prolongement. Tu peux conserver la beauté d'un souvenir tout en laissant au présent la liberté d'être différent.",
+      "duration_minutes": {
+        "min": 4,
+        "max": 4
+      },
+      "stone_description": "la continuité de la vie au fil des saisons.",
+      "essential_oil_description": "la douceur de ses notes florales et herbacées.",
+      "symbol_description": "le croissant de lune, représentant les cycles et les transformations.",
+      "accessories": [
+        "Un diffuseur."
+      ],
+      "banner_id": "2027-01-17",
+      "emotional_anchor": "Je peux aimer ce qui a été sans attendre du présent qu'il lui ressemble.",
+      "daily_action": "Accorde-toi un moment en harmonie avec ton état intérieur : du repos si tu ressens de la fatigue, une promenade si tu éprouves le besoin de t'évader, un échange chaleureux si tu recherches de la compagnie ou une activité créative si tu ressens l'envie de t'exprimer. Respecte tes besoins d'aujourd'hui, indépendamment de ce qu'ils étaient hier."
+    }
+  },
+  {
+    "day": 18,
+    "message": "Lorsque le bruit intérieur s'apaise, ce qui compte véritablement devient plus facile à entendre.",
+    "stone": "Sodalite",
+    "essential_oil": "Néroli",
+    "symbol": "⚕",
+    "ritual": "Le seuil du silence · 1 minute\nDépose une goutte d'huile essentielle de néroli sur ton mouchoir et approche-le doucement de ton visage, sans contact avec la peau. Découvre les différentes nuances de sa fragrance, entre la fraîcheur des agrumes et la douceur des fleurs d'oranger. Dépose ensuite le mouchoir près de toi et installe-toi confortablement, ta sodalite reposant au creux de ta main. Ferme les yeux et laisse progressivement les bruits environnants devenir l'arrière-plan de cet instant.\n\nLaisser passer le tumulte · 1 minute 30\nImagine que tu observes une rue animée depuis une fenêtre. Chaque personne qui passe représente une pensée : une obligation, un souvenir, une inquiétude ou une conversation que tu rejoues intérieurement. Tu peux les voir apparaître sans avoir besoin de les suivre. Lorsqu'une pensée retient ton attention, reconnais simplement sa présence avant de la laisser poursuivre son chemin. Ressens le contact stable de la sodalite dans ta main, tandis que ce mouvement intérieur continue sans que tu aies à intervenir.\n\nCe qui demeure essentiel · 1 minute 30\nAu milieu de ce silence, pose-toi une seule question : « Parmi tout ce qui occupe mon esprit aujourd'hui, qu'est-ce qui mérite réellement mon attention ? » Ne cherche pas à établir une liste. Laisse émerger une réponse : une conversation importante, une décision à prendre, un besoin de repos ou une préoccupation que tu souhaites enfin aborder. Distingue ce qui nécessite véritablement ton attention de ce qui ne fait qu'entretenir ton agitation. Reste quelques instants avec cette seule réponse, comme si tu venais de dégager un espace autour d'elle.\n\nRetrouver son axe · 1 minute\nOuvre les yeux et, de ta main libre, trace lentement dans l'air une ligne verticale, puis une courbe serpentant autour de celle-ci pour évoquer le symbole ⚕. Imagine cet axe comme la direction que tu souhaites conserver, même lorsque tes pensées s'en éloignent. Accueille une dernière fois les notes délicates du néroli et prononce intérieurement ces mots : « Je n'ai pas besoin de répondre à toutes mes pensées. Je choisis celles auxquelles j'accorde mon attention. »",
+    "details_2027": {
+      "title": "L'espace entre les pensées",
+      "reflection": "À force de chercher des réponses, d'anticiper les événements et de vouloir prendre les bonnes décisions, nous finissons parfois par ne plus distinguer nos véritables préoccupations du flot de pensées qui les accompagne. Le silence n'apporte pas nécessairement de réponse immédiate, mais il offre un espace dans lequel nos priorités peuvent retrouver leur juste place. Aujourd'hui, ne cherche pas à penser davantage. Accorde-toi simplement la possibilité d'entendre ce que l'agitation quotidienne recouvre.",
+      "duration_minutes": {
+        "min": 5,
+        "max": 5
+      },
+      "stone_description": "le discernement et la clarté intérieure.",
+      "essential_oil_description": "la délicatesse de ses notes florales et légèrement orangées.",
+      "symbol_description": "le caducée à un serpent, associé symboliquement à l'équilibre intérieur.",
+      "accessories": [
+        "Un mouchoir."
+      ],
+      "banner_id": "2027-01-18",
+      "emotional_anchor": "Dans le silence, je retrouve la clarté de ce qui compte véritablement.",
+      "daily_action": "Avant de prendre une décision aujourd'hui, accorde-toi une minute sans téléphone, sans conversation et sans distraction. Demande-toi ce qui motive réellement ton choix : une nécessité, une envie ou une pression extérieure."
+    }
+  },
+  {
+    "day": 19,
+    "message": "Lorsque tout semble t'échapper, ton souffle demeure un chemin pour revenir à l'instant présent.",
+    "stone": "Hématite",
+    "essential_oil": "Eucalyptus",
+    "symbol": "🜃",
+    "ritual": "Retrouver le contact avec la terre · 1 minute\nVerse une goutte d'huile essentielle d'eucalyptus dans ton diffuseur. Installe-toi sur une chaise, les pieds bien à plat sur le sol, et laisse tes épaules se relâcher. Accueille la fraîcheur végétale qui se dégage progressivement dans la pièce. Prends ton hématite et remarque sa densité, sa température et le poids qu'elle exerce dans ta paume. Porte ensuite ton attention sur tes pieds, puis sur les points de contact de ton corps avec la chaise. Ressens la stabilité de ce qui te soutient, sans que tu aies à fournir le moindre effort.\n\nLe rythme de ton souffle · 1 minute 30\nFerme les yeux et commence à respirer en comptant intérieurement jusqu'à quatre à l'inspiration, puis jusqu'à quatre à l'expiration, sans retenir ni forcer ton souffle. À chaque expiration, relâche légèrement la pression de tes doigts autour de l'hématite. Laisse ce mouvement accompagner le rythme de ta respiration. Si le rythme de quatre temps ne te convient pas, retrouve simplement ta respiration naturelle. Il n'y a aucune performance à atteindre : seulement un mouvement régulier auquel revenir lorsque ton attention se disperse.\n\nLa solidité sous le mouvement · 1 minute 30\nImagine un arbre au cœur de l'hiver, dont les branches ondulent sous le vent tandis que ses racines demeurent profondément ancrées dans la terre. À l'inspiration, redresse légèrement ta colonne vertébrale, comme un tronc qui s'élève vers le ciel. À l'expiration, laisse tes épaules s'abaisser et ressens le poids de ton corps porté par le sol. Poursuis ce mouvement subtil au rythme de ton souffle. La densité de l'hématite contraste avec la légèreté de l'air qui circule en toi. Savoure cette rencontre entre la solidité de la terre et la liberté du mouvement. Pendant quelques instants, laisse ton corps trouver naturellement son équilibre, sans rien attendre de plus.\n\nL'empreinte de la stabilité · 1 minute\nOuvre les yeux et trace du bout de l'index, sur ta cuisse, un triangle pointé vers le bas traversé d'une ligne horizontale : le symbole de la terre 🜃. Ressens de nouveau tes pieds en contact avec le sol et le poids de l'hématite dans ta main. Prononce intérieurement ces mots : « Je ne maîtrise pas tout ce qui m'entoure, mais je peux choisir la manière dont j'y réponds. » Reste quelques respirations dans cette posture avant d'arrêter la diffusion.",
+    "details_2027": {
+      "title": "L'ancre du souffle",
+      "reflection": "Les imprévus, les responsabilités et les inquiétudes peuvent donner l'impression que notre stabilité dépend entièrement de ce qui se passe autour de nous. Pourtant, il existe des points d'appui que nous pouvons retrouver sans attendre que les circonstances changent : le contact de nos pieds avec le sol, le poids de notre corps et le mouvement naturel de notre respiration. L'ancrage ne consiste pas à immobiliser la vie, mais à retrouver une présence suffisamment stable pour continuer à avancer lorsqu'elle devient mouvementée.",
+      "duration_minutes": {
+        "min": 5,
+        "max": 5
+      },
+      "stone_description": "la stabilité et l'enracinement.",
+      "essential_oil_description": "la fraîcheur de ses notes végétales et boisées.",
+      "symbol_description": "la terre, représentant la stabilité et l'enracinement.",
+      "accessories": [
+        "Un diffuseur."
+      ],
+      "banner_id": "2027-01-19",
+      "emotional_anchor": "Mon souffle me ramène au présent, là où je peux retrouver mes appuis.",
+      "daily_action": "Lorsque tu sentiras la précipitation ou l'inquiétude prendre le dessus, immobilise-toi quelques instants. Ressens tes pieds sur le sol, prends trois respirations tranquilles et identifie une seule action qui dépend réellement de toi."
+    }
+  },
+  {
+    "day": 20,
+    "message": "La douceur n'enlève rien à ta force. Elle t'apprend à avancer sans te faire violence.",
+    "stone": "Quartz rose",
+    "essential_oil": "Mandarine rouge",
+    "symbol": "✦",
+    "ritual": "Un cocon de tendresse · 1 minute\nInstalle-toi confortablement et enveloppe-toi dans ton plaid. Dépose une goutte d'huile essentielle de mandarine rouge sur ton mouchoir et place-le à proximité. Laisse sa fragrance évoquer la douceur réconfortante des agrumes en hiver. Prends ton quartz rose entre tes mains et laisse-le se réchauffer progressivement au contact de ta peau. Apprécie le contraste entre la fraîcheur de la pierre, la chaleur de tes paumes et la douceur du tissu qui t'enveloppe.\n\nLa délicatesse du toucher · 1 minute 15\nFerme les yeux et fais lentement glisser la surface lisse de ton quartz rose le long de ta joue, de la tempe jusqu'à la mâchoire. Reproduis ce geste de l'autre côté de ton visage, avec la délicatesse d'une caresse. Laisse ensuite la pierre reposer dans ta main et effleure doucement ton front du bout des doigts, puis tes tempes et la naissance de ta nuque. Ne cherche pas à réaliser un massage précis. Laisse simplement tes gestes exprimer toute la tendresse que tu souhaites t'offrir.\n\nL'étreinte intérieure · 1 minute 30\nDépose ton quartz rose près de toi et croise délicatement tes bras sur ta poitrine, chaque main reposant sur le bras opposé. Ressens la chaleur de cette étreinte et laisse ton corps s'abandonner au confort de ton plaid. Imagine que ce geste constitue un refuge dans lequel tu peux demeurer aussi longtemps que tu le souhaites. Accueille les notes sucrées de la mandarine et murmure ces quelques mots : « Cet instant m'appartient. Je n'ai rien à prouver, rien à accomplir. Je m'offre simplement la douceur de ma propre présence. » Prolonge cette étreinte dans le silence, au rythme naturel de ta respiration.\n\nLe rayonnement de la douceur · 1 minute 15\nLibère lentement tes bras et ouvre les yeux. Dessine du bout de l'index le symbole ✦ sur la paume de ta main. Imagine ses quatre pointes diffusant une douce lumière rosée qui se propage progressivement le long de ton bras, gagne tes épaules, traverse ta poitrine et enveloppe l'ensemble de ton corps. Laisse cette image prolonger la sensation de réconfort que tu viens de créer. Referme délicatement ta main et prononce intérieurement ces mots : « La tendresse que je porte en moi mérite aussi de m'être destinée. » Savoure encore quelques instants la chaleur de ton cocon avant de retrouver le cours de ta journée.",
+    "details_2027": {
+      "title": "La force des gestes tendres",
+      "reflection": "Nous associons souvent la force à notre capacité à supporter les difficultés, à poursuivre nos efforts et à répondre aux attentes. Mais il existe une autre forme de courage : reconnaître ses limites, respecter ses besoins et s'accorder la même bienveillance que celle que nous offrons aux personnes qui nous sont chères. La douceur n'est pas un renoncement. Elle est une manière de préserver ses ressources pour continuer à avancer sans s'épuiser.",
+      "duration_minutes": {
+        "min": 5,
+        "max": 5
+      },
+      "stone_description": "la tendresse et la bienveillance envers soi.",
+      "essential_oil_description": "la douceur de ses notes fruitées, sucrées et réconfortantes.",
+      "symbol_description": "l'étoile à quatre branches, représentant la douceur que l'on fait rayonner.",
+      "accessories": [
+        "Un mouchoir."
+      ],
+      "banner_id": "2027-01-20",
+      "emotional_anchor": "La douceur que je m'accorde est une forme précieuse d'amour envers moi-même.",
+      "daily_action": "Offre-toi un plaisir exclusivement sensoriel : savoure une boisson chaude, enveloppe-toi dans un vêtement particulièrement doux, écoute une musique réconfortante ou prends un bain chaud. Profite pleinement de cet instant, sans chercher à le rendre utile ou productif."
+    }
+  },
+  {
+    "day": 21,
+    "message": "Ralentir, ce n'est pas interrompre le cours de ta vie. C'est retrouver le plaisir de l'habiter.",
+    "stone": "Howlite",
+    "essential_oil": "Bois de cèdre",
+    "symbol": "☁",
+    "ritual": "L'invitation à ralentir · 1 minute\nVerse une goutte d'huile essentielle de bois de cèdre dans ton diffuseur. Installe-toi confortablement et laisse ta howlite reposer au creux de ta main. Observe ses fines lignes grises, semblables aux ramifications d'un paysage enneigé. Parcours-les du regard, librement, sans chercher à suivre un tracé précis. Remarque les nuances, les intersections et les espaces blancs qui les séparent. Laisse la profondeur boisée du cèdre accompagner cette contemplation, comme si le rythme du monde extérieur s'éloignait progressivement.\n\nUne minute hors du temps · 1 minute\nFerme doucement les yeux et laisse tes mains reposer sur tes cuisses. Accueille le silence, la température de l'air et le contact de la pierre avec ta peau. Laisse ta respiration suivre son rythme naturel. Durant cette minute, rien ne t'est demandé. Il n'y a aucun objectif à atteindre, aucune pensée à retenir, aucune émotion particulière à rechercher. Savoure simplement le privilège de ne rien avoir à faire.\n\nAu gré des nuages · 1 minute 30\nImagine un vaste ciel d'hiver dans lequel dérivent quelques nuages. Observe leurs contours se transformer lentement, leurs nuances varier sous la lumière et les espaces de ciel se dévoiler entre eux. Laisse ton imagination suivre leur mouvement, sans chercher à retenir une forme plutôt qu'une autre. La fragrance boisée du cèdre évoque une forêt paisible sous cet horizon changeant. Prends plaisir à contempler ce paysage intérieur, à en découvrir la profondeur et à t'y attarder. Pour quelques instants encore, laisse le temps s'écouler sans chercher à le mesurer.\n\nLa lenteur retrouvée · 1 minute\nOuvre les yeux. Avant de reprendre tes activités, effleure du pouce la surface de ta howlite et apprécie sa texture avec une attention renouvelée. De ta main libre, dessine lentement le symbole du nuage ☁ dans l'air, en suivant chacune de ses courbes sans précipitation. Prolonge cette sensation de liberté et prononce intérieurement ces mots : « Je m'accorde le temps de vivre, et pas seulement celui d'accomplir. » Savoure encore quelques instants la fragrance du bois de cèdre, puis arrête la diffusion.",
+    "details_2027": {
+      "title": "L'art de suspendre le temps",
+      "reflection": "À force de vouloir gagner du temps, nous oublions parfois de savourer celui dont nous disposons. Les gestes deviennent automatiques, les sensations passent inaperçues et notre esprit devance constamment l'instant que nous vivons. Pourtant, il suffit parfois de ralentir pour redécouvrir la richesse de ce qui nous entoure. Aujourd'hui, offre-toi le luxe de quelques minutes durant lesquelles rien ne presse, rien ne t'attend et rien ne mérite davantage ton attention que l'instant présent.",
+      "duration_minutes": {
+        "min": 4.5,
+        "max": 4.5
+      },
+      "stone_description": "la patience et la tranquillité.",
+      "essential_oil_description": "la profondeur de ses notes boisées et chaleureuses.",
+      "symbol_description": "le nuage, représentant la légèreté et la liberté de suivre son propre rythme.",
+      "accessories": [
+        "Un diffuseur."
+      ],
+      "banner_id": "2027-01-21",
+      "emotional_anchor": "La lenteur révèle une richesse que la précipitation laisse échapper.",
+      "daily_action": "Choisis un plaisir simple — déguster une boisson chaude, écouter une musique ou contempler un paysage — et savoure-le sans te soucier du temps qui passe."
+    }
+  },
+  {
+    "day": 22,
+    "message": "Lorsque ta vie change de direction, les petits repères du quotidien peuvent devenir de précieux points d'appui.",
+    "stone": "Lapis-lazuli",
+    "essential_oil": "Myrrhe",
+    "symbol": "🜂",
+    "ritual": "Retrouver une présence familière · 1 minute\nDépose une goutte d'huile essentielle de myrrhe sur ton mouchoir et place-le à proximité. Installe-toi dans un endroit où tu apprécies de passer du temps. Prends ton lapis-lazuli et découvre ses nuances de bleu, sa densité et les particularités de sa surface. Porte ensuite ton regard sur les objets qui t'entourent. Reconnais ceux qui font partie de ton quotidien depuis longtemps : un meuble, une photographie, un livre ou un objet auquel tu tiens. Malgré les changements que tu peux traverser, certaines présences familières continuent d'accompagner ton existence.\n\nLes trois rendez-vous avec soi · 1 minute 30\nSur ta feuille, inscris trois mots : Matin, Journée, Soir. À côté de chacun, note une habitude simple qui pourrait devenir un rendez-vous agréable avec toi-même. Le matin, prendre ton petit-déjeuner près d'une fenêtre. Dans la journée, marcher quelques minutes à l'extérieur. Le soir, retrouver le plaisir de lire quelques pages avant de dormir. Choisis des habitudes compatibles avec ta situation actuelle, suffisamment accessibles pour ne pas devenir de nouvelles contraintes. Il ne s'agit pas de remplir ton emploi du temps, mais de lui redonner quelques repères familiers.\n\nRendre le changement habitable · 1 minute 30\nDessine le symbole du feu 🜂 sous les trois rendez-vous que tu viens d'inscrire. Dépose ton lapis-lazuli au centre du triangle. Imagine-toi demain, en train de vivre l'un de ces moments. Retrouve mentalement le lieu, les gestes que tu accompliras et les sensations que tu aimerais éprouver. Laisse cette scène prendre une forme concrète, comme un aperçu de cette nouvelle organisation que tu construis à ton rythme. Prononce intérieurement ces mots : « Même lorsque mes habitudes changent, je peux créer de nouveaux moments dans lesquels je me sens bien. »\n\nUn repère à emporter · 1 minute\nPlie ta feuille et place-la dans un endroit où tu pourras facilement la retrouver. Glisse ton lapis-lazuli dans ta poche. Au cours de la journée, sa présence pourra te rappeler les trois moments que tu as choisis. Accueille une dernière fois la fragrance profonde de la myrrhe et prends quelques instants pour apprécier la perspective de retrouver un quotidien qui te ressemble, même si celui-ci doit prendre une forme différente de celle que tu connaissais auparavant.",
+    "details_2027": {
+      "title": "Retrouver ses repères",
+      "reflection": "Un changement professionnel, une séparation, un déménagement ou le départ d'un enfant peuvent bouleverser une organisation familière. Lorsque les habitudes disparaissent, les journées semblent parfois perdre leur rythme et leur cohérence. Retrouver ses repères ne signifie pas reconstruire immédiatement une nouvelle existence. Cela commence souvent par des choses très simples : retrouver le plaisir de son café du matin, aménager un espace familier ou instaurer un rendez-vous régulier avec une personne chère. Ces petits points de stabilité permettent de s'approprier progressivement une nouvelle réalité.",
+      "duration_minutes": {
+        "min": 5,
+        "max": 5
+      },
+      "stone_description": "la continuité et la fidélité à soi.",
+      "essential_oil_description": "la profondeur de ses notes boisées et balsamiques.",
+      "symbol_description": "le feu, représentant la transformation.",
+      "accessories": [
+        "Un mouchoir, une feuille et un crayon."
+      ],
+      "banner_id": "2027-01-22",
+      "emotional_anchor": "Même lorsque ma vie change, je peux créer de nouveaux repères dans lesquels me sentir bien.",
+      "daily_action": "Mets en place l'un des trois rendez-vous inscrits sur ta feuille. Renouvelle-le au cours des prochains jours afin qu'il devienne progressivement un repère familier."
+    }
+  },
+  {
+    "day": 23,
+    "message": "Ton refus n'a pas besoin de l'approbation des autres pour être légitime.",
+    "stone": "Cornaline",
+    "essential_oil": "Petit grain bigarade",
+    "symbol": "✶",
+    "ritual": "Incarner sa force · 1 minute\nMélange une goutte d'huile essentielle de petit grain bigarade à 10 ml d'huile végétale de ton choix, soit deux cuillères à café. Applique une petite quantité de cette préparation sur l'intérieur de ton poignet. Prends ta cornaline et place-toi debout, les pieds légèrement écartés. Redresse ton dos, dégage tes épaules et relève naturellement la tête. Ressens la stabilité de cette posture. Laisse les notes végétales et boisées du petit grain bigarade accompagner cette sensation de présence et de détermination.\n\nUne voix qui ne s'efface plus · 1 minute 15\nPorte ta cornaline contre ta poitrine et prononce à voix haute les phrases suivantes, en laissant quelques secondes entre chacune : « Non, je ne suis pas disponible. » « Non, cela ne me convient pas. » « Non, je ne souhaite pas prendre cet engagement. » Écoute la manière dont ta voix résonne lorsque tu exprimes une décision sans chercher à l'atténuer. Recommence avec une voix posée, audible et déterminée. Tu n'as pas besoin de parler plus fort pour donner davantage de force à tes paroles.\n\nTenir sa position · 1 minute 30\nImagine qu'une personne insiste après avoir entendu ton refus. Elle te demande de faire un effort supplémentaire ou tente de te faire changer d'avis. Conserve ta posture et réponds simplement : « Je comprends ta demande, mais ma réponse reste non. » Accorde-toi quelques secondes de silence, sans chercher à combler cet espace par une justification. Entraîne-toi ensuite avec cette seconde formulation : « Ma décision est prise. Je te remercie de la respecter. » Ressens la différence entre exprimer une limite et devoir continuellement la défendre. Ta réponse peut rester courtoise sans devenir négociable.\n\nL'affirmation de sa puissance · 1 minute 15\nDe ta main libre, trace devant toi le symbole ✶, en donnant à chacun de ses six rayons une direction franche. Imagine cette étoile comme l'expression d'une présence qui ne cherche plus à se réduire pour répondre aux attentes extérieures. Rapproche ton poignet parfumé de ton visage et prononce avec conviction : « Mes limites ne sont pas une demande d'autorisation. Elles expriment les décisions que je prends pour moi. » Conserve encore quelques respirations dans cette posture stable et affirmée.",
+    "details_2027": {
+      "title": "La force d'un non",
+      "reflection": "Dire oui lorsque l'on souhaiterait dire non conduit parfois à accepter des engagements qui dépassent nos disponibilités, nos envies ou nos limites. Par peur de décevoir, de créer un désaccord ou de paraître désagréable, nous pouvons finir par laisser les autres décider de la place qu'ils occupent dans notre existence. Pourtant, exprimer un refus n'est pas une marque d'hostilité. C'est affirmer clairement une décision qui nous appartient. Aujourd'hui, retrouve la force de faire entendre ta voix sans diminuer la portée de tes paroles.",
+      "duration_minutes": {
+        "min": 5,
+        "max": 5
+      },
+      "stone_description": "le courage, l'assurance et la détermination.",
+      "essential_oil_description": "l'équilibre entre la fraîcheur de ses notes végétales et la profondeur de ses nuances boisées.",
+      "symbol_description": "l'étoile à six branches, représentant le rayonnement de sa force personnelle.",
+      "accessories": [
+        "Une huile végétale de ton choix adaptée à la peau, un petit récipient et une cuillère à café."
+      ],
+      "banner_id": "2027-01-23",
+      "emotional_anchor": "Ma voix a de la force. Mes décisions m'appartiennent et mes limites méritent d'être respectées.",
+      "daily_action": "Si une sollicitation ne correspond ni à tes disponibilités ni à tes envies, exprime clairement ton refus, sans inventer de prétexte ni multiplier les justifications."
+    }
+  },
+  {
+    "day": 24,
+    "message": "Une envie que tu prends le temps d'écouter peut devenir le commencement d'une belle aventure.",
+    "stone": "Pierre de lune",
+    "essential_oil": "Ylang-ylang",
+    "symbol": "☽",
+    "ritual": "Éveiller sa curiosité · 1 minute\nDépose une goutte d'huile essentielle d'ylang-ylang sur ton mouchoir et place-le à proximité. Prends ta pierre de lune et incline-la légèrement pour découvrir ses reflets. Laisse sa luminosité changeante et les notes exotiques de l'ylang-ylang éveiller ton imagination. Pense aux expériences que tu aimerais découvrir un jour : visiter un pays, apprendre à réaliser un objet, assister à un spectacle, essayer une nouvelle activité ou rencontrer des personnes partageant l'une de tes passions.\n\nLa constellation de tes envies · 1 minute 15\nAu centre de ta feuille, dessine un croissant de lune ☽. Autour de lui, inscris spontanément cinq envies, petites ou grandes, sans chercher à les classer. Tu peux également les représenter par des dessins ou quelques mots colorés. Laisse-toi surprendre par ce qui apparaît sur cette feuille. Certaines envies peuvent être très simples, comme découvrir un nouvel endroit près de chez toi, tandis que d'autres peuvent ouvrir des perspectives beaucoup plus vastes.\n\nLe plaisir de l'anticipation · 1 minute 15\nChoisis parmi ces cinq envies celle qui suscite le plus d'enthousiasme. Ferme les yeux et imagine le moment où elle se concrétise. Découvre les couleurs du lieu, son atmosphère, les personnes qui pourraient t'accompagner ou le plaisir que tu éprouverais à vivre cette expérience. Attarde-toi sur les détails qui la rendent particulièrement attirante. Laisse naître en toi cette délicieuse impatience que l'on ressent à l'approche d'un événement que l'on attend avec plaisir.\n\nDonner rendez-vous à ses envies · 1 minute\nOuvre les yeux et souligne l'envie que tu viens de choisir. Dépose ta pierre de lune à côté de ces mots et imagine une première manière de t'en rapprocher : découvrir un programme, parcourir quelques photographies, rechercher un lieu ou réserver une date. Laisse la fragrance de l'ylang-ylang accompagner cette perspective nouvelle. Prononce intérieurement ces mots : « J'aime savoir que de belles expériences m'attendent encore. »",
+    "details_2027": {
+      "title": "L'étincelle de l'envie",
+      "reflection": "Il existe une forme d'enthousiasme particulière, celle que nous ressentons lorsque nous découvrons quelque chose qui éveille notre curiosité. Une destination inconnue, une activité créative, une nouvelle passion ou une expérience que nous aimerions tenter peuvent soudain donner une autre couleur à nos journées. Ces envies entretiennent notre capacité à nous émerveiller et à nous projeter avec plaisir dans l'avenir. Aujourd'hui, laisse libre cours à cette imagination qui donne du relief à ton existence.",
+      "duration_minutes": {
+        "min": 4.5,
+        "max": 4.5
+      },
+      "stone_description": "l'imagination et la naissance des possibilités.",
+      "essential_oil_description": "la richesse de ses notes florales et exotiques.",
+      "symbol_description": "le croissant de lune, représentant la naissance d'une envie.",
+      "accessories": [
+        "Un mouchoir, une feuille et des crayons."
+      ],
+      "banner_id": "2027-01-24",
+      "emotional_anchor": "Mes envies donnent des couleurs à mon avenir et entretiennent mon enthousiasme.",
+      "daily_action": "Consacre quelques minutes à explorer l'envie que tu as choisie. Découvre ce qui pourrait te permettre de la concrétiser et savoure le plaisir de cette perspective."
+    }
+  },
+  {
+    "day": 25,
+    "message": "Le plaisir n'est pas une récompense que tu dois mériter. Il fait pleinement partie de la vie.",
+    "stone": "Citrine",
+    "essential_oil": "Pamplemousse",
+    "symbol": "☀",
+    "ritual": "Un rayon de plaisir · 1 minute\nPrépare ta boisson chaude préférée et installe-toi dans un endroit agréable. Dépose une goutte d'huile essentielle de pamplemousse sur ton mouchoir, à distance de ta tasse. Prends ta citrine et observe ses nuances dorées, semblables aux rayons du soleil qui réchauffent les journées de janvier. Laisse la fragrance pétillante du pamplemousse éveiller tes sens. Accorde-toi le plaisir d'être ici, simplement pour vivre un moment agréable, indépendamment de ce que tu as accompli aujourd'hui.\n\nLa volupté de l'instant · 1 minute 30\nDépose ta citrine près de ta tasse et enveloppe celle-ci de tes deux mains. Ressens sa chaleur, observe la vapeur qui s'en échappe et apprécie le parfum de ta boisson. Prends une première gorgée et découvre ses nuances de saveur. Attarde-toi sur les sensations qu'elle laisse en bouche avant d'en prendre une seconde. Si ton esprit revient à ce que tu pourrais faire pendant ce temps, laisse cette pensée passer. Pour l'instant, tu n'as rien d'autre à faire que savourer ce que tu as choisi de t'offrir.\n\nLes rayons de tes plaisirs · 1 minute 30\nDessine un soleil ☀ au centre de ta feuille. Au bout de chacun de ses rayons, inscris un plaisir que tu pourrais t'offrir sans attendre une occasion particulière : acheter quelques fleurs, écouter ton morceau préféré, porter un parfum que tu aimes, prendre un petit-déjeuner en terrasse, regarder un film ou t'offrir une pâtisserie. Compose ainsi ta propre palette de plaisirs, en privilégiant ce qui éveille chez toi une envie spontanée. Entoure celui que tu aimerais vivre aujourd'hui, uniquement parce qu'il te procure de la joie.\n\nUne joie qui t'appartient · 1 minute\nDépose ta citrine au centre du soleil que tu viens de dessiner. Regarde les plaisirs qui rayonnent autour d'elle comme autant d'occasions d'enrichir ton quotidien. Savoure quelques nouvelles gorgées de ta boisson et profite de la fraîcheur parfumée du pamplemousse. Prononce intérieurement ces mots : « Je n'ai pas besoin d'une raison particulière pour m'offrir un moment heureux. Le plaisir a naturellement sa place dans mon existence. »",
+    "details_2027": {
+      "title": "Le plaisir sans condition",
+      "reflection": "« Je prendrai du temps pour moi lorsque j'aurai terminé. » Cette phrase semble anodine, pourtant elle repousse souvent les moments agréables à une heure qui ne vient jamais. Les tâches s'enchaînent, les obligations se renouvellent et le plaisir finit par devenir une récompense occasionnelle plutôt qu'une composante naturelle du quotidien. Tu n'as pas besoin d'avoir accompli suffisamment de choses pour profiter d'un instant qui te fait du bien. Aujourd'hui, découvre le plaisir de t'accorder une parenthèse sans condition, sans contrepartie et sans justification.",
+      "duration_minutes": {
+        "min": 5,
+        "max": 5
+      },
+      "stone_description": "la joie et le plaisir de vivre.",
+      "essential_oil_description": "la fraîcheur pétillante de ses notes fruitées et acidulées.",
+      "symbol_description": "le soleil, représentant la joie que l'on s'autorise à éprouver.",
+      "accessories": [
+        "Un mouchoir, une boisson chaude de ton choix, une feuille et un crayon."
+      ],
+      "banner_id": "2027-01-25",
+      "emotional_anchor": "Je n'ai pas à mériter les instants heureux pour avoir le droit de les vivre.",
+      "daily_action": "Offre-toi le plaisir que tu as entouré sur ta feuille, sans attendre d'avoir terminé toutes tes obligations."
+    }
+  },
+  {
+    "day": 26,
+    "message": "La nuit n'est pas faite pour trouver toutes les réponses. Elle t'offre le droit de laisser certaines questions attendre demain.",
+    "stone": "Améthyste",
+    "essential_oil": "Lavande fine",
+    "symbol": "✦",
+    "ritual": "Préparer le silence de la nuit · 1 minute\nÀ l'approche du coucher, verse une goutte d'huile essentielle de lavande fine dans ton diffuseur. Installe-toi dans un endroit confortable, éclairé d'une lumière tamisée. Dépose ton améthyste près de ton carnet et observe ses nuances violettes, qui évoquent les dernières couleurs du ciel avant la nuit. Laisse la fragrance de la lavande accompagner ce changement d'atmosphère. Tes activités touchent à leur fin et tu n'as plus besoin de maintenir le même niveau d'attention que durant la journée.\n\nConfier ses pensées au papier · 1 minute 15\nOuvre ton carnet et inscris en quelques mots les pensées qui reviennent régulièrement lorsque tu cherches à dormir. Une tâche à ne pas oublier, un rendez-vous à préparer, une conversation à reprendre ou une décision en attente. Il ne s'agit pas de raconter ta journée ni de chercher des solutions. Note simplement ce que ton esprit tente de retenir. Dessine ensuite le symbole ✦ au bas de la page et referme ton carnet. Ces pensées sont désormais consignées. Tu pourras les retrouver demain sans avoir besoin de les garder à l'esprit cette nuit.\n\nLa traversée du ciel nocturne · 1 minute 45\nPrends ton améthyste et ferme les yeux. Imagine un ciel nocturne parsemé d'étoiles. Choisis l'une d'elles et laisse ton attention se porter sur sa luminosité, sa couleur et l'espace silencieux qui l'entoure. Si une pensée revient, rappelle-toi que tu pourras t'en occuper demain, puis retrouve cette étoile. Tu n'as pas à lutter contre ce qui traverse ton esprit. Laisse ta respiration suivre son rythme naturel et demeure quelques instants dans ce paysage nocturne, sans chercher à provoquer le sommeil.\n\nDemain peut attendre · 1 minute\nPrononce intérieurement ces mots : « Ma journée est terminée. Ce qui reste à faire retrouvera sa place demain. Cette nuit appartient à mon repos. » Laisse cette phrase résonner dans le silence, sans rien ajouter. Lorsque le rituel s'achève, ouvre les yeux, dépose ton améthyste sur ton carnet et arrête la diffusion. Aère la pièce avant de te coucher et poursuis ta soirée dans cette atmosphère paisible.",
+    "details_2027": {
+      "title": "Les pensées en veille",
+      "reflection": "Au moment de dormir, lorsque les sollicitations extérieures disparaissent, les pensées prennent parfois toute la place. Les conversations de la journée se rejouent, les tâches du lendemain s'accumulent et l'esprit poursuit son activité alors que le corps réclame du repos. Chercher à faire taire ses pensées peut devenir une source d'agitation supplémentaire. Ce soir, accorde-leur un espace en dehors de ta nuit. Tu pourras les retrouver demain, sans avoir besoin de les retenir jusque dans ton sommeil.",
+      "duration_minutes": {
+        "min": 5,
+        "max": 5
+      },
+      "stone_description": "le recueillement et la tranquillité intérieure.",
+      "essential_oil_description": "la douceur de ses notes florales et herbacées.",
+      "symbol_description": "l'étoile à quatre branches, représentant le passage vers la nuit.",
+      "accessories": [
+        "Un diffuseur, un carnet et un crayon."
+      ],
+      "banner_id": "2027-01-26",
+      "emotional_anchor": "Je peux laisser mes pensées en attente et offrir à mon esprit le repos dont il a besoin.",
+      "daily_action": "Conserve ton carnet à proximité pour les prochaines soirées. Si une pensée revient au moment du coucher, note-la en quelques mots plutôt que de continuer à la développer mentalement."
+    }
+  },
+  {
+    "day": 27,
+    "message": "Tu n'as pas à conserver dans ton corps toutes les tensions que la journée a fait naître.",
+    "stone": "Aventurine",
+    "essential_oil": "Romarin",
+    "symbol": "⚕",
+    "ritual": "Défaire les premières tensions · 1 minute\nDépose une goutte d'huile essentielle de romarin sur ton mouchoir et place-le à proximité. Place-toi debout, les pieds légèrement écartés. Laisse tes bras pendre le long de ton corps et desserre ta mâchoire. Soulève tes épaules à l'inspiration, puis laisse-les redescendre à l'expiration. Répète ce mouvement trois fois, avant d'effectuer quelques rotations souples des épaules vers l'arrière.\n\nRetrouver la liberté du mouvement · 1 minute 30\nSecoue légèrement tes mains, puis laisse ce mouvement gagner tes poignets et tes avant-bras. Fléchis légèrement les genoux et laisse ton corps effectuer de petits mouvements de balancement de gauche à droite. Accompagne-les en laissant tes bras suivre naturellement le mouvement. Expire librement, éventuellement en laissant échapper un soupir. Il ne s'agit pas de reproduire une chorégraphie, mais de retrouver le plaisir de bouger sans contrainte. Reste dans une amplitude confortable et laisse les mouvements devenir de plus en plus fluides.\n\nOuvrir l'espace · 1 minute 30\nPrends ton aventurine et joins tes mains devant ta poitrine. À l'inspiration, élève-les vers le ciel, dans la limite de ton confort. À l'expiration, sépare tes bras et laisse-les redescendre de chaque côté de ton corps. Reproduis ce geste plusieurs fois en appréciant l'ouverture de ta poitrine et la mobilité de tes épaules. Imagine que tu retrouves autour de toi un espace suffisamment vaste pour respirer, bouger et t'exprimer librement. Termine en ramenant tes mains contre ta poitrine.\n\nLa légèreté retrouvée · 1 minute\nDe ta main libre, dessine dans l'air la courbe sinueuse du symbole ⚕, en accompagnant son tracé d'un mouvement souple du poignet et du bras. Laisse ensuite tes bras retrouver leur position naturelle. Redécouvre quelques instants la fragrance végétale du romarin et remarque les sensations présentes dans tes épaules, ta nuque et tes mains. Prononce intérieurement ces mots : « Je retrouve le plaisir d'habiter un corps libre de ses mouvements. »",
+    "details_2027": {
+      "title": "Le corps se libère",
+      "reflection": "Une contrariété, une attente interminable, un bruit incessant ou une succession d'imprévus peuvent progressivement modifier notre posture. Les mâchoires se crispent, les épaules remontent et les gestes deviennent plus brusques. Parfois, cette accumulation se traduit par une irritabilité dont nous ne comprenons plus vraiment l'origine. Avant même de chercher à mettre des mots sur ce que tu ressens, offre à ton corps la possibilité de retrouver sa mobilité, sa souplesse et son aisance.",
+      "duration_minutes": {
+        "min": 5,
+        "max": 5
+      },
+      "stone_description": "la souplesse et la liberté du mouvement.",
+      "essential_oil_description": "la fraîcheur de ses notes aromatiques et végétales.",
+      "symbol_description": "le bâton d'Asclépios, évoquant ici le soin apporté à son corps.",
+      "accessories": [
+        "Un mouchoir."
+      ],
+      "banner_id": "2027-01-27",
+      "emotional_anchor": "Mon corps mérite de retrouver sa souplesse après avoir supporté les tensions du quotidien.",
+      "daily_action": "Lorsque tu remarqueras les premiers signes d'irritabilité, accorde-toi une courte pause physique. Desserre ta mâchoire, mobilise tes épaules et marche quelques instants avant de reprendre ton activité."
+    }
+  },
+  {
+    "day": 28,
+    "message": "Tu peux prendre de la distance avec ce qui t'entoure sans renoncer à ta sensibilité.",
+    "stone": "Hématite",
+    "essential_oil": "Sauge sclarée",
+    "symbol": "⚖",
+    "ritual": "Choisir son atmosphère · 1 minute\nInstalle-toi dans un endroit tranquille, réduis les sources de bruit et ajuste la luminosité selon tes préférences. Dépose une goutte d'huile essentielle de sauge sclarée sur ton mouchoir et place-le à une distance où sa fragrance reste discrète. Assieds-toi confortablement et dispose ton coussin sur tes genoux. Laisse tes avant-bras reposer dessus, ton hématite dans une main. Apprécie cette possibilité de choisir l'atmosphère qui t'entoure, plutôt que de devoir continuellement t'y adapter.\n\nRetrouver une sensation à la fois · 1 minute 15\nFerme les yeux et concentre ton attention sur une seule sensation : le poids de l'hématite dans ta paume. Remarque sa température, sa texture et sa densité. Laisse ensuite ton attention se porter exclusivement sur la douceur du coussin sous tes avant-bras. Termine en écoutant le son le plus discret que tu parviens à distinguer autour de toi. Accorde à chacune de ces perceptions le temps d'exister séparément. Tu n'as plus à recevoir toutes les informations en même temps.\n\nUn espace à ta mesure · 1 minute 15\nImagine-toi dans un vaste jardin entouré de hautes haies végétales. Une ouverture permet à la lumière d'y pénétrer, mais les bruits du monde extérieur y parviennent de manière atténuée. Découvre mentalement un banc confortable, installé à l'endroit qui te convient le mieux. Imagine-toi profitant de cet espace, libre d'y accueillir une présence ou de conserver cet instant pour toi. Ressens le confort de pouvoir choisir la proximité, la distance et l'intensité de ce qui entre dans ton univers.\n\nRetrouver sa juste mesure · 1 minute\nOuvre les yeux et rapproche tes mains autour de ton hématite. Imagine les deux plateaux du symbole ⚖ : l'un représente ton ouverture au monde, l'autre ton besoin de tranquillité. Aucun n'a vocation à prendre définitivement le dessus. L'équilibre peut évoluer selon les circonstances et ton état du moment. Prononce intérieurement ces mots : « Ma sensibilité a sa place dans le monde. Je peux choisir les conditions dans lesquelles elle s'exprime. » Profite encore quelques instants du calme de cet environnement.",
+    "details_2027": {
+      "title": "Quand le monde devient trop intense",
+      "reflection": "Certaines atmosphères deviennent parfois difficiles à supporter : des conversations simultanées, des lumières trop vives, une ambiance conflictuelle ou une succession de sollicitations émotionnelles. Lorsque tout devient trop intense, le besoin de s'isoler quelques instants peut apparaître. Il ne traduit ni un manque de sociabilité ni une incapacité à faire face. Il exprime simplement la nécessité de retrouver un environnement dans lequel les sensations et les émotions occupent une place plus confortable. Aujourd'hui, découvre le bien-être que procure un espace dont tu choisis toi-même l'intensité.",
+      "duration_minutes": {
+        "min": 4.5,
+        "max": 4.5
+      },
+      "stone_description": "la stabilité et la présence à soi.",
+      "essential_oil_description": "la rondeur de ses notes herbacées et légèrement ambrées.",
+      "symbol_description": "la balance, représentant l'équilibre entre ouverture au monde et préservation de son espace intérieur.",
+      "accessories": [
+        "Un mouchoir et un coussin."
+      ],
+      "banner_id": "2027-01-28",
+      "emotional_anchor": "Je peux accueillir le monde sans me laisser envahir par son intensité.",
+      "daily_action": "Identifie le premier moment où ton environnement devient trop stimulant. N'attends pas la saturation pour diminuer le volume sonore, réduire la luminosité ou t'accorder quelques minutes dans un endroit tranquille."
+    }
+  },
+  {
+    "day": 29,
+    "message": "Retrouver son énergie commence parfois par cesser de la dépenser.",
+    "stone": "Quartz clair",
+    "essential_oil": "Bois de rose",
+    "symbol": "🜄",
+    "ritual": "Déposer le poids de la fatigue · 1 minute\nDépose une goutte d'huile essentielle de bois de rose sur ton mouchoir et place-le à proximité de ton espace de repos. Bois quelques gorgées d'eau avant de t'installer confortablement sur ton canapé, le dos soutenu par le dossier et les jambes reposant sur ton coussin. Recouvre-les de ton plaid et laisse ton quartz clair reposer au creux de ta main. Apprécie la chaleur du tissu, la fraîcheur de la pierre et la délicatesse du parfum boisé qui accompagne cette parenthèse.\n\nLe corps en apesanteur · 1 minute\nFerme les yeux et porte ton attention sur les différentes parties de ton corps qui bénéficient désormais d'un soutien. Ressens le confort de tes jambes qui n'ont plus à supporter ton poids, de ton dos qui peut s'appuyer contre le dossier et de tes bras qui reposent naturellement. Imagine que tu flottes à la surface d'une eau paisible, suffisamment enveloppante pour porter l'ensemble de ton corps. Laisse cette sensation de légèreté gagner tes muscles, de la nuque jusqu'aux pieds.\n\nUn instant de véritable récupération · 2 minutes\nLaisse ta respiration suivre son rythme naturel. Savoure la chaleur de ton plaid et le contact de ton quartz avec ta peau. La fragrance délicatement florale du bois de rose accompagne ce moment de tranquillité. Il n'y a plus aucun mouvement à effectuer, aucune posture à maintenir, aucune consigne à suivre. Profite du silence et du confort de cette installation. Offre à ton corps le privilège de ne plus être sollicité et apprécie pleinement ces instants de repos.\n\nLa fraîcheur du renouveau · 1 minute\nOuvre les yeux et apprécie les sensations que cette pause a fait naître dans ton corps. De ta main libre, trace le symbole de l'eau 🜄 sur ton plaid, comme une invitation à retrouver un rythme plus fluide, respectueux de tes ressources physiques. Prononce intérieurement ces mots : « Mon corps m'accompagne chaque jour. En lui offrant du repos, je prends soin de ma vitalité. » Savoure encore quelques instants la fragrance du bois de rose avant de reprendre tes activités, sans précipitation.",
+    "details_2027": {
+      "title": "Une source de vitalité",
+      "reflection": "Lorsque la fatigue physique s'installe, nous cherchons souvent à poursuivre nos activités en mobilisant les dernières ressources dont nous disposons. Pourtant, même une courte interruption peut offrir un moment de confort à un corps constamment sollicité. Le plaisir de s'asseoir, de soutenir ses jambes, de boire tranquillement ou de relâcher le poids de sa tête prend alors une dimension particulière. Aujourd'hui, offre à ton corps une pause pendant laquelle il n'aura aucun effort à fournir.",
+      "duration_minutes": {
+        "min": 5,
+        "max": 5
+      },
+      "stone_description": "la fraîcheur et le renouvellement.",
+      "essential_oil_description": "la finesse de ses notes boisées et florales.",
+      "symbol_description": "l'eau, représentant la fluidité et le renouvellement.",
+      "accessories": [
+        "Un mouchoir, un verre d'eau, un coussin et un plaid."
+      ],
+      "banner_id": "2027-01-29",
+      "emotional_anchor": "En respectant mes besoins physiques, je préserve mes ressources pour les moments qui comptent.",
+      "daily_action": "Réserve-toi une véritable pause de dix à quinze minutes, de préférence en début d'après-midi. Installe-toi confortablement, sans téléphone ni activité parallèle, et laisse ton corps profiter pleinement de ce temps de récupération."
+    }
+  },
+  {
+    "day": 30,
+    "message": "Lorsque le jour s'achève, tu peux laisser derrière toi son agitation et retrouver la douceur de ton intimité.",
+    "stone": "Sélénite",
+    "essential_oil": "Encens",
+    "symbol": "✧",
+    "ritual": "Changer d'atmosphère · 1 minute\nÉteins les éclairages les plus vifs et conserve une lumière douce dans la pièce. Verse une goutte d'huile essentielle d'encens dans ton diffuseur. Dépose ta sélénite dans cet environnement tamisé et observe la délicatesse de ses reflets. Laisse la fragrance résineuse de l'encens transformer l'atmosphère familière de ton foyer. Ce changement de lumière et de parfum marque le début d'un autre moment de ta journée, consacré à ton confort et à ton repos.\n\nSe délester de la journée · 1 minute 15\nPasse tes mains sous un filet d'eau tiède et ressens la chaleur de l'eau sur ta peau. Masse délicatement tes paumes, puis chacun de tes doigts, comme pour remercier tes mains de tous les gestes accomplis au cours de la journée. Sèche-les avec ta serviette en appréciant la douceur du tissu. Attarde-toi quelques instants sur cette sensation de chaleur et de confort. Prononce intérieurement ces mots : « Le temps des obligations laisse maintenant place à celui de mon bien-être. » Fais de ce geste le passage symbolique entre l'agitation de la journée et la tranquillité de ta soirée.\n\nRetrouver la douceur du foyer · 1 minute 15\nRejoins l'endroit que tu as préparé et installe-toi confortablement, ta sélénite au creux de ta main. Ferme les yeux et écoute les sons familiers de ton environnement. Apprécie le confort de ton installation et retrouve les notes chaleureuses de l'encens. Laisse ton corps adopter la posture qui lui convient le mieux. Tu n'as plus besoin de maintenir l'attention, la rapidité ou la disponibilité que tes activités ont pu exiger. Profite pleinement de cette transition vers un rythme plus tranquille.\n\nLa dernière lumière · 1 minute\nOuvre les yeux et retrouve l'éclat discret de ta sélénite dans la lumière tamisée. Trace le symbole ✧ du bout du doigt sur ta cuisse, comme une signature marquant la fin de ta journée. Prononce intérieurement ces mots : « Merci pour cette journée. Je retrouve maintenant le plaisir de mon intimité et la douceur de ma soirée. » Dépose ta pierre, arrête la diffusion et aère la pièce avant de poursuivre ta soirée dans cette ambiance paisible.",
+    "details_2027": {
+      "title": "Le passage vers la nuit",
+      "reflection": "La fin des activités quotidiennes ne marque pas toujours la fin de l'agitation intérieure. Le corps conserve parfois le rythme de la journée, même lorsque nous retrouvons enfin la tranquillité de notre foyer. Créer une transition entre ces deux moments permet de distinguer le temps consacré aux obligations de celui destiné au repos. À l'image de la lumière naturelle qui change à la tombée de la nuit, transforme progressivement ton environnement pour retrouver une atmosphère propice à la détente.",
+      "duration_minutes": {
+        "min": 4.5,
+        "max": 4.5
+      },
+      "stone_description": "la sérénité et la lumière intérieure.",
+      "essential_oil_description": "la profondeur de ses notes résineuses et boisées.",
+      "symbol_description": "l'étincelle, représentant la dernière lumière du jour.",
+      "accessories": [
+        "Un diffuseur, une serviette douce."
+      ],
+      "banner_id": "2027-01-30",
+      "emotional_anchor": "Lorsque mes obligations prennent fin, je retrouve pleinement le temps qui m'appartient.",
+      "daily_action": "Pour les prochaines soirées, choisis un geste qui marquera systématiquement la fin de tes activités : changer de tenue, tamiser les lumières ou prendre une douche. Fais-en ton signal personnel de transition vers le repos."
+    }
+  },
+  {
+    "day": 31,
+    "message": "Un nouveau chapitre s'ouvre devant toi, avec tout ce qu'il contient encore de surprises, de rencontres et de découvertes.",
+    "stone": "Pierre de lune",
+    "essential_oil": "Géranium rosat",
+    "symbol": "☽",
+    "ritual": "Une lumière pour célébrer janvier · 1 minute\nAllume ta bougie et verse une goutte d'huile essentielle de géranium rosat dans ton diffuseur. Choisis une musique qui éveille en toi une sensation de joie, de liberté ou d'enthousiasme. Prends ta pierre de lune et découvre ses reflets dans cette lumière chaleureuse. Laisse la rencontre entre la musique, la fragrance florale et les nuances de ta pierre créer une atmosphère différente de celle de tes journées ordinaires. Aujourd'hui, cette lumière accompagne une célébration qui n'appartient qu'à toi.\n\nLes instants qui méritent une lumière · 1 minute 15\nAu rythme de la musique, laisse revenir trois moments de ce mois de janvier auxquels tu aimerais donner une place particulière. Une rencontre inattendue, un éclat de rire, une découverte, une nouvelle encourageante ou un geste dont tu gardes un souvenir agréable. Pour chacun de ces instants, laisse naître intérieurement un simple « merci ». Si un seul souvenir se présente, accorde-lui toute ton attention. Tu n'as pas besoin d'avoir vécu un mois exceptionnel pour célébrer la beauté d'un moment.\n\nL'enthousiasme de l'inconnu · 1 minute 30\nFerme les yeux et imagine les premières journées de février. Au lieu de chercher à les organiser, laisse ton imagination explorer ce qu'elles pourraient t'offrir d'inattendu : une conversation passionnante, une invitation, une promenade dans un lieu inconnu, une rencontre ou une découverte qui éveillerait ta curiosité. Laisse ces images se succéder librement, comme les premières scènes d'une histoire dont tu ignores encore la suite. Accompagne la musique d'un léger mouvement de tes épaules ou d'un balancement naturel de ton corps. Retrouve cette sensation particulière que procure l'attente de quelque chose d'agréable.\n\nBienvenue au nouveau chapitre · 1 minute 15\nOuvre les yeux et dessine le croissant de lune ☽ dans l'air, devant la flamme de ta bougie. Imagine sa courbe comme une ouverture vers toutes les expériences qui restent à découvrir. Rapproche ta pierre de lune de ton cœur et prononce avec enthousiasme ces mots : « Merci, janvier, pour les instants que tu m'as offerts. Bienvenue, février, pour tout ce que je ne connais pas encore de toi. » Laisse la musique accompagner cette dernière célébration, puis éteins ta bougie et arrête la diffusion.",
+    "details_2027": {
+      "title": "L'ivresse des possibles",
+      "reflection": "Janvier touche à sa fin et, avec lui, le premier chapitre de cette nouvelle année. Au cœur de l'hiver, les journées commencent à s'allonger et la lumière gagne peu à peu du terrain. Ce changement discret nous rappelle que rien ne demeure complètement immobile. Aujourd'hui, il ne s'agit ni de dresser un bilan de tes performances ni de formuler de nouvelles résolutions. Il s'agit de célébrer ce qui a ponctué ton mois, de retrouver le plaisir de te projeter dans les semaines à venir et d'accueillir février avec curiosité et enthousiasme.",
+      "duration_minutes": {
+        "min": 5,
+        "max": 5
+      },
+      "stone_description": "le renouvellement des cycles et la naissance des possibilités.",
+      "essential_oil_description": "la richesse de ses notes florales, fraîches et légèrement sucrées.",
+      "symbol_description": "le croissant de lune, représentant l'ouverture d'un nouveau cycle.",
+      "accessories": [
+        "Une bougie blanche, un diffuseur et une musique de ton choix."
+      ],
+      "banner_id": "2027-01-31",
+      "emotional_anchor": "Je me réjouis à l'idée de tout ce que la vie peut encore me faire découvrir.",
+      "daily_action": "Prévois pour les premiers jours de février une expérience que tu attendras avec plaisir : une sortie, une invitation, une découverte culturelle, un moment de partage ou une activité inhabituelle. Nourris ton enthousiasme à l'idée de la vivre."
     }
   }
 ]

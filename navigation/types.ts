@@ -30,7 +30,7 @@ export type RootTabParamList = {
   | {
     fromFavorites?: boolean;
     favorite?: SavedRitual;
-    mode?: "reading" | "audio" | "anchor";
+    mode?: "reading" | "audio" | "anchor" | "discovery";
   }
   | undefined;
   "Méditation": undefined;
