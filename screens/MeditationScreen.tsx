@@ -10,6 +10,8 @@ import {
   View,
 } from "react-native";
 
+import { usePremiumAccess } from "../contexts/PremiumAccessContext";
+import { requestMeditationPreview } from "../services/api";
 import ScreenContainer from "../components/layout/ScreenContainer"; // ✅ AJOUT
 
 import { ThemedText } from "../components/themed-text";
@@ -31,17 +33,53 @@ import { PlayIcon } from "../components/icons/PlayIcon";
 import { StopIcon } from "../components/icons/StopIcon";
 
 const MeditationScreen: React.FC = () => {
-  const theme = getLoryaneTheme("light");
-
+  const { accessOwner, isPremium } = usePremiumAccess();
   const month = (new Date().getMonth() + 1) as keyof typeof meditationImages;
+  const trial = __DEV__ && process.env.EXPO_PUBLIC_TEST_R2 === "1";
+  // Un changement de compte démonte le lecteur d'essai et écarte les réponses tardives.
+  const owner = trial && isPremium && accessOwner?.startsWith("account.") ? accessOwner : null;
+  return <MonthlyMeditation key={month + ":" + owner} month={month} owner={owner} />;
+};
+
+function MonthlyMeditation({ month, owner }: {
+  month: keyof typeof meditationImages;
+  owner: string | null;
+}) {
+  const theme = getLoryaneTheme("light");
 
   const monthlyImage = meditationImages[month];
   const monthlyAudio = meditationAudios[month];
   const monthlyTextFile = meditationTexts[month];
   const monthlyEnergy = energiesByMonth[month];
 
-  const player = useAudioPlayer(monthlyAudio);
+  const [preview, setPreview] = useState<
+    Awaited<ReturnType<typeof requestMeditationPreview>> | undefined
+  >(owner ? undefined : null);
+  const player = useAudioPlayer(preview === undefined ? null : preview?.uri ?? monthlyAudio);
   const audioStatus = useAudioPlayerStatus(player);
+
+  useEffect(() => {
+    if (!owner || preview !== undefined) return;
+    let active = true;
+    void requestMeditationPreview(owner, true, month).then((source) => {
+      if (active) setPreview(source);
+    });
+    return () => { active = false; };
+  }, [owner, month, preview]);
+
+  useEffect(() => {
+    if (!preview || audioStatus.isLoaded) return;
+    const timeout = setTimeout(() => setPreview(null), 12000);
+    return () => clearTimeout(timeout);
+  }, [preview, audioStatus.isLoaded]);
+
+  // Un lien qui arrive à échéance pendant une pause est renouvelé sans couper
+  // une lecture en cours. Le lien et sa date ne quittent pas ce composant.
+  useEffect(() => {
+    if (!preview || audioStatus.playing) return;
+    const timeout = setTimeout(() => setPreview(undefined), Math.max(0, preview.validUntil - Date.now()));
+    return () => clearTimeout(timeout);
+  }, [preview, audioStatus.playing]);
 
   const [meditationText, setMeditationText] = useState<string>("");
   // TEXTE
@@ -61,9 +99,14 @@ const MeditationScreen: React.FC = () => {
 
   const playMeditation = async () => {
     try {
+      if (preview && Date.now() >= preview.validUntil) {
+        setPreview(undefined);
+        return;
+      }
       if (audioStatus.didJustFinish) await player.seekTo(0);
       player.play();
     } catch {
+      if (preview) setPreview(null);
       Alert.alert("Audio indisponible", "La méditation ne peut pas être lue pour le moment.");
     }
   };
@@ -130,6 +173,18 @@ const MeditationScreen: React.FC = () => {
               🎧 Méditation audio
             </ThemedText>
 
+            {owner && (
+              <TouchableOpacity
+                accessibilityRole="button"
+                disabled={preview === null}
+                onPress={() => setPreview(null)}
+              >
+                <ThemedText style={{ color: theme.text, textAlign: "center" }}>
+                  {preview === null ? "Test · fichier local" :
+                    (preview ? "Test R2" : "Connexion R2…") + " · Revenir au fichier local"}
+                </ThemedText>
+              </TouchableOpacity>
+            )}
             <View
               style={[
                 styles.controlsRow,
@@ -207,7 +262,7 @@ const MeditationScreen: React.FC = () => {
       </ScrollView>
     </ScreenContainer>
   );
-};
+}
 
 export default MeditationScreen;
 

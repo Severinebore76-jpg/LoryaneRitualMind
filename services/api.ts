@@ -221,3 +221,34 @@ export function deleteProfile(): Promise<void> {
 export function getTodayMessage(): Promise<DailyContent> {
   return request<DailyContent>("/messages/today");
 }
+
+// Essai du lecteur distant. Ne jamais mémoriser le lien, même dans les favoris.
+export async function requestMeditationPreview(
+  owner: string | null, premium: boolean | null, month: number
+): Promise<{ uri: string; validUntil: number } | null> {
+  if (!__DEV__ || process.env.EXPO_PUBLIC_TEST_R2 !== "1" ||
+      premium !== true || !owner?.startsWith("account.") || owner.length <= 8 ||
+      !Number.isInteger(month) || month < 1 || month > 12) return null;
+
+  const started = Date.now();
+  try {
+    const data = await request<unknown>("/audio/meditation", {
+      method: "POST", authenticated: true,
+    });
+    if (!isRecord(data) || data.success !== true || data.month !== month ||
+        typeof data.url !== "string" || typeof data.expiresInSeconds !== "number" ||
+        !Number.isInteger(data.expiresInSeconds) || data.expiresInSeconds <= 60 ||
+        data.expiresInSeconds > 1800) return null;
+
+    // Conserver l'URL exacte du serveur pour ne pas modifier la signature.
+    const expected = new RegExp(
+      "^https://[a-f0-9]{32}\\.r2\\.cloudflarestorage\\.com/loryane-ritual-mind-audio/meditations/" +
+      String(month).padStart(2, "0") + "_[A-Za-z]+\\.mp3\\?[^#\\s]+$"
+    );
+    if (!expected.test(data.url) || !/[?&]X-Amz-Signature=[a-f0-9]{64}(?:&|$)/.test(data.url)) return null;
+    return { uri: data.url, validUntil: started + (data.expiresInSeconds - 30) * 1000 };
+  } catch {
+    // Une erreur du test audio ne doit ni effacer la session ni modifier les droits.
+    return null;
+  }
+}
