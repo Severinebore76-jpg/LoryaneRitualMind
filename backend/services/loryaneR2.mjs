@@ -25,7 +25,7 @@ const catalogue = [
 
 class DiagnosticError extends Error {}
 
-export function createMeditationSigner(env = process.env) {
+function storage(env) {
   const account = env.R2_ACCOUNT_ID?.trim();
   const accessKeyId = env.R2_ACCESS_KEY_ID?.trim();
   const secretAccessKey = env.R2_SECRET_ACCESS_KEY?.trim();
@@ -33,11 +33,31 @@ export function createMeditationSigner(env = process.env) {
   if (!accessKeyId || !secretAccessKey) throw new DiagnosticError('Identifiants S3 incomplets.');
   if (env.R2_BUCKET_NAME !== BUCKET) throw new DiagnosticError('Nom du compartiment inattendu.');
   const client = new AwsClient({ accessKeyId, secretAccessKey, service: 's3', region: 'auto' });
-  const base = 'https://' + account + '.r2.cloudflarestorage.com/' + BUCKET + '/meditations/';
+  const base = 'https://' + account + '.r2.cloudflarestorage.com/' + BUCKET + '/';
+  return { client, base };
+}
+
+export async function practiceLink(id, env = process.env) {
+  const match = /^(2027)-(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])$/.exec(id);
+  const discovery = /^decouverte-(2027)-(0[1-9]|1[0-2])$/.exec(id);
+  if (!match && !discovery) throw new RangeError("Rituel invalide");
+  const path = match ? 'rituels/' + match.slice(1).join('/') : 'decouvertes/' + discovery.slice(1).join('/');
+  const { client, base } = storage(env);
+  const uri = new URL(base + path + '.mp3');
+  const head = await client.sign(uri.href, { method: 'HEAD' });
+  const result = await fetch(head, { signal: AbortSignal.timeout(4000), redirect: "error" });
+  if (result.status === 404) return null;
+  if (!result.ok || !(Number(result.headers.get("content-length")) > 0)) throw new Error("Audio indisponible");
+  uri.searchParams.set('X-Amz-Expires', '1800');
+  return (await client.sign(uri.href, { method: 'GET', aws: { signQuery: true } })).url;
+}
+
+export function createMeditationSigner(env = process.env) {
+  const { client, base } = storage(env);
   return async function signMeditation(month, ttlSeconds = 1800) {
     if (!Number.isInteger(month) || month < 1 || month > 12) throw new RangeError('Mois invalide.');
     if (!Number.isInteger(ttlSeconds) || ttlSeconds < 1 || ttlSeconds > 3600) throw new RangeError('Durée invalide.');
-    const uri = new URL(base + catalogue[month-1][0]);
+    const uri = new URL(base + 'meditations/' + catalogue[month-1][0]);
     uri.searchParams.set('X-Amz-Expires', String(ttlSeconds));
     const request = await client.sign(uri.href, { method: 'GET', aws: { signQuery: true } });
     return request.url;
@@ -112,4 +132,3 @@ if (process.argv[1] && pathToFileURL(process.argv[1]).href === import.meta.url) 
     process.exitCode = 1;
   }
 }
-

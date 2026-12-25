@@ -72,13 +72,13 @@ after(async () => {
   }
 });
 
-async function request(id, status, body) {
+async function request(id, status, body, route = "meditation") {
   const headers = { "Content-Type": "application/json" };
   if (id) {
     headers.Authorization = "Bearer " + jwt.sign({ id, version: 0 }, config.JWT_SECRET,
       { algorithm: "HS256", expiresIn: "1m" });
   }
-  const res = await localFetch(endpoint, {
+  const res = await localFetch(endpoint.replace("meditation", route), {
     method: "POST", headers, body: JSON.stringify(body), redirect: "error",
   });
   assert.equal(res.status, status);
@@ -123,4 +123,75 @@ test("configuration R2 manquante, erreur temporaire sans lien", async () => {
 test("les douze fichiers mensuels correspondent au catalogue", async () => {
   const sign = createMeditationSigner(config);
   for (let month = 1; month <= 12; month++) checkLink(await sign(month), month);
+});
+
+test("route déployable identifiable, sans information privée", async () => {
+  const r = await localFetch(endpoint.replace("meditation","status"));
+  assert.deepEqual(await r.json(), { audio: "r2-v1" });
+});
+
+test("lien quotidien réservé aux personnes autorisées, pas de chemin au choix", async () => {
+  await request(null, 401, { trackId: "2027-01-03" }, "ritual");
+  await request("expired", 403, { trackId: "2027-01-03" }, "ritual");
+  await request("founder", 404, { trackId: "../../meditations" }, "ritual");
+  await request("founder", 404, { trackId: "2027-02-29" }, "ritual");
+  await request(null, 404, { trackId: "decouverte-../.." }, "ritual");
+  await request("founder", 400, { trackId: "2027-01-03", file: "x" }, "ritual");
+});
+test("date d'origine pour une relecture, découverte du mois, aucun futur", async () => {
+  const { practiceAllowed } = await import("../routes/audio.js");
+  const today = { year: 2027, month: 3, day: 1 };
+  for (const id of ["2027-01-01","2027-03-01","decouverte-2027-03"]) assert.ok(practiceAllowed(id, today));
+  for (const id of ["2027-03-02","2027-02-29","decouverte-2027-01","2027-13-01"]) assert.ok(!practiceAllowed(id, today));
+});
+test("pratique manquante, panne, puis MP3 disponible et signé", async () => {
+  const prev = globalThis.fetch;
+  try {
+    for (const [trackId, path] of [["2027-01-03","rituels/2027/01/03.mp3"],["decouverte-2027-01","decouvertes/2027/01.mp3"]]) {
+      for (const status of [404, 403, 200]) {
+        let head;
+        globalThis.fetch = async req => { head = req; return new Response(null, {status, headers:{"content-length":"123456"}}); };
+        const data = await request("founder",status === 403 ? 503 : status,{trackId},"ritual");
+        assert.equal(head.method, "HEAD");
+        assert.ok(head.url.endsWith("/" + path));
+        if (status === 200) {
+          assert.equal(data.trackId, trackId);
+          assert.equal(new URL(data.url).pathname, "/" + config.R2_BUCKET_NAME + "/" + path);
+          assert.ok(new URL(data.url).searchParams.has("X-Amz-Signature"));
+        }
+      }
+    }
+  } finally { globalThis.fetch = prev; }
+});
+test("ni un identifiant RevenueCat ni un justificatif inventé ne donnent accès", async () => {
+  const customer = "$RCAnonymousID:" + "a".repeat(32);
+  await request(null,403,{purchase:{customer}});
+  await request(null,403,{purchase:{customer,store:"app_store",proof:"a".repeat(100)}});
+  await request("founder",400,{purchase:{customer}});
+});
+test("preuve de la boutique liée à la transaction RevenueCat sans création de compte", async () => {
+  const { deviceAccess } = await import("../services/audioPurchase.js");
+  const previous = globalThis.fetch;
+  const customer = "$RCAnonymousID:" + "a".repeat(32);
+  const proof = "x".repeat(128);
+  const exp = Date.now()+60000;
+  const apple = async () => ({ productId:"monthly", transactionId:"123", bundleId:"com.loryane.ritualmind",
+    environment:"Production", expiresDate:exp });
+  const play = async () => ({ subscriptionState:"SUBSCRIPTION_STATE_ACTIVE", lineItems:[
+    {productId:"monthly", latestSuccessfulOrderId:"123", expiryTime:new Date(exp).toISOString()}] });
+  try {
+    for (const store of ["app_store","play_store"]) {
+      const record = {store,store_transaction_id:"123",is_sandbox:false};
+      const entitlement = {expires_date:new Date(exp).toISOString(),product_identifier:"monthly"};
+      globalThis.fetch = async () => Response.json({subscriber:{entitlements:{"Loryane Ritual Mind Pro":entitlement},
+        subscriptions:{monthly:record}}});
+      const run = () => deviceAccess({customer,proof,store}, apple, play);
+      assert.equal(await run(), true);
+      record.store_transaction_id = "456";
+      assert.equal(await run(),false);
+      record.store_transaction_id = "123";
+      entitlement.expires_date = "2021-12-01T00:00:00Z";
+      assert.equal(await run(),false);
+    }
+  } finally { globalThis.fetch = previous; }
 });

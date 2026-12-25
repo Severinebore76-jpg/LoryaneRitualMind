@@ -11,9 +11,9 @@ export function isEntitlementActive(entitlement, now = Date.now()) {
   return Number.isFinite(expiresAt) && expiresAt > now;
 }
 
-export async function hasRevenueCatPremium(loryaneId) {
+export async function hasRevenueCatPremium(loryaneId, { fresh = false } = {}) {
   const cached = entitlementCache.get(loryaneId);
-  if (cached && cached.validUntil > Date.now()) return cached.isPremium;
+  if (!fresh && cached && cached.validUntil > Date.now()) return cached.isPremium;
 
   const secret = process.env.REVENUECAT_SECRET_API_KEY?.trim();
   if (!secret) {
