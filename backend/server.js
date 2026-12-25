@@ -13,6 +13,7 @@ import connectDB from "./config/db.js";
 import { loadEnvironment } from "./config/env.js";
 import { errorHandler, notFoundHandler } from "./middlewares/errorHandler.js";
 import authRoutes from "./routes/authRoutes.js";
+import audioRoutes from "./routes/audio.js";
 import messagesRoutes from "./routes/messages.js";
 import ritualsRoutes from "./routes/rituals.js";
 import { ensureFounderAccess } from "./services/founderAccess.js";
@@ -90,6 +91,7 @@ app.use(
 );
 
 app.use("/api/auth", authRoutes);
+app.use("/api/audio", audioRoutes);
 app.use("/api/messages", messagesRoutes);
 app.use("/api/rituals", ritualsRoutes);
 
